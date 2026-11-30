@@ -1,8 +1,8 @@
 {
   "today_et": "2026-11-30",
-  "updated_at_kst": "2026-11-30 22:43:36",
-  "updated_at_et": "2026-11-30 08:43:36",
-  "updated_epoch_ms": 1796046216564,
+  "updated_at_kst": "2026-11-30 22:43:54",
+  "updated_at_et": "2026-11-30 08:43:54",
+  "updated_epoch_ms": 1796046234916,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:43:29"
+    "updated_kst": "22:43:48"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
-    "today_buy": 2,
+    "today_buy": 3,
     "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 34,
-    "total_false": 116,
+    "total_buy": 35,
+    "total_false": 115,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796046230381_BOXL_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-11-30",
+      "weekday_kr": "월",
+      "time_et": "08:43:50",
+      "time_kst": "22:43:50",
+      "symbol": "BOXL",
+      "company_name": "BOXL",
+      "exchange": "ND",
+      "price": 1.1312,
+      "gain_pct": 38.17,
+      "mcap_m": 0.96,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +38.2% · 전일대비 +38.8% (VWAP $1.03↑) | 1분대금 $251K | 누적 $0.45M | AKAN수준 무뉴스·무공시 통과",
+      "catalyst_hint": "👀 04:00~06:59 관전 전용 (매수 OFF) · 재료 분류 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: BOXL (NASDAQ) | 시총: $0.96M\n- 시가 대비: +38.17% ($0.8187 -> $1.1312)\n- 전일 종가 대비: +38.80% (전일 $0.8150)\n- 1분 거래대금: $250.8K | 누적: $0.45M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
+      "engine": "트랙3 모의",
+      "trade_action": "모의검증 (주문미실행)"
+    },
     {
       "id": "v_1796045371895_HCAI_FALSE",
       "track": "TRACK3",
@@ -2511,26 +2532,6 @@
       "reason": "확정 수주 전무한 단순 150명 환자 대상 소액 파일럿(시범사업) 제휴 홍보 PR로 헌법 3조 1·4항(금액 미기재/소규모 파일럿) 위배 전량 차단",
       "catalyst_hint": "[당일 PR] NextPlat Announces PharmcoRx Agreement with MedSure Systems to Support Medication Adherence for Retail Medicare Patients in South Florida",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 NXPL (NextPlat Corp) 2026-11-19 07:54:16 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 3, 4].\n1. 체급 & 실시간 시세 수급 팩트 (거래대금 극소 및 파일럿 테스트)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: NXPL) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 3].\n실질 시가총액: 약 $21.38M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 4, 5].\n체급 대비 규모 (상업 메가 수주/선급금 0원 및 단순 150명 소액 파일럿 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원).\n헤드라인의 \"33,000명 메디케어 환자 및 모회사 100,000명 추가 네트워크\" 수치는 사우스 플로리다 다전문 진료 그룹의 잠재 고객 풀일 뿐, NXPL 금고로 확정 유입되는 확정 계약금 달러($)가 결코 아닙니다 [cite: 4].\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 본계약이 아니라, 고작 **\"150명 환자를 대상으로 진행하는 초기 파일럿 프로그램(Initial 150-Patient Pilot)\"**에 불과하며, 추후 파일럿이 성공해야만 확장이 검토되는 전형적인 조건부 시범 사업입니다.\n실시간 체결가 및 수급 (거래대금 극소 $47 USD):\n전일 종가 $7.4100 대비 현재가 $7.7900 (+5.13%).\n당일 누적 거래대금 $47 USD (약 47달러 수준의 극소액 프리장 체결로 시장 관심 전무).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 4].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 07:45:00 ET) 공식 PR 원문 분석:\nPR 제목: \"NextPlat Announces PharmcoRx Agreement with MedSure Systems to Support Medication Adherence for Retail Medicare Patients in South Florida\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '150명 소액 파일럿(시험 적용)' 언론플레이:\n원문 본문에 *\"PharmcoRx Selected for Initial 150-Patient Pilot with South Florida Multispecialty Group Serving Approximately 33,000 Medicare Patients... an Expansion Path if the Pilot Succeeds (파일럿 성공 시에만 확장 경로 제공)\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 4].\n10만 명 네트워크라는 수식어로 포장했으나 실제 시작은 불과 **150명 환자 대상의 극소규모 시범 서비스(Pilot)**이며, 확정된 계약 금액($M)이나 선급금은 0원입니다.\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 4].\n심사 헌법 제3조 ①·④항 위배 (소규모 파일럿 및 금액 미기재 제휴 100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ①항 및 ④항의 '소규모 초도 납품/시험 적용(파일럿)에 불과하거나 신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 제휴/파트너십 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 해당합니다 (과거 족보집 285번 MEDS의 HMO 헬스케어 앱 MOU 오답 패턴과 일치) [cite: 4, 285].\n과거 소액 파일럿을 넘어 시총을 압도하는 창사 최대 본계약+선급금 점프가 전혀 아니므로 즉시 차단 대상입니다 [cite: 4].\n3. 최종 심사 및 결재 판정\nNXPL의 당일 공식 PR은 확정 상업 본계약이나 현금 선급금이 전무한 단순 150명 환자 대상 소액 파일럿 프로그램 제휴 홍보물에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ①·④항에 의거 FORCE_BLOCK: NXPL 처리합니다 [cite: 4].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 4].\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: NXPL NOTES:\n[NXPL] 확정 수주 전무한 단순 150명 환자 대상 소액 파일럿(시범사업) 제휴 홍보 PR로 헌법 3조 1·4항(금액 미기재/소규모 파일럿) 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO, GIXI에 이어 NXPL까지 총 17개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사 참가, 금액 미기재 제휴, 소액 파일럿 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 4]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다.",
-      "engine": "NotebookLM 직통",
-      "trade_action": "🛡️ 차단 (패스)"
-    },
-    {
-      "id": "v_1795092770783_GIXI_FALSE",
-      "date_et": "2026-11-19",
-      "weekday_kr": "목",
-      "time_et": "07:52:50",
-      "time_kst": "21:52:50",
-      "symbol": "GIXI",
-      "company_name": "GIXI",
-      "exchange": "ND",
-      "price": 3.05,
-      "gain_pct": -3.48,
-      "mcap_m": 7.6,
-      "decision": "FALSE",
-      "elapsed_sec": 72.2,
-      "reason": "확정 수주 전무 및 $169B 시장규모 인용한 단순 자체 AI 간병인 플랫폼(Carelee) 출시 홍보 PR로 헌법 3조 4항 위배 및 음봉 전량 차단",
-      "catalyst_hint": "[당일 PR] Gix Internet Launches Carelee, a Physical AI Platform for Caregiver Dispatch in the $169 Billion U.S. Home Health Care Sector",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 GIXI (Gix Internet Ltd.) 2026-11-19 07:51:38 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 9, 10, 267].\n1. 체급 & 실시간 시세 수급 팩트 (장전 음봉 및 거래대금 극소)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: GIXI; TASE: GIX) 이중상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 9, 269].\n실질 시가총액: 약 $7.60M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 관문 무희석 1차 통과) [cite: 10, 267].\n체급 대비 규모 (헤드라인 $169.0B 수치의 치명적 본질 적발):\n언뜻 1,690억 달러에 달하는 거액의 수치가 감지되었으나, 본문 직독 결과 이는 회사 금고로 단 1달러라도 입금되는 확정 계약금(AIMD형)이 결코 아닙니다 [cite: 13, 270].\n미국 메디케어·메디케이드 서비스 센터(CMS)가 발표한 **미국 홈 헬스케어 전체 산업 시장 규모(spending on services reached $169.4 billion)**를 인용한 전형적인 마케팅용 거시 통계(TAM) 수식어에 불과합니다 [cite: 270].\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 공급 수주가 아니라, 100% 자회사(deliverz.ai)를 통해 병원-가정 간병인 배정 플랫폼인 'Carelee'를 출시했다는 **금액 미기재 자체 소프트웨어 플랫폼 출시 언론플레이(Launches Platform PR)**에 불과합니다 [cite: 268, 269].\n실시간 체결가 및 수급 (장전 마이너스권 음봉):\n전일 종가 $3.1600 대비 현재가 $3.0500 (-3.48%), 당일 최고가 $3.1600 (고점 대비 -3.5%) [cite: 268].\n당일 누적 거래대금 $1,242 USD (약 1.2천 달러 수준의 극소액 프리마켓 거래) [cite: 268].\n선발표 규정 확인: 4영업일 이내 6-K 제출 유예 규정 구간이므로 당일 공시 미제출 자체는 차단 사유로 삼지 않습니다 [cite: 10].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 07:50:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Gix Internet Launches Carelee, a Physical AI Platform for Caregiver Dispatch in the $169 Billion U.S. Home Health Care Sector\" [cite: 268]\n원문 직독 및 족보집 과거 180일 재탕 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '자체 개발 플랫폼 출시' 언론플레이 (Platform Launch PR):\n원문 본문에 *\"Gix Internet Ltd... today announced that its wholly owned subsidiary, deliverz.ai, has launched Carelee, an AI-assisted workforce orchestration platform designed to support hospital-at-home programs...\"*라고 명시되어 있습니다 [cite: 269].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 13].\n미국 홈 헬스케어 시장의 1,694억 달러라는 거대 수치를 헤드라인에 내세워 착시를 유도했으나, 실제로는 자체 개발 앱 데모를 신청받는 초기 플랫폼 론칭 단계일 뿐이며 확정된 신규 B2B 유료 고객사나 달러($) 계약액은 0원입니다 [cite: 270, 274].\n과거 180일 'Physical AI' 키워드 남발 상습 홍보 이력 (Spin PR):\n과거 이력 대조 결과 회사는 9/15(Ottonomy 투자), 10/12(혈액·골수 운반 로봇), 10/20(병원 로봇 물류), 11/17(L4 자율주행 로봇 배치) 등 동일한 이스라엘 Sheba 메디컬 센터 레퍼런스와 'Physical AI' 수식어를 반복적으로 우려먹으며 보도자료를 쏟아내고 있는 전형적인 IR 플레이 기업입니다 [cite: 272, 277, 279, 280].\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 10, 13].\n심사 헌법 제3조 ④항 위배 및 장전 음봉 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 없는 단순 플랫폼 출시/특허/제휴 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 해당합니다 [cite: 13].\n시세 또한 전일 종가 밑인 -3.48% 파란색 음봉 상태로 시장에서 전혀 기폭제로 인정받지 못하고 있습니다 [cite: 268].\n3. 최종 심사 및 결재 판정\nGIXI의 당일 공식 PR은 확정 상업 수주나 현금 선급금이 전무하고 헤드라인 $169B 수치는 단순 외부 산업 통계 인용에 불과한 자체 AI 플랫폼 출시 홍보물이며, 현재가 -3.48% 음봉 상태이므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: GIXI 처리합니다 [cite: 13, 268, 270].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 11].\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: GIXI NOTES:\n[GIXI] 확정 수주 전무 및 $169B 시장규모 인용한 단순 자체 AI 간병인 플랫폼(Carelee) 출시 홍보 PR로 헌법 3조 4항 위배 및 음봉 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO에 이어 GIXI까지 총 16개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 단순 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사 참가, 금액 미기재 제휴, 단순 투자 검토, 플랫폼 출시 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 11, 13]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다.",
       "engine": "NotebookLM 직통",
       "trade_action": "🛡️ 차단 (패스)"
     }
