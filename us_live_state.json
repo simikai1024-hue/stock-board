@@ -1,8 +1,8 @@
 {
   "today_et": "2026-11-30",
-  "updated_at_kst": "2026-11-30 22:29:04",
-  "updated_at_et": "2026-11-30 08:29:04",
-  "updated_epoch_ms": 1796045344247,
+  "updated_at_kst": "2026-11-30 22:29:39",
+  "updated_at_et": "2026-11-30 08:29:39",
+  "updated_epoch_ms": 1796045379312,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:29:00"
+    "updated_kst": "22:29:20"
   },
   "stats": {
-    "today_total": 4,
+    "today_total": 5,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 34,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796045371895_HCAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-11-30",
+      "weekday_kr": "월",
+      "time_et": "08:29:31",
+      "time_kst": "22:29:31",
+      "symbol": "HCAI",
+      "company_name": "HCAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796045273950_HCAI_BUY",
       "track": "TRACK3",
@@ -2510,26 +2531,6 @@
       "reason": "확정 수주 전무 및 $169B 시장규모 인용한 단순 자체 AI 간병인 플랫폼(Carelee) 출시 홍보 PR로 헌법 3조 4항 위배 및 음봉 전량 차단",
       "catalyst_hint": "[당일 PR] Gix Internet Launches Carelee, a Physical AI Platform for Caregiver Dispatch in the $169 Billion U.S. Home Health Care Sector",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 GIXI (Gix Internet Ltd.) 2026-11-19 07:51:38 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 9, 10, 267].\n1. 체급 & 실시간 시세 수급 팩트 (장전 음봉 및 거래대금 극소)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: GIXI; TASE: GIX) 이중상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 9, 269].\n실질 시가총액: 약 $7.60M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 관문 무희석 1차 통과) [cite: 10, 267].\n체급 대비 규모 (헤드라인 $169.0B 수치의 치명적 본질 적발):\n언뜻 1,690억 달러에 달하는 거액의 수치가 감지되었으나, 본문 직독 결과 이는 회사 금고로 단 1달러라도 입금되는 확정 계약금(AIMD형)이 결코 아닙니다 [cite: 13, 270].\n미국 메디케어·메디케이드 서비스 센터(CMS)가 발표한 **미국 홈 헬스케어 전체 산업 시장 규모(spending on services reached $169.4 billion)**를 인용한 전형적인 마케팅용 거시 통계(TAM) 수식어에 불과합니다 [cite: 270].\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 공급 수주가 아니라, 100% 자회사(deliverz.ai)를 통해 병원-가정 간병인 배정 플랫폼인 'Carelee'를 출시했다는 **금액 미기재 자체 소프트웨어 플랫폼 출시 언론플레이(Launches Platform PR)**에 불과합니다 [cite: 268, 269].\n실시간 체결가 및 수급 (장전 마이너스권 음봉):\n전일 종가 $3.1600 대비 현재가 $3.0500 (-3.48%), 당일 최고가 $3.1600 (고점 대비 -3.5%) [cite: 268].\n당일 누적 거래대금 $1,242 USD (약 1.2천 달러 수준의 극소액 프리마켓 거래) [cite: 268].\n선발표 규정 확인: 4영업일 이내 6-K 제출 유예 규정 구간이므로 당일 공시 미제출 자체는 차단 사유로 삼지 않습니다 [cite: 10].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 07:50:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Gix Internet Launches Carelee, a Physical AI Platform for Caregiver Dispatch in the $169 Billion U.S. Home Health Care Sector\" [cite: 268]\n원문 직독 및 족보집 과거 180일 재탕 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '자체 개발 플랫폼 출시' 언론플레이 (Platform Launch PR):\n원문 본문에 *\"Gix Internet Ltd... today announced that its wholly owned subsidiary, deliverz.ai, has launched Carelee, an AI-assisted workforce orchestration platform designed to support hospital-at-home programs...\"*라고 명시되어 있습니다 [cite: 269].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 13].\n미국 홈 헬스케어 시장의 1,694억 달러라는 거대 수치를 헤드라인에 내세워 착시를 유도했으나, 실제로는 자체 개발 앱 데모를 신청받는 초기 플랫폼 론칭 단계일 뿐이며 확정된 신규 B2B 유료 고객사나 달러($) 계약액은 0원입니다 [cite: 270, 274].\n과거 180일 'Physical AI' 키워드 남발 상습 홍보 이력 (Spin PR):\n과거 이력 대조 결과 회사는 9/15(Ottonomy 투자), 10/12(혈액·골수 운반 로봇), 10/20(병원 로봇 물류), 11/17(L4 자율주행 로봇 배치) 등 동일한 이스라엘 Sheba 메디컬 센터 레퍼런스와 'Physical AI' 수식어를 반복적으로 우려먹으며 보도자료를 쏟아내고 있는 전형적인 IR 플레이 기업입니다 [cite: 272, 277, 279, 280].\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 10, 13].\n심사 헌법 제3조 ④항 위배 및 장전 음봉 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 없는 단순 플랫폼 출시/특허/제휴 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 해당합니다 [cite: 13].\n시세 또한 전일 종가 밑인 -3.48% 파란색 음봉 상태로 시장에서 전혀 기폭제로 인정받지 못하고 있습니다 [cite: 268].\n3. 최종 심사 및 결재 판정\nGIXI의 당일 공식 PR은 확정 상업 수주나 현금 선급금이 전무하고 헤드라인 $169B 수치는 단순 외부 산업 통계 인용에 불과한 자체 AI 플랫폼 출시 홍보물이며, 현재가 -3.48% 음봉 상태이므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: GIXI 처리합니다 [cite: 13, 268, 270].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 11].\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: GIXI NOTES:\n[GIXI] 확정 수주 전무 및 $169B 시장규모 인용한 단순 자체 AI 간병인 플랫폼(Carelee) 출시 홍보 PR로 헌법 3조 4항 위배 및 음봉 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO에 이어 GIXI까지 총 16개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 단순 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사 참가, 금액 미기재 제휴, 단순 투자 검토, 플랫폼 출시 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 11, 13]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다.",
-      "engine": "NotebookLM 직통",
-      "trade_action": "🛡️ 차단 (패스)"
-    },
-    {
-      "id": "v_1795092477407_HTOO_FALSE",
-      "date_et": "2026-11-19",
-      "weekday_kr": "목",
-      "time_et": "07:47:57",
-      "time_kst": "21:47:57",
-      "symbol": "HTOO",
-      "company_name": "HTOO",
-      "exchange": "ND",
-      "price": 0.9299,
-      "gain_pct": 3.32,
-      "mcap_m": 6.99,
-      "decision": "FALSE",
-      "elapsed_sec": 52.7,
-      "reason": "확정 수주 전무 및 본계약 체결 0건 자인한 단순 베네수엘라 자원 투자 검토 언론플레이 PR로 헌법 3조 4항 위배 및 장전 -9.7% 덤핑 전량 차단",
-      "catalyst_hint": "[당일 PR] Fusion Fuel to Evaluate Investment Opportunities in Venezuela’s Energy and Natural Resources Sectors",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 HTOO (Fusion Fuel Green PLC) 2026-11-19 07:47:04 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 9, 10, 257].\n1. 체급 & 실시간 시세 수급 팩트 (장전 윗꼬리 -9.7% 출회 및 거래대금 극소)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: HTOO) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 9, 258].\n실질 시가총액: 약 $6.99M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 관문 무희석 1차 통과) [cite: 10, 257].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 '단순 투자 검토' 허위 시그널 적발):\n파이썬 스캐너의 🔎 [자동 정밀 포인트]: 👑[특급 시그널 확인] 문구는 기사 내 'M&A', 'acquisitions' 등 단순 단어 매칭에 따른 **전형적인 기계적 오작동(False Positive)**입니다 [cite: 258, 259].\n원문 본문 직독 결과, 당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액은 **일절 미감지 (확정 수주액 0원)**되었습니다 [cite: 257, 259].\n본문의 본질은 베네수엘라 에너지/천연자원 분야의 잠재적 투자 기회를 단순 검토(Evaluating potential investment opportunities in Venezuela)하고 있다는 **금액 미기재 비구속적 사업 탐색 언론플레이(Exploring/Evaluating PR)**에 불과합니다 [cite: 258, 259].\n실시간 체결가 및 수급 (장전 윗꼬리 -9.7% 출회):\n전일 종가 $0.9000 대비 현재가 $0.9299 (+3.32%) [cite: 258].\n당일 프리마켓 최고가 $1.0300 (+14.44%)까지 반짝 띄운 후 시장이 단순 검토 단계임을 확인하고 고점 대비 -9.7% 밀림 [cite: 258].\n당일 누적 거래대금은 $131 USD로 극소액 거래 속 매물이 출회되고 있습니다 [cite: 258].\n당일 SEC 공시 현황: 2026-11-19 [6-K] 제출 확인 (당일 배포된 보도자료 단순 첨부) [cite: 266].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 07:45:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Fusion Fuel to Evaluate Investment Opportunities in Venezuela’s Energy and Natural Resources Sectors\" [cite: 258]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 '구속력 있는 본계약 0건'을 스스로 자인한 단순 검토 언론플레이:\n원문 본문에 **\"The Company is in preliminary discussions with multiple parties regarding specific investment opportunities... The Company has not entered into any definitive agreement with respect to any such opportunity (회사는 특정 투자 기회와 관련하여 여러 당사자와 예비 논의 단계에 있을 뿐이며, 어떠한 확정적 본계약도 체결하지 않았다)\"**라고 명백히 자인하고 있습니다 [cite: 259].\n또한 **\"Any transaction would be subject to due diligence, definitive transaction documentation, any required regulatory authorizations, and compliance with applicable sanctions... there can be no assurance that any transaction will be entered into or completed (모든 거래는 실사, 최종 계약서 작성, 규제 승인, 미국/EU 제재 준수에 달려 있으며, 거래가 성사되거나 완료될 것이라는 어떠한 보장도 없다)\"**라고 명시되어 있습니다 [cite: 264].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 13, 259].\n베네수엘라 거시 환경을 길게 인용한 뜬구름 잡기식 껍데기 IR:\n보도자료 대부분이 베네수엘라의 원유 생산량 회복(115만~125만 배럴), 천연가스 매장량(195조 입방피트), 석유법 개정 등 국가 매크로 통계를 나열하는 데 할애되어 있으며, HTOO 자체의 실질적 확정 매출이나 현금 유입은 0원입니다 [cite: 260, 261].\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 10, 13].\n심사 헌법 제3조 ④항 위배 (금액 미기재 제휴/검토 100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 없는 단순 제휴/특허/투자 검토 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 해당합니다 [cite: 13].\n장전 프리마켓에서 $1.0300까지 반짝 띄운 후 실체 없는 뜬구름식 검토 PR임을 확인하고 고점 대비 -9.7% 밀리며 차익 실현 윗꼬리 매물이 출회된 전형적인 설거지 패턴입니다 [cite: 258].\n3. 최종 심사 및 결재 판정\nHTOO의 당일 공식 PR 및 6-K는 본계약 체결 0건을 스스로 자인한 단순 베네수엘라 투자 기회 예비 검토 언론플레이에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하며 장전 최고가 대비 -9.7% 윗꼬리 덤핑 중이므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: HTOO 처리합니다 [cite: 13, 258, 259].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 11].\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: HTOO NOTES:\n[HTOO] 확정 수주 전무 및 본계약 체결 0건 자인한 단순 베네수엘라 자원 투자 검토 언론플레이 PR로 헌법 3조 4항 위배 및 장전 -9.7% 덤핑 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO에 이어 HTOO까지 총 14개 종목 전수가 껍데기 IR, 단순 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사 참가, 금액 미기재 제휴, 단순 투자 검토 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 11, 13]. 이제 09:30 ET 본장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다.",
       "engine": "NotebookLM 직통",
       "trade_action": "🛡️ 차단 (패스)"
     }
