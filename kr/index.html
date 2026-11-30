@@ -1201,10 +1201,10 @@
         </div>
       </div>
 
-      <!-- 4) 눌림목 종가베팅 전용 누적 성적표 -->
-      <div>
-        <div style="font-size:14px; font-weight:900; color:#0F172A; margin-bottom:8px;">🏆 눌림목 종가베팅 누적 성적표</div>
-        <div tabindex="0" role="region" aria-label="눌림목 종가베팅 누적 성적표" class="table-wrapper" style="box-shadow:none;">
+      <!-- 4) 눌림목 종가베팅 전용 누적 성적표 (클릭 시 접기/펼치기) -->
+      <details class="lab-hist-details" id="pbLedgerDetails">
+        <summary><span id="pbLedgerSummaryLbl">🏆 눌림목 종가베팅 누적 성적표 보기 (0건)</span></summary>
+        <div tabindex="0" role="region" aria-label="눌림목 종가베팅 누적 성적표" class="table-wrapper" style="box-shadow:none; margin-top:8px;">
           <table>
             <thead>
               <tr>
@@ -1223,7 +1223,7 @@
             </tbody>
           </table>
         </div>
-      </div>
+      </details>
     </div>
   </section>
 
@@ -2200,6 +2200,7 @@
     const scanEl = document.getElementById("pbScanDateLbl");
     const top5El = document.getElementById("pbTop5List");
     const bodyEl = document.getElementById("pbLedgerBody");
+    const sumEl = document.getElementById("pbLedgerSummaryLbl");
     if (!pb) return;
 
     const st = pb.stats || {};
@@ -2214,6 +2215,13 @@
       const lc = Number(st.loss_count || 0);
       const wr = Number(st.win_rate_pct || 0);
       winEl.textContent = `${wr.toFixed(1)}% (${tc}전 ${wc}승 ${lc}패)`;
+    }
+    if (sumEl) {
+      const tc2 = Number(st.total_closed || 0);
+      const wc2 = Number(st.win_count || 0);
+      const lc2 = Number(st.loss_count || 0);
+      const wr2 = Number(st.win_rate_pct || 0);
+      sumEl.textContent = `🏆 눌림목 종가베팅 누적 성적표 보기 (${tc2}전 ${wc2}승 ${lc2}패 · 승률 ${wr2.toFixed(1)}% · ${totPnl >= 0 ? "+" : ""}${totPnl.toLocaleString("ko-KR")}원)`;
     }
 
     const h = pb.holding || {};
