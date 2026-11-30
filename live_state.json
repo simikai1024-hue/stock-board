@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 10:26:57",
+  "updated_at": "2026-11-30 10:27:31",
   "isi_board": {
-    "updated_at": "2026-11-30 10:26:57",
+    "updated_at": "2026-11-30 10:27:31",
     "updater_source": "HOME_PC",
     "theme_date": "2026-11-30",
     "theme_updated_at": "10:26:57",
@@ -258,7 +258,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-11-30 10:26:57",
+      "updated_at": "2026-11-30 10:27:31",
       "scan_date": "2026-11-27",
       "scan_updated_at": "2026-11-27 19:33:28",
       "holding": {
@@ -334,7 +334,7 @@
         "cur_net_pct": -2.11,
         "max_raw_pct": 0.51,
         "trail_armed": false,
-        "updated_at": "10:26:45"
+        "updated_at": "10:27:12"
       },
       "today_closed": null,
       "stats": {
@@ -420,7 +420,7 @@
       "today_count": 5,
       "today_positions": [
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "170920",
           "name": "엘티씨",
           "vi_tag": "⚡ 무뉴스 정적VI (09:14)",
@@ -428,12 +428,16 @@
           "entry_time": "09:20",
           "entry_price": 36200,
           "entry_rate": 12.42,
-          "cur_price": 38350,
-          "peak_price": 38350,
-          "cur_raw_pct": 5.94,
-          "cur_net_pct": 5.71,
-          "max_raw_pct": 5.94,
-          "updated_at": "10:26:46"
+          "cur_price": 38400,
+          "peak_price": 38400,
+          "cur_raw_pct": 6.08,
+          "cur_net_pct": 5.85,
+          "max_raw_pct": 6.08,
+          "updated_at": "10:27:13",
+          "exit_time": "10:27",
+          "exit_price": 38400,
+          "net_pnl_pct": 5.85,
+          "exit_reason": "🎯 +6.0% 칼익절"
         },
         {
           "status": "HOLDING",
@@ -449,7 +453,7 @@
           "cur_raw_pct": 1.86,
           "cur_net_pct": 1.63,
           "max_raw_pct": 2.88,
-          "updated_at": "10:26:46"
+          "updated_at": "10:27:13"
         },
         {
           "status": "HOLDING",
@@ -465,7 +469,7 @@
           "cur_raw_pct": 0.78,
           "cur_net_pct": 0.55,
           "max_raw_pct": 3.11,
-          "updated_at": "10:26:46"
+          "updated_at": "10:27:13"
         },
         {
           "status": "DONE",
@@ -509,13 +513,29 @@
         }
       ],
       "stats": {
-        "total_closed": 21,
-        "win_count": 7,
+        "total_closed": 22,
+        "win_count": 8,
         "loss_count": 14,
-        "win_rate_pct": 33.3,
-        "sum_return_pct": -29.94
+        "win_rate_pct": 36.4,
+        "sum_return_pct": -24.09
       },
       "history": [
+        {
+          "date": "2026-11-30",
+          "weekday": "월",
+          "code": "170920",
+          "name": "엘티씨",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:14)",
+          "entry_time": "09:20",
+          "exit_time": "10:27",
+          "entry_price": 36200,
+          "exit_price": 38400,
+          "peak_price": 38400,
+          "max_raw_pct": 6.08,
+          "net_pnl_pct": 5.85,
+          "exit_reason": "🎯 +6.0% 칼익절",
+          "status": "WIN"
+        },
         {
           "date": "2026-11-30",
           "weekday": "월",
@@ -856,7 +876,7 @@
     },
     "index_radar": {
       "today_date": "2026-11-30",
-      "updated_at": "10:26:37",
+      "updated_at": "10:27:25",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "069500",
@@ -870,13 +890,13 @@
         "entry_time": "09:30",
         "entry_price": 79540,
         "vwap_at_entry": 79209,
-        "vwap": 79584,
-        "vwap_gap_pct": 0.5,
+        "vwap": 79586,
+        "vwap_gap_pct": 0.4,
         "stop_loss_px": 77552,
-        "cur_price": 79985,
-        "cur_net_pct": 0.52,
+        "cur_price": 79905,
+        "cur_net_pct": 0.42,
         "max_raw_pct": 1.04,
-        "updated_at": "10:26:37"
+        "updated_at": "10:27:25"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -886,17 +906,17 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 79985,
+          "cur_price": 79905,
           "open_price": 78410,
           "prev_close": 76705,
           "high_price": 80415,
           "low_price": 78385,
-          "vwap": 79584,
-          "vwap_gap_pct": 0.5,
-          "chg_prev_pct": 4.28,
-          "money_eok": 5232,
-          "inav": 79994.5,
-          "inav_gap_pct": -0.01,
+          "vwap": 79586,
+          "vwap_gap_pct": 0.4,
+          "chg_prev_pct": 4.17,
+          "money_eok": 5266,
+          "inav": 79989.28,
+          "inav_gap_pct": -0.11,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -910,17 +930,17 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1300,
+          "cur_price": 1302,
           "open_price": 1328,
           "prev_close": 1356,
           "high_price": 1328,
           "low_price": 1292,
           "vwap": 1309,
-          "vwap_gap_pct": -0.69,
-          "chg_prev_pct": -4.13,
-          "money_eok": 4716,
-          "inav": 1300.92,
-          "inav_gap_pct": -0.07,
+          "vwap_gap_pct": -0.53,
+          "chg_prev_pct": -3.98,
+          "money_eok": 4749,
+          "inav": 1301.19,
+          "inav_gap_pct": 0.06,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
@@ -944,14 +964,14 @@
           "vwap": 2601,
           "vwap_gap_pct": -0.42,
           "chg_prev_pct": -2.08,
-          "money_eok": 998,
-          "inav": 2600.25,
-          "inav_gap_pct": -0.39,
+          "money_eok": 1005,
+          "inav": 2595.37,
+          "inav_gap_pct": -0.21,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 100.0,
-          "day_above_pct": 56.8,
-          "pair_money_share_pct": 20.9,
+          "day_above_pct": 56.1,
+          "pair_money_share_pct": 21.0,
           "flow_surge_mult": 0.94
         },
         "other": {
@@ -960,22 +980,22 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 12190,
+          "cur_price": 12195,
           "open_price": 12170,
           "prev_close": 11925,
           "high_price": 12295,
           "low_price": 11950,
           "vwap": 12143,
-          "vwap_gap_pct": 0.39,
-          "chg_prev_pct": 2.22,
-          "money_eok": 3769,
-          "inav": 12173.74,
-          "inav_gap_pct": 0.13,
+          "vwap_gap_pct": 0.43,
+          "chg_prev_pct": 2.26,
+          "money_eok": 3789,
+          "inav": 12191.13,
+          "inav_gap_pct": 0.03,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 0.0,
-          "day_above_pct": 44.4,
-          "pair_money_share_pct": 79.1,
+          "day_above_pct": 45.8,
+          "pair_money_share_pct": 79.0,
           "flow_surge_mult": 1.02
         }
       },
@@ -1031,17 +1051,17 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 79985,
+          "cur_price": 79905,
           "open_price": 78410,
           "prev_close": 76705,
           "high_price": 80415,
           "low_price": 78385,
-          "vwap": 79584,
-          "vwap_gap_pct": 0.5,
-          "chg_prev_pct": 4.28,
-          "money_eok": 5232,
-          "inav": 79994.5,
-          "inav_gap_pct": -0.01,
+          "vwap": 79586,
+          "vwap_gap_pct": 0.4,
+          "chg_prev_pct": 4.17,
+          "money_eok": 5266,
+          "inav": 79989.28,
+          "inav_gap_pct": -0.11,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1288,7 +1308,7 @@
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-11-30 10:26:57",
+    "updated_at": "2026-11-30 10:27:31",
     "stats": {
       "total_closed": 24,
       "win_count": 10,
@@ -1924,7 +1944,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-11-30 10:26:57",
+    "updated_at": "2026-11-30 10:27:31",
     "stats": {
       "cooked_count": 26,
       "finalized_count": 26,
@@ -5855,7 +5875,7 @@
     ]
   },
   "aftermarket_data": {
-    "updated_at": "2026-11-30 10:26:57",
+    "updated_at": "2026-11-30 10:27:31",
     "deprecated": true,
     "stats": {},
     "days": []
