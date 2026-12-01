@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-01",
-  "updated_at_kst": "2026-12-01 23:29:31",
-  "updated_at_et": "2026-12-01 09:29:31",
-  "updated_epoch_ms": 1796135371237,
+  "updated_at_kst": "2026-12-01 23:30:15",
+  "updated_at_et": "2026-12-01 09:30:15",
+  "updated_epoch_ms": 1796135415835,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:29:27"
+    "updated_kst": "23:30:04"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 4,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 39,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796135411480_TRUG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-01",
+      "weekday_kr": "화",
+      "time_et": "09:30:11",
+      "time_kst": "23:30:11",
+      "symbol": "TRUG",
+      "company_name": "TRUG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +104.7% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +104.7% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRUG (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +104.7% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796134219642_TRUG_FALSE",
       "track": "TRACK3",
@@ -2535,26 +2556,6 @@
       "reason": "확정 수주 전무한 단순 12/1 소아 레지스트리 토론 웨비나 개최 안내 PR로 헌법 3조 4항(행사/IR 홍보) 위배 전량 차단",
       "catalyst_hint": "[당일 PR] Nuwellis to Host Webinar Discussing ULTRA-Peds Registry Results and Aquadex Performance in Critically Ill Pediatric Patients",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 NUWE (Nuwellis, Inc.) 2026-11-19 08:35:47 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 재검증 직독 결재 보고입니다 [cite: 3, 5].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $505 USD 극소액)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: NUWE) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 3].\n실질 시가총액: 약 $15.28M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 4].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 웨비나 개최 공지 홍보물 재확인):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원).\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 공급 계약이 아니라, 12월 1일 자사 Aquadex 관련 소아 중증환자 레지스트리(ULTRA-Peds) 결과를 토론하는 교육용 라이브 웨비나를 개최한다는 **단순 IR/행사 일정 안내 언론플레이(Webinar Host PR)**에 불과합니다.\n실시간 체결가 및 수급 (장전 거래대금 극소 $505 USD):\n전일 종가 $3.8900 대비 현재가 $4.1900 (+7.71%).\n당일 프리마켓 최고가 $4.1900 (고점 대비 +0.0%).\n당일 누적 거래대금 $505 USD (약 500달러 수준의 극소액 체결로 시장 반응 전무).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 5].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 08:30:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Nuwellis to Host Webinar Discussing ULTRA-Peds Registry Results and Aquadex Performance in Critically Ill Pediatric Patients\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '온라인 세미나(Webinar) 개최' 홍보물:\n원문 본문에 *\"today announced that it will host a live educational webinar, 'ULTRA-Peds Results Analysis and Discussion,' on December 1, 2026, at 1:00 p.m. Eastern Time...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 5, 26].\n과거 NUWE는 10월 27일 '1-for-9 주식병합 D-Day' 당시 소아 신장학 연구 승인 PR과 함께 품절주 수급으로 +92.1% 폭등을 기록한 바 있으나 [cite: 10, 53], 금일 발표는 병합 발효 모멘텀도 아니며 단순 온라인 세미나 일정 공지에 불과합니다.\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5].\n심사 헌법 제3조 ④항 위배 (금액 미기재 행사/IR 발표 100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 행사 참가/웨비나/IR 일정 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다.\n3. 최종 심사 및 결재 판정\nNUWE의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무한 단순 12/1 온라인 교육 웨비나 개최 안내 홍보물에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: NUWE 처리합니다 [cite: 5].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: NUWE NOTES:\n[NUWE] 확정 수주 전무한 단순 12/1 소아 레지스트리 토론 웨비나 개최 안내 PR로 헌법 3조 4항(행사/IR 홍보) 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO, GIXI, NXPL, ALP, TVRD, MARPS, MVIS, AZIO, LUCY, VERI, ATHR, VIVS, SAGT, LFS에 이어 NUWE 재확인 건까지 총 29개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사/웨비나 참가, 금액 미기재 제휴/고객 채택/업무협약, 단순 투자 검토, 기발표 사후종결 재탕, 초기 Pre-IND 피드백, 소액 정기배당, 정부 지원사업 단순 참여, 하도급 단순 합류, 자체 전망치 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 5]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다 [cite: 5].",
-      "engine": "NotebookLM 직통",
-      "trade_action": "🛡️ 차단 (패스)"
-    },
-    {
-      "id": "v_1795095313535_LFS_FALSE",
-      "date_et": "2026-11-19",
-      "weekday_kr": "목",
-      "time_et": "08:35:13",
-      "time_kst": "22:35:13",
-      "symbol": "LFS",
-      "company_name": "LFS",
-      "exchange": "ND",
-      "price": 1.84,
-      "gain_pct": 0.0,
-      "mcap_m": 48.14,
-      "decision": "FALSE",
-      "elapsed_sec": 55.5,
-      "reason": "확정 수주 전무한 단순 나고야 프로농구팀 운영사와의 포괄적 업무협약 홍보 PR로 헌법 3조 4항(금액 미기재) 위배 및 장전 -5.6% 윗꼬리 소멸 전량 차단",
-      "catalyst_hint": "",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 교차 대조하여 진행한 LFS (LEIFRAS Co., Ltd.) 2026-11-19 08:34:17 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 9, 10].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $68 USD 전무 및 -5.6% 윗꼬리)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: LFS) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 9].\n실질 시가총액: 약 $48.14M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 13].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 스포츠 구단 포괄적 업무협약 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원).\n헤드라인의 프로 농구팀 'Fighting Eagles Nagoya' 운영사와의 파트너십은 회사 금고로 직통 유입되는 매출이나 계약금이 아니라, 스포츠 교육 노하우 결합 및 아동 성장 기회 창출을 위한 **\"포괄적 파트너십 협약(Comprehensive Partnership Agreement)\"**에 불과합니다.\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 거액 메가 수주(AIMD형)가 아니라, **전형적인 금액 미기재 업무 제휴 및 지역 활성화 홍보성 언론플레이(Partnership Agreement PR)**입니다 [cite: 11].\n실시간 체결가 및 수급 (장전 거래대금 $68 USD 극소액 및 -5.6% 윗꼬리):\n전일 종가 $1.8400 대비 현재가 $1.8400 (+0.00%).\n당일 프리마켓 최고가 $1.9500 (+5.98%)까지 반짝 띄운 후 실체 없는 포괄적 제휴임을 확인하고 고점 대비 -5.6% 밀려 보합권으로 주저앉음.\n당일 누적 거래대금 $68 USD (약 68달러 수준의 극소액 체결로 시장 관심 전무).\n선발표 규정 확인: 4영업일 이내 8-K/6-K 제출 유예 규정 구간이므로 당일 SEC 공시 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 10].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 08:30:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Leifras Enters into Comprehensive Partnership Agreement with Operator of Professional Basketball Club 'Fighting Eagles Nagoya'\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '프로 스포츠 구단과의 포괄적 업무협약' 언론플레이 (Partnership PR):\n원문 본문에 *\"Combining Sports Education Expertise Developed Across All 47 Prefectures of Japan with Professional Sports Club Expertise to Create Growth Opportunities for Children and Promote Regional Revitalization... LEIFRAS Co., Ltd... today announced that it has entered into a comprehensive partnership agreement with the operator of professional basketball club 'Fighting Eagles Nagoya'...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 11, 55].\n농구 클럽 운영사와 스포츠 교육 프로그램을 연계한다는 일반적인 사업 제휴에 불과하며, 실체적 신규 달러($) 확정 계약액 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다.\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 11, 14].\n심사 헌법 제3조 ④항 위배 및 장전 -5.6% 윗꼬리 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 제휴/업무협약/특허/유예연장 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 11].\n장전 프리마켓에서 $1.9500까지 반짝 띄운 후 실체 없는 업무협약임을 확인하고 고점 대비 -5.6% 밀리며 보합(+0.00%)으로 주저앉은 전형적인 윗꼬리 소멸 패턴입니다.\n3. 최종 심사 및 결재 판정\nLFS의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무한 단순 일본 프로 농구단 운영사와의 포괄적 업무협약 홍보물에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: LFS 처리합니다 [cite: 11].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: LFS NOTES:\n[LFS] 확정 수주 전무한 단순 나고야 프로농구팀 운영사와의 포괄적 업무협약 홍보 PR로 헌법 3조 4항(금액 미기재) 위배 및 장전 -5.6% 윗꼬리 소멸 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO, GIXI, NXPL, ALP, TVRD, MARPS, MVIS, AZIO, LUCY, VERI, ATHR, VIVS, NUWE, SAGT에 이어 LFS까지 총 29개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사/웨비나 참가, 금액 미기재 제휴/고객 채택/업무협약, 단순 투자 검토, 기발표 사후종결 재탕, 초기 Pre-IND 피드백, 소액 정기배당, 정부 지원사업 단순 참여, 하도급 단순 합류, 자체 전망치 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 11, 14]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다 [cite: 11, 14].",
       "engine": "NotebookLM 직통",
       "trade_action": "🛡️ 차단 (패스)"
     }
