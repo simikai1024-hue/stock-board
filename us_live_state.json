@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-01",
-  "updated_at_kst": "2026-12-01 23:34:26",
-  "updated_at_et": "2026-12-01 09:34:26",
-  "updated_epoch_ms": 1796135666842,
+  "updated_at_kst": "2026-12-01 23:35:01",
+  "updated_at_et": "2026-12-01 09:35:01",
+  "updated_epoch_ms": 1796135701749,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:34:20"
+    "updated_kst": "23:34:59"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 4,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 39,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796135695077_TXXH_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-01",
+      "weekday_kr": "화",
+      "time_et": "09:34:55",
+      "time_kst": "23:34:55",
+      "symbol": "TXXH",
+      "company_name": "TXXH",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TXXH (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796135411480_TRUG_FALSE",
       "track": "TRACK3",
@@ -2536,26 +2557,6 @@
       "reason": "확정 수주 전무한 단순 DNV 기술평가서(트래커 시공성 평가) 홍보 PR로 헌법 3조 4항(금액 미기재) 위배 및 장전 -6.0% 윗꼬리 소멸 전량 차단",
       "catalyst_hint": "[당일 PR] DNV Study Highlights FTC Solar Pioneer Constructability and Robotics Potential",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 교차 대조하여 진행한 FTCI (FTC Solar, Inc.) 2026-11-19 08:46:02 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 3, 5].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $3.6K 극소 및 -6.0% 윗꼬리)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: FTCI) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 3].\n실질 시가총액: 약 $13.72M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 체급 관문 무희석 1차 통과) [cite: 4].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 외부 기술평가서 홍보물 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원).\n헤드라인의 DNV 연구 평가는 회사 금고로 직통 유입되는 매출이나 공급 계약이 아니라, 자사 태양광 트래커(Pioneer)의 시공 편의성과 로봇 공학 적용 가능성을 분석한 **\"DNV의 단순 기술 평가서(Technical Assessment Report)\"**에 불과합니다.\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 거액 메가 수주(AIMD형)가 아니라, **전형적인 금액 미기재 제품 기술력 자화자찬 홍보성 언론플레이(Study Highlights PR)**입니다 [cite: 5, 26].\n실시간 체결가 및 수급 (장전 최고가 대비 -6.0% 윗꼬리 출회):\n전일 종가 $0.7221 대비 현재가 $0.7500 (+3.86%).\n당일 프리마켓 최고가 $0.7979 (+10.50%)까지 반짝 띄운 후 실체 없는 외부 기술평가 홍보물임을 확인하고 고점 대비 -6.0% 밀려 상승폭을 대부분 반납했습니다.\n당일 누적 거래대금은 $3,605 USD (약 3.6천 달러 수준의 극소액 체결로 시장 관심 극히 미미).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 5].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 08:45:00 ET) 공식 PR 원문 분석:\nPR 제목: \"DNV Study Highlights FTC Solar Pioneer Constructability and Robotics Potential\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '외부 기관 기술 평가 보고서' 언론플레이 (Study PR):\n원문 본문에 *\"FTC Solar, Inc... today announced a DNV technical assessment underscoring the highly constructable design of its Pioneer tracker. The review examines how Pioneer's hardware, assembly sequence, and material management support field installation...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 5, 26].\n에너지 컨설팅 기관인 DNV가 자사 하드웨어 설계가 시공하기 용이하다고 평가했다는 기술 보고서 요약본에 불과하며, 실체적 신규 달러($) 확정 수주액 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다.\n과거 FTCI 급등 이력과의 본질적 차이 (오답 교본 대조):\n족보집 제2장 50번 표본에 따르면 FTCI는 과거 11월 4일 당일 최고 +49.7% 상승을 기록한 바 있으나 [cite: 11], 금일 발표는 수주나 실적 턴어라운드가 완전히 결여된 단순 기술 평가 홍보물에 불과합니다.\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5].\n심사 헌법 제3조 ④항 위배 및 장전 -6.0% 윗꼬리 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 제휴/특허/기술 평가서/유예연장 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 5].\n장전 프리마켓에서 $0.7979까지 반짝 띄운 후 실체 없는 기술 평가서임을 확인하고 고점 대비 -6.0% 밀리며 보합권으로 주저앉은 전형적인 윗꼬리 소멸 패턴입니다.\n3. 최종 심사 및 결재 판정\nFTCI의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무한 단순 DNV 기술 평가 보고서 홍보물에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: FTCI 처리합니다 [cite: 5, 26].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: FTCI NOTES:\n[FTCI] 확정 수주 전무한 단순 DNV 기술평가서(트래커 시공성 평가) 홍보 PR로 헌법 3조 4항(금액 미기재) 위배 및 장전 -6.0% 윗꼬리 소멸 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO, GIXI, NXPL, ALP, TVRD, MARPS, MVIS, AZIO, LUCY, VERI, ATHR, VIVS, NUWE, SAGT, LFS에 이어 FTCI까지 총 30개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사/웨비나 참가, 금액 미기재 제휴/고객 채택/업무협약/기술평가서, 단순 투자 검토, 기발표 사후종결 재탕, 초기 Pre-IND 피드백, 소액 정기배당, 정부 지원사업 단순 참여, 하도급 단순 합류, 자체 전망치 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 5]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다 [cite: 5].",
-      "engine": "NotebookLM 직통",
-      "trade_action": "🛡️ 차단 (패스)"
-    },
-    {
-      "id": "v_1795095386306_NUWE_FALSE",
-      "date_et": "2026-11-19",
-      "weekday_kr": "목",
-      "time_et": "08:36:26",
-      "time_kst": "22:36:26",
-      "symbol": "NUWE",
-      "company_name": "NUWE",
-      "exchange": "ND",
-      "price": 4.19,
-      "gain_pct": 7.71,
-      "mcap_m": 15.28,
-      "decision": "FALSE",
-      "elapsed_sec": 39.3,
-      "reason": "확정 수주 전무한 단순 12/1 소아 레지스트리 토론 웨비나 개최 안내 PR로 헌법 3조 4항(행사/IR 홍보) 위배 전량 차단",
-      "catalyst_hint": "[당일 PR] Nuwellis to Host Webinar Discussing ULTRA-Peds Registry Results and Aquadex Performance in Critically Ill Pediatric Patients",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 NUWE (Nuwellis, Inc.) 2026-11-19 08:35:47 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 재검증 직독 결재 보고입니다 [cite: 3, 5].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $505 USD 극소액)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: NUWE) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 3].\n실질 시가총액: 약 $15.28M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 4].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 웨비나 개최 공지 홍보물 재확인):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원).\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 공급 계약이 아니라, 12월 1일 자사 Aquadex 관련 소아 중증환자 레지스트리(ULTRA-Peds) 결과를 토론하는 교육용 라이브 웨비나를 개최한다는 **단순 IR/행사 일정 안내 언론플레이(Webinar Host PR)**에 불과합니다.\n실시간 체결가 및 수급 (장전 거래대금 극소 $505 USD):\n전일 종가 $3.8900 대비 현재가 $4.1900 (+7.71%).\n당일 프리마켓 최고가 $4.1900 (고점 대비 +0.0%).\n당일 누적 거래대금 $505 USD (약 500달러 수준의 극소액 체결로 시장 반응 전무).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 5].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/19 08:30:00 ET) 공식 PR 원문 분석:\nPR 제목: \"Nuwellis to Host Webinar Discussing ULTRA-Peds Registry Results and Aquadex Performance in Critically Ill Pediatric Patients\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '온라인 세미나(Webinar) 개최' 홍보물:\n원문 본문에 *\"today announced that it will host a live educational webinar, 'ULTRA-Peds Results Analysis and Discussion,' on December 1, 2026, at 1:00 p.m. Eastern Time...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 5, 26].\n과거 NUWE는 10월 27일 '1-for-9 주식병합 D-Day' 당시 소아 신장학 연구 승인 PR과 함께 품절주 수급으로 +92.1% 폭등을 기록한 바 있으나 [cite: 10, 53], 금일 발표는 병합 발효 모멘텀도 아니며 단순 온라인 세미나 일정 공지에 불과합니다.\n1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 수주/계약 + 현금선급금(시총 100%+ 창사 최대 수주 AIMD형), 빅파마/대기업 거액 독점 라이선스, FDA 승인/임상 성공, 초고율 보통주 특별배당(배당수익률 25%+ / 시총 30%+), 초소형주 시총 40%+ 확정가 공개매수·즉시 주식소각, 나스닥 최소 자기자본 충족+전환사채 0원 전액 소멸(ONFO/CLRO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5].\n심사 헌법 제3조 ④항 위배 (금액 미기재 행사/IR 발표 100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ④항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 행사 참가/웨비나/IR 일정 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다.\n3. 최종 심사 및 결재 판정\nNUWE의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무한 단순 12/1 온라인 교육 웨비나 개최 안내 홍보물에 불과하여 헌법 제2조 ①항(AIMD형 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ④항에 의거 FORCE_BLOCK: NUWE 처리합니다 [cite: 5].\n계좌 보호 원칙에 의거하여 오늘 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-19 FORCE_BUY: NONE FORCE_BLOCK: NUWE NOTES:\n[NUWE] 확정 수주 전무한 단순 12/1 소아 레지스트리 토론 웨비나 개최 안내 PR로 헌법 3조 4항(행사/IR 홍보) 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/19) 프리마켓 구간에서는 JG, LASE, AETR, SEAT, YMAT, MRKR, SMTK, KPRX, EVGN, GNPX, STEX, ELBM, DRIO, CMND, HTOO, GIXI, NXPL, ALP, TVRD, MARPS, MVIS, AZIO, LUCY, VERI, ATHR, VIVS, SAGT, LFS에 이어 NUWE 재확인 건까지 총 29개 종목 전수가 껍데기 IR, 연구 보조금, 부채 리파이낸싱, 주식병합, 인터뷰 영상, 실적 발표, 학회 전임상, 단순 행사/웨비나 참가, 금액 미기재 제휴/고객 채택/업무협약, 단순 투자 검토, 기발표 사후종결 재탕, 초기 Pre-IND 피드백, 소액 정기배당, 정부 지원사업 단순 참여, 하도급 단순 합류, 자체 전망치 홍보 등으로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 5]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO·CLRO형 구조적 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 보고드리겠습니다 [cite: 5].",
       "engine": "NotebookLM 직통",
       "trade_action": "🛡️ 차단 (패스)"
     }
