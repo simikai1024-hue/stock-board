@@ -1,34 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02 09:02:27",
+  "updated_at": "2026-12-02 09:02:52",
   "isi_board": {
-    "updated_at": "2026-12-02 09:02:27",
+    "updated_at": "2026-12-02 09:02:52",
     "updater_source": "HOME_PC",
     "theme_date": "2026-12-02",
     "theme_updated_at": "09:02:27",
     "overnight_holding": {
-      "active": true,
-      "code": "232680",
-      "name": "라온로보틱스",
-      "buy_date": "2026-12-01",
-      "strategy": "ISI_LEADER_OVERNIGHT",
-      "theme_name": "눌림목2파(2일조정·거래량16%)",
-      "rank_type": "방송 1위 메인 대장주",
-      "init_qty": 5,
-      "buy_price": 15412,
-      "vwap_price": 14165,
-      "target_tp_pct": 6.0,
-      "target_sell_px": 16330,
-      "stop_loss_px": 14165,
-      "ambush_sell_ord_no": "0041726",
-      "ambush_stex": "KRX",
-      "ambush_sell_px": 16330,
-      "ambush_buy_p": 15412.0,
-      "ambush_init_qty": 5,
-      "nxt_tried_date": "2026-12-02",
-      "nxt_ineligible": true,
-      "last_krx_try_ts": 1796167870.4386458,
-      "weekday_short": "화"
+      "active": false
     },
     "top3_themes": [
       {
@@ -253,32 +232,11 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-02 09:02:27",
+      "updated_at": "2026-12-02 09:02:52",
       "scan_date": "2026-12-02",
       "scan_updated_at": "2026-12-02 01:04:56",
       "holding": {
-        "active": true,
-        "code": "232680",
-        "name": "라온로보틱스",
-        "buy_date": "2026-12-01",
-        "strategy": "ISI_LEADER_OVERNIGHT",
-        "theme_name": "눌림목2파(2일조정·거래량16%)",
-        "rank_type": "방송 1위 메인 대장주",
-        "init_qty": 5,
-        "buy_price": 15412,
-        "vwap_price": 14165,
-        "target_tp_pct": 6.0,
-        "target_sell_px": 16330,
-        "stop_loss_px": 14165,
-        "ambush_sell_ord_no": "0041726",
-        "ambush_stex": "KRX",
-        "ambush_sell_px": 16330,
-        "ambush_buy_p": 15412.0,
-        "ambush_init_qty": 5,
-        "nxt_tried_date": "2026-12-02",
-        "nxt_ineligible": true,
-        "last_krx_try_ts": 1796167870.4386458,
-        "weekday_short": "화"
+        "active": false
       },
       "top5_candidates": [
         {
@@ -351,29 +309,28 @@
         }
       ],
       "stats": {
-        "total_closed": 4,
-        "win_count": 3,
+        "total_closed": 5,
+        "win_count": 4,
         "loss_count": 1,
-        "win_rate_pct": 75.0,
-        "total_pnl_krw": 7734
+        "win_rate_pct": 80.0,
+        "total_pnl_krw": 14536
       },
       "trades": [
         {
-          "status": "HOLDING",
+          "status": "WIN",
           "buy_date": "2026-12-01",
           "buy_weekday": "화",
-          "sell_date": "",
-          "sell_weekday": "",
-          "sell_time": "",
+          "sell_date": "2026-12-02",
+          "sell_weekday": "수",
+          "sell_time": "09:02",
           "code": "232680",
           "name": "라온로보틱스",
-          "theme_name": "눌림목2파(2일조정·거래량16%)",
+          "theme_name": "눌림목2파",
           "qty": 5,
           "buy_price": 15412,
-          "sell_price": 16330,
-          "stop_loss_px": 14165,
-          "pnl_pct": 0.0,
-          "pnl_krw": 0
+          "sell_price": 16810,
+          "pnl_pct": 8.83,
+          "pnl_krw": 6802
         },
         {
           "status": "LOSS",
@@ -1168,7 +1125,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-02",
-      "updated_at": "09:02:10",
+      "updated_at": "09:02:42",
       "signal_status": "WAITING",
       "active_signal": null,
       "today_closed": null,
@@ -1179,23 +1136,23 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 85050,
+          "cur_price": 85220,
           "open_price": 84840,
           "prev_close": 83095,
-          "high_price": 85100,
+          "high_price": 85255,
           "low_price": 84755,
-          "vwap": 84919,
-          "vwap_gap_pct": 0.15,
-          "chg_prev_pct": 2.35,
-          "money_eok": 341,
+          "vwap": 84967,
+          "vwap_gap_pct": 0.3,
+          "chg_prev_pct": 2.56,
+          "money_eok": 431,
           "inav": 85155.49,
-          "inav_gap_pct": -0.12,
+          "inav_gap_pct": 0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 19.2,
           "day_above_pct": 71.5,
-          "pair_money_share_pct": 41.8,
-          "flow_surge_mult": 0.71
+          "pair_money_share_pct": 43.9,
+          "flow_surge_mult": 0.74
         },
         "other": {
           "code": "114800",
@@ -1203,23 +1160,23 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1218,
+          "cur_price": 1216,
           "open_price": 1224,
           "prev_close": 1247,
           "high_price": 1224,
-          "low_price": 1217,
-          "vwap": 1221,
-          "vwap_gap_pct": -0.25,
-          "chg_prev_pct": -2.33,
-          "money_eok": 474,
+          "low_price": 1215,
+          "vwap": 1220,
+          "vwap_gap_pct": -0.33,
+          "chg_prev_pct": -2.49,
+          "money_eok": 550,
           "inav": 1218.53,
-          "inav_gap_pct": -0.04,
+          "inav_gap_pct": -0.21,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 80.8,
           "day_above_pct": 18.9,
-          "pair_money_share_pct": 58.2,
-          "flow_surge_mult": 1.43
+          "pair_money_share_pct": 56.1,
+          "flow_surge_mult": 1.38
         }
       },
       "kosdaq_pair": {
@@ -1229,23 +1186,23 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2545,
+          "cur_price": 2540,
           "open_price": 2570,
           "prev_close": 2600,
           "high_price": 2580,
-          "low_price": 2545,
-          "vwap": 2563,
-          "vwap_gap_pct": -0.7,
-          "chg_prev_pct": -2.12,
-          "money_eok": 120,
+          "low_price": 2535,
+          "vwap": 2560,
+          "vwap_gap_pct": -0.78,
+          "chg_prev_pct": -2.31,
+          "money_eok": 143,
           "inav": 2549.22,
-          "inav_gap_pct": -0.17,
+          "inav_gap_pct": -0.36,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 57.7,
           "day_above_pct": 55.7,
-          "pair_money_share_pct": 34.4,
-          "flow_surge_mult": 1.6
+          "pair_money_share_pct": 33.9,
+          "flow_surge_mult": 1.57
         },
         "other": {
           "code": "229200",
@@ -1253,22 +1210,22 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 12390,
+          "cur_price": 12400,
           "open_price": 12270,
           "prev_close": 12120,
-          "high_price": 12395,
+          "high_price": 12430,
           "low_price": 12235,
-          "vwap": 12304,
-          "vwap_gap_pct": 0.7,
-          "chg_prev_pct": 2.23,
-          "money_eok": 229,
+          "vwap": 12322,
+          "vwap_gap_pct": 0.63,
+          "chg_prev_pct": 2.31,
+          "money_eok": 279,
           "inav": 12331.81,
-          "inav_gap_pct": 0.47,
+          "inav_gap_pct": 0.55,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 38.5,
           "day_above_pct": 38.4,
-          "pair_money_share_pct": 65.6,
+          "pair_money_share_pct": 66.1,
           "flow_surge_mult": 0.84
         }
       },
@@ -1324,26 +1281,26 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 85050,
+          "cur_price": 85220,
           "open_price": 84840,
           "prev_close": 83095,
-          "high_price": 85100,
+          "high_price": 85255,
           "low_price": 84755,
-          "vwap": 84919,
-          "vwap_gap_pct": 0.15,
-          "chg_prev_pct": 2.35,
-          "money_eok": 341,
+          "vwap": 84967,
+          "vwap_gap_pct": 0.3,
+          "chg_prev_pct": 2.56,
+          "money_eok": 431,
           "inav": 85155.49,
-          "inav_gap_pct": -0.12,
+          "inav_gap_pct": 0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 19.2,
           "day_above_pct": 71.5,
-          "pair_money_share_pct": 41.8,
-          "flow_surge_mult": 0.71
+          "pair_money_share_pct": 43.9,
+          "flow_surge_mult": 0.74
         },
         "line1": "외국인이 코스피 +1,911억(코스닥 -114억) 순매수 유입 중이며, 미 나스닥(+1.31%)·반도체(+4.71%) 및 원/달러 1,326.9원(-2.1원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 200] 쪽으로 거래대금 점유율 42% 기록되며 당일 VWAP 상단 체류 72%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line2": "정방향·인버스 대결에서도 [KODEX 200] 쪽으로 거래대금 점유율 44% 기록되며 당일 VWAP 상단 체류 72%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1421,29 +1378,28 @@
       ]
     },
     "stats": {
-      "total_closed": 10,
-      "win_count": 5,
+      "total_closed": 11,
+      "win_count": 6,
       "loss_count": 5,
-      "win_rate_pct": 50.0,
-      "total_pnl_krw": -451
+      "win_rate_pct": 54.5,
+      "total_pnl_krw": 6351
     },
     "trades": [
       {
-        "status": "HOLDING",
+        "status": "WIN",
         "buy_date": "2026-12-01",
         "buy_weekday": "화",
-        "sell_date": "",
-        "sell_time": "",
+        "sell_date": "2026-12-02",
+        "sell_weekday": "수",
+        "sell_time": "09:02",
         "code": "232680",
         "name": "라온로보틱스",
         "theme_name": "눌림목2파(2일조정·거래량16%)",
         "qty": 5,
         "buy_price": 15412,
-        "sell_price": 16330,
-        "vwap_price": 14165,
-        "stop_loss_px": 14165,
-        "pnl_pct": 0.0,
-        "pnl_krw": 0
+        "sell_price": 16810,
+        "pnl_pct": 8.83,
+        "pnl_krw": 6802
       },
       {
         "status": "LOSS",
@@ -1607,20 +1563,58 @@
       }
     ]
   },
-  "history": [],
+  "history": [
+    {
+      "id": "1796169766899_232680_SELL",
+      "type": "SELL",
+      "auto_copy": false,
+      "time": "2026-12-02 09:02:46",
+      "name": "라온로보틱스",
+      "code": "232680",
+      "price": 16810,
+      "flu_rt": 5.96,
+      "val_uk": 0.0,
+      "target_price": 17650,
+      "stop_price": 16300,
+      "ammo_title": "💰 확정 수익: +6,802원 (+8.83%) | 매수 15,412원 → 매도 16,810원 (5주) [🎯ISI 1등대장 종가베팅 +5.96% KRX 그물망 칼익절!]",
+      "ammo_date": "",
+      "note": "🎉 🎯ISI 1등대장 종가베팅 +5.96% KRX 그물망 칼익절! 완료! 확정 수익 +6,802원 (+8.83%)",
+      "pnl_krw": 6802,
+      "pnl_pct": 8.83,
+      "buy_price": 15412,
+      "qty": 5
+    }
+  ],
   "intraday_ledger": {
-    "updated_at": "2026-12-02 09:02:27",
+    "updated_at": "2026-12-02 09:02:53",
     "stats": {
-      "total_closed": 25,
-      "win_count": 10,
-      "hit_5pct_count": 6,
+      "total_closed": 26,
+      "win_count": 11,
+      "hit_5pct_count": 7,
       "super_win_count": 0,
       "loss_count": 15,
       "buy_fail_count": 0,
-      "win_rate_pct": 40.0,
-      "total_pnl_krw": -24829
+      "win_rate_pct": 42.3,
+      "total_pnl_krw": -18027
     },
     "rows": [
+      {
+        "date": "2026-12-02",
+        "weekday": "수요일",
+        "weekday_short": "수",
+        "code": "232680",
+        "name": "라온로보틱스",
+        "buy_price": 15412,
+        "sell_price": 16810,
+        "qty": 5,
+        "pnl_pct": 8.83,
+        "pnl_krw": 6802,
+        "status": "WIN",
+        "buy_time": "",
+        "sell_time": "09:02:46",
+        "reason": "💰 확정 수익: +6,802원 (+8.83%) | 매수 15,412원 → 매도 16,810원 (5주) [🎯ISI 1등대장 종가베팅 +5.96% KRX 그물망 칼익절!]",
+        "note": "🎉 🎯ISI 1등대장 종가베팅 +5.96% KRX 그물망 칼익절! 완료! 확정 수익 +6,802원 (+8.83%)"
+      },
       {
         "date": "2026-12-01",
         "weekday": "화요일",
@@ -2296,7 +2290,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-02 09:02:27",
+    "updated_at": "2026-12-02 09:02:53",
     "stats": {
       "cooked_count": 26,
       "finalized_count": 26,
@@ -6227,7 +6221,7 @@
     ]
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-02 09:02:27",
+    "updated_at": "2026-12-02 09:02:53",
     "deprecated": true,
     "stats": {},
     "days": []
