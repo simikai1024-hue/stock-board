@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-02 23:23:43",
-  "updated_at_et": "2026-12-02 09:23:43",
-  "updated_epoch_ms": 1796221423455,
+  "updated_at_kst": "2026-12-02 23:23:59",
+  "updated_at_et": "2026-12-02 09:23:59",
+  "updated_epoch_ms": 1796221439646,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:23:40"
+    "updated_kst": "23:23:59"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 8,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 47,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796221435944_UK_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "09:23:55",
+      "time_kst": "23:23:55",
+      "symbol": "UK",
+      "company_name": "UK",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796220479125_BOXL_FALSE",
       "track": "TRACK3",
@@ -2556,27 +2577,6 @@
       "reason": "확정 수주 전무한 Robbins LLP 로펌의 증권 집단소송 대표원고 모집 안내문($135M 금액착시)으로 헌법 3조 2항 위배 전량 차단",
       "catalyst_hint": "[당일 PR] TYGO Class Action Lawsuit - Robbins LLP Reminds Tigo Energy Investors with Large Losses to Get Information Before the November 23, 2026 Lead Plaintiff Deadline",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 [cite: 16], [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 TYGO (Tigo Energy, Inc.) 2026-11-20 07:46:47 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 17, 18, 419].\n1. 체급 & 실시간 시세 수급 팩트 (호재 금액 $135M 착시 및 주주 집단소송 악재 적발)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: TYGO) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 16].\n실질 시가총액: 약 $44.59M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 18].\n체급 대비 규모 (상업 수주/현금 유입 0원 및 원고 모집 소송 공지 적발):\n파이썬 1차 감지에서 포착된 핵심 금액 **약 $135.00M(시총 대비 302.8%)**은 회사 금고로 유입되는 확정 상업 메가 수주나 정부 계약금이 절대 아닙니다 [cite: 19].\n헤드라인 및 본문 직독 결과, 증권 전문 로펌인 Robbins LLP가 Tigo Energy의 대규모 주가 폭락 손실 주주들을 대리하여 대표 원고(Lead Plaintiff)를 모집하는 '증권 집단소송(Class Action Lawsuit)' 알림 공지에 불과합니다.\n$135M 규모 등 본문에 언급된 수치는 과거 피고(Tigo Energy 경영진)의 회계/실적 허위 공시로 인해 발생한 주주 피해 추정액 또는 소송 청구액 성격일 뿐, 회사에 꽂히는 현금이 아닌 심각한 사법 리스크 및 악재성 법률 공지입니다.\n실시간 체결가 및 수급 (장전 거래대금 $262 USD 극소액 및 -6.1% 윗꼬리 정체):\n전일 종가 $0.5747 대비 현재가 $0.5747 (+0.00%) 보합.\n당일 프리마켓 최고가 $0.6118 (+6.45%)까지 반짝 띄운 후 실체 없는 로펌 집단소송 안내문임을 확인하고 고점 대비 -6.1% 밀려 거래 정체.\n당일 누적 거래대금은 $262 USD (약 260달러 수준의 극소액 체결로 시장 반응 전무).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 18].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 07:44:00 ET) 공식 PR 원문 분석:\nPR 배포망: prnewswire\nPR 제목: \"TYGO Class Action Lawsuit - Robbins LLP Reminds Tigo Energy Investors with Large Losses to Get Information Before the November 23, 2026 Lead Plaintiff Deadline\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 '로펌의 증권 집단소송 대표 원고 모집' 악재성 공지:\n원문 본문에 *\"Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of persons or entities who purchased or otherwise acquired Tigo Energy securities... lead plaintiff deadline is November 23, 2026...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 19, 34].\n기업 가치를 훼손하는 집단소송 기한 리마인더 언론플레이에 불과하며, 신규 상업 확정 계약 금액($M) 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다 [cite: 19].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 18, 19, 21].\n심사 헌법 제3조 ②항 위배 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 홍보/소송/금액 미기재 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 19].\n호재 수주가 아닌 주주 소송 악재 PR이므로 당연 차단 대상입니다.\n3. 최종 심사 및 결재 판정\nTYGO의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, $135M 규모 착시를 일으킨 로펌의 증권 집단소송 대표 원고 모집 안내문에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ②항에 의거 FORCE_BLOCK: TYGO 처리합니다 [cite: 19, 34].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: TYGO NOTES:\n[TYGO] 확정 수주 전무한 Robbins LLP 로펌의 증권 집단소송 대표원고 모집 안내문($135M 금액착시)으로 헌법 3조 2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(단순 주총 연기 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가), 네 번째 종목 YFOR(시총 대비 4.2% 초소액 경비 용역)에 이어 TYGO(로펌 집단소송 원고 모집 악재)까지 5개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 19, 417, 431, 432, 440]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 19, 21].",
-      "engine": "트랙1 PR·공시",
-      "trade_action": "🛡️ 트랙1 패스"
-    },
-    {
-      "id": "v_1795178727431_YFOR_FALSE",
-      "track": "TRACK1",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "07:45:27",
-      "time_kst": "21:45:27",
-      "symbol": "YFOR",
-      "company_name": "YFOR",
-      "exchange": "ND",
-      "price": 1.1615,
-      "gain_pct": 2.79,
-      "mcap_m": 14.91,
-      "decision": "FALSE",
-      "elapsed_sec": 47.0,
-      "reason": "실질 시총 대비 4.2%(약 $0.62M)에 불과한 2년 분할 단순 경비용역 도급 계약 및 장전 -14.6% 윗꼬리 소멸로 헌법 3조 1·2항 위배 전량 차단",
-      "catalyst_hint": "[당일 PR] YYForce Wins S$831,120 Two-Year Security Contract in Singapore",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 교차 대조하여 진행한 YFOR (YYForce Inc.) 2026-11-20 07:44:40 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 재검증 직독 결재 보고입니다 [cite: 18, 430].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $290K 및 -14.6% 윗꼬리 정체)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: YFOR) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 18, 432].\n실질 시가총액: 약 $14.91M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 20].\n체급 대비 규모 (시총 대비 단 4.2% 수준의 2년 분할 초소액 경비 용역 재확인):\n당일 PR의 계약 총액은 싱가포르 달러 S$831,120 [cite: 432].\n이를 미국 달러(USD)로 환산하면 약 $62만 달러($0.62M USD) 수준에 불과합니다 [cite: 430, 432].\n게다가 일시 수령도 아닌 \"2년 분할(Two-Year Contract)\" 계약이므로 연간 환산 매출은 약 $31만 달러($0.31M)에 그치며, 실질 시총($14.91M) 대비 비중은 **고작 4.2% (연간 기준 2.1%)**에 불과합니다 [cite: 432].\n이는 연구소 심사 헌법 제2조 ①항의 \"시총 대비 압도적 확정 달러 상업 수주(시총 30%+~100%+ 메가 수주 AIMD형)\" 기준에 턱없이 미달하는 일상적인 쇼핑몰 경비 인력 파견 도급 계약입니다 [cite: 21, 24, 432].\n실시간 체결가 및 수급 (장전 최고가 대비 -14.6% 윗꼬리 정체):\n전일 종가 $1.1300 대비 현재가 $1.1615 (+2.79%) [cite: 431].\n당일 프리마켓 최고가 $1.3600 (+20.35%)까지 반짝 띄운 후 실체 없는 소액 경비 용역임을 확인하고 고점 대비 -14.6% 밀려 상승폭을 대부분 반납했습니다 [cite: 431].\n당일 누적 거래대금은 $290,361 USD로 윗꼬리 구간에서 대규모 개인 물량 물림이 발생했습니다 [cite: 431].\n선발표 규정 확인: 4영업일 이내 6-K 제출 유예 규정 구간이므로 당일 6-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 20, 431].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 07:35:00 ET) 공식 PR 원문 분석:\nPR 제목: \"YYForce Wins S$831,120 Two-Year Security Contract in Singapore\" [cite: 431]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 자회사(Uniforce)의 2년짜리 초소액 상업시설 경비 용역:\n원문 본문에 *\"today announced that its subsidiary, Uniforce Security Services Pte Ltd ('Uniforce'), was awarded a two-year contract valued at approximately S$831,120 to provide security services at a commercial retail and lifestyle development in Singapore... Uniforce will provide on-site security around the clock, 365 days a year. Officers will manage patrols, support crowd management and respond to incidents...\"*라고 명시되어 있습니다 [cite: 432].\n이는 회사 금고로 직통 유입되는 거액 현금 선급금(AIMD형 50% 현금 계약)이나 혁신 테크 수주가 전혀 아닙니다 [cite: 21, 39].\n싱가포르 내 리테일 상업시설 1곳에 경비원 인력을 파견해 순찰을 돌고 관제 센터를 지원하는 전형적인 단순 인력 파견 도급 용역입니다 [cite: 432].\n직전 11/17 주식병합(1-for-50) 단행 직후의 쪼개기 언론플레이 남발 적발:\n과거 180일 원장 대조 결과 [cite: 437, 438, 441]:\n[2026-11-19 SEC 6-K EX-99.1] YYForce Announces Effective Date of 1-for-50 Reverse Stock Split (11/17 기준 1-for-50 주식병합 발표) [cite: 441]\n[2026-11-13 | prnewswire] YYForce Wins Major UAE Hospitality Contracts as Middle East Expansion Accelerates [cite: 438]\n[2026-11-12 | prnewswire] YYForce Secures 100+ Outlet Restaurant Staffing Deal Across Singapore [cite: 438]\nYFOR는 최근 1-for-50 대규모 주식병합을 거치며 주가가 폭락한 상태에서 식당 인력 파견, UAE 호텔 계약 등 **실질 금융 임팩트가 미미한 소액 도급 계약 언론플레이를 2~3일 간격으로 쪼개서 배포(심사 헌법 제3조 ①항)**해 온 전형적인 테마 쪼개기 기업입니다 [cite: 438, 441].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 20, 21, 24].\n심사 헌법 제3조 ①·②항 위배 및 장전 -14.6% 윗꼬리 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ①항의 '소규모 도급 용역의 쪼개기 재탕' 및 ②항의 '시총 대비 30%에 턱없이 미달하는 소액 계약(시총 대비 4.2%)' 규칙에 완벽히 직격합니다 [cite: 21].\n장전 프리마켓에서 $1.3600까지 반짝 띄운 후 실체 없는 60만 달러짜리 경비 용역임을 확인하고 고점 대비 -14.6% 밀려 정체된 전형적인 윗꼬리 설거지 차트입니다 [cite: 431].\n3. 최종 심사 및 결재 판정\nYFOR의 당일 공식 PR은 실질 시총 대비 고작 4.2% 수준(약 $0.62M USD)의 2년 분할 싱가포르 상업시설 경비 용역 도급 계약에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ①·②항에 의거 FORCE_BLOCK: YFOR 처리합니다 [cite: 21, 430, 431, 432].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 재확인 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: YFOR NOTES:\n[YFOR] 실질 시총 대비 4.2%(약 $0.62M)에 불과한 2년 분할 단순 경비용역 도급 계약 및 장전 -14.6% 윗꼬리 소멸로 헌법 3조 1·2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(단순 주총 연기 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가)에 이어 YFOR(시총 대비 4.2% 초소액 경비 용역) 재확인 건까지 4개 후보 종목 전수가 껍데기 IR 및 소액 용역 언론플레이로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 417, 431, 432, 441]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 21, 24].",
       "engine": "트랙1 PR·공시",
       "trade_action": "🛡️ 트랙1 패스"
     }
