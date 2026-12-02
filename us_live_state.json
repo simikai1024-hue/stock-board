@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-03 00:59:33",
-  "updated_at_et": "2026-12-02 10:59:33",
-  "updated_epoch_ms": 1796227173161,
+  "updated_at_kst": "2026-12-03 00:59:52",
+  "updated_at_et": "2026-12-02 10:59:52",
+  "updated_epoch_ms": 1796227192126,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "AMOD",
     "holding_qty": 245,
     "avg_price": 0.5109,
-    "current_price": 0.6951,
-    "profit_rate": 36.05,
-    "updated_kst": "00:59:30"
+    "current_price": 0.6956,
+    "profit_rate": 36.15,
+    "updated_kst": "00:59:51"
   },
   "stats": {
-    "today_total": 24,
+    "today_total": 25,
     "today_nblm_count": 0,
     "today_buy": 11,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 50,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796227189970_ANPA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "10:59:49",
+      "time_kst": "00:59:49",
+      "symbol": "ANPA",
+      "company_name": "ANPA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ANPA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796223917162_UK_FALSE",
       "track": "TRACK3",
@@ -2561,27 +2582,6 @@
       "full_report": "[Track 3: 본장 첫 +30% 점화 돌파 스나이퍼 실시간 포착]\n- 종목: SEGG (NASDAQ) | 시총: $3.72M\n- 시초가 대비: +27.06% ($0.6967 -> $0.8852)\n- 기준가(전일종가) 대비: +27.46% (기준가 $0.6945)\n- 프리마켓 고점 돌파: PM고점 $0.9200 돌파 완료 (프리장 분당 $20만 이력 0건)\n- 실시간 수급 화살표: 1분 거래대금 $209.8K (>= $200K)\n- 회전율 & 누적대금: 유통 회전율 132.4% (3.94M주) / 누적 $4.36M\n- 전략 집행: 즉시 선점 지정가 매수 및 +51% 그물망 익절 / -20% 방어 손절 자동 세팅!",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 447주 | 매수 $0.8399 → 매도 $0.6524 (-22.32% / -83.81$)"
-    },
-    {
-      "id": "v_1795182114198_STKS_FALSE",
-      "track": "TRACK1",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "08:41:54",
-      "time_kst": "22:41:54",
-      "symbol": "STKS",
-      "company_name": "STKS",
-      "exchange": "ND",
-      "price": 1.03,
-      "gain_pct": 0.0,
-      "mcap_m": 32.9,
-      "decision": "FALSE",
-      "elapsed_sec": 58.6,
-      "reason": "확정 수주 전무한 베니하나 익스프레스 가맹점 모집용 단순 라이선싱 프로그램 론칭 홍보 PR로 헌법 3조 1·2항 위배 및 장전 보합 정체 전량 차단",
-      "catalyst_hint": "[당일 PR] The ONE Group Accelerates Growth of Benihana Express with Launch of National Licensing Program",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 실시간 긴급결재 원문서류철 소스 원문 팩트를 정밀 교차 대조하여 진행한 STKS (The ONE Group Hospitality, Inc.) 2026-11-20 08:40:55 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 263].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $0 USD 및 보합 +0.00% 윗꼬리 정체)\n상장 거래소 및 체급: The NASDAQ Global Market (Nasdaq: STKS) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 264].\n실질 시가총액: 약 $32.9M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 5, 263].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 외식 프랜차이즈 가맹 모집 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원) [cite: 263].\n헤드라인의 '베니하나 익스프레스 전국 라이선싱 프로그램 론칭(Launch of National Licensing Program)'은 회사 금고로 직통 유입되는 확정 메가 매출이 아니라, **\"가맹 사업자 및 개발자들을 대상으로 베니하나 익스프레스 매장 라이선스 가맹 문의(Licensing Inquiry)를 접수받기 시작했다\"**는 단순 프랜차이즈 가맹 모집 홍보물에 불과합니다 [cite: 264, 269].\n본문 직독 결과, 덴버 2호점 오픈 및 연말까지 캘리포니아 직영점, 플로리다 가맹점 오픈 계획 등 기존 매장 현황 나열에 그칠 뿐, 당일 확정된 신규 대규모 계약금이나 라이선스 선급금은 단 1달러도 없습니다 [cite: 268].\n실시간 체결가 및 수급 (장전 최고가 대비 -10.4% 밀려 보합권 정체):\n전일 종가 $1.0300 대비 현재가 $1.0300 (+0.00%)로 보합권 정체 [cite: 264].\n당일 프리마켓 최고가 $1.1500 (+11.65%)까지 반짝 띄웠으나 실체 없는 가맹 모집 공지임을 시장이 확인하고 고점 대비 -10.4% 밀려 시초 제자리로 회귀 [cite: 264].\n당일 누적 거래대금은 $0 USD (체결 수급 전혀 유입되지 않음) [cite: 264].\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 264].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 08:30:00 ET) 공식 PR 원문 분석:\n배포망: business_wire [cite: 264]\nPR 제목: \"The ONE Group Accelerates Growth of Benihana Express with Launch of National Licensing Program\" [cite: 264]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '외식 브랜드 가맹 사업(Licensing Program) 론칭' 언론플레이:\n원문 본문에 *\"today announced the launch of a licensing program for Benihana Express... creates new opportunities for experienced operators and developers... Operators and developers interested in licensing Benihana Express can submit an inquiry...\"*라고 명시되어 있습니다 [cite: 264, 269].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 6].\n가맹 희망자들에게 웹사이트 문의 폼을 열어둔 일반적인 외식 프랜차이즈 가맹 모집 안내문이며, 신규 상업 확정 계약 금액($M) 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다 [cite: 263, 269].\n과거 180일 연속된 '베니하나 익스프레스 띄우기' 쪼개기 재탕 적발:\n과거 180일 PR 원장 대조 결과 [cite: 273]:\n[2026-11-09 | business_wire] The ONE Group to Participate in the 2026 Restaurant Finance & Development Conference in Las Vegas [cite: 273]\n[2026-11-06 | yahoo_rss] The ONE Group Sizzles on Benihana Express – Downloadable Quarterly Update Report [cite: 273]\n[2026-11-04 | business_wire] The ONE Group Reports Third Quarter 2026 Financial Results [cite: 274]\n지난 11월 6일 분기 보고서에서 이미 'Benihana Express'를 홍보한 데 이어, 오늘 또다시 라이선싱 프로그램 론칭이라는 명목으로 동일 브랜드를 우려먹는 **전형적인 쪼개기 재탕 언론플레이(심사 헌법 제3조 ①항)**입니다 [cite: 273].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5, 6].\n심사 헌법 제3조 ②항 위배 및 장전 거래대금 $0 보합 정체 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 가맹/라이선싱 프로그램 론칭/금액 미기재 홍보 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다.\n장전 프리마켓에서 $1.1500까지 반짝 띄운 후 실체 없는 가맹 모집 공지임을 확인하고 고점 대비 -10.4% 밀려 보합(+0.00%)에 머문 채 거래대금 $0 USD로 시장 관심이 완전히 배제된 전형적인 껍데기 IR 패턴입니다 [cite: 264].\n3. 최종 심사 및 결재 판정\nSTKS의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, 베니하나 익스프레스 브랜드의 가맹점 모집용 전국 라이선싱 프로그램 개시 공지에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ①·②항에 의거 FORCE_BLOCK: STKS 처리합니다 [cite: 6, 263, 264].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: STKS NOTES:\n[STKS] 확정 수주 전무한 베니하나 익스프레스 가맹점 모집용 단순 라이선싱 프로그램 론칭 홍보 PR로 헌법 3조 1·2항 위배 및 장전 보합 정체 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 NA(주총 연기 단순 재탕), VWAV(미종결 MVP 플랫폼 단순 인수), DRIO(포럼 패널 토론 단순 참가), YFOR(시총 대비 4.2% 초소액 경비 용역), TYGO(로펌 집단소송 원고 모집 악재), NCNA(학회 전임상 포스터 발표), CVM(사우디 신속심사 트랙 단순 지정), PHUN(주총 위임장 표 대결 서한), ZEO(전기료 절감 마케팅), BRNX(EU 경매 신청 계획 금액 착시)에 이어 STKS(외식 가맹 모집 라이선싱 론칭)까지 11개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상, 규제 지정, 가맹 마케팅 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 264, 402, 417, 431, 432, 440, 766].\n이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 5, 6].",
-      "engine": "트랙1 PR·공시",
-      "trade_action": "🛡️ 트랙1 패스"
     }
   ],
   "hardcuts": [
