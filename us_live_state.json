@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-02 23:31:50",
-  "updated_at_et": "2026-12-02 09:31:50",
-  "updated_epoch_ms": 1796221910592,
+  "updated_at_kst": "2026-12-02 23:31:57",
+  "updated_at_et": "2026-12-02 09:31:57",
+  "updated_epoch_ms": 1796221917203,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:31:46"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 8,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 47,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796221915010_AIXI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "09:31:55",
+      "time_kst": "23:31:55",
+      "symbol": "AIXI",
+      "company_name": "AIXI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIXI (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796221435944_UK_FALSE",
       "track": "TRACK3",
@@ -2556,27 +2577,6 @@
       "reason": "확정 수주 전무한 단순 암학회(EORTC-NCI-AACR) 세포주 전임상 데이터 포스터 발표 PR로 헌법 3조 2항 위배 및 장전 -15.7% 윗꼬리 소멸 전량 차단",
       "catalyst_hint": "[당일 PR] NuCana Presents Preclinical Data Showing NUC-7738 Enhances Carfilzomib Activity in Multiple Myeloma Cell Lines at the 38th EORTC-NCI-AACR Symposium",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 NCNA (NuCana plc) 2026-11-20 08:02:05 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 424, 437].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $629 USD 극소액 및 -15.7% 윗꼬리 정체)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: NCNA) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 426].\n실질 시가총액: 약 $3.61M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 체급 관문 무희석 1차 통과) [cite: 424].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 학회 단순 전임상 포스터 발표 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원) [cite: 424].\n헤드라인의 'EORTC-NCI-AACR 심포지엄 발표'는 회사 금고로 직통 유입되는 매출이나 기술이전(L/O) 계약이 아니라, 스페인 바르셀로나에서 열린 제38회 분자 표적 및 암 치료법 심포지엄에서 **세포주(Cell Lines) 시험관 수준의 \"전임상 데이터(Preclinical Data) 포스터 1건(Poster: PB-084)을 발표했다\"**는 학회 발표 홍보물에 불과합니다 [cite: 426, 431].\n발표된 실체의 본질은 확정 매출이 일시에 꽂히는 거액 메가 수주(AIMD형)나 FDA 승인/임상 2·3상 성공이 아니라, **신규 계약 금액이 전무한 학회 전임상 세포 시험 결과 홍보성 언론플레이(Preclinical Symposium PR)**입니다 [cite: 21, 426, 431].\n실시간 체결가 및 수급 (장전 최고가 대비 -15.7% 윗꼬리 정체):\n전일 종가 $0.7181 대비 현재가 $0.7500 (+4.44%) [cite: 425].\n당일 프리마켓 최고가 $0.8898 (+23.91%)까지 반짝 띄운 후 실체 없는 학회 포스터 발표임을 시장이 확인하고 고점 대비 -15.7% 밀려 거래 정체 지속 [cite: 425].\n당일 누적 거래대금은 $629 USD (약 630달러 수준의 극소액 체결로 시장 반응 전무) [cite: 425].\n선발표 규정 확인: 4영업일 이내 6-K 제출 유예 규정 구간이므로 당일 6-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 425].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 08:00:00 ET) 공식 PR 원문 분석:\n배포망: globenewswire [cite: 425]\nPR 제목: \"NuCana Presents Preclinical Data Showing NUC-7738 Enhances Carfilzomib Activity in Multiple Myeloma Cell Lines at the 38th EORTC-NCI-AACR Symposium\" [cite: 425]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주 및 임상 2·3상 성공이 아닌 단순 '시험관 전임상(In Vitro Preclinical) 포스터' 발표:\n원문 본문에 *\"today announced new preclinical data showing that NUC-7738 enhanced the anti-cancer activity of carfilzomib... The findings were presented at the 38th EORTC-NCI-AACR Symposium... in three multiple myeloma cell lines... Poster Number: PB-084...\"*라고 명시되어 있습니다 [cite: 426, 427, 431].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 21].\n사람을 대상으로 한 임상 2/3상 1차 평가지표 통과(Primary Endpoint Success)나 FDA 품목 승인이 아니라, 실험실 3개 세포주에서 약물 병용 시 세포 생존율이 감소했다는 극초기 세포 수준의 기초 전임상 연구 결과에 불과합니다 [cite: 427].\n과거 180일 연속된 '연구 진행 경과 및 단순 학회 발표' 쪼개기 언론플레이 적발:\n최근 180일 PR 원장 대조 결과 [cite: 434]:\n[2026-11-12 | reuters] UK's NuCana Q3 net loss widens, cash runway extends to 2029 [cite: 434]\n[2026-09-30 | yahoo_rss] NuCana Announces Grant of Composition-of-Matter Patent for NUC-7738 in Europe [cite: 434]\n본문 언급: \"12월 14-16일 ESMO IO 학회에서 흑색종 임상 2상 확장 코호트 결과 발표 예정\" [cite: 431]\n신규 매출이나 기술이전 계약 없이 학회 일정마다 포스터 발표 및 일정 예고를 반복하는 **전형적인 바이오 쪼개기 언론플레이(심사 헌법 제3조 ①항)**입니다 [cite: 431, 434].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 2/3상 1차평가지표 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 3, 4, 21].\n심사 헌법 제3조 ②항 위배 및 장전 -15.7% 윗꼬리 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 전임상(Preclinical)/학회 포스터/금액 미기재 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 437].\n장전 프리마켓에서 $0.8898까지 반짝 띄운 후 실체 없는 전임상 포스터 발표임을 확인하고 고점 대비 -15.7% 밀린 채 $629 극소액 거래로 윗꼬리가 달린 전형적인 소멸 패턴입니다 [cite: 425].\n3. 최종 심사 및 결재 판정\nNCNA의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, 제38회 EORTC-NCI-AACR 심포지엄의 단순 세포주 전임상 시험관 데이터 포스터 발표에 불과하여 헌법 제2조 ③항(임상 2/3상 1차평가지표 성공/FDA 승인)에 절대 미달하므로 심사 헌법 제3조 ②항에 의거 FORCE_BLOCK: NCNA 처리합니다 [cite: 425, 426, 431, 437].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 4].\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: NCNA NOTES:\n[NCNA] 확정 수주 전무한 단순 암학회(EORTC-NCI-AACR) 세포주 전임상 데이터 포스터 발표 PR로 헌법 3조 2항 위배 및 장전 -15.7% 윗꼬리 소멸 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(단순 주총 연기 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가), 네 번째 종목 YFOR(시총 대비 4.2% 초소액 경비 용역), 다섯 번째 종목 TYGO(로펌 집단소송 원고 모집 악재)에 이어 NCNA(학회 전임상 포스터 발표)까지 6개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 416, 424, 430, 439]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 3, 4, 21].",
-      "engine": "트랙1 PR·공시",
-      "trade_action": "🛡️ 트랙1 패스"
-    },
-    {
-      "id": "v_1795178853172_TYGO_FALSE",
-      "track": "TRACK1",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "07:47:33",
-      "time_kst": "21:47:33",
-      "symbol": "TYGO",
-      "company_name": "TYGO",
-      "exchange": "ND",
-      "price": 0.5747,
-      "gain_pct": 0.0,
-      "mcap_m": 44.59,
-      "decision": "FALSE",
-      "elapsed_sec": 45.2,
-      "reason": "확정 수주 전무한 Robbins LLP 로펌의 증권 집단소송 대표원고 모집 안내문($135M 금액착시)으로 헌법 3조 2항 위배 전량 차단",
-      "catalyst_hint": "[당일 PR] TYGO Class Action Lawsuit - Robbins LLP Reminds Tigo Energy Investors with Large Losses to Get Information Before the November 23, 2026 Lead Plaintiff Deadline",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 [cite: 16], [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 TYGO (Tigo Energy, Inc.) 2026-11-20 07:46:47 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 17, 18, 419].\n1. 체급 & 실시간 시세 수급 팩트 (호재 금액 $135M 착시 및 주주 집단소송 악재 적발)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: TYGO) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 16].\n실질 시가총액: 약 $44.59M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 18].\n체급 대비 규모 (상업 수주/현금 유입 0원 및 원고 모집 소송 공지 적발):\n파이썬 1차 감지에서 포착된 핵심 금액 **약 $135.00M(시총 대비 302.8%)**은 회사 금고로 유입되는 확정 상업 메가 수주나 정부 계약금이 절대 아닙니다 [cite: 19].\n헤드라인 및 본문 직독 결과, 증권 전문 로펌인 Robbins LLP가 Tigo Energy의 대규모 주가 폭락 손실 주주들을 대리하여 대표 원고(Lead Plaintiff)를 모집하는 '증권 집단소송(Class Action Lawsuit)' 알림 공지에 불과합니다.\n$135M 규모 등 본문에 언급된 수치는 과거 피고(Tigo Energy 경영진)의 회계/실적 허위 공시로 인해 발생한 주주 피해 추정액 또는 소송 청구액 성격일 뿐, 회사에 꽂히는 현금이 아닌 심각한 사법 리스크 및 악재성 법률 공지입니다.\n실시간 체결가 및 수급 (장전 거래대금 $262 USD 극소액 및 -6.1% 윗꼬리 정체):\n전일 종가 $0.5747 대비 현재가 $0.5747 (+0.00%) 보합.\n당일 프리마켓 최고가 $0.6118 (+6.45%)까지 반짝 띄운 후 실체 없는 로펌 집단소송 안내문임을 확인하고 고점 대비 -6.1% 밀려 거래 정체.\n당일 누적 거래대금은 $262 USD (약 260달러 수준의 극소액 체결로 시장 반응 전무).\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 18].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 07:44:00 ET) 공식 PR 원문 분석:\nPR 배포망: prnewswire\nPR 제목: \"TYGO Class Action Lawsuit - Robbins LLP Reminds Tigo Energy Investors with Large Losses to Get Information Before the November 23, 2026 Lead Plaintiff Deadline\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 '로펌의 증권 집단소송 대표 원고 모집' 악재성 공지:\n원문 본문에 *\"Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of persons or entities who purchased or otherwise acquired Tigo Energy securities... lead plaintiff deadline is November 23, 2026...\"*라고 명시되어 있습니다.\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 19, 34].\n기업 가치를 훼손하는 집단소송 기한 리마인더 언론플레이에 불과하며, 신규 상업 확정 계약 금액($M) 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다 [cite: 19].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 18, 19, 21].\n심사 헌법 제3조 ②항 위배 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 홍보/소송/금액 미기재 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 19].\n호재 수주가 아닌 주주 소송 악재 PR이므로 당연 차단 대상입니다.\n3. 최종 심사 및 결재 판정\nTYGO의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, $135M 규모 착시를 일으킨 로펌의 증권 집단소송 대표 원고 모집 안내문에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ②항에 의거 FORCE_BLOCK: TYGO 처리합니다 [cite: 19, 34].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: TYGO NOTES:\n[TYGO] 확정 수주 전무한 Robbins LLP 로펌의 증권 집단소송 대표원고 모집 안내문($135M 금액착시)으로 헌법 3조 2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(단순 주총 연기 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가), 네 번째 종목 YFOR(시총 대비 4.2% 초소액 경비 용역)에 이어 TYGO(로펌 집단소송 원고 모집 악재)까지 5개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 19, 417, 431, 432, 440]. 이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 19, 21].",
       "engine": "트랙1 PR·공시",
       "trade_action": "🛡️ 트랙1 패스"
     }
