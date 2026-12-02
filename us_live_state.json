@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-03 00:05:02",
-  "updated_at_et": "2026-12-02 10:05:02",
-  "updated_epoch_ms": 1796223902400,
+  "updated_at_kst": "2026-12-03 00:05:19",
+  "updated_at_et": "2026-12-02 10:05:19",
+  "updated_epoch_ms": 1796223919483,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "AMOD",
     "holding_qty": 245,
     "avg_price": 0.5109,
-    "current_price": 0.6374,
-    "profit_rate": 24.76,
-    "updated_kst": "00:05:00"
+    "current_price": 0.6471,
+    "profit_rate": 26.66,
+    "updated_kst": "00:05:19"
   },
   "stats": {
-    "today_total": 23,
+    "today_total": 24,
     "today_nblm_count": 0,
     "today_buy": 11,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 50,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796223917162_UK_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "10:05:17",
+      "time_kst": "00:05:17",
+      "symbol": "UK",
+      "company_name": "UK",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796223486515_PSIG_BUY",
       "track": "TRACK3",
@@ -2559,27 +2580,6 @@
       "reason": "확정 수주 전무한 베니하나 익스프레스 가맹점 모집용 단순 라이선싱 프로그램 론칭 홍보 PR로 헌법 3조 1·2항 위배 및 장전 보합 정체 전량 차단",
       "catalyst_hint": "[당일 PR] The ONE Group Accelerates Growth of Benihana Express with Launch of National Licensing Program",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 및 [달의검] 실시간 긴급결재 원문서류철 소스 원문 팩트를 정밀 교차 대조하여 진행한 STKS (The ONE Group Hospitality, Inc.) 2026-11-20 08:40:55 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 263].\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $0 USD 및 보합 +0.00% 윗꼬리 정체)\n상장 거래소 및 체급: The NASDAQ Global Market (Nasdaq: STKS) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 264].\n실질 시가총액: 약 $32.9M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 5, 263].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 외식 프랜차이즈 가맹 모집 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원) [cite: 263].\n헤드라인의 '베니하나 익스프레스 전국 라이선싱 프로그램 론칭(Launch of National Licensing Program)'은 회사 금고로 직통 유입되는 확정 메가 매출이 아니라, **\"가맹 사업자 및 개발자들을 대상으로 베니하나 익스프레스 매장 라이선스 가맹 문의(Licensing Inquiry)를 접수받기 시작했다\"**는 단순 프랜차이즈 가맹 모집 홍보물에 불과합니다 [cite: 264, 269].\n본문 직독 결과, 덴버 2호점 오픈 및 연말까지 캘리포니아 직영점, 플로리다 가맹점 오픈 계획 등 기존 매장 현황 나열에 그칠 뿐, 당일 확정된 신규 대규모 계약금이나 라이선스 선급금은 단 1달러도 없습니다 [cite: 268].\n실시간 체결가 및 수급 (장전 최고가 대비 -10.4% 밀려 보합권 정체):\n전일 종가 $1.0300 대비 현재가 $1.0300 (+0.00%)로 보합권 정체 [cite: 264].\n당일 프리마켓 최고가 $1.1500 (+11.65%)까지 반짝 띄웠으나 실체 없는 가맹 모집 공지임을 시장이 확인하고 고점 대비 -10.4% 밀려 시초 제자리로 회귀 [cite: 264].\n당일 누적 거래대금은 $0 USD (체결 수급 전혀 유입되지 않음) [cite: 264].\n선발표 규정 확인: 4영업일 이내 8-K 제출 유예 규정 구간이므로 당일 8-K 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 264].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 08:30:00 ET) 공식 PR 원문 분석:\n배포망: business_wire [cite: 264]\nPR 제목: \"The ONE Group Accelerates Growth of Benihana Express with Launch of National Licensing Program\" [cite: 264]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 단순 '외식 브랜드 가맹 사업(Licensing Program) 론칭' 언론플레이:\n원문 본문에 *\"today announced the launch of a licensing program for Benihana Express... creates new opportunities for experienced operators and developers... Operators and developers interested in licensing Benihana Express can submit an inquiry...\"*라고 명시되어 있습니다 [cite: 264, 269].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 6].\n가맹 희망자들에게 웹사이트 문의 폼을 열어둔 일반적인 외식 프랜차이즈 가맹 모집 안내문이며, 신규 상업 확정 계약 금액($M) 및 현금 선급금은 본문 어디에도 단 1달러도 없습니다 [cite: 263, 269].\n과거 180일 연속된 '베니하나 익스프레스 띄우기' 쪼개기 재탕 적발:\n과거 180일 PR 원장 대조 결과 [cite: 273]:\n[2026-11-09 | business_wire] The ONE Group to Participate in the 2026 Restaurant Finance & Development Conference in Las Vegas [cite: 273]\n[2026-11-06 | yahoo_rss] The ONE Group Sizzles on Benihana Express – Downloadable Quarterly Update Report [cite: 273]\n[2026-11-04 | business_wire] The ONE Group Reports Third Quarter 2026 Financial Results [cite: 274]\n지난 11월 6일 분기 보고서에서 이미 'Benihana Express'를 홍보한 데 이어, 오늘 또다시 라이선싱 프로그램 론칭이라는 명목으로 동일 브랜드를 우려먹는 **전형적인 쪼개기 재탕 언론플레이(심사 헌법 제3조 ①항)**입니다 [cite: 273].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5, 6].\n심사 헌법 제3조 ②항 위배 및 장전 거래대금 $0 보합 정체 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 가맹/라이선싱 프로그램 론칭/금액 미기재 홍보 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다.\n장전 프리마켓에서 $1.1500까지 반짝 띄운 후 실체 없는 가맹 모집 공지임을 확인하고 고점 대비 -10.4% 밀려 보합(+0.00%)에 머문 채 거래대금 $0 USD로 시장 관심이 완전히 배제된 전형적인 껍데기 IR 패턴입니다 [cite: 264].\n3. 최종 심사 및 결재 판정\nSTKS의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, 베니하나 익스프레스 브랜드의 가맹점 모집용 전국 라이선싱 프로그램 개시 공지에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ①·②항에 의거 FORCE_BLOCK: STKS 처리합니다 [cite: 6, 263, 264].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: STKS NOTES:\n[STKS] 확정 수주 전무한 베니하나 익스프레스 가맹점 모집용 단순 라이선싱 프로그램 론칭 홍보 PR로 헌법 3조 1·2항 위배 및 장전 보합 정체 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 NA(주총 연기 단순 재탕), VWAV(미종결 MVP 플랫폼 단순 인수), DRIO(포럼 패널 토론 단순 참가), YFOR(시총 대비 4.2% 초소액 경비 용역), TYGO(로펌 집단소송 원고 모집 악재), NCNA(학회 전임상 포스터 발표), CVM(사우디 신속심사 트랙 단순 지정), PHUN(주총 위임장 표 대결 서한), ZEO(전기료 절감 마케팅), BRNX(EU 경매 신청 계획 금액 착시)에 이어 STKS(외식 가맹 모집 라이선싱 론칭)까지 11개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상, 규제 지정, 가맹 마케팅 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 264, 402, 417, 431, 432, 440, 766].\n이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 5, 6].",
-      "engine": "트랙1 PR·공시",
-      "trade_action": "🛡️ 트랙1 패스"
-    },
-    {
-      "id": "v_1795182046318_BRNX_FALSE",
-      "track": "TRACK1",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "08:40:46",
-      "time_kst": "22:40:46",
-      "symbol": "BRNX",
-      "company_name": "BRNX",
-      "exchange": "ND",
-      "price": 0.263,
-      "gain_pct": -6.87,
-      "mcap_m": 0.51,
-      "decision": "FALSE",
-      "elapsed_sec": 99.1,
-      "reason": "확정 수주 전무한 EU 10억 유로 경매 대상 가설적 공동신청 계획(10억 유로 착시) 마케팅 PR 및 장전 -14.6% 급락 음봉으로 헌법 3조 2항 위배 전량 차단",
-      "catalyst_hint": "[당일 PR] BrenX Targets Europe's 1 Billion Euro Industrial Heat Auction Through Planned Joint Applications with Major Industrial Companies in Food, Chemicals and Tires",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 [cite: 5, 20], [달의검] 실시간 긴급결재 원문서류철 [cite: 766] 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 BRNX (BrenX Inc.) 2026-11-20 08:39:07 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 6, 766].\n1. 체급 & 실시간 시세 수급 팩트 (10억 유로 금액 착시 및 -14.6% 음봉 -6.87% 급락)\n상장 거래소 및 체급: 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 심사 기준 충족 여부 점검 대상 [cite: 5].\n실질 시가총액: 약 $0.51M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 체급 관문 무희석 1차 통과) [cite: 6, 766].\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 EU 10억 유로 경매 착시 마케팅 적발):\n헤드라인의 **\"Europe's 1 Billion Euro Industrial Heat Auction(유럽 10억 유로 산업용 열 경매)\"**은 회사 금고로 유입되는 확정 상업 수주액이 절대 아닙니다 [cite: 766].\n10억 유로(1 Billion Euro)는 유럽연합(EU) 차원의 전체 옥션 공모 펀드 규모에 불과하며, BrenX의 확정 계약 금액($M)이나 선급금은 일절 미감지 (확정 수주액 0원) 상태입니다 [cite: 766].\n본문 직독 결과, 회사가 독일, 프랑스 등 10여 개 기업과 기회를 **\"단순 평가 중(Evaluating Opportunities)\"**이며 향후 공동 신청을 위해 약 5개 업체를 **\"선정할 것으로 예상한다(Expects to Select Approximately Five for Joint Applications)\"**는 극초기 단계의 가설적 신청 준비 홍보물에 불과합니다 [cite: 766].\n실시간 체결가 및 수급 (장전 최고가 대비 -14.6% 급락 및 전일 대비 음봉 -6.87%):\n전일 종가 $0.2824 대비 현재가 $0.2630 (-6.87%)로 파란불 음봉 급락 진행 [cite: 766].\n당일 프리마켓 최고가 $0.3081 (+9.10%)까지 반짝 띄웠으나 실체 없는 경매 참여 계획 홍보물임을 시장이 확인하고 고점 대비 무려 -14.6% 밀려 마이너스권으로 추락 [cite: 766].\n당일 누적 거래대금은 $91,322 USD로 윗꼬리 구간에서 개인 물량 설거지가 대량 발생했습니다 [cite: 766].\n선발표 규정 확인: 4영업일 이내 8-K/6-K 제출 유예 규정 구간이므로 당일 공시 미접수 자체는 차단 사유로 삼지 않습니다 [cite: 5, 766].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 08:30:00 ET) 공식 PR 원문 분석:\n배포망: tmx_newsfile [cite: 766]\nPR 제목: \"BrenX Targets Europe's 1 Billion Euro Industrial Heat Auction Through Planned Joint Applications with Major Industrial Companies in Food, Chemicals and Tires\" [cite: 766]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 'EU 전체 경매 펀드 규모 착시' 및 가설적 신청 계획 언론플레이:\n원문 본문에 *\"Company Is Evaluating Opportunities in Germany, France, Belgium, Spain and Hungary with Approximately 10 Industrial Companies and Expects to Select Approximately Five for Joint Applications...\"*라고 명시되어 있습니다 [cite: 766].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 6, 12].\n10억 유로라는 외부 공모 펀드 수치를 자사 호재인 것처럼 헤드라인에 내세웠을 뿐, 실제로는 공동 신청 파트너를 고르는 내부 검토 단계에 불과하여 당일 회사로 입금되는 신규 확정 매출 및 현금은 0달러입니다 [cite: 766].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 5, 6].\n심사 헌법 제3조 ②항 위배 및 장전 -14.6% 급락 음봉 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 입찰/신청 계획/금액 미기재 홍보 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 5, 6].\n장전 프리마켓에서 $0.3081까지 반짝 띄운 후 실체 없는 10억 유로 숫자 착시 홍보물임을 확인하고 고점 대비 -14.6% 밀려 전일 대비 -6.87% 음봉으로 추락한 전형적인 윗꼬리 설거지 차트입니다 [cite: 766].\n3. 최종 심사 및 결재 판정\nBRNX의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, EU 전체 경매 펀드 규모(10억 유로)를 이용한 금액 착시 마케팅 및 단순 공동신청 준비 언론플레이에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ②항에 의거 FORCE_BLOCK: BRNX 처리합니다 [cite: 5, 6, 766].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 5, 775].\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: BRNX NOTES:\n[BRNX] 확정 수주 전무한 EU 10억 유로 경매 대상 가설적 공동신청 계획(10억 유로 착시) 마케팅 PR 및 장전 -14.6% 급락 음봉으로 헌법 3조 2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 NA(주총 연기 단순 재탕), VWAV(미종결 MVP 플랫폼 단순 인수), DRIO(포럼 패널 토론 단순 참가), YFOR(시총 대비 4.2% 초소액 경비 용역), TYGO(로펌 집단소송 원고 모집 악재), NCNA(학회 전임상 포스터 발표), CVM(사우디 신속심사 트랙 단순 지정), PHUN(주총 위임장 표 대결 서한), ZEO(전기료 절감 마케팅)에 이어 BRNX(EU 경매 신청 계획 금액 착시)까지 10개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상, 규제 지정, 마케팅 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 6, 766].\n이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 5, 6].",
       "engine": "트랙1 PR·공시",
       "trade_action": "🛡️ 트랙1 패스"
     }
