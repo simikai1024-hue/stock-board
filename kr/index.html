@@ -2205,8 +2205,17 @@
 
     const st = pb.stats || {};
     const totPnl = Number(st.total_pnl_krw || 0);
+    let cumPct = st.cum_return_pct;
+    if (cumPct === undefined || cumPct === null) {
+      const closedList = (Array.isArray(pb.trades) ? pb.trades : []).filter(t => t && (t.status === "WIN" || t.status === "LOSS"));
+      let mult = 1.0;
+      closedList.forEach(t => { mult *= (1.0 + Number(t.pnl_pct || 0) / 100.0); });
+      cumPct = closedList.length > 0 ? Math.round((mult - 1.0) * 10000) / 100 : 0.0;
+    }
+    const cumPctNum = Number(cumPct || 0);
+    const cumPctStr = `(${cumPctNum >= 0 ? "+" : ""}${cumPctNum.toFixed(2)}%)`;
     if (pnlEl) {
-      pnlEl.textContent = `${totPnl >= 0 ? "+" : ""}${totPnl.toLocaleString("ko-KR")}원`;
+      pnlEl.textContent = `${totPnl >= 0 ? "+" : ""}${totPnl.toLocaleString("ko-KR")}원 ${cumPctStr}`;
       pnlEl.className = `lab-kpi-val ${totPnl >= 0 ? "up-txt" : "dn-txt"}`;
     }
     if (winEl) {
@@ -2221,7 +2230,7 @@
       const wc2 = Number(st.win_count || 0);
       const lc2 = Number(st.loss_count || 0);
       const wr2 = Number(st.win_rate_pct || 0);
-      sumEl.textContent = `🏆 눌림목 종가베팅 누적 성적표 보기 (${tc2}전 ${wc2}승 ${lc2}패 · 승률 ${wr2.toFixed(1)}% · ${totPnl >= 0 ? "+" : ""}${totPnl.toLocaleString("ko-KR")}원)`;
+      sumEl.textContent = `🏆 눌림목 종가베팅 누적 성적표 보기 (${tc2}전 ${wc2}승 ${lc2}패 · 승률 ${wr2.toFixed(1)}% · ${totPnl >= 0 ? "+" : ""}${totPnl.toLocaleString("ko-KR")}원 ${cumPctStr})`;
     }
 
     const h = pb.holding || {};
