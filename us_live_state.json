@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-02 21:44:18",
-  "updated_at_et": "2026-12-02 07:44:18",
-  "updated_epoch_ms": 1796215458632,
+  "updated_at_kst": "2026-12-02 21:44:46",
+  "updated_at_et": "2026-12-02 07:44:46",
+  "updated_epoch_ms": 1796215486163,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:44:12"
+    "updated_kst": "21:44:30"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
-    "today_buy": 3,
+    "today_buy": 4,
     "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 42,
-    "total_false": 108,
+    "total_buy": 43,
+    "total_false": 107,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796215480027_IMCC_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "07:44:40",
+      "time_kst": "21:44:40",
+      "symbol": "IMCC",
+      "company_name": "IMCC",
+      "exchange": "ND",
+      "price": 3.3085,
+      "gain_pct": 105.5,
+      "mcap_m": 2.03,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +105.5% · 전일대비 +105.5% (VWAP $3.25↑) | 1분대금 $404K | 누적 $0.42M | 공식PR 0건 통과 (SEC 허용)",
+      "catalyst_hint": "👀 04:00~06:59 관전 전용 (매수 OFF) · 재료 분류 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: IMCC (NASDAQ) | 시총: $2.03M\n- 시가 대비: +105.50% ($1.6100 -> $3.3085)\n- 전일 종가 대비: +105.50% (전일 $1.6100)\n- 1분 거래대금: $403.6K | 누적: $0.42M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
+      "engine": "트랙3 모의",
+      "trade_action": "모의검증 (주문미실행)"
+    },
     {
       "id": "v_1796215386656_TWG_FALSE",
       "track": "TRACK3",
@@ -2552,26 +2573,6 @@
       "full_report": "",
       "engine": "실전 포지션 정산",
       "trade_action": "🛡️ 손절 청산: 767주 | 매수 $0.7197 → 매도 $0.6798 (-5.54% / -30.60$)"
-    },
-    {
-      "id": "v_manual_1795100283046_POAS",
-      "date_et": "2026-11-19",
-      "weekday_kr": "목",
-      "time_et": "09:58:03",
-      "time_kst": "23:58:03",
-      "symbol": "POAS",
-      "company_name": "POAS",
-      "exchange": "AM",
-      "price": 3.5877,
-      "gain_pct": -16.73,
-      "mcap_m": 0.0,
-      "decision": "BUY",
-      "elapsed_sec": 0.0,
-      "reason": "계좌 실전 포지션 매매 및 자동 보호 청산 기록",
-      "catalyst_hint": "[실전 체결 기록]",
-      "full_report": "",
-      "engine": "실전 포지션 정산",
-      "trade_action": "🛡️ 손절 청산: 199주 | 매수 $3.7231 → 매도 $2.8945 (-22.26% / -164.89$)"
     }
   ],
   "hardcuts": [
