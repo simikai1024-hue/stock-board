@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-02",
-  "updated_at_kst": "2026-12-02 22:02:37",
-  "updated_at_et": "2026-12-02 08:02:37",
-  "updated_epoch_ms": 1796216557050,
+  "updated_at_kst": "2026-12-02 22:03:05",
+  "updated_at_et": "2026-12-02 08:03:05",
+  "updated_epoch_ms": 1796216585559,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:02:33"
+    "updated_kst": "22:02:53"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
-    "today_buy": 4,
+    "today_buy": 5,
     "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 43,
-    "total_false": 107,
+    "total_buy": 44,
+    "total_false": 106,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796216582910_BFRG_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-02",
+      "weekday_kr": "수",
+      "time_et": "08:03:02",
+      "time_kst": "22:03:02",
+      "symbol": "BFRG",
+      "company_name": "BFRG",
+      "exchange": "ND",
+      "price": 2.8428,
+      "gain_pct": 33.46,
+      "mcap_m": 5.34,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +33.5% · 전일대비 +32.2% (VWAP $2.79↑) | 1분대금 $558K | 누적 $1.12M | 공식PR 0건 통과 (SEC 허용)",
+      "catalyst_hint": "👀 04:00~06:59 관전 전용 (매수 OFF) · 재료 분류 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: BFRG (NASDAQ) | 시총: $5.34M\n- 시가 대비: +33.46% ($2.1300 -> $2.8428)\n- 전일 종가 대비: +32.22% (전일 $2.1500)\n- 1분 거래대금: $557.8K | 누적: $1.12M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
+      "engine": "트랙3 모의",
+      "trade_action": "모의검증 (주문미실행)"
+    },
     {
       "id": "v_1796215580921_IMCC_FALSE",
       "track": "TRACK3",
@@ -2554,27 +2575,6 @@
       "full_report": "[Track 3: 본장 첫 +30% 점화 돌파 스나이퍼 실시간 포착]\n- 종목: RAYA (NASDAQ) | 시총: $1.00M\n- 시초가 대비: +31.84% ($0.7061 -> $0.9309)\n- 기준가(전일종가) 대비: +89.59% (기준가 $0.4910)\n- 프리마켓 고점 돌파: PM고점 $1.0501 돌파 완료 (프리장 분당 $20만 이력 0건)\n- 실시간 수급 화살표: 1분 거래대금 $258.7K (>= $200K)\n- 회전율 & 누적대금: 유통 회전율 389.8% (0.97M주) / 누적 $3.26M\n- 전략 집행: 즉시 선점 지정가 매수 및 +51% 그물망 익절 / -20% 방어 손절 자동 세팅!",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 543주 | 매수 $0.9140 → 매도 $0.6700 (-26.70% / -132.49$)"
-    },
-    {
-      "id": "v_1795166442308_RAYA_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "04:20:42",
-      "time_kst": "18:20:42",
-      "symbol": "RAYA",
-      "company_name": "RAYA",
-      "exchange": "ND",
-      "price": 0.9143,
-      "gain_pct": 29.49,
-      "mcap_m": 0.98,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +29.5% · 전일대비 +86.2% (VWAP $0.85↑) | 1분대금 $272K | 누적 $2.38M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "[Track 3 본장 첫 점화] 시가대비 +29.49% | 1분 $271.8K | 회전율 290.3%",
-      "full_report": "[Track 3: 본장 첫 +30% 점화 돌파 스나이퍼 실시간 포착]\n- 종목: RAYA (NASDAQ) | 시총: $0.98M\n- 시초가 대비: +29.49% ($0.7061 -> $0.9143)\n- 기준가(전일종가) 대비: +86.21% (기준가 $0.4910)\n- 프리마켓 고점 돌파: PM고점 $1.0501 돌파 완료 (프리장 분당 $20만 이력 0건)\n- 실시간 수급 화살표: 1분 거래대금 $271.8K (>= $200K)\n- 회전율 & 누적대금: 유통 회전율 290.3% (0.97M주) / 누적 $2.38M\n- 전략 집행: 즉시 선점 지정가 매수 및 +51% 그물망 익절 / -20% 방어 손절 자동 세팅!",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (543주 @ 평단 $0.9140)"
     }
   ],
   "hardcuts": [
