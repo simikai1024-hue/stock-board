@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-03",
-  "updated_at_kst": "2026-12-03 20:59:59",
-  "updated_at_et": "2026-12-03 06:59:59",
-  "updated_epoch_ms": 1796299199491,
+  "updated_at_kst": "2026-12-03 21:00:21",
+  "updated_at_et": "2026-12-03 07:00:21",
+  "updated_epoch_ms": 1796299221094,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "20:59:56"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 52,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796299217885_FGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-03",
+      "weekday_kr": "목",
+      "time_et": "07:00:17",
+      "time_kst": "21:00:17",
+      "symbol": "FGL",
+      "company_name": "FGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796294518347_BFLR_FALSE",
       "track": "TRACK3",
@@ -2561,27 +2582,6 @@
       "reason": "확정 수주 전무한 단순 암학회(EORTC-NCI-AACR) 진행 중인 1상(Phase 1) 중간 데이터 발표 PR로 헌법 2조 3항 미달 및 3조 2항 위배 전량 차단",
       "catalyst_hint": "[당일 PR] Aprea Therapeutics Announces Interim Results From the Ongoing First-in-human Phase 1 Study of WEE1 Inhibitor APR-1051 in Patients with Advanced Solid Tumors (ACESOT-1051) a",
       "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장, [달의검] 실시간 긴급결재 원문서류철 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 교차 대조하여 진행한 APRE (Aprea Therapeutics, Inc.) 2026-11-20 09:09:41 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 재검증 직독 결재 보고입니다.\n1. 체급 & 실시간 시세 수급 팩트 (장전 거래대금 $7.8K 극소액, +1.40% 급속 되돌림 및 -8.0% 윗꼬리 정체)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: APRE) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과.\n실질 시가총액: 약 $7.1M USD (연구소 시가총액 $50.0M 이하 및 $15.0M 이하 초소형 품절주 체급 관문 무희석 1차 통과).\n체급 대비 규모 (상업 수주/현금 선급금 0원 및 단순 암학회 1상 중간 데이터 발표 재확인):\n당일 PR 내 백만 달러($M) 이상 신규 확정 상업 수주나 정부 계약 금액 일절 미감지 (확정 수주액 0원).\n헤드라인의 '제38회 EORTC-NCI-AACR 심포지엄 APR-1051 임상 1상 중간 데이터 발표'는 미국 FDA의 정식 품목 시판 승인(NDA/BLA)이나 거액의 빅파마 독점 라이선스(L/O) 계약이 절대 아닙니다.\n이는 바르셀로나에서 열린 학회에서 진행 중인(Ongoing) 최초 인간 대상 임상 1상(First-in-human Phase 1 Study)의 초기 안전성 및 용량 증량/최적화 중간 결과(Interim Results)를 발표한 정례 학술 경과 보고에 불과합니다.\n당일 회사 금고로 직통 유입되는 신규 확정 매출이나 현금 선급금은 단 1달러도 없습니다.\n실시간 체결가 및 수급 (장전 최고가 $0.5437 대비 -8.0% 밀려 +1.40%로 급속 소멸 중):\n전일 종가 $0.4931 대비 직전 09:02 ET의 +9.11%($0.5380)에서 현재 $0.5000 (+1.40%)으로 상승폭이 거의 전량 반납되며 윗꼬리 소멸 진행 중.\n당일 누적 거래대금은 $7,818 USD (약 7.8천 달러 수준의 극소액 체결로 주포 수급 부재).\n당일 SEC 공시 현황: 2026-11-20 [8-K] (Item 8.01, 9.01) 제출 확인 완료.\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 09:00:00 ET) 공식 PR 원문 분석:\n배포망: globenewswire\nPR 제목: \"Aprea Therapeutics Announces Interim Results From the Ongoing First-in-human Phase 1 Study of WEE1 Inhibitor APR-1051 in Patients with Advanced Solid Tumors (ACESOT-1051) at the 38th EORTC-NCI-AACR Symposium in Barcelona\"\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n임상 2/3상 1차 평가지표 성공 및 시판 승인이 아닌 '극초기 1상 용량 탐색(Phase 1 Dose Optimization)' 중간 발표:\n원문 본문에 *\"Safety profile to date with continuous daily dosing supports continued dose optimization and clinical development... Pharmacodynamic data demonstrate WEE1 target engagement across multiple cohorts...\"*라고 명시되어 있습니다.\n연구소 심사 헌법 제2조 ③항의 기준은 **\"빅파마 독점 라이선스, FDA 승인/혁신치료제(Breakthrough), 임상 2/3상 1차평가지표(Primary Endpoint) 성공\"**입니다.\nAPRE의 당일 발표는 약효의 통계적 유의성을 확정한 임상 2/3상 성공이 아니라, 환자 안전성 확인 및 적정 용량을 찾아가는 **'극초기 1상(Phase 1)'**에 불과하여 1급 대박 기폭제 요건을 원천적으로 미달합니다.\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다.\n심사 헌법 제3조 ②항 위배 및 윗꼬리 소멸 (-8.0% 급락) (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 1상 중간결과(Interim Phase 1)/학회 발표/금액 미기재 홍보 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다.\n장전 프리마켓에서 $0.5437까지 반짝 띄운 후 실체 없는 1상 중간 발표임을 확인하고 고점 대비 -8.0% 밀려 +1.40%로 급속히 주저앉은 전형적인 윗꼬리 소멸 패턴입니다.\n3. 최종 심사 및 결재 판정\nAPRE의 당일 공식 PR은 확정 상업 메가 수주나 현금 선급금이 전무하며, EORTC-NCI-AACR 심포지엄에서의 진행 중인 임상 1상 초기 용량 탐색 중간 결과 발표에 불과하여 헌법 제2조 ③항(임상 2/3상 1차평가지표 성공/FDA 승인)에 절대 미달하므로 심사 헌법 제3조 ②항에 의거 FORCE_BLOCK: APRE 처리합니다.\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 재확인 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다.\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: APRE NOTES:\n[APRE] 확정 수주 전무한 단순 암학회(EORTC-NCI-AACR) 진행 중인 1상(Phase 1) 중간 데이터 발표 PR로 헌법 2조 3항 미달 및 3조 2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(주총 연기 단순 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가), 네 번째 종목 YFOR(시총 대비 4.2% 초소액 경비 용역), 다섯 번째 종목 TYGO(로펌 집단소송 원고 모집 악재), 여섯 번째 종목 NCNA(학회 전임상 포스터 발표), 일곱 번째 종목 CVM(사우디 신속심사 트랙 단순 지정), 여덟 번째 종목 ZEO(전기료 절감 마케팅), 아홉 번째 종목 PHUN(주총 위임장 표 대결 서한), 열 번째 종목 BRNX(EU 경매 신청 계획 금액 착시), 열한 번째 종목 STKS(외식 가맹 모집 라이선싱 론칭), 열두 번째 종목 NVNO(학회 3년 추적 데이터 발표), 열세 번째 종목 FRGT(사내 AI 랩 연구 논문 발표), 열네 번째 종목 SAGT(CEO 소액 지분 매수 쪼개기 재탕)에 이어 APRE 재확인 건까지 모든 후보 종목이 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상, 규제 지정, 학회 1상 발표 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다.\n이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다.",
-      "engine": "트랙1 PR·공시",
-      "trade_action": "🛡️ 트랙1 패스"
-    },
-    {
-      "id": "v_1795183483265_SAGT_FALSE",
-      "track": "TRACK1",
-      "date_et": "2026-11-20",
-      "weekday_kr": "금",
-      "time_et": "09:04:43",
-      "time_kst": "23:04:43",
-      "symbol": "SAGT",
-      "company_name": "SAGT",
-      "exchange": "ND",
-      "price": 1.1242,
-      "gain_pct": 11.31,
-      "mcap_m": 27.82,
-      "decision": "FALSE",
-      "elapsed_sec": 51.1,
-      "reason": "확정 수주 전무한 CEO 개인 소액 장외 지분 매수($26.7만 달러, 8월 기발표 판박이) 쪼개기 홍보 PR로 헌법 3조 1·2항 위배 전량 차단",
-      "catalyst_hint": "[당일 PR] Sagtec Global Limited Announces Additional Share Acquisition by CEO, Reinforcing Confidence in Long-Term Growth Strategy",
-      "full_report": "[달의검 핵심 개정한] 미국장 거래소 필터 헌장 [cite: 5, 20], [달의검] 실시간 긴급결재 원문서류철 [cite: 259] 및 [달의검] 누적 공시×당일등락률 진위 족보집 소스 원문 팩트를 정밀 교차 대조하여 진행한 SAGT (Sagtec Global Limited) 2026-11-20 09:03:52 ET 프리마켓 실시간 무결점 순수 PR 및 재탕 감별 정밀 직독 결재 보고입니다 [cite: 11, 259].\n1. 체급 & 실시간 시세 수급 팩트 (CEO 단순 내부자 장외 매수 $267,800 초소액 적발)\n상장 거래소 및 체급: The NASDAQ Capital Market (Nasdaq: SAGT) 상장사로 거래소 필터 헌장 제1조(NASDAQ/NYSE American 전용) 통과 [cite: 5, 260].\n실질 시가총액: 약 $27.82M USD (연구소 시가총액 $50.0M 이하 체급 관문 무희석 1차 통과) [cite: 12, 259].\n체급 대비 규모 (상업 수주/현금 유입 0원 및 CEO 개인 장외 주식 매수 $267.8K 초소액 적발):\n당일 PR 내 백만 달러($M) 이상 신규 확정 상업 수주나 현금 선급금 계약 금액 일절 미감지 (확정 수주액 0원) [cite: 259].\n헤드라인의 'CEO 추가 주식 취득(Additional Share Acquisition by CEO)'은 회사 금고로 유입되는 확정 신규 매출이나 정부/상업 메가 계약이 절대 아닙니다 [cite: 260].\n본문 및 SEC Form 4 실제 원문 직독 결과, CEO인 Ng Chen Lok 개인이 기존 주주로부터 주당 $1.03에 보통주 260,000주를 장외 사적 거래(Privately negotiated transaction)로 취득한 것으로, **거래 총액은 고작 $267,800 USD (약 26.7만 달러 / 시총 $27.82M 대비 0.96%에 불과한 극소액 지분 이동)**입니다 [cite: 260, 266].\n이는 회사 계좌로 1달러도 유입되지 않는 개인 간 주식 매매일 뿐이며, 회사 실질 펀더멘털을 점프시키는 상업적 금융 기폭제가 전혀 아닙니다 [cite: 13, 260].\n실시간 체결가 및 수급 (+11.31% 상승률 대비 누적 거래대금 $2.5만 달러 미미):\n전일 종가 $1.0100 대비 현재가 $1.1242 (+11.31%) [cite: 260].\n당일 프리마켓 최고가 $1.1300 (+11.88%)을 터치했으나, 누적 거래대금은 $25,251 USD (약 2.5만 달러 수준의 극소액 체결)에 그치고 있습니다 [cite: 260].\n당일 SEC 공시 현황: 2026-11-20\n, 2026-11-20 [6-K], 2026-11-20 [6-K] 제출 확인 완료 [cite: 260].\n2. 당일 공식 PR 원문 직독 정밀 검증 & 기폭제 결함\n당일(11/20 09:00:00 ET) 공식 PR 원문 분석:\n배포망: globenewswire [cite: 260]\nPR 제목: \"Sagtec Global Limited Announces Additional Share Acquisition by CEO, Reinforcing Confidence in Long-Term Growth Strategy\" [cite: 260]\n원문 직독 및 족보집 대조 결과 드러난 치명적 실체:\n확정 상업 메가 수주가 아닌 'CEO 개인의 단순 장외 소액 지분 매수' 언론플레이:\n원문 본문에 *\"its Chief Executive Officer and major shareholder, Mr. Ng Chen Lok, has acquired an additional 260,000 Class A ordinary shares... through a privately negotiated transaction at a purchase price of US$1.03 per share, representing an aggregate purchase consideration of US$267,800...\"*라고 명시되어 있습니다 [cite: 260].\n이는 회사 금고로 직통 유입되는 신규 확정 계약금이나 거액 현금 선급금(AIMD형 50% 현금 계약)이 전혀 아닙니다 [cite: 13, 15].\n연구소 심사 헌법 제2조 ④항의 '무워런트 프리미엄 전략적 지분투자'는 회사로 유입되는 제3자 유상 신규 투자금을 의미하며, CEO 개인 간 구주 장외 매매($267.8K, 시가 $1.01과 유사한 $1.03)는 이에 해당하지 않습니다 [cite: 260].\n과거 180일 연속된 'CEO 지분 매수 및 정성적 AI' 쪼개기 우려먹기 적발:\n최근 180일 과거 PR 원장 대조 결과 [cite: 269, 270, 271]:\n[2026-08-04 | globenewswire] Sagtec Global Limited Announces the CEO and COO Acquire Shares from Existing Public Shareholders, Reinforcing Confidence in the Company's Long-Term Growth [cite: 271]\n원문 명시: \"The latest acquisition follows Mr. Ng's previous purchase of 300,000 Class A ordinary shares in July 2026...\" [cite: 261]\n이미 지난 8월 4일에도 'CEO와 COO의 기존 주주 주식 매수'로 언론플레이를 배포했던 데 이어, 오늘 또다시 동일한 패턴으로 $267.8K 소액 매수를 들고나와 '장기 성장 확신'을 반복 홍보하는 **전형적인 쪼개기 재탕 언론플레이(심사 헌법 제3조 ①항)**입니다 [cite: 260, 271].\n8대 1급 확정 금융 기폭제 절대 결여 (심사 헌법 제2조 미달):\n연구소 심사 헌법 제2조(8대 1급 대박 PR)에 부합하는 \"시총($50.0M 이하) 대비 압도적 확정 달러 상업수주/정부계약+현금선급금(시총 30%+~100%+ AIMD형), 지분희석 0% 거액 확정 무상보조금, 빅파마 독점 라이선스, FDA 승인/임상 성공, 프리미엄 전략적 지분투자, 상방 열린 M&A/공개매수, 초고율 보통주 특별배당, 나스닥 자기자본 회복+차입부채/전환사채 0원 전액소멸(ONFO형)\" 등 기업 가치를 수직 폭등시킬 수 있는 신규 금융 기폭제가 원문 어디에도 전혀 없습니다 [cite: 12, 13].\n심사 헌법 제3조 ②항 위배 (100% FORCE_BLOCK):\n'무결점 대박 PR + 재탕 감별' 4대 심사 헌법 제3조 ②항의 '신규 확정 계약 금액($M) 및 현금 선급금이 결여된 단순 내부자 소액 장외매수($26.7만 달러)/신뢰 표명/금액 미기재 홍보 발표는 1급 확정 기폭제 미달로 100% FORCE_BLOCK' 규칙에 완벽히 직격합니다 [cite: 259, 260].\n3. 최종 심사 및 결재 판정\nSAGT의 당일 공식 PR은 회사 금고로 유입되는 확정 상업 메가 수주나 현금 선급금이 전무하며, 지난 8월 발표의 판박이 쪼개기 재탕인 CEO 개인의 소액 장외 지분 매수($267,800, 시총 대비 0.96%) 홍보에 불과하여 헌법 제2조 ①항(시총 30%+~100%+ 창사 최대 수주+선급금)에 절대 미달하므로 심사 헌법 제3조 ①·②항에 의거 FORCE_BLOCK: SAGT 처리합니다 [cite: 259, 260, 271].\n계좌 보호 원칙에 의거하여 오늘 11/20 프리마켓 매수 승인은 **FORCE_BUY: NONE**으로 확정합니다 [cite: 274].\n===VERDICT_START=== DATE: 2026-11-20 FORCE_BUY: NONE FORCE_BLOCK: SAGT NOTES:\n[SAGT] 확정 수주 전무한 CEO 개인 소액 장외 지분 매수($26.7만 달러, 8월 기발표 판박이) 쪼개기 홍보 PR로 헌법 3조 1·2항 위배 전량 차단 ===VERDICT_END===\n💡 오늘(11/20) 프리마켓 구간에서는 첫 번째 종목 NA(주총 연기 단순 재탕), 두 번째 종목 VWAV(미종결 MVP 플랫폼 단순 인수), 세 번째 종목 DRIO(포럼 패널 토론 단순 참가), 네 번째 종목 YFOR(시총 대비 4.2% 초소액 경비 용역), 다섯 번째 종목 TYGO(로펌 집단소송 원고 모집 악재), 여섯 번째 종목 NCNA(학회 전임상 포스터 발표), 일곱 번째 종목 CVM(사우디 신속심사 트랙 단순 지정), 여덟 번째 종목 ZEO(전기료 절감 마케팅), 아홉 번째 종목 PHUN(주총 위임장 표 대결 서한), 열 번째 종목 BRNX(EU 경매 신청 계획 금액 착시), 열한 번째 종목 STKS(외식 가맹 모집 라이선싱 론칭), 열두 번째 종목 NVNO(학회 3년 추적 데이터 발표), 열세 번째 종목 FRGT(사내 AI 랩 연구 논문 발표), 열네 번째 종목 APRE(학회 1상 중간 결과 발표)에 이어 SAGT(CEO 소액 지분 매수 쪼개기 재탕)까지 15개 후보 종목 전수가 껍데기 IR, 소액 용역, 소송 공지, 기초 전임상, 규제 지정, 학회 발표, 연구 논문, 내부자 소액 매수 홍보물로 정밀 감별되어 안전하게 전량 방어되었습니다 [cite: 259, 260, 281, 310, 311].\n이제 09:30 ET 정규장 개장 전후 골든타임 구간까지 헌법 제2조(AIMD형 창사 최대 수주+선급금, ONFO형 무차입 턴어라운드 등)를 완전히 충족하는 진성 대박 기폭제가 포착되는 즉시 직독 결재를 직통 보고드리겠습니다 [cite: 13, 274].",
       "engine": "트랙1 PR·공시",
       "trade_action": "🛡️ 트랙1 패스"
     }
