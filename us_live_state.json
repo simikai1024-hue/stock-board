@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 04:26:18",
-  "updated_at_et": "2026-12-04 14:26:18",
-  "updated_epoch_ms": 1796412378876,
+  "updated_at_kst": "2026-12-05 04:27:22",
+  "updated_at_et": "2026-12-04 14:27:22",
+  "updated_epoch_ms": 1796412442405,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:26:18"
+    "updated_kst": "04:27:22"
   },
   "stats": {
     "today_total": 28,
@@ -3086,17 +3086,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:25:17",
+    "updated_at_kst": "04:27:02",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.95,
-        "vwap": 3.6633,
-        "gain_pct": 70.3,
-        "vs_vwap_pct": 7.8,
-        "from_high_pct": -8.1,
+        "price": 3.9573,
+        "vwap": 3.6641,
+        "gain_pct": 70.6,
+        "vs_vwap_pct": 8.0,
+        "from_high_pct": -8.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3114,13 +3114,25 @@
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       },
       {
+        "symbol": "IZM",
+        "stage": "WATCH",
+        "price": 0.6359,
+        "vwap": 0.4437,
+        "gain_pct": 37.3,
+        "vs_vwap_pct": 43.3,
+        "from_high_pct": -13.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.085,
-        "vwap": 1.0009,
-        "gain_pct": 32.7,
-        "vs_vwap_pct": 8.4,
-        "from_high_pct": -42.6,
+        "price": 1.075,
+        "vwap": 1.001,
+        "gain_pct": 31.4,
+        "vs_vwap_pct": 7.4,
+        "from_high_pct": -43.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
