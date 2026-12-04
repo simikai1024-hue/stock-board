@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 03:35:40",
-  "updated_at_et": "2026-12-04 13:35:40",
-  "updated_epoch_ms": 1796409340505,
+  "updated_at_kst": "2026-12-05 03:36:40",
+  "updated_at_et": "2026-12-04 13:36:40",
+  "updated_epoch_ms": 1796409400755,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:35:39"
+    "updated_kst": "03:36:40"
   },
   "stats": {
     "today_total": 28,
@@ -3086,43 +3086,31 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:34:39",
+    "updated_at_kst": "03:36:19",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.8599,
-        "vwap": 3.6304,
-        "gain_pct": 66.4,
-        "vs_vwap_pct": 6.3,
-        "from_high_pct": -10.2,
+        "price": 3.8885,
+        "vwap": 3.631,
+        "gain_pct": 67.6,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -9.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "DPU",
-        "stage": "WATCH",
-        "price": 1.07,
-        "vwap": 1.0003,
-        "gain_pct": 30.8,
-        "vs_vwap_pct": 7.0,
-        "from_high_pct": -43.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
-      },
-      {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.105,
-        "vwap": 1.0614,
-        "gain_pct": 42.2,
-        "vs_vwap_pct": 4.1,
-        "from_high_pct": -25.8,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
+        "price": 1.055,
+        "vwap": 1.0615,
+        "gain_pct": 35.8,
+        "vs_vwap_pct": -0.6,
+        "from_high_pct": -29.2,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       }
     ]
