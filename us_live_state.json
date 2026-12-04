@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 03:04:07",
-  "updated_at_et": "2026-12-04 13:04:07",
-  "updated_epoch_ms": 1796407447729,
+  "updated_at_kst": "2026-12-05 03:05:05",
+  "updated_at_et": "2026-12-04 13:05:05",
+  "updated_epoch_ms": 1796407505943,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:04:06"
+    "updated_kst": "03:05:05"
   },
   "stats": {
     "today_total": 28,
@@ -3086,20 +3086,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:02:31",
+    "updated_at_kst": "03:04:07",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.725,
-        "vwap": 3.4995,
-        "gain_pct": 60.6,
-        "vs_vwap_pct": 6.4,
-        "from_high_pct": -10.5,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 43,
+        "price": 3.75,
+        "vwap": 3.5051,
+        "gain_pct": 61.6,
+        "vs_vwap_pct": 7.0,
+        "from_high_pct": -9.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 50,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "ELPW",
+        "stage": "WATCH",
+        "price": 1.075,
+        "vwap": 1.0605,
+        "gain_pct": 38.4,
+        "vs_vwap_pct": 1.4,
+        "from_high_pct": -27.9,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       }
     ]
   }
