@@ -227,6 +227,31 @@
     .col-act { grid-column: 3 / 4; }
     .col-detail { grid-column: 1 / 4; }
   }
+
+  /* 👀 VWAP 눌림목 2파 관찰 레이더 */
+  .vwap-card {
+    background: #FFFFFF; border: 1.5px solid #DBEAFE; border-radius: 16px;
+    padding: 14px 16px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(37,99,235,0.05);
+  }
+  .vwap-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .vwap-title { font-size: 14.5px; font-weight: 800; color: #1E3A8A; }
+  .vwap-meta { font-size: 11.5px; font-weight: 700; color: #64748B; }
+  .vwap-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .vwap-item {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px;
+    padding: 8px 11px; font-size: 12.5px; font-weight: 700; color: #0F172A;
+  }
+  .vwap-item.hot { background: #FFF7ED; border-color: #FB923C; }
+  .vwap-badge { padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 800; }
+  .vwap-badge.hot { background: #EF4444; color: #FFF; }
+  .vwap-badge.watch { background: #2563EB; color: #FFF; }
+  .vwap-sym { font-size: 14px; font-weight: 900; color: #0F172A; }
+  .vwap-gain { color: #16A34A; font-weight: 800; }
+  .vwap-pill { background: #EFF6FF; color: #1D4ED8; padding: 2px 7px; border-radius: 8px; font-size: 11.5px; }
+  .vwap-hold { background: #ECFDF5; color: #047857; padding: 2px 7px; border-radius: 8px; font-size: 11.5px; }
+  .vwap-note { font-size: 11px; color: #64748B; font-weight: 600; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .vwap-empty { font-size: 12.5px; color: #64748B; font-weight: 600; padding: 4px 2px; }
 </style>
   <meta name="theme-color" content="#EAF4FF">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -238,7 +263,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v28 LIVE</span>
+      <span class="ver-pill">v29 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -264,6 +289,16 @@
     </div>
     <div class="hl-strip" id="hlStrip">
       <div class="hl-empty">오늘 아직 '흥 칫 뿡'에 포착된 종목이 없습니다. 포착되면 즉시 매수 + 재료(PR·공시·무뉴스) + 연구소장 검수가 여기에 쌓입니다.</div>
+    </div>
+  </div>
+
+  <div class="vwap-card" id="vwapRadarCard">
+    <div class="vwap-head">
+      <div class="vwap-title">👀 VWAP 눌림목 2파 관찰 레이더 <span style="font-size:12px; font-weight:700; color:#2563EB;">(+50% · 15분 VWAP 체류 75%+)</span></div>
+      <div class="vwap-meta" id="vwapMeta">대기 중...</div>
+    </div>
+    <div class="vwap-grid" id="vwapGrid">
+      <div class="vwap-empty">오늘 '흥 칫 뿡' 포착·차단 종목 중 VWAP 위를 지키며 2파 반등 각을 재는 종목을 자동 추적합니다.</div>
     </div>
   </div>
 
@@ -478,7 +513,44 @@ function renderBoard(state) {
     });
   }
 
+  renderVwapRadar(state);
   renderTimeline(state);
+}
+
+function renderVwapRadar(state) {
+  const grid = document.getElementById("vwapGrid");
+  const meta = document.getElementById("vwapMeta");
+  if (!grid || !meta) return;
+  const vr = state.vwap_radar || {};
+  const items = Array.isArray(vr.items) ? vr.items : [];
+  const scanned = Number(vr.candidates_scanned || 0);
+  const upd = vr.updated_at_kst ? `갱신 ${vr.updated_at_kst}` : "대기 중";
+  meta.innerText = `추적 ${scanned}종목 · 포착 ${items.length}건 · ${upd}`;
+  if (items.length === 0) {
+    grid.innerHTML = `<div class="vwap-empty">현재 +30% 이상 & VWAP 지지 중인 2파 눌림목 후보가 없습니다. (당일 흥칫뿡 포착 종목 자동 추적)</div>`;
+    return;
+  }
+  grid.innerHTML = items.map(it => {
+    const isHot = it.stage === "HOT";
+    const badge = isHot ? `<span class="vwap-badge hot">🔥 2파 각!</span>` : `<span class="vwap-badge watch">👀 지지 관찰</span>`;
+    const vs = Number(it.vs_vwap_pct || 0);
+    const vsTxt = `VWAP ${vs >= 0 ? "+" : ""}${vs.toFixed(1)}%`;
+    const gn = Number(it.gain_pct || 0);
+    const px = Number(it.price || 0);
+    const note = String(it.note || "").replace(/</g, "&lt;");
+    return `
+      <div class="vwap-item ${isHot ? "hot" : ""}">
+        ${badge}
+        <span class="vwap-sym">${it.symbol}</span>
+        <span>$${px < 1 ? px.toFixed(4) : px.toFixed(2)}</span>
+        <span class="vwap-gain">+${gn.toFixed(1)}%</span>
+        <span class="vwap-pill">${vsTxt}</span>
+        <span class="vwap-hold">체류 15m ${it.hold_15m_pct}% · 30m ${it.hold_30m_pct}%</span>
+        <a class="chart-btn" href="${chartUrl(it.symbol, "")}" target="_blank">📈 차트</a>
+        ${note ? `<span class="vwap-note" title="${note}">${note}</span>` : ""}
+      </div>
+    `;
+  }).join("");
 }
 
 function renderTimeline(state) {
