@@ -278,7 +278,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v34 LIVE</span>
+      <span class="ver-pill">v35 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -486,8 +486,12 @@ function openModal(v) {
 
 function closeModal() { document.getElementById("detailModal").classList.remove("open"); }
 
+let _lastRenderedEpochMs = 0;
 function renderBoard(state) {
   if (!state) return;
+  const incomingMs = Number(state.updated_epoch_ms || 0);
+  if (incomingMs > 0 && incomingMs < _lastRenderedEpochMs) return;
+  if (incomingMs > _lastRenderedEpochMs) _lastRenderedEpochMs = incomingMs;
   cachedState = state;
 
   const acc = state.account || {};
