@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:42:08",
-  "updated_at_et": "2026-12-04 08:42:08",
-  "updated_epoch_ms": 1796391728189,
+  "updated_at_kst": "2026-12-04 22:42:22",
+  "updated_at_et": "2026-12-04 08:42:22",
+  "updated_epoch_ms": 1796391742041,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "22:42:06"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796391741688_MIRA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "08:42:21",
+      "time_kst": "22:42:21",
+      "symbol": "MIRA",
+      "company_name": "MIRA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796391425845_IZM_FALSE",
       "track": "TRACK3",
@@ -2564,28 +2585,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 유통주식수 과다(11.72M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795525258957_ONFO_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "08:00:58",
-      "time_kst": "22:00:58",
-      "symbol": "ONFO",
-      "company_name": "ONFO",
-      "exchange": "ND",
-      "price": 0.5357,
-      "gain_pct": 19.04,
-      "mcap_m": 1.34,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +19.0% · 전일대비 +28.2% (VWAP $0.46↑) | 1분대금 $242K | 누적 $0.65M | 무뉴스 미사용",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: ONFO (NASDAQ) | 시총: $1.34M\n- 시가 대비: +19.04% ($0.4500 -> $0.5357)\n- 전일 종가 대비: +28.19% (전일 $0.4179)\n- 1분 거래대금: $242.2K | 누적: $0.65M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
