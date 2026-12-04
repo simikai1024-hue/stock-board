@@ -1,11 +1,21 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 19:37:30",
+  "updated_at": "2026-12-04 19:52:52",
   "isi_board": {
-    "updated_at": "2026-12-04 19:37:30",
-    "updater_source": "HOME_PC",
+    "updated_at": "2026-12-04 19:52:52",
+    "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-04",
     "theme_updated_at": "15:34:30",
+    "market_alert": {
+      "level": "danger",
+      "title": "🚨 국장 급락 경보!",
+      "detail": "코스피 -5.01% · 코스닥 -5.92%",
+      "kospi_pct": -5.01,
+      "kosdaq_pct": -5.92,
+      "kospi_drop30": 0.0,
+      "kosdaq_drop30": 0.0,
+      "checked_at": "19:52:52"
+    },
     "overnight_holding": {
       "active": true,
       "code": "042370",
@@ -276,7 +286,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-04 19:37:30",
+      "updated_at": "2026-12-04 19:52:52",
       "scan_date": "2026-12-04",
       "scan_updated_at": "2026-12-04 19:20:22",
       "holding": {
@@ -2092,7 +2102,7 @@
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-04 19:37:30",
+    "updated_at": "2026-12-04 19:52:53",
     "stats": {
       "total_closed": 27,
       "win_count": 11,
@@ -2847,7 +2857,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-04 19:37:30",
+    "updated_at": "2026-12-04 19:52:53",
     "stats": {
       "cooked_count": 26,
       "finalized_count": 26,
@@ -6778,7 +6788,7 @@
     ]
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-04 19:37:30",
+    "updated_at": "2026-12-04 19:52:53",
     "deprecated": true,
     "stats": {},
     "days": []
