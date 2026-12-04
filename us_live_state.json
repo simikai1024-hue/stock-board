@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:31:45",
-  "updated_at_et": "2026-12-04 08:31:45",
-  "updated_epoch_ms": 1796391105798,
+  "updated_at_kst": "2026-12-04 22:32:49",
+  "updated_at_et": "2026-12-04 08:32:49",
+  "updated_epoch_ms": 1796391169419,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:31:45"
+    "updated_kst": "22:32:48"
   },
   "stats": {
     "today_total": 11,
@@ -3092,17 +3092,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:30:28",
-    "candidates_scanned": 7,
+    "updated_at_kst": "22:32:08",
+    "candidates_scanned": 8,
     "items": [
+      {
+        "symbol": "EVRL",
+        "stage": "HOT",
+        "price": 1.47,
+        "vwap": 1.47,
+        "gain_pct": 234.1,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -34.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
+      },
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.4505,
-        "vwap": 3.4505,
-        "gain_pct": 115.7,
+        "price": 3.48,
+        "vwap": 3.48,
+        "gain_pct": 117.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.8,
+        "from_high_pct": -34.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3110,11 +3122,11 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.2463,
-        "vwap": 5.2463,
-        "gain_pct": 67.1,
+        "price": 5.29,
+        "vwap": 5.29,
+        "gain_pct": 68.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.5,
+        "from_high_pct": -17.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3122,11 +3134,11 @@
       {
         "symbol": "MIRA",
         "stage": "WATCH",
-        "price": 0.2384,
-        "vwap": 0.2384,
-        "gain_pct": 30.2,
+        "price": 0.2408,
+        "vwap": 0.2408,
+        "gain_pct": 31.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.3,
+        "from_high_pct": -7.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)"
