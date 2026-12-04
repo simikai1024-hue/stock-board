@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:17:54",
-  "updated_at_et": "2026-12-04 08:17:54",
-  "updated_epoch_ms": 1796390274281,
+  "updated_at_kst": "2026-12-04 22:18:53",
+  "updated_at_et": "2026-12-04 08:18:53",
+  "updated_epoch_ms": 1796390333117,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:17:53"
+    "updated_kst": "22:18:52"
   },
   "stats": {
     "today_total": 9,
@@ -3093,29 +3093,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:16:50",
+    "updated_at_kst": "22:18:34",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.69,
-        "vwap": 3.69,
-        "gain_pct": 130.6,
+        "price": 3.56,
+        "vwap": 3.56,
+        "gain_pct": 122.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
-        "symbol": "SXTC",
-        "stage": "WATCH",
-        "price": 4.47,
-        "vwap": 4.47,
-        "gain_pct": 42.4,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.6,
+        "from_high_pct": -32.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3123,14 +3111,26 @@
       {
         "symbol": "OFAL",
         "stage": "WATCH",
-        "price": 2.637,
-        "vwap": 2.637,
-        "gain_pct": 33.9,
+        "price": 2.87,
+        "vwap": 2.87,
+        "gain_pct": 45.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -32.2,
+        "from_high_pct": -26.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
+      },
+      {
+        "symbol": "SXTC",
+        "stage": "WATCH",
+        "price": 4.49,
+        "vwap": 4.49,
+        "gain_pct": 43.0,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -30.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
