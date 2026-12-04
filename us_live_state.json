@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:58:08",
-  "updated_at_et": "2026-12-04 07:58:08",
-  "updated_epoch_ms": 1796389088120,
+  "updated_at_kst": "2026-12-04 21:58:36",
+  "updated_at_et": "2026-12-04 07:58:36",
+  "updated_epoch_ms": 1796389116008,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:58:07"
+    "updated_kst": "21:58:29"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 46,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796389114345_SXTC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "07:58:34",
+      "time_kst": "21:58:34",
+      "symbol": "SXTC",
+      "company_name": "SXTC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796388488725_VBIO_FALSE",
       "track": "TRACK3",
@@ -2568,27 +2589,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RBNE (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +123.9% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795444604610_WETO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "09:36:44",
-      "time_kst": "23:36:44",
-      "symbol": "WETO",
-      "company_name": "WETO",
-      "exchange": "ND",
-      "price": 0.6584,
-      "gain_pct": 315.66,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.658 <= 시가 $0.729)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $0.658 <= 시가 $0.729)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WETO (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.658 <= 시가 $0.729)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3094,17 +3094,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:56:25",
+    "updated_at_kst": "21:58:08",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.65,
-        "vwap": 3.65,
-        "gain_pct": 128.1,
+        "price": 3.66,
+        "vwap": 3.66,
+        "gain_pct": 128.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -31.0,
+        "from_high_pct": -30.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
