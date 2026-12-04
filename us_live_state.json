@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 04:35:25",
-  "updated_at_et": "2026-12-04 14:35:25",
-  "updated_epoch_ms": 1796412925585,
+  "updated_at_kst": "2026-12-05 04:36:26",
+  "updated_at_et": "2026-12-04 14:36:26",
+  "updated_epoch_ms": 1796412986045,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:35:24"
+    "updated_kst": "04:36:25"
   },
   "stats": {
     "today_total": 28,
@@ -3086,17 +3086,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:33:44",
+    "updated_at_kst": "04:35:25",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.8601,
-        "vwap": 3.6675,
-        "gain_pct": 66.4,
-        "vs_vwap_pct": 5.3,
-        "from_high_pct": -10.2,
+        "price": 3.93,
+        "vwap": 3.6678,
+        "gain_pct": 69.4,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -8.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3104,13 +3104,13 @@
       {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.08,
+        "price": 1.07,
         "vwap": 1.0616,
-        "gain_pct": 39.0,
-        "vs_vwap_pct": 1.7,
-        "from_high_pct": -27.5,
+        "gain_pct": 37.7,
+        "vs_vwap_pct": 0.8,
+        "from_high_pct": -28.2,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       },
       {
@@ -3124,6 +3124,18 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
+      },
+      {
+        "symbol": "IZM",
+        "stage": "WATCH",
+        "price": 0.6097,
+        "vwap": 0.4463,
+        "gain_pct": 31.6,
+        "vs_vwap_pct": 36.6,
+        "from_high_pct": -17.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
