@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 03:30:27",
-  "updated_at_et": "2026-12-04 13:30:27",
-  "updated_epoch_ms": 1796409027138,
+  "updated_at_kst": "2026-12-05 03:31:28",
+  "updated_at_et": "2026-12-04 13:31:28",
+  "updated_epoch_ms": 1796409088433,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:30:26"
+    "updated_kst": "03:31:27"
   },
   "stats": {
     "today_total": 28,
@@ -3086,29 +3086,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:29:22",
+    "updated_at_kst": "03:31:10",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.8514,
-        "vwap": 3.6278,
-        "gain_pct": 66.0,
-        "vs_vwap_pct": 6.2,
-        "from_high_pct": -10.4,
+        "price": 3.832,
+        "vwap": 3.6293,
+        "gain_pct": 65.2,
+        "vs_vwap_pct": 5.6,
+        "from_high_pct": -10.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
+        "symbol": "DPU",
+        "stage": "WATCH",
+        "price": 1.065,
+        "vwap": 1.0002,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 6.5,
+        "from_high_pct": -43.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
+      },
+      {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.07,
-        "vwap": 1.0612,
-        "gain_pct": 37.7,
-        "vs_vwap_pct": 0.8,
-        "from_high_pct": -28.2,
+        "price": 1.1199,
+        "vwap": 1.0613,
+        "gain_pct": 44.1,
+        "vs_vwap_pct": 5.5,
+        "from_high_pct": -24.8,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
