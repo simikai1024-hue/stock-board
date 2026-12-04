@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:29:42",
-  "updated_at_et": "2026-12-04 09:29:42",
-  "updated_epoch_ms": 1796394582590,
+  "updated_at_kst": "2026-12-04 23:30:36",
+  "updated_at_et": "2026-12-04 09:30:36",
+  "updated_epoch_ms": 1796394636034,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 123.76,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:29:41"
+    "updated_kst": "23:30:18"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796394634375_PLAG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:30:34",
+      "time_kst": "23:30:34",
+      "symbol": "PLAG",
+      "company_name": "PLAG",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +43.6% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +43.6% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +43.6% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796394024330_PLAG_FALSE",
       "track": "TRACK3",
@@ -2562,27 +2583,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795544439536_BENF_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "13:20:39",
-      "time_kst": "03:20:39",
-      "symbol": "BENF",
-      "company_name": "BENF",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +43.0% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +43.0% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BENF (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +43.0% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 55주 | 매수 $1.0200 → 매도 $0.8665 (-15.05% / -8.44$)"
     }
   ],
   "hardcuts": [
