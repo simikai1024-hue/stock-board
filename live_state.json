@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 21:36:10",
+  "updated_at": "2026-12-05 00:52:12",
   "isi_board": {
-    "updated_at": "2026-12-04 21:36:10",
+    "updated_at": "2026-12-05 00:52:12",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-04",
-    "theme_updated_at": "21:36:10 (☁️깃허브 자동)",
+    "theme_updated_at": "00:52:12 (☁️깃허브 자동)",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
@@ -1574,7 +1574,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-04",
-      "updated_at": "21:36:10 (☁️깃허브 자동)",
+      "updated_at": "00:52:12 (☁️깃허브 자동)",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1667,15 +1667,22 @@
         "kospi_inst_eok": 4706,
         "kosdaq_foreign_eok": 1247,
         "kosdaq_inst_eok": -4361,
-        "usdkrw": 1321.0,
-        "usdkrw_chg": 0.0,
-        "nasdaq_pct": 0.34,
-        "sox_pct": 3.9,
+        "usdkrw": 1318.2,
+        "usdkrw_chg": -2.8,
+        "nasdaq_pct": -2.37,
+        "sox_pct": -6.61,
         "macro_dir": "DN",
         "macro_label": "수급·매크로 하방 압력",
         "news_dir": "NEUTRAL",
         "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
+            "press": "매일경제",
+            "time": "22:13",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/009/0005773658"
+          },
           {
             "title": "급락장에 엔비디아 1조 쓸어 담은 서학개미…청문회 뒤에도 ‘안갯속’ [투자360]",
             "press": "헤럴드경제",
@@ -1689,13 +1696,6 @@
             "time": "20:00",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/215/0001275071"
-          },
-          {
-            "title": "시장금리 뛰자 리츠도 '긴장'…내년 대출 갈아타기 '비상'",
-            "press": "이데일리",
-            "time": "18:59",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/018/0006420534"
           }
         ]
       },
@@ -1724,7 +1724,7 @@
           "pair_money_share_pct": 26.5,
           "flow_surge_mult": 0.88
         },
-        "line1": "외국인이 코스피 -1조 79억(코스닥 +1,247억) 대량 순매도 출회 중이며, 미 나스닥(+0.34%)·반도체(+3.90%) 및 원/달러 1,321.0원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -1조 79억(코스닥 +1,247억) 대량 순매도 출회 중이며, 미 나스닥(-2.37%)·반도체(-6.61%) 및 원/달러 1,318.2원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 평소 대비 0.88배 자금이 집중되며 당일 VWAP 상단 체류 81%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
