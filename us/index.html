@@ -278,7 +278,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v31 LIVE</span>
+      <span class="ver-pill">v32 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -680,13 +680,19 @@ function renderTimeline(state) {
 }
 
 async function pollGitHubState() {
-  try {
-    const stateUrl = window.location.protocol === "file:"
-      ? "https://simikai1024-hue.github.io/stock-board/../us_live_state.json"
-      : "./../us_live_state.json";
-    const res = await fetch(`${stateUrl}?t=${Date.now()}`, { cache: "no-store" });
-    if (res.ok) renderBoard(await res.json());
-  } catch (e) {}
+  const urls = [
+    "https://raw.githubusercontent.com/simikai1024-hue/stock-board/main/us_live_state.json",
+    "./../us_live_state.json"
+  ];
+  for (const baseUrl of urls) {
+    try {
+      const res = await fetch(`${baseUrl}?t=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) {
+        renderBoard(await res.json());
+        return;
+      }
+    } catch (e) {}
+  }
 }
 
 function forceRefreshNow() {
