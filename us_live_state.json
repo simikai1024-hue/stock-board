@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 02:26:48",
-  "updated_at_et": "2026-12-04 12:26:48",
-  "updated_epoch_ms": 1796405208921,
+  "updated_at_kst": "2026-12-05 02:27:52",
+  "updated_at_et": "2026-12-04 12:27:52",
+  "updated_epoch_ms": 1796405272668,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:26:48"
+    "updated_kst": "02:27:51"
   },
   "stats": {
     "today_total": 26,
@@ -3086,29 +3086,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:25:22",
-    "candidates_scanned": 14,
+    "updated_at_kst": "02:27:11",
+    "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.276,
-        "vwap": 4.9434,
-        "gain_pct": 70.2,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -18.1,
+        "price": 5.065,
+        "vwap": 4.9452,
+        "gain_pct": 63.4,
+        "vs_vwap_pct": 2.4,
+        "from_high_pct": -21.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 57,
+        "hold_30m_pct": 63,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.3% > +30%)"
       },
       {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.1,
-        "vwap": 1.0611,
-        "gain_pct": 41.6,
-        "vs_vwap_pct": 3.7,
-        "from_high_pct": -26.2,
+        "price": 1.085,
+        "vwap": 1.0612,
+        "gain_pct": 39.6,
+        "vs_vwap_pct": 2.2,
+        "from_high_pct": -27.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
@@ -3116,14 +3116,26 @@
       {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.105,
-        "vwap": 0.9991,
-        "gain_pct": 35.1,
-        "vs_vwap_pct": 10.6,
-        "from_high_pct": -41.5,
+        "price": 1.1197,
+        "vwap": 0.9992,
+        "gain_pct": 36.9,
+        "vs_vwap_pct": 12.1,
+        "from_high_pct": -40.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
+      },
+      {
+        "symbol": "SPWR",
+        "stage": "WATCH",
+        "price": 3.92,
+        "vwap": 3.4886,
+        "gain_pct": 69.0,
+        "vs_vwap_pct": 12.4,
+        "from_high_pct": -5.8,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
