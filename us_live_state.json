@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:12:26",
-  "updated_at_et": "2026-12-04 08:12:26",
-  "updated_epoch_ms": 1796389946063,
+  "updated_at_kst": "2026-12-04 22:12:50",
+  "updated_at_et": "2026-12-04 08:12:50",
+  "updated_epoch_ms": 1796389970651,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:12:24"
+    "updated_kst": "22:12:42"
   },
   "stats": {
-    "today_total": 8,
+    "today_total": 9,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 46,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796389969106_MIRA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "08:12:49",
+      "time_kst": "22:12:49",
+      "symbol": "MIRA",
+      "company_name": "MIRA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796389696427_OFAL_FALSE",
       "track": "TRACK3",
@@ -2554,27 +2575,6 @@
       "weekday_kr": "월",
       "time_et": "16:02:45",
       "time_kst": "06:02:45",
-      "symbol": "PAAI",
-      "company_name": "PAAI",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PAAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795452173563_PAAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "11:42:53",
-      "time_kst": "01:42:53",
       "symbol": "PAAI",
       "company_name": "PAAI",
       "exchange": "NY",
