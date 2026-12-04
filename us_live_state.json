@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:12:46",
-  "updated_at_et": "2026-12-04 07:12:46",
-  "updated_epoch_ms": 1796386366543,
+  "updated_at_kst": "2026-12-04 21:12:54",
+  "updated_at_et": "2026-12-04 07:12:54",
+  "updated_epoch_ms": 1796386374122,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:12:45"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 47,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796386373780_SRTM_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "07:12:53",
+      "time_kst": "21:12:53",
+      "symbol": "SRTM",
+      "company_name": "SRTM",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SRTM (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796386133898_DPU_FALSE",
       "track": "TRACK3",
@@ -2566,26 +2587,6 @@
       "full_report": "",
       "engine": "실전 포지션 정산",
       "trade_action": "🛡️ 손절 청산: 142주 | 매수 $0.7580 → 매도 $0.7227 (-4.66% / -5.01$)"
-    },
-    {
-      "id": "v_manual_1795440254163_SMX",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "08:24:14",
-      "time_kst": "22:24:14",
-      "symbol": "SMX",
-      "company_name": "SMX",
-      "exchange": "ND",
-      "price": 2.8905,
-      "gain_pct": -23.74,
-      "mcap_m": 0.0,
-      "decision": "BUY",
-      "elapsed_sec": 0.0,
-      "reason": "계좌 실전 포지션 매매 및 자동 보호 청산 기록",
-      "catalyst_hint": "[실전 체결 기록]",
-      "full_report": "",
-      "engine": "실전 포지션 정산",
-      "trade_action": "🛡️ 손절 청산: 37주 | 매수 $3.7902 → 매도 $2.8905 (-23.74% / -33.29$)"
     }
   ],
   "hardcuts": [
