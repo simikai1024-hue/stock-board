@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 05:41:40",
-  "updated_at_et": "2026-12-04 15:41:40",
-  "updated_epoch_ms": 1796416900668,
+  "updated_at_kst": "2026-12-05 05:41:47",
+  "updated_at_et": "2026-12-04 15:41:47",
+  "updated_epoch_ms": 1796416907192,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "05:41:39"
   },
   "stats": {
-    "today_total": 29,
+    "today_total": 30,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 29,
+    "today_false": 30,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 43,
-    "total_false": 107,
+    "total_buy": 42,
+    "total_false": 108,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796416905684_FGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "15:41:45",
+      "time_kst": "05:41:45",
+      "symbol": "FGL",
+      "company_name": "FGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796415583675_NCI_FALSE",
       "track": "TRACK3",
@@ -2560,27 +2581,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "💰 익절 완료: 206주 | 매수 $0.5548 → 매도 $0.8314 (+49.86% / +56.98$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795617283629_NRSN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "09:34:43",
-      "time_kst": "23:34:43",
-      "symbol": "NRSN",
-      "company_name": "NRSN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +92.4% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +92.4% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NRSN (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +92.4% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
