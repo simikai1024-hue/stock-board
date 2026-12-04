@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:39:56",
-  "updated_at_et": "2026-12-04 08:39:56",
-  "updated_epoch_ms": 1796391596200,
+  "updated_at_kst": "2026-12-04 22:41:01",
+  "updated_at_et": "2026-12-04 08:41:01",
+  "updated_epoch_ms": 1796391661566,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:39:55"
+    "updated_kst": "22:41:01"
   },
   "stats": {
     "today_total": 12,
@@ -3091,17 +3091,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:38:38",
+    "updated_at_kst": "22:40:19",
     "candidates_scanned": 9,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.48,
-        "vwap": 1.48,
-        "gain_pct": 236.4,
+        "price": 1.45,
+        "vwap": 1.45,
+        "gain_pct": 229.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -33.6,
+        "from_high_pct": -35.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
@@ -3109,11 +3109,11 @@
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.4918,
-        "vwap": 3.4918,
-        "gain_pct": 118.2,
+        "price": 3.25,
+        "vwap": 3.25,
+        "gain_pct": 103.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.0,
+        "from_high_pct": -38.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3121,14 +3121,26 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.1849,
-        "vwap": 5.1849,
-        "gain_pct": 65.1,
+        "price": 5.01,
+        "vwap": 5.01,
+        "gain_pct": 59.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.5,
+        "from_high_pct": -22.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MIRA",
+        "stage": "WATCH",
+        "price": 0.2403,
+        "vwap": 0.2403,
+        "gain_pct": 31.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -7.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)"
       }
     ]
   }
