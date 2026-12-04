@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:01:36",
-  "updated_at_et": "2026-12-04 09:01:36",
-  "updated_epoch_ms": 1796392896351,
+  "updated_at_kst": "2026-12-04 23:02:29",
+  "updated_at_et": "2026-12-04 09:02:29",
+  "updated_epoch_ms": 1796392949090,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:01:36"
+    "updated_kst": "23:02:15"
   },
   "stats": {
-    "today_total": 13,
+    "today_total": 14,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796392948750_ELPW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:02:28",
+      "time_kst": "23:02:28",
+      "symbol": "ELPW",
+      "company_name": "ELPW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796391741688_MIRA_FALSE",
       "track": "TRACK3",
@@ -2564,27 +2585,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 35주 | 매수 $1.9700 → 매도 $1.5741 (-20.10% / -13.86$)",
       "catalyst_type": "PR_SEC"
-    },
-    {
-      "id": "v_1795526998841_PLAG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "08:29:58",
-      "time_kst": "22:29:58",
-      "symbol": "PLAG",
-      "company_name": "PLAG",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(11.72M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(11.72M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 유통주식수 과다(11.72M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3090,17 +3090,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:00:36",
+    "updated_at_kst": "23:02:16",
     "candidates_scanned": 9,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.519,
-        "vwap": 1.519,
-        "gain_pct": 245.2,
+        "price": 1.521,
+        "vwap": 1.521,
+        "gain_pct": 245.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -31.9,
+        "from_high_pct": -31.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
@@ -3108,11 +3108,11 @@
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.4478,
-        "vwap": 3.4478,
-        "gain_pct": 115.5,
+        "price": 3.41,
+        "vwap": 3.41,
+        "gain_pct": 113.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.8,
+        "from_high_pct": -35.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3120,11 +3120,11 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.42,
-        "vwap": 5.42,
-        "gain_pct": 72.6,
+        "price": 5.1725,
+        "vwap": 5.1725,
+        "gain_pct": 64.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.8,
+        "from_high_pct": -19.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
