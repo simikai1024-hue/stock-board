@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:45:33",
-  "updated_at_et": "2026-12-04 07:45:33",
-  "updated_epoch_ms": 1796388333465,
+  "updated_at_kst": "2026-12-04 21:46:23",
+  "updated_at_et": "2026-12-04 07:46:23",
+  "updated_epoch_ms": 1796388383462,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:45:31"
+    "updated_kst": "21:46:08"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 47,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796388381955_VBIO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "07:46:21",
+      "time_kst": "21:46:21",
+      "symbol": "VBIO",
+      "company_name": "VBIO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796386373780_SRTM_FALSE",
       "track": "TRACK3",
@@ -2567,26 +2588,6 @@
       "full_report": "",
       "engine": "실전 포지션 정산",
       "trade_action": "🛡️ 손절 청산: 407주 | 매수 $0.2496 → 매도 $0.2172 (-12.98% / -13.19$)"
-    },
-    {
-      "id": "v_manual_1795440550553_WETO",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "08:29:10",
-      "time_kst": "22:29:10",
-      "symbol": "WETO",
-      "company_name": "WETO",
-      "exchange": "ND",
-      "price": 0.7227,
-      "gain_pct": -4.66,
-      "mcap_m": 0.0,
-      "decision": "BUY",
-      "elapsed_sec": 0.0,
-      "reason": "계좌 실전 포지션 매매 및 자동 보호 청산 기록",
-      "catalyst_hint": "[실전 체결 기록]",
-      "full_report": "",
-      "engine": "실전 포지션 정산",
-      "trade_action": "🛡️ 손절 청산: 142주 | 매수 $0.7580 → 매도 $0.7227 (-4.66% / -5.01$)"
     }
   ],
   "hardcuts": [
