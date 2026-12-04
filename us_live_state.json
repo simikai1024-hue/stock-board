@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:20:02",
-  "updated_at_et": "2026-12-04 09:20:02",
-  "updated_epoch_ms": 1796394002656,
+  "updated_at_kst": "2026-12-04 23:20:25",
+  "updated_at_et": "2026-12-04 09:20:25",
+  "updated_epoch_ms": 1796394025854,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:20:01"
+    "updated_kst": "23:20:23"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 15,
+    "today_false": 16,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796394024330_PLAG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:20:24",
+      "time_kst": "23:20:24",
+      "symbol": "PLAG",
+      "company_name": "PLAG",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.94M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(14.94M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 유통주식수 과다(14.94M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796393217854_ELPW_FALSE",
       "track": "TRACK3",
@@ -2562,28 +2583,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BENF (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +43.0% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 55주 | 매수 $1.0200 → 매도 $0.8665 (-15.05% / -8.44$)"
-    },
-    {
-      "id": "v_1795530647149_AKAN_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "09:30:47",
-      "time_kst": "23:30:47",
-      "symbol": "AKAN",
-      "company_name": "AKAN",
-      "exchange": "ND",
-      "price": 3.585,
-      "gain_pct": 7.72,
-      "mcap_m": 9.44,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +7.7% · 전일대비 +39.0% (VWAP $3.58↑) | 1분대금 $572K | 누적 $0.57M | 무뉴스 미사용",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: AKAN (NASDAQ) | 시총: $9.44M\n- 시가 대비: +7.72% ($3.3280 -> $3.5850)\n- 전일 종가 대비: +38.95% (전일 $2.5800)\n- 1분 거래대금: $571.7K | 누적: $0.57M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
