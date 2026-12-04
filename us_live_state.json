@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 05:42:37",
-  "updated_at_et": "2026-12-04 15:42:37",
-  "updated_epoch_ms": 1796416957947,
+  "updated_at_kst": "2026-12-05 05:43:40",
+  "updated_at_et": "2026-12-04 15:43:40",
+  "updated_epoch_ms": 1796417020353,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:42:37"
+    "updated_kst": "05:43:38"
   },
   "stats": {
     "today_total": 30,
@@ -3086,17 +3086,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:41:19",
+    "updated_at_kst": "05:43:00",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPWR",
         "stage": "HOT",
-        "price": 3.735,
+        "price": 3.7383,
         "vwap": 3.6731,
-        "gain_pct": 61.0,
-        "vs_vwap_pct": 1.7,
+        "gain_pct": 61.1,
+        "vs_vwap_pct": 1.8,
         "from_high_pct": -13.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "FGL",
+        "stage": "HOT",
+        "price": 1.77,
+        "vwap": 1.0932,
+        "gain_pct": 51.3,
+        "vs_vwap_pct": 61.9,
+        "from_high_pct": -5.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3104,11 +3116,11 @@
       {
         "symbol": "IZM",
         "stage": "WATCH",
-        "price": 0.6319,
+        "price": 0.638,
         "vwap": 0.4507,
-        "gain_pct": 36.4,
-        "vs_vwap_pct": 40.2,
-        "from_high_pct": -14.2,
+        "gain_pct": 37.7,
+        "vs_vwap_pct": 41.5,
+        "from_high_pct": -13.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3121,8 +3133,8 @@
         "gain_pct": 35.8,
         "vs_vwap_pct": -0.6,
         "from_high_pct": -29.2,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 90,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       }
     ]
