@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:47:13",
-  "updated_at_et": "2026-12-04 07:47:13",
-  "updated_epoch_ms": 1796388433011,
+  "updated_at_kst": "2026-12-04 21:48:09",
+  "updated_at_et": "2026-12-04 07:48:09",
+  "updated_epoch_ms": 1796388489076,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:47:12"
+    "updated_kst": "21:47:55"
   },
   "stats": {
-    "today_total": 4,
+    "today_total": 5,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 4,
+    "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 47,
-    "total_false": 103,
+    "total_buy": 46,
+    "total_false": 104,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796388488725_VBIO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "07:48:08",
+      "time_kst": "21:48:08",
+      "symbol": "VBIO",
+      "company_name": "VBIO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $3.073 < VWAP $3.158)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $3.073 < VWAP $3.158)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $3.073 < VWAP $3.158)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796388381955_VBIO_FALSE",
       "track": "TRACK3",
@@ -2568,26 +2589,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WETO (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.658 <= 시가 $0.729)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_manual_1795440647828_DCGO",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "08:30:47",
-      "time_kst": "22:30:47",
-      "symbol": "DCGO",
-      "company_name": "DCGO",
-      "exchange": "ND",
-      "price": 0.2172,
-      "gain_pct": -12.98,
-      "mcap_m": 0.0,
-      "decision": "BUY",
-      "elapsed_sec": 0.0,
-      "reason": "계좌 실전 포지션 매매 및 자동 보호 청산 기록",
-      "catalyst_hint": "[실전 체결 기록]",
-      "full_report": "",
-      "engine": "실전 포지션 정산",
-      "trade_action": "🛡️ 손절 청산: 407주 | 매수 $0.2496 → 매도 $0.2172 (-12.98% / -13.19$)"
     }
   ],
   "hardcuts": [
@@ -3093,29 +3094,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:46:23",
+    "updated_at_kst": "21:47:55",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.7057,
-        "vwap": 3.7057,
-        "gain_pct": 131.6,
+        "price": 3.62,
+        "vwap": 3.62,
+        "gain_pct": 126.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -29.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
-        "symbol": "SRTM",
-        "stage": "WATCH",
-        "price": 0.2518,
-        "vwap": 0.2518,
-        "gain_pct": 32.5,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -2.3,
+        "from_high_pct": -31.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
