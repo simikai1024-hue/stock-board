@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 02:25:03",
-  "updated_at_et": "2026-12-04 12:25:03",
-  "updated_epoch_ms": 1796405103373,
+  "updated_at_kst": "2026-12-05 02:25:52",
+  "updated_at_et": "2026-12-04 12:25:52",
+  "updated_epoch_ms": 1796405152877,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:25:01"
+    "updated_kst": "02:25:42"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 25,
+    "today_false": 26,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796405152535_SPWR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "12:25:52",
+      "time_kst": "02:25:52",
+      "symbol": "SPWR",
+      "company_name": "SPWR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPWR (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796404244474_SXTC_FALSE",
       "track": "TRACK3",
@@ -2560,28 +2581,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LOOP (NASDAQ)\n- 탈락 사유: 유통주식수 과다(27.07M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795615320312_VIVK_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "09:02:00",
-      "time_kst": "23:02:00",
-      "symbol": "VIVK",
-      "company_name": "VIVK",
-      "exchange": "ND",
-      "price": 0.2462,
-      "gain_pct": 41.17,
-      "mcap_m": 0.4,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +41.2% · 전일대비 +46.3% (VWAP $0.23↑) | 1분대금 $221K | 누적 $0.32M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: VIVK (NASDAQ) | 시총: $0.40M\n- 시가 대비: +41.17% ($0.1744 -> $0.2462)\n- 전일 종가 대비: +46.29% (전일 $0.1683)\n- 1분 거래대금: $221.3K | 누적: $0.32M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3087,29 +3086,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:23:45",
+    "updated_at_kst": "02:25:22",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.3886,
-        "vwap": 4.9414,
-        "gain_pct": 73.8,
-        "vs_vwap_pct": 9.1,
-        "from_high_pct": -16.3,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 50,
+        "price": 5.276,
+        "vwap": 4.9434,
+        "gain_pct": 70.2,
+        "vs_vwap_pct": 6.7,
+        "from_high_pct": -18.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 57,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.3% > +30%)"
       },
       {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.115,
-        "vwap": 1.061,
-        "gain_pct": 43.5,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -25.2,
+        "price": 1.1,
+        "vwap": 1.0611,
+        "gain_pct": 41.6,
+        "vs_vwap_pct": 3.7,
+        "from_high_pct": -26.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
@@ -3117,11 +3116,11 @@
       {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.11,
+        "price": 1.105,
         "vwap": 0.9991,
-        "gain_pct": 35.7,
-        "vs_vwap_pct": 11.1,
-        "from_high_pct": -41.3,
+        "gain_pct": 35.1,
+        "vs_vwap_pct": 10.6,
+        "from_high_pct": -41.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
