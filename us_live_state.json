@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:21:08",
-  "updated_at_et": "2026-12-04 08:21:08",
-  "updated_epoch_ms": 1796390468371,
+  "updated_at_kst": "2026-12-04 22:22:05",
+  "updated_at_et": "2026-12-04 08:22:05",
+  "updated_epoch_ms": 1796390525865,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:21:07"
+    "updated_kst": "22:21:50"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 46,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796390524310_SXTC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "08:22:04",
+      "time_kst": "22:22:04",
+      "symbol": "SXTC",
+      "company_name": "SXTC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796389969106_MIRA_FALSE",
       "track": "TRACK3",
@@ -2567,27 +2588,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795467765042_PAAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "16:02:45",
-      "time_kst": "06:02:45",
-      "symbol": "PAAI",
-      "company_name": "PAAI",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PAAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(13.14M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3093,29 +3093,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:20:05",
+    "updated_at_kst": "22:21:51",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.65,
-        "vwap": 3.65,
-        "gain_pct": 128.1,
+        "price": 3.5666,
+        "vwap": 3.5666,
+        "gain_pct": 122.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -31.0,
+        "from_high_pct": -32.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "SXTC",
-        "stage": "WATCH",
-        "price": 4.59,
-        "vwap": 4.59,
-        "gain_pct": 46.2,
+        "stage": "HOT",
+        "price": 5.07,
+        "vwap": 5.07,
+        "gain_pct": 61.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -28.7,
+        "from_high_pct": -21.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3123,11 +3123,11 @@
       {
         "symbol": "OFAL",
         "stage": "WATCH",
-        "price": 2.8538,
-        "vwap": 2.8538,
-        "gain_pct": 44.9,
+        "price": 2.7804,
+        "vwap": 2.7804,
+        "gain_pct": 41.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -26.6,
+        "from_high_pct": -28.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
