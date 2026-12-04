@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 01:59:01",
-  "updated_at_et": "2026-12-04 11:59:01",
-  "updated_epoch_ms": 1796403541958,
+  "updated_at_kst": "2026-12-05 02:00:06",
+  "updated_at_et": "2026-12-04 12:00:06",
+  "updated_epoch_ms": 1796403606385,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:59:01"
+    "updated_kst": "02:00:06"
   },
   "stats": {
     "today_total": 24,
@@ -3087,38 +3087,26 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:57:57",
+    "updated_at_kst": "01:59:45",
     "candidates_scanned": 14,
     "items": [
       {
-        "symbol": "JAGX",
-        "stage": "HOT",
-        "price": 9.83,
-        "vwap": 9.472,
-        "gain_pct": 87.2,
-        "vs_vwap_pct": 3.8,
-        "from_high_pct": -16.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
         "symbol": "GOVX",
         "stage": "HOT",
-        "price": 17.7589,
-        "vwap": 17.4637,
-        "gain_pct": 228.3,
-        "vs_vwap_pct": 1.7,
-        "from_high_pct": -17.4,
+        "price": 17.37,
+        "vwap": 17.4646,
+        "gain_pct": 221.1,
+        "vs_vwap_pct": -0.5,
+        "from_high_pct": -19.2,
         "hold_15m_pct": 80,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 80,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "DPU",
         "stage": "WATCH",
         "price": 1.11,
-        "vwap": 0.997,
+        "vwap": 0.9971,
         "gain_pct": 35.7,
         "vs_vwap_pct": 11.3,
         "from_high_pct": -41.3,
@@ -3127,15 +3115,27 @@
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
       },
       {
+        "symbol": "JAGX",
+        "stage": "WATCH",
+        "price": 9.2,
+        "vwap": 9.4847,
+        "gain_pct": 75.2,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -21.6,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.1033,
-        "vwap": 1.0484,
-        "gain_pct": 42.0,
-        "vs_vwap_pct": 5.2,
-        "from_high_pct": -26.0,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 37,
+        "price": 1.0799,
+        "vwap": 1.0488,
+        "gain_pct": 39.0,
+        "vs_vwap_pct": 3.0,
+        "from_high_pct": -27.5,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 43,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       }
     ]
