@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:06:22",
-  "updated_at_et": "2026-12-04 09:06:22",
-  "updated_epoch_ms": 1796393182054,
+  "updated_at_kst": "2026-12-04 23:06:58",
+  "updated_at_et": "2026-12-04 09:06:58",
+  "updated_epoch_ms": 1796393218190,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:06:21"
+    "updated_kst": "23:06:39"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796393217854_ELPW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:06:57",
+      "time_kst": "23:06:57",
+      "symbol": "ELPW",
+      "company_name": "ELPW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.150 < VWAP $1.177)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.150 < VWAP $1.177)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.150 < VWAP $1.177)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796392948750_ELPW_FALSE",
       "track": "TRACK3",
@@ -2563,28 +2584,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795530628591_MEDS_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "09:30:28",
-      "time_kst": "23:30:28",
-      "symbol": "MEDS",
-      "company_name": "MEDS",
-      "exchange": "ND",
-      "price": 1.98,
-      "gain_pct": 9.39,
-      "mcap_m": 11.32,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +9.4% · 전일대비 +19.3% (VWAP $1.98↑) | 1분대금 $476K | 누적 $0.48M | 무뉴스 미사용",
-      "catalyst_hint": "📰🏛️ PR+공시 | 8-K(2026-11-23) · Atlas Signal Initiates Coverage of DataMeds AI: A Pharmacy-Led Platfor",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: MEDS (NASDAQ) | 시총: $11.32M\n- 시가 대비: +9.39% ($1.8100 -> $1.9800)\n- 전일 종가 대비: +19.28% (전일 $1.6600)\n- 1분 거래대금: $476.5K | 누적: $0.48M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 35주 | 매수 $1.9700 → 매도 $1.5741 (-20.10% / -13.86$)",
-      "catalyst_type": "PR_SEC"
     }
   ],
   "hardcuts": [
