@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 20:59:32",
-  "updated_at_et": "2026-12-04 06:59:32",
-  "updated_epoch_ms": 1796385572946,
+  "updated_at_kst": "2026-12-04 21:00:27",
+  "updated_at_et": "2026-12-04 07:00:27",
+  "updated_epoch_ms": 1796385627841,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "20:59:31"
+    "updated_kst": "21:00:12"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 47,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796385627443_EHGO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "07:00:27",
+      "time_kst": "21:00:27",
+      "symbol": "EHGO",
+      "company_name": "EHGO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EHGO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796331301800_INV_FALSE",
       "track": "TRACK3",
@@ -2564,28 +2585,6 @@
       "full_report": "",
       "engine": "실전 포지션 정산",
       "trade_action": "🔄 신규 무결점 공시·PR(GMEX) 갈아타기 청산: 924주 ($0.1958 → $0.1939, -0.97% / -1.76$)"
-    },
-    {
-      "id": "v_1795438128897_GMEX_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-23",
-      "weekday_kr": "월",
-      "time_et": "07:48:48",
-      "time_kst": "21:48:48",
-      "symbol": "GMEX",
-      "company_name": "GMEX",
-      "exchange": "ND",
-      "price": 0.43,
-      "gain_pct": 118.72,
-      "mcap_m": 0.68,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +118.7% · 전일대비 +124.0% (VWAP $0.37↑) | 1분대금 $766K | 누적 $2.36M | 무뉴스 미사용",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: GMEX (NASDAQ) | 시총: $0.68M\n- 시가 대비: +118.72% ($0.1966 -> $0.4300)\n- 전일 종가 대비: +123.96% (전일 $0.1920)\n- 1분 거래대금: $766.1K | 누적: $2.36M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 399주 | 매수 $0.4271 → 매도 $0.3334 (-21.94% / -37.39$)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
