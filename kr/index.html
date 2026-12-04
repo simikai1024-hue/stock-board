@@ -1074,6 +1074,30 @@
     .kpi-row { grid-template-columns: 1fr; }
     .lab-kpi-strip { grid-template-columns: 1fr; }
   }
+
+  /* 🚨 3단계 국장 위험 경보 배너 */
+  .market-alert-banner {
+    max-width: 1180px; margin: 10px auto 12px; padding: 13px 18px;
+    border-radius: 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    font-weight: 800; box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+  .market-alert-banner.level-warn {
+    background: #FFFBEB; border: 2px solid #F59E0B; color: #92400E;
+  }
+  .market-alert-banner.level-danger {
+    background: #FEF2F2; border: 2px solid #EF4444; color: #991B1B;
+    animation: alertPulse 1.4s ease-in-out infinite;
+  }
+  .market-alert-banner.level-stale {
+    background: #F5F3FF; border: 2px solid #8B5CF6; color: #5B21B6;
+  }
+  @keyframes alertPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.45); }
+    50% { box-shadow: 0 0 0 8px rgba(239,68,68,0.0); }
+  }
+  .market-alert-title { font-size: 15.5px; letter-spacing: -0.2px; }
+  .market-alert-detail { font-size: 13.5px; font-weight: 700; opacity: 0.92; }
+  .market-alert-meta { font-size: 11.5px; font-weight: 700; opacity: 0.72; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -1093,6 +1117,15 @@
       <button type="button" class="btn-sm" onclick="fetchRemoteState(true)">🔄 새로고침</button>
     </div>
   </header>
+
+  <!-- 🚨 국장 3단계 위험 경보 배너 (평소엔 자동 숨김) -->
+  <div id="marketAlertBanner" class="market-alert-banner" style="display:none;" role="alert">
+    <div>
+      <div class="market-alert-title" id="marketAlertTitle"></div>
+      <div class="market-alert-detail" id="marketAlertDetail"></div>
+    </div>
+    <div class="market-alert-meta" id="marketAlertMeta"></div>
+  </div>
 
   <!-- 1. 오늘의 종가베팅 / 현재 보유 포지션 메인 카드 -->
   <section class="hero-card" id="heroCard" aria-label="오늘의 종가베팅 포지션" style="display:none;" hidden>
@@ -2340,10 +2373,91 @@
     }
   }
 
+  let _lastAlertLevel = "none";
+  let _lastAlertSoundTs = 0;
+  function _playDangerBeep() {
+    try {
+      const btn = document.getElementById("krSoundBtn");
+      if (btn && btn.textContent.includes("OFF")) return;
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      const ctx = new Ctx();
+      [0, 0.22].forEach(offset => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.value = 880;
+        gain.gain.setValueAtTime(0.18, ctx.currentTime + offset);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + offset + 0.18);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + offset);
+        osc.stop(ctx.currentTime + offset + 0.18);
+      });
+    } catch (e) {}
+  }
+
+  function _checkStaleKst(updatedAtStr) {
+    if (!updatedAtStr) return null;
+    try {
+      const now = new Date();
+      const kstNow = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Seoul" }));
+      const wd = kstNow.getDay(); // 0=Sun, 6=Sat
+      if (wd === 0 || wd === 6) return null;
+      const hm = kstNow.getHours() * 100 + kstNow.getMinutes();
+      if (hm < 830 || hm > 1535) return null;
+      const parsed = new Date(String(updatedAtStr).replace(" ", "T") + "+09:00");
+      if (isNaN(parsed.getTime())) return null;
+      const diffMin = Math.floor((Date.now() - parsed.getTime()) / 60000);
+      if (diffMin >= 5) return diffMin;
+    } catch (e) {}
+    return null;
+  }
+
+  function renderMarketAlert(isi) {
+    const el = document.getElementById("marketAlertBanner");
+    const tEl = document.getElementById("marketAlertTitle");
+    const dEl = document.getElementById("marketAlertDetail");
+    const mEl = document.getElementById("marketAlertMeta");
+    if (!el || !tEl || !dEl || !mEl) return;
+
+    const staleMin = _checkStaleKst(isi?.updated_at);
+    const ma = isi?.market_alert || {};
+    const lvl = String(ma.level || "none");
+
+    el.classList.remove("level-warn", "level-danger", "level-stale");
+    if (staleMin !== null) {
+      el.classList.add("level-stale");
+      tEl.textContent = "📡 클라우드 봇 응답 지연 경보";
+      dEl.textContent = `장중 ${staleMin}분 이상 전광판 업데이트가 없습니다. 서버 상태를 확인해 주세요.`;
+      mEl.textContent = `마지막 수신: ${isi?.updated_at || "-"}`;
+      el.style.display = "flex";
+      return;
+    }
+
+    if (lvl === "danger" || lvl === "warn") {
+      el.classList.add(lvl === "danger" ? "level-danger" : "level-warn");
+      tEl.textContent = ma.title || (lvl === "danger" ? "🚨 국장 급락 경보!" : "⚠️ 국장 약세 주의");
+      dEl.textContent = ma.detail || "";
+      const kp = ma.kospi_pct != null ? `코스피 ${Number(ma.kospi_pct) >= 0 ? "+" : ""}${Number(ma.kospi_pct).toFixed(2)}%` : "";
+      const kq = ma.kosdaq_pct != null ? `코스닥 ${Number(ma.kosdaq_pct) >= 0 ? "+" : ""}${Number(ma.kosdaq_pct).toFixed(2)}%` : "";
+      mEl.textContent = [kp, kq, ma.checked_at ? `(${ma.checked_at})` : ""].filter(Boolean).join(" · ");
+      el.style.display = "flex";
+      if (lvl === "danger" && (_lastAlertLevel !== "danger" || Date.now() - _lastAlertSoundTs > 600000)) {
+        _playDangerBeep();
+        _lastAlertSoundTs = Date.now();
+      }
+      _lastAlertLevel = lvl;
+    } else {
+      el.style.display = "none";
+      _lastAlertLevel = "none";
+    }
+  }
+  setInterval(() => { if (currentIsiData) renderMarketAlert(currentIsiData); }, 15000);
+
   function applyIsiBoard(isi) {
     if (!isi) return;
     currentIsiData = isi;
-    for (const fn of [renderHero, renderTop3Themes, renderPullbackBoard, renderLedger]) {
+    for (const fn of [renderMarketAlert, renderHero, renderTop3Themes, renderPullbackBoard, renderLedger]) {
       try {
         fn(isi);
       } catch (err) {
