@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:59:33",
-  "updated_at_et": "2026-12-04 07:59:33",
-  "updated_epoch_ms": 1796389173911,
+  "updated_at_kst": "2026-12-04 22:00:31",
+  "updated_at_et": "2026-12-04 08:00:31",
+  "updated_epoch_ms": 1796389231295,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:59:33"
+    "updated_kst": "22:00:30"
   },
   "stats": {
     "today_total": 6,
@@ -3094,17 +3094,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:58:08",
-    "candidates_scanned": 4,
+    "updated_at_kst": "21:59:55",
+    "candidates_scanned": 5,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.66,
-        "vwap": 3.66,
-        "gain_pct": 128.8,
+        "price": 3.6236,
+        "vwap": 3.6236,
+        "gain_pct": 126.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.8,
+        "from_high_pct": -31.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "SXTC",
+        "stage": "HOT",
+        "price": 5.36,
+        "vwap": 5.36,
+        "gain_pct": 70.7,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
