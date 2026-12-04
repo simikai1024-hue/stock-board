@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:35:41",
-  "updated_at_et": "2026-12-04 09:35:41",
-  "updated_epoch_ms": 1796394941967,
+  "updated_at_kst": "2026-12-04 23:36:04",
+  "updated_at_et": "2026-12-04 09:36:04",
+  "updated_epoch_ms": 1796394964654,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:35:40"
+    "updated_kst": "23:36:02"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796394963135_EHGO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:36:03",
+      "time_kst": "23:36:03",
+      "symbol": "EHGO",
+      "company_name": "EHGO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +88.2% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +88.2% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EHGO (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +88.2% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796394704978_EVRL_FALSE",
       "track": "TRACK3",
@@ -2561,27 +2582,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZNB (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.320 <= 시가 $0.380)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795611061343_ZNB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "07:51:01",
-      "time_kst": "21:51:01",
-      "symbol": "ZNB",
-      "company_name": "ZNB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZNB (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3087,7 +3087,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:34:21",
+    "updated_at_kst": "23:36:04",
     "candidates_scanned": 11,
     "items": [
       {
@@ -3105,35 +3105,35 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 4.96,
-        "vwap": 4.9108,
-        "gain_pct": 60.0,
-        "vs_vwap_pct": 1.0,
-        "from_high_pct": -23.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "price": 4.88,
+        "vwap": 4.9097,
+        "gain_pct": 57.4,
+        "vs_vwap_pct": -0.6,
+        "from_high_pct": -24.2,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "ELPW",
+        "symbol": "OFAL",
         "stage": "WATCH",
-        "price": 1.08,
-        "vwap": 1.071,
-        "gain_pct": 39.0,
-        "vs_vwap_pct": 0.8,
-        "from_high_pct": -27.5,
+        "price": 2.5,
+        "vwap": 2.3102,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 8.2,
+        "from_high_pct": -35.7,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
       },
       {
         "symbol": "EHGO",
         "stage": "WATCH",
-        "price": 3.74,
-        "vwap": 3.7643,
-        "gain_pct": 91.8,
-        "vs_vwap_pct": -0.6,
-        "from_high_pct": -29.3,
+        "price": 4.2601,
+        "vwap": 3.7707,
+        "gain_pct": 118.5,
+        "vs_vwap_pct": 13.0,
+        "from_high_pct": -19.5,
         "hold_15m_pct": 73,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
