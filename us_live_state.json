@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:45:14",
-  "updated_at_et": "2026-12-04 09:45:14",
-  "updated_epoch_ms": 1796395514636,
+  "updated_at_kst": "2026-12-04 23:45:59",
+  "updated_at_et": "2026-12-04 09:45:59",
+  "updated_epoch_ms": 1796395559031,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:45:13"
+    "updated_kst": "23:45:52"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796395558683_ABTS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:45:58",
+      "time_kst": "23:45:58",
+      "symbol": "ABTS",
+      "company_name": "ABTS",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ABTS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796394963135_EHGO_FALSE",
       "track": "TRACK3",
@@ -2559,27 +2580,6 @@
       "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
       "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NRSN (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795611069333_ZNB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "07:51:09",
-      "time_kst": "21:51:09",
-      "symbol": "ZNB",
-      "company_name": "ZNB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.320 <= 시가 $0.380)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $0.320 <= 시가 $0.380)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZNB (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.320 <= 시가 $0.380)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
