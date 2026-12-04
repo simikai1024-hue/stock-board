@@ -278,7 +278,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v33 LIVE</span>
+      <span class="ver-pill">v34 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -596,10 +596,16 @@ function renderVwapRadar(state) {
     const vsTxt = `VWAP ${vs >= 0 ? "+" : ""}${vs.toFixed(1)}%`;
     const gn = Number(it.gain_pct || 0);
     const px = Number(it.price || 0);
-    const note = String(it.note || "").replace(/</g, "&lt;");
+    const rawNote = String(it.note || "");
+    const note = rawNote.replace(/</g, "&lt;");
+    const hasSec = /당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(rawNote) && !/유증|424B|공시\s*없음|8-K\/6-K\s*없음|미확인/i.test(rawNote);
+    const secTag = hasSec
+      ? `<span class="cat-badge cat-sec-hit">🏛️ SEC 공시</span>`
+      : `<span class="cat-badge cat-muted">공시없음</span>`;
     return `
       <div class="vwap-item ${isHot ? "hot" : ""}">
         ${badge}
+        ${secTag}
         <span class="vwap-sym">${it.symbol}</span>
         <span>$${px < 1 ? px.toFixed(4) : px.toFixed(2)}</span>
         <span class="vwap-gain">+${gn.toFixed(1)}%</span>
