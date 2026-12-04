@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:51:01",
-  "updated_at_et": "2026-12-04 09:51:01",
-  "updated_epoch_ms": 1796395861811,
+  "updated_at_kst": "2026-12-04 23:52:05",
+  "updated_at_et": "2026-12-04 09:52:05",
+  "updated_epoch_ms": 1796395925210,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:51:01"
+    "updated_kst": "23:52:04"
   },
   "stats": {
     "today_total": 22,
@@ -3087,17 +3087,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:49:47",
+    "updated_at_kst": "23:51:24",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.67,
-        "vwap": 1.4689,
-        "gain_pct": 263.7,
-        "vs_vwap_pct": 13.7,
-        "from_high_pct": -25.1,
+        "price": 1.6688,
+        "vwap": 1.4765,
+        "gain_pct": 263.4,
+        "vs_vwap_pct": 13.0,
+        "from_high_pct": -25.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
@@ -3105,14 +3105,26 @@
       {
         "symbol": "ABTS",
         "stage": "HOT",
-        "price": 0.1658,
-        "vwap": 0.1166,
-        "gain_pct": 84.2,
-        "vs_vwap_pct": 42.2,
-        "from_high_pct": -18.4,
-        "hold_15m_pct": 80,
+        "price": 0.1414,
+        "vwap": 0.1192,
+        "gain_pct": 57.1,
+        "vs_vwap_pct": 18.6,
+        "from_high_pct": -30.4,
+        "hold_15m_pct": 93,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "OFAL",
+        "stage": "WATCH",
+        "price": 2.5,
+        "vwap": 2.3142,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 8.0,
+        "from_high_pct": -35.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
       }
     ]
   }
