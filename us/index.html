@@ -252,6 +252,21 @@
   .vwap-hold { background: #ECFDF5; color: #047857; padding: 2px 7px; border-radius: 8px; font-size: 11.5px; }
   .vwap-note { font-size: 11px; color: #64748B; font-weight: 600; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .vwap-empty { font-size: 12.5px; color: #64748B; font-weight: 600; padding: 4px 2px; }
+
+  /* 🏛️ 진짜 당일 SEC 공시만 눈에 확 띄는 하이라이트 + 나머지는 차분한 연회색 */
+  .cat-badge.cat-sec-hit {
+    background: linear-gradient(135deg, #FEF3C7, #FDE68A) !important;
+    color: #92400E !important;
+    border: 1.5px solid #F59E0B !important;
+    font-weight: 900 !important;
+    box-shadow: 0 2px 6px rgba(245, 158, 11, 0.28);
+  }
+  .cat-badge.cat-muted {
+    background: #F1F5F9 !important;
+    color: #64748B !important;
+    border: 1px solid #E2E8F0 !important;
+    font-weight: 600 !important;
+  }
 </style>
   <meta name="theme-color" content="#EAF4FF">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -263,7 +278,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v29 LIVE</span>
+      <span class="ver-pill">v30 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -385,22 +400,35 @@ function isTrack3Row(v) {
 }
 
 function getCatType(v) {
-  const ct = String(v.catalyst_type || "").toUpperCase();
-  if (ct) return ct;
-  const hint = `${v.catalyst_hint || ""} ${v.reason || ""}`;
-  if (/PR\+공시/i.test(hint)) return "PR_SEC";
-  if (/PR\s*있음/i.test(hint)) return "PR";
-  if (/SEC\s*공시/i.test(hint)) return "SEC";
-  if (/무뉴스/i.test(hint)) return "NO_NEWS";
+  const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
+  // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
+  if (/유증|424B/i.test(txt)) return "OFFERING";
+  if (/유통주식|유통\s*초과|Float/i.test(txt)) return "FLOAT_OVER";
+  if (/공시\s*없음|8-K\/6-K\s*없음|CIK\s*미확인|당일\s*공시\s*확인\s*불가|무뉴스/i.test(txt)) return "NO_NEWS";
+  if (/08:00\s*이전|장전\s*관찰|04:00~|관찰\s*전용/i.test(txt)) return "PRE_OBS";
+
+  // 2) 진짜 당일 SEC 공시 확인된 종목만 SEC로 분류!
+  const hasRealSec =
+    /당일\s*SEC\s*공시\s*확인|SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt) ||
+    (/PR\+공시/i.test(txt) && !/없음|미확인/i.test(txt)) ||
+    (["SEC", "PR_SEC"].includes(String(v.catalyst_type || "").toUpperCase()) && !/없음|미확인|유증|424B|Float/i.test(txt));
+  if (hasRealSec) return "SEC";
+
+  // 3) 기타 사유 (눈에 안 띄게)
+  if (/시총|거래대금|미달|초과|차단|패스|제외/i.test(txt)) return "FILTERED";
+  if (/PR\s*있음|공식\s*PR/i.test(txt) || String(v.catalyst_type || "").toUpperCase() === "PR") return "PR";
   return "WAIT";
 }
 
 function catBadgeHtml(ct) {
-  if (ct === "PR_SEC") return `<span class="cat-badge cat-both">📰🏛️ PR+공시</span>`;
-  if (ct === "PR") return `<span class="cat-badge cat-pr">📰 PR 있음</span>`;
-  if (ct === "SEC") return `<span class="cat-badge cat-sec">🏛️ SEC 공시</span>`;
-  if (ct === "NO_NEWS") return `<span class="cat-badge cat-nn">⚡ 무뉴스</span>`;
-  return `<span class="cat-badge cat-wait">🔍 검수중</span>`;
+  if (ct === "SEC" || ct === "PR_SEC") return `<span class="cat-badge cat-sec-hit">🏛️ SEC 공시</span>`;
+  if (ct === "OFFERING")   return `<span class="cat-badge cat-muted">유증차단</span>`;
+  if (ct === "FLOAT_OVER") return `<span class="cat-badge cat-muted">유통초과</span>`;
+  if (ct === "NO_NEWS")    return `<span class="cat-badge cat-muted">공시없음</span>`;
+  if (ct === "PRE_OBS")    return `<span class="cat-badge cat-muted">장전관찰</span>`;
+  if (ct === "FILTERED")   return `<span class="cat-badge cat-muted">조건미달</span>`;
+  if (ct === "PR")         return `<span class="cat-badge cat-muted">PR</span>`;
+  return `<span class="cat-badge cat-muted">대기</span>`;
 }
 
 function fmtShortDate(d) {
