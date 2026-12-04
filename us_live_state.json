@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 00:43:24",
-  "updated_at_et": "2026-12-04 10:43:24",
-  "updated_epoch_ms": 1796399004565,
+  "updated_at_kst": "2026-12-05 00:44:21",
+  "updated_at_et": "2026-12-04 10:44:21",
+  "updated_epoch_ms": 1796399061727,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:43:23"
+    "updated_kst": "00:44:20"
   },
   "stats": {
     "today_total": 23,
@@ -3087,29 +3087,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:42:40",
+    "updated_at_kst": "00:44:21",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "GOVX",
         "stage": "HOT",
-        "price": 16.35,
-        "vwap": 11.0781,
-        "gain_pct": 202.2,
-        "vs_vwap_pct": 47.6,
+        "price": 17.7136,
+        "vwap": 12.0163,
+        "gain_pct": 227.4,
+        "vs_vwap_pct": 47.4,
         "from_high_pct": 0.0,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
+        "symbol": "EVRL",
+        "stage": "HOT",
+        "price": 1.495,
+        "vwap": 1.5065,
+        "gain_pct": 225.6,
+        "vs_vwap_pct": -0.8,
+        "from_high_pct": -33.0,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
+      },
+      {
         "symbol": "OFAL",
         "stage": "WATCH",
-        "price": 2.5301,
-        "vwap": 2.3305,
-        "gain_pct": 32.5,
-        "vs_vwap_pct": 8.6,
-        "from_high_pct": -35.0,
+        "price": 2.575,
+        "vwap": 2.331,
+        "gain_pct": 34.8,
+        "vs_vwap_pct": 10.5,
+        "from_high_pct": -33.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
@@ -3117,26 +3129,14 @@
       {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.07,
-        "vwap": 0.9931,
-        "gain_pct": 30.8,
-        "vs_vwap_pct": 7.7,
-        "from_high_pct": -43.4,
+        "price": 1.0724,
+        "vwap": 0.9932,
+        "gain_pct": 31.1,
+        "vs_vwap_pct": 8.0,
+        "from_high_pct": -43.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
-      },
-      {
-        "symbol": "EVRL",
-        "stage": "WATCH",
-        "price": 1.4785,
-        "vwap": 1.5065,
-        "gain_pct": 222.0,
-        "vs_vwap_pct": -1.9,
-        "from_high_pct": -33.7,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
       }
     ]
   }
