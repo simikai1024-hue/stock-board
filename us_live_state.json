@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 00:09:28",
-  "updated_at_et": "2026-12-04 10:09:28",
-  "updated_epoch_ms": 1796396968916,
+  "updated_at_kst": "2026-12-05 00:10:32",
+  "updated_at_et": "2026-12-04 10:10:32",
+  "updated_epoch_ms": 1796397032437,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:09:27"
+    "updated_kst": "00:10:31"
   },
   "stats": {
     "today_total": 23,
@@ -3087,7 +3087,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:08:34",
+    "updated_at_kst": "00:10:12",
     "candidates_scanned": 13,
     "items": [
       {
@@ -3103,25 +3103,37 @@
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
       },
       {
-        "symbol": "ABTS",
+        "symbol": "GOVX",
         "stage": "HOT",
-        "price": 0.14,
-        "vwap": 0.1258,
-        "gain_pct": 55.6,
-        "vs_vwap_pct": 11.3,
-        "from_high_pct": -31.1,
+        "price": 9.95,
+        "vwap": 8.3846,
+        "gain_pct": 83.9,
+        "vs_vwap_pct": 18.7,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
+        "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "GOVX",
+        "symbol": "PLAG",
         "stage": "HOT",
-        "price": 8.39,
-        "vwap": 6.7328,
-        "gain_pct": 55.1,
-        "vs_vwap_pct": 24.6,
-        "from_high_pct": 0.0,
+        "price": 0.7408,
+        "vwap": 0.6418,
+        "gain_pct": 85.7,
+        "vs_vwap_pct": 15.4,
+        "from_high_pct": -10.2,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 53,
+        "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)"
+      },
+      {
+        "symbol": "ABTS",
+        "stage": "WATCH",
+        "price": 0.1335,
+        "vwap": 0.1259,
+        "gain_pct": 48.3,
+        "vs_vwap_pct": 6.0,
+        "from_high_pct": -34.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3129,26 +3141,14 @@
       {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.065,
-        "vwap": 0.9872,
-        "gain_pct": 30.2,
-        "vs_vwap_pct": 7.9,
-        "from_high_pct": -43.7,
+        "price": 1.0699,
+        "vwap": 0.9878,
+        "gain_pct": 30.8,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -43.4,
         "hold_15m_pct": 93,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
-      },
-      {
-        "symbol": "PLAG",
-        "stage": "WATCH",
-        "price": 0.7372,
-        "vwap": 0.6291,
-        "gain_pct": 84.8,
-        "vs_vwap_pct": 17.2,
-        "from_high_pct": -1.0,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 47,
-        "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)"
       }
     ]
   }
