@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 02:10:16",
-  "updated_at_et": "2026-12-04 12:10:16",
-  "updated_epoch_ms": 1796404216632,
+  "updated_at_kst": "2026-12-05 02:10:44",
+  "updated_at_et": "2026-12-04 12:10:44",
+  "updated_epoch_ms": 1796404244837,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:10:16"
+    "updated_kst": "02:10:38"
   },
   "stats": {
-    "today_total": 24,
+    "today_total": 25,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 24,
+    "today_false": 25,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796404244474_SXTC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "12:10:44",
+      "time_kst": "02:10:44",
+      "symbol": "SXTC",
+      "company_name": "SXTC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796400960843_JAGX_FALSE",
       "track": "TRACK3",
@@ -2561,27 +2582,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795613760477_NRSN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "08:36:00",
-      "time_kst": "22:36:00",
-      "symbol": "NRSN",
-      "company_name": "NRSN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None)))",
-      "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None)))",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NRSN (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None)))",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
