@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 00:07:44",
-  "updated_at_et": "2026-12-04 10:07:44",
-  "updated_epoch_ms": 1796396864795,
+  "updated_at_kst": "2026-12-05 00:08:34",
+  "updated_at_et": "2026-12-04 10:08:34",
+  "updated_epoch_ms": 1796396914823,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:07:43"
+    "updated_kst": "00:08:26"
   },
   "stats": {
-    "today_total": 22,
+    "today_total": 23,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 22,
+    "today_false": 23,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796396913305_GOVX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "10:08:33",
+      "time_kst": "00:08:33",
+      "symbol": "GOVX",
+      "company_name": "GOVX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GOVX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796395558683_ABTS_FALSE",
       "track": "TRACK3",
@@ -2561,27 +2582,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NRSN (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $2.946 < VWAP $3.304)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795611936278_NRSN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "08:05:36",
-      "time_kst": "22:05:36",
-      "symbol": "NRSN",
-      "company_name": "NRSN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
-      "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NRSN (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 공식PR 존재(PR Newswire: NeuraLight's Precision Brain Functio)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3087,17 +3087,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:07:01",
-    "candidates_scanned": 12,
+    "updated_at_kst": "00:08:34",
+    "candidates_scanned": 13,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.685,
-        "vwap": 1.5005,
-        "gain_pct": 266.9,
-        "vs_vwap_pct": 12.3,
-        "from_high_pct": -24.4,
+        "price": 1.51,
+        "vwap": 1.5017,
+        "gain_pct": 228.8,
+        "vs_vwap_pct": 0.6,
+        "from_high_pct": -32.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
@@ -3105,37 +3105,49 @@
       {
         "symbol": "ABTS",
         "stage": "HOT",
-        "price": 0.1389,
-        "vwap": 0.1257,
-        "gain_pct": 54.3,
-        "vs_vwap_pct": 10.5,
-        "from_high_pct": -31.7,
+        "price": 0.14,
+        "vwap": 0.1258,
+        "gain_pct": 55.6,
+        "vs_vwap_pct": 11.3,
+        "from_high_pct": -31.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "OFAL",
-        "stage": "WATCH",
-        "price": 2.49,
-        "vwap": 2.3199,
-        "gain_pct": 30.4,
-        "vs_vwap_pct": 7.3,
-        "from_high_pct": -36.0,
+        "symbol": "GOVX",
+        "stage": "HOT",
+        "price": 8.39,
+        "vwap": 6.7328,
+        "gain_pct": 55.1,
+        "vs_vwap_pct": 24.6,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "DPU",
+        "stage": "WATCH",
+        "price": 1.065,
+        "vwap": 0.9872,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 7.9,
+        "from_high_pct": -43.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
       },
       {
         "symbol": "PLAG",
         "stage": "WATCH",
-        "price": 0.692,
-        "vwap": 0.6278,
-        "gain_pct": 73.4,
-        "vs_vwap_pct": 10.2,
-        "from_high_pct": -7.1,
-        "hold_15m_pct": 60,
-        "hold_30m_pct": 40,
+        "price": 0.7372,
+        "vwap": 0.6291,
+        "gain_pct": 84.8,
+        "vs_vwap_pct": 17.2,
+        "from_high_pct": -1.0,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 47,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)"
       }
     ]
