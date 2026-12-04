@@ -1075,29 +1075,28 @@
     .lab-kpi-strip { grid-template-columns: 1fr; }
   }
 
-  /* 🚨 3단계 국장 위험 경보 배너 */
-  .market-alert-banner {
-    max-width: 1180px; margin: 10px auto 12px; padding: 13px 18px;
-    border-radius: 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-    font-weight: 800; box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  /* 🚨 상단 바 3번째 줄: 국장 지수·위험 경보 인라인 라인 */
+  .top-alert-line {
+    flex-basis: 100%;
+    width: 100%;
+    margin-top: 4px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(148, 163, 184, 0.35);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    letter-spacing: -0.2px;
+    transition: color 0.25s ease;
   }
-  .market-alert-banner.level-warn {
-    background: #FFFBEB; border: 2px solid #F59E0B; color: #92400E;
-  }
-  .market-alert-banner.level-danger {
-    background: #FEF2F2; border: 2px solid #EF4444; color: #991B1B;
-    animation: alertPulse 1.4s ease-in-out infinite;
-  }
-  .market-alert-banner.level-stale {
-    background: #F5F3FF; border: 2px solid #8B5CF6; color: #5B21B6;
-  }
-  @keyframes alertPulse {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.45); }
-    50% { box-shadow: 0 0 0 8px rgba(239,68,68,0.0); }
-  }
-  .market-alert-title { font-size: 15.5px; letter-spacing: -0.2px; }
-  .market-alert-detail { font-size: 13.5px; font-weight: 700; opacity: 0.92; }
-  .market-alert-meta { font-size: 11.5px; font-weight: 700; opacity: 0.72; white-space: nowrap; }
+  .top-alert-line.level-none   { color: #475569; }
+  .top-alert-line.level-warn   { color: #D97706; }
+  .top-alert-line.level-danger { color: #DC2626; font-weight: 800; }
+  .top-alert-line.level-stale  { color: #7C3AED; font-weight: 800; }
+  .top-alert-meta { font-size: 11.5px; font-weight: 600; opacity: 0.72; }
 </style>
 </head>
 <body>
@@ -1116,14 +1115,11 @@
       <button type="button" class="btn-sm" id="krSoundBtn" onclick="toggleKrSound()" style="background:#ECFDF5; border-color:#10B981; color:#047857;">🔔 알림음 ON</button>
       <button type="button" class="btn-sm" onclick="fetchRemoteState(true)">🔄 새로고침</button>
     </div>
-  </header>
-
-  <!-- 🚨 국장 3단계 위험 경보 배너 (평소엔 자동 숨김) -->
-  <div id="marketAlertBanner" class="market-alert-banner" style="display:none;" role="alert">
-    <div>
-      <div class="market-alert-title" id="marketAlertTitle"></div>
-      <div class="market-alert-detail" id="marketAlertDetail"></div>
+    <div id="topAlertLine" class="top-alert-line level-none" role="status">
+      <span id="topAlertText">🟢 국장 지수 확인 중...</span>
+      <span id="topAlertMeta" class="top-alert-meta"></span>
     </div>
+  </header>
     <div class="market-alert-meta" id="marketAlertMeta"></div>
   </div>
 
@@ -2414,41 +2410,44 @@
   }
 
   function renderMarketAlert(isi) {
-    const el = document.getElementById("marketAlertBanner");
-    const tEl = document.getElementById("marketAlertTitle");
-    const dEl = document.getElementById("marketAlertDetail");
-    const mEl = document.getElementById("marketAlertMeta");
-    if (!el || !tEl || !dEl || !mEl) return;
+    const el = document.getElementById("topAlertLine");
+    const tEl = document.getElementById("topAlertText");
+    const mEl = document.getElementById("topAlertMeta");
+    if (!el || !tEl || !mEl) return;
 
     const staleMin = _checkStaleKst(isi?.updated_at);
     const ma = isi?.market_alert || {};
     const lvl = String(ma.level || "none");
+    const kpStr = ma.kospi_pct != null ? `코스피 ${Number(ma.kospi_pct) >= 0 ? "+" : ""}${Number(ma.kospi_pct).toFixed(2)}%` : "";
+    const kqStr = ma.kosdaq_pct != null ? `코스닥 ${Number(ma.kosdaq_pct) >= 0 ? "+" : ""}${Number(ma.kosdaq_pct).toFixed(2)}%` : "";
+    const idxStr = [kpStr, kqStr].filter(Boolean).join(" · ");
 
-    el.classList.remove("level-warn", "level-danger", "level-stale");
+    el.classList.remove("level-none", "level-warn", "level-danger", "level-stale");
     if (staleMin !== null) {
       el.classList.add("level-stale");
-      tEl.textContent = "📡 클라우드 봇 응답 지연 경보";
-      dEl.textContent = `장중 ${staleMin}분 이상 전광판 업데이트가 없습니다. 서버 상태를 확인해 주세요.`;
-      mEl.textContent = `마지막 수신: ${isi?.updated_at || "-"}`;
-      el.style.display = "flex";
+      tEl.textContent = `📡 클라우드 봇 응답 지연 (${staleMin}분 이상 업데이트 없음)`;
+      mEl.textContent = `마지막 수신 ${isi?.updated_at || "-"}`;
       return;
     }
 
-    if (lvl === "danger" || lvl === "warn") {
-      el.classList.add(lvl === "danger" ? "level-danger" : "level-warn");
-      tEl.textContent = ma.title || (lvl === "danger" ? "🚨 국장 급락 경보!" : "⚠️ 국장 약세 주의");
-      dEl.textContent = ma.detail || "";
-      const kp = ma.kospi_pct != null ? `코스피 ${Number(ma.kospi_pct) >= 0 ? "+" : ""}${Number(ma.kospi_pct).toFixed(2)}%` : "";
-      const kq = ma.kosdaq_pct != null ? `코스닥 ${Number(ma.kosdaq_pct) >= 0 ? "+" : ""}${Number(ma.kosdaq_pct).toFixed(2)}%` : "";
-      mEl.textContent = [kp, kq, ma.checked_at ? `(${ma.checked_at})` : ""].filter(Boolean).join(" · ");
-      el.style.display = "flex";
-      if (lvl === "danger" && (_lastAlertLevel !== "danger" || Date.now() - _lastAlertSoundTs > 600000)) {
+    if (lvl === "danger") {
+      el.classList.add("level-danger");
+      tEl.textContent = `${ma.title || "🚨 국장 급락 경보!"}  ${ma.detail || idxStr}`;
+      mEl.textContent = ma.checked_at ? `기준 ${ma.checked_at}` : "";
+      if (_lastAlertLevel !== "danger" || Date.now() - _lastAlertSoundTs > 600000) {
         _playDangerBeep();
         _lastAlertSoundTs = Date.now();
       }
-      _lastAlertLevel = lvl;
+      _lastAlertLevel = "danger";
+    } else if (lvl === "warn") {
+      el.classList.add("level-warn");
+      tEl.textContent = `${ma.title || "⚠️ 국장 약세 주의"}  ${ma.detail || idxStr}`;
+      mEl.textContent = ma.checked_at ? `기준 ${ma.checked_at}` : "";
+      _lastAlertLevel = "warn";
     } else {
-      el.style.display = "none";
+      el.classList.add("level-none");
+      tEl.textContent = idxStr ? `🟢 국장 정상 · ${idxStr}` : "🟢 국장 정상 감시 중";
+      mEl.textContent = ma.checked_at ? `기준 ${ma.checked_at}` : "";
       _lastAlertLevel = "none";
     }
   }
