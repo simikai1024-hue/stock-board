@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:20:25",
-  "updated_at_et": "2026-12-04 09:20:25",
-  "updated_epoch_ms": 1796394025854,
+  "updated_at_kst": "2026-12-04 23:21:27",
+  "updated_at_et": "2026-12-04 09:21:27",
+  "updated_epoch_ms": 1796394087635,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:20:23"
+    "updated_kst": "23:21:27"
   },
   "stats": {
     "today_total": 16,
@@ -3088,17 +3088,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:19:03",
-    "candidates_scanned": 10,
+    "updated_at_kst": "23:20:45",
+    "candidates_scanned": 11,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.61,
-        "vwap": 1.61,
-        "gain_pct": 265.9,
+        "price": 1.549,
+        "vwap": 1.549,
+        "gain_pct": 252.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -27.8,
+        "from_high_pct": -30.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
@@ -3118,23 +3118,35 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 4.9299,
-        "vwap": 4.9299,
-        "gain_pct": 57.0,
+        "price": 4.85,
+        "vwap": 4.85,
+        "gain_pct": 54.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -23.4,
+        "from_high_pct": -24.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
+        "symbol": "PLAG",
+        "stage": "WATCH",
+        "price": 0.5976,
+        "vwap": 0.5976,
+        "gain_pct": 49.8,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.94M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.1,
-        "vwap": 1.1,
-        "gain_pct": 42.8,
+        "price": 1.1401,
+        "vwap": 1.1401,
+        "gain_pct": 48.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -26.2,
+        "from_high_pct": -23.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.150 < VWAP $1.177)"
