@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:31:44",
-  "updated_at_et": "2026-12-04 09:31:44",
-  "updated_epoch_ms": 1796394704983,
+  "updated_at_kst": "2026-12-04 23:31:46",
+  "updated_at_et": "2026-12-04 09:31:46",
+  "updated_epoch_ms": 1796394706620,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:31:37"
   },
   "stats": {
-    "today_total": 19,
+    "today_total": 20,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 19,
+    "today_false": 20,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796394704978_EVRL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:31:44",
+      "time_kst": "23:31:44",
+      "symbol": "EVRL",
+      "company_name": "EVRL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +220.1% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EVRL (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +220.1% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796394703410_ELPW_FALSE",
       "track": "TRACK3",
@@ -2559,27 +2580,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZNB (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +33.6% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795599522454_RAYA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "04:38:42",
-      "time_kst": "18:38:42",
-      "symbol": "RAYA",
-      "company_name": "RAYA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.910 < VWAP $0.977)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $0.910 < VWAP $0.977)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RAYA (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $0.910 < VWAP $0.977)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
