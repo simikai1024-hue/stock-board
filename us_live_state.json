@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:36:55",
-  "updated_at_et": "2026-12-04 08:36:55",
-  "updated_epoch_ms": 1796391415391,
+  "updated_at_kst": "2026-12-04 22:37:07",
+  "updated_at_et": "2026-12-04 08:37:07",
+  "updated_epoch_ms": 1796391427389,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "22:36:55"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 46,
-    "total_false": 104,
+    "total_buy": 45,
+    "total_false": 105,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796391425845_IZM_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "08:37:05",
+      "time_kst": "22:37:05",
+      "symbol": "IZM",
+      "company_name": "IZM",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: IZM (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796391052445_EVRL_FALSE",
       "track": "TRACK3",
@@ -2565,28 +2586,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795523974810_YFOR_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "07:39:34",
-      "time_kst": "21:39:34",
-      "symbol": "YFOR",
-      "company_name": "YFOR",
-      "exchange": "ND",
-      "price": 1.2701,
-      "gain_pct": 42.72,
-      "mcap_m": 16.3,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +42.7% · 전일대비 +46.1% (VWAP $1.14↑) | 1분대금 $665K | 누적 $1.69M | 무뉴스 미사용",
-      "catalyst_hint": "📰 PR 있음 | YYForce (NASDAQ: YFOR) Launches Trained Humanoid Robot for Hotel Concierge Service Us",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: YFOR (NASDAQ) | 시총: $16.30M\n- 시가 대비: +42.72% ($0.8899 -> $1.2701)\n- 전일 종가 대비: +46.11% (전일 $0.8693)\n- 1분 거래대금: $664.5K | 누적: $1.69M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 64주 | 매수 $1.2900 → 매도 $1.0400 (-19.38% / -16.00$)",
-      "catalyst_type": "PR"
     }
   ],
   "hardcuts": [
@@ -3092,14 +3091,14 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:35:27",
-    "candidates_scanned": 8,
+    "updated_at_kst": "22:37:06",
+    "candidates_scanned": 9,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.4897,
-        "vwap": 1.4897,
+        "price": 1.49,
+        "vwap": 1.49,
         "gain_pct": 238.6,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -33.2,
@@ -3110,11 +3109,11 @@
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.52,
-        "vwap": 3.52,
-        "gain_pct": 120.0,
+        "price": 3.4,
+        "vwap": 3.4,
+        "gain_pct": 112.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -33.5,
+        "from_high_pct": -35.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3122,26 +3121,14 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.08,
-        "vwap": 5.08,
-        "gain_pct": 61.8,
+        "price": 5.18,
+        "vwap": 5.18,
+        "gain_pct": 65.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -21.1,
+        "from_high_pct": -19.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
-        "symbol": "MIRA",
-        "stage": "WATCH",
-        "price": 0.2392,
-        "vwap": 0.2392,
-        "gain_pct": 30.6,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)"
       }
     ]
   }
