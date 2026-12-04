@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 22:30:06",
-  "updated_at_et": "2026-12-04 08:30:06",
-  "updated_epoch_ms": 1796391006626,
+  "updated_at_kst": "2026-12-04 22:30:52",
+  "updated_at_et": "2026-12-04 08:30:52",
+  "updated_epoch_ms": 1796391052804,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:30:06"
+    "updated_kst": "22:30:46"
   },
   "stats": {
-    "today_total": 10,
+    "today_total": 11,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 10,
+    "today_false": 11,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 46,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796391052445_EVRL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "08:30:52",
+      "time_kst": "22:30:52",
+      "symbol": "EVRL",
+      "company_name": "EVRL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EVRL (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796390524310_SXTC_FALSE",
       "track": "TRACK3",
@@ -2566,28 +2587,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 64주 | 매수 $1.2900 → 매도 $1.0400 (-19.38% / -16.00$)",
       "catalyst_type": "PR"
-    },
-    {
-      "id": "v_1795511999781_FGL_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-24",
-      "weekday_kr": "화",
-      "time_et": "04:19:59",
-      "time_kst": "18:19:59",
-      "symbol": "FGL",
-      "company_name": "FGL",
-      "exchange": "ND",
-      "price": 0.6345,
-      "gain_pct": 47.56,
-      "mcap_m": 0.11,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +47.6% · 전일대비 +44.2% (VWAP $0.56↑) | 1분대금 $219K | 누적 $0.59M | 무뉴스 미사용",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: FGL (NASDAQ) | 시총: $0.11M\n- 시가 대비: +47.56% ($0.4300 -> $0.6345)\n- 전일 종가 대비: +44.17% (전일 $0.4401)\n- 1분 거래대금: $218.7K | 누적: $0.59M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3093,17 +3092,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:28:45",
+    "updated_at_kst": "22:30:28",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.51,
-        "vwap": 3.51,
-        "gain_pct": 119.4,
+        "price": 3.4505,
+        "vwap": 3.4505,
+        "gain_pct": 115.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -33.6,
+        "from_high_pct": -34.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3111,14 +3110,26 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.3,
-        "vwap": 5.3,
-        "gain_pct": 68.8,
+        "price": 5.2463,
+        "vwap": 5.2463,
+        "gain_pct": 67.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -17.7,
+        "from_high_pct": -18.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MIRA",
+        "stage": "WATCH",
+        "price": 0.2384,
+        "vwap": 0.2384,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -8.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)"
       }
     ]
   }
