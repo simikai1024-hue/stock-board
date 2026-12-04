@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:30:36",
-  "updated_at_et": "2026-12-04 09:30:36",
-  "updated_epoch_ms": 1796394636034,
+  "updated_at_kst": "2026-12-04 23:31:07",
+  "updated_at_et": "2026-12-04 09:31:07",
+  "updated_epoch_ms": 1796394667865,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:30:18"
+    "updated_kst": "23:30:59"
   },
   "stats": {
-    "today_total": 17,
+    "today_total": 18,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 45,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796394666308_PLAG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "09:31:06",
+      "time_kst": "23:31:06",
+      "symbol": "PLAG",
+      "company_name": "PLAG",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796394634375_PLAG_FALSE",
       "track": "TRACK3",
@@ -2561,28 +2582,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WHLR (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 최근7일 유증공시 차단(424B3 2026-11-24)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795599008358_RAYA_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "04:30:08",
-      "time_kst": "18:30:08",
-      "symbol": "RAYA",
-      "company_name": "RAYA",
-      "exchange": "ND",
-      "price": 1.02,
-      "gain_pct": 126.72,
-      "mcap_m": 1.1,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +126.7% · 전일대비 +140.1% (VWAP $0.86↑) | 1분대금 $229K | 누적 $0.32M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: RAYA (NASDAQ) | 시총: $1.10M\n- 시가 대비: +126.72% ($0.4499 -> $1.0200)\n- 전일 종가 대비: +140.06% (전일 $0.4249)\n- 1분 거래대금: $229.2K | 누적: $0.32M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3088,17 +3087,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:29:23",
+    "updated_at_kst": "23:31:00",
     "candidates_scanned": 11,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.47,
-        "vwap": 1.47,
-        "gain_pct": 234.1,
+        "price": 1.4511,
+        "vwap": 1.4511,
+        "gain_pct": 216.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.1,
+        "from_high_pct": -34.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
@@ -3106,47 +3105,47 @@
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.6406,
-        "vwap": 3.6406,
-        "gain_pct": 127.5,
+        "price": 3.8,
+        "vwap": 3.8,
+        "gain_pct": 94.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -31.2,
+        "from_high_pct": -28.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "SXTC",
-        "stage": "WATCH",
-        "price": 4.6896,
-        "vwap": 4.6896,
-        "gain_pct": 49.4,
+        "stage": "HOT",
+        "price": 5.028,
+        "vwap": 5.028,
+        "gain_pct": 62.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -27.2,
+        "from_high_pct": -21.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "PLAG",
-        "stage": "WATCH",
-        "price": 0.5926,
-        "vwap": 0.5926,
-        "gain_pct": 48.5,
+        "stage": "HOT",
+        "price": 0.6175,
+        "vwap": 0.6175,
+        "gain_pct": 56.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -10.8,
+        "from_high_pct": -7.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.94M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +43.6% > +30%)"
       },
       {
         "symbol": "ELPW",
         "stage": "WATCH",
-        "price": 1.0495,
-        "vwap": 1.0495,
-        "gain_pct": 36.3,
+        "price": 1.06,
+        "vwap": 1.06,
+        "gain_pct": 36.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -29.6,
+        "from_high_pct": -28.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.150 < VWAP $1.177)"
