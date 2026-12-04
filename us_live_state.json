@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 23:32:39",
-  "updated_at_et": "2026-12-04 09:32:39",
-  "updated_epoch_ms": 1796394759453,
+  "updated_at_kst": "2026-12-04 23:33:37",
+  "updated_at_et": "2026-12-04 09:33:37",
+  "updated_epoch_ms": 1796394817868,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:32:39"
+    "updated_kst": "23:33:36"
   },
   "stats": {
     "today_total": 20,
@@ -3087,68 +3087,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:31:00",
+    "updated_at_kst": "23:32:40",
     "candidates_scanned": 11,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "HOT",
-        "price": 1.4511,
-        "vwap": 1.4511,
-        "gain_pct": 216.0,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.9,
+        "price": 1.59,
+        "vwap": 1.4305,
+        "gain_pct": 246.3,
+        "vs_vwap_pct": 11.1,
+        "from_high_pct": -28.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.550 <= 시가 $1.620)"
-      },
-      {
-        "symbol": "EHGO",
-        "stage": "HOT",
-        "price": 3.8,
-        "vwap": 3.8,
-        "gain_pct": 94.9,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -28.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +220.1% > +30%)"
       },
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.028,
-        "vwap": 5.028,
-        "gain_pct": 62.2,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -21.9,
+        "price": 5.1499,
+        "vwap": 4.9084,
+        "gain_pct": 66.1,
+        "vs_vwap_pct": 4.9,
+        "from_high_pct": -20.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "PLAG",
-        "stage": "HOT",
-        "price": 0.6175,
-        "vwap": 0.6175,
-        "gain_pct": 56.9,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -7.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +43.6% > +30%)"
-      },
-      {
         "symbol": "ELPW",
-        "stage": "WATCH",
-        "price": 1.06,
-        "vwap": 1.06,
-        "gain_pct": 36.4,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -28.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.150 < VWAP $1.177)"
+        "stage": "HOT",
+        "price": 1.1701,
+        "vwap": 1.0568,
+        "gain_pct": 50.6,
+        "vs_vwap_pct": 10.7,
+        "from_high_pct": -21.5,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +36.4% > +30%)"
       }
     ]
   }
