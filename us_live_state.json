@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-04 21:46:23",
-  "updated_at_et": "2026-12-04 07:46:23",
-  "updated_epoch_ms": 1796388383462,
+  "updated_at_kst": "2026-12-04 21:47:13",
+  "updated_at_et": "2026-12-04 07:47:13",
+  "updated_epoch_ms": 1796388433011,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:46:08"
+    "updated_kst": "21:47:12"
   },
   "stats": {
     "today_total": 4,
@@ -3093,17 +3093,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:44:53",
-    "candidates_scanned": 3,
+    "updated_at_kst": "21:46:23",
+    "candidates_scanned": 4,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.5834,
-        "vwap": 3.5834,
-        "gain_pct": 124.0,
+        "price": 3.7057,
+        "vwap": 3.7057,
+        "gain_pct": 131.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -32.3,
+        "from_high_pct": -29.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "SRTM",
+        "stage": "WATCH",
+        "price": 0.2518,
+        "vwap": 0.2518,
+        "gain_pct": 32.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -2.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
