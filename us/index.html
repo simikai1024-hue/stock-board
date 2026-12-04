@@ -278,7 +278,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v32 LIVE</span>
+      <span class="ver-pill">v33 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -405,7 +405,10 @@ function getCatType(v) {
   const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
   // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
   if (/유증|424B/i.test(txt)) return "OFFERING";
-  if (/유통주식|유통\s*초과|Float/i.test(txt)) return "FLOAT_OVER";
+  if (/유통주식|유통\s*초과|Float/i.test(txt)) {
+    if (/당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt)) return "SEC_FLOAT";
+    return "FLOAT_OVER";
+  }
   if (/공시\s*없음|8-K\/6-K\s*없음|CIK\s*미확인|당일\s*공시\s*확인\s*불가|무뉴스/i.test(txt)) return "NO_NEWS";
   if (/08:00\s*이전|장전\s*관찰|04:00~|관찰\s*전용/i.test(txt)) return "PRE_OBS";
 
@@ -424,6 +427,7 @@ function getCatType(v) {
 
 function catBadgeHtml(ct) {
   if (ct === "SEC" || ct === "PR_SEC") return `<span class="cat-badge cat-sec-hit">🏛️ SEC 공시</span>`;
+  if (ct === "SEC_FLOAT") return `<span class="cat-badge cat-sec-hit">🏛️ SEC·유통초과</span>`;
   if (ct === "OFFERING")   return `<span class="cat-badge cat-muted">유증차단</span>`;
   if (ct === "FLOAT_OVER") return `<span class="cat-badge cat-muted">유통초과</span>`;
   if (ct === "NO_NEWS")    return `<span class="cat-badge cat-muted">공시없음</span>`;
@@ -548,7 +552,7 @@ function renderBoard(state) {
     let shouldChime = false;
     todayChron.forEach(v => {
       const ct = getCatType(v);
-      if (ct === "SEC" || ct === "PR_SEC") {
+      if (ct === "SEC" || ct === "PR_SEC" || ct === "SEC_FLOAT") {
         const k = `SEC:${v.date_et || ""}:${v.symbol || ""}`;
         if (!seenAlertKeys.has(k)) {
           seenAlertKeys.add(k);
