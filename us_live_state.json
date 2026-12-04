@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 01:02:40",
-  "updated_at_et": "2026-12-04 11:02:40",
-  "updated_epoch_ms": 1796400160837,
+  "updated_at_kst": "2026-12-05 01:03:46",
+  "updated_at_et": "2026-12-04 11:03:46",
+  "updated_epoch_ms": 1796400226526,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:02:40"
+    "updated_kst": "01:03:46"
   },
   "stats": {
     "today_total": 23,
@@ -3087,17 +3087,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:01:14",
+    "updated_at_kst": "01:03:03",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "GOVX",
         "stage": "HOT",
-        "price": 16.965,
-        "vwap": 14.4358,
-        "gain_pct": 213.6,
-        "vs_vwap_pct": 17.5,
-        "from_high_pct": -12.1,
+        "price": 17.95,
+        "vwap": 14.5982,
+        "gain_pct": 231.8,
+        "vs_vwap_pct": 23.0,
+        "from_high_pct": -6.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3105,14 +3105,26 @@
       {
         "symbol": "DPU",
         "stage": "WATCH",
-        "price": 1.0903,
-        "vwap": 0.994,
-        "gain_pct": 33.3,
-        "vs_vwap_pct": 9.7,
-        "from_high_pct": -42.3,
+        "price": 1.0975,
+        "vwap": 0.9942,
+        "gain_pct": 34.2,
+        "vs_vwap_pct": 10.4,
+        "from_high_pct": -41.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.300 < VWAP $1.386)"
+      },
+      {
+        "symbol": "OFAL",
+        "stage": "WATCH",
+        "price": 2.4899,
+        "vwap": 2.3335,
+        "gain_pct": 30.4,
+        "vs_vwap_pct": 6.7,
+        "from_high_pct": -36.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.860 < VWAP $2.958)"
       }
     ]
   }
