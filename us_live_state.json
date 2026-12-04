@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 02:56:56",
-  "updated_at_et": "2026-12-04 12:56:56",
-  "updated_epoch_ms": 1796407016817,
+  "updated_at_kst": "2026-12-05 02:57:21",
+  "updated_at_et": "2026-12-04 12:57:21",
+  "updated_epoch_ms": 1796407041383,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:56:55"
+    "updated_kst": "02:57:13"
   },
   "stats": {
-    "today_total": 27,
+    "today_total": 28,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 27,
+    "today_false": 28,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 44,
-    "total_false": 106,
+    "total_buy": 43,
+    "total_false": 107,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796407039763_GOVX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-04",
+      "weekday_kr": "금",
+      "time_et": "12:57:19",
+      "time_kst": "02:57:19",
+      "symbol": "GOVX",
+      "company_name": "GOVX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GOVX (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796405388838_JAGX_FALSE",
       "track": "TRACK3",
@@ -2558,27 +2579,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +85.7% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +85.7% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RAYA (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +85.7% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795616639066_LOOP_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "09:23:59",
-      "time_kst": "23:23:59",
-      "symbol": "LOOP",
-      "company_name": "LOOP",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.160 <= 시가 $0.176)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $0.160 <= 시가 $0.176)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LOOP (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.160 <= 시가 $0.176)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
