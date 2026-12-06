@@ -267,6 +267,65 @@
     border: 1px solid #E2E8F0 !important;
     font-weight: 600 !important;
   }
+
+  /* 🏆 미국장 하단 기간별 복리 수익률 리포트 (주간 · 월간 · 연간) */
+  .period-wrap {
+    margin: 18px 0 30px;
+    padding: 18px 18px 20px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+    border: 1.5px solid #E2E8F0;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  }
+  .period-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 13px; }
+  .period-title { font-size: 15.5px; font-weight: 900; color: #0F172A; letter-spacing: -0.3px; }
+  .period-sub { font-size: 11.5px; font-weight: 700; color: #64748B; }
+  .period-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .period-card {
+    position: relative; overflow: hidden; border-radius: 15px; padding: 15px 15px 14px;
+    background: #FFFFFF; border: 1px solid #E2E8F0; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    cursor: pointer; user-select: none; transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .period-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08); }
+  .period-card.active { outline: 2px solid #2563EB; outline-offset: 1px; box-shadow: 0 8px 22px rgba(37, 99, 235, 0.14); }
+  .period-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+  .period-card.c-week::before  { background: linear-gradient(90deg, #38BDF8, #2563EB); }
+  .period-card.c-month::before { background: linear-gradient(90deg, #34D399, #059669); }
+  .period-card.c-year::before  { background: linear-gradient(90deg, #FBBF24, #F59E0B, #EA580C); }
+  .period-card.c-week  { background: linear-gradient(160deg, #F0F9FF 0%, #FFFFFF 55%); }
+  .period-card.c-month { background: linear-gradient(160deg, #ECFDF5 0%, #FFFFFF 55%); }
+  .period-card.c-year  { background: linear-gradient(160deg, #FFFBEB 0%, #FFFFFF 55%); }
+  .period-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .period-label { font-size: 13px; font-weight: 800; color: #334155; }
+  .period-range { font-size: 11px; font-weight: 700; color: #64748B; background: rgba(255,255,255,0.85); border: 1px solid #E2E8F0; padding: 2px 8px; border-radius: 999px; }
+  .period-pct { font-size: 26px; font-weight: 900; letter-spacing: -0.7px; line-height: 1.15; margin-bottom: 6px; }
+  .period-pct.pos { color: #DC2626; } .period-pct.neg { color: #2563EB; } .period-pct.flat { color: #64748B; }
+  .period-bottom { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; font-size: 12px; font-weight: 700; }
+  .period-usd.pos { color: #DC2626; } .period-usd.neg { color: #2563EB; } .period-usd.flat { color: #64748B; }
+  .period-wl { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: #F1F5F9; color: #334155; }
+  .period-history-box {
+    margin-top: 13px; background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px;
+    padding: 13px 15px; box-shadow: 0 5px 14px rgba(15, 23, 42, 0.05);
+  }
+  .ph-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px dashed #E2E8F0; }
+  .ph-title { font-size: 13.5px; font-weight: 900; color: #0F172A; }
+  .ph-list { display: flex; flex-direction: column; gap: 7px; height: 196px; overflow-y: auto; }
+  .ph-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding: 9px 12px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0; font-size: 13px; font-weight: 700;
+  }
+  .ph-row-left { display: flex; align-items: center; gap: 8px; color: #1E293B; }
+  .ph-row-right { display: flex; align-items: center; gap: 10px; }
+  .ph-pct { font-size: 14.5px; font-weight: 900; min-width: 68px; text-align: right; }
+  .ph-pct.pos { color: #DC2626; } .ph-pct.neg { color: #2563EB; } .ph-pct.flat { color: #64748B; }
+  .ph-usd { font-size: 12.5px; font-weight: 700; min-width: 72px; text-align: right; }
+  .ph-usd.pos { color: #DC2626; } .ph-usd.neg { color: #2563EB; } .ph-usd.flat { color: #64748B; }
+  .ph-empty { text-align: center; color: #94A3B8; font-size: 12.5px; padding: 14px 0; font-weight: 700; }
+  @media (max-width: 720px) {
+    .period-wrap { padding: 14px 12px 15px; }
+    .period-grid { grid-template-columns: 1fr; gap: 10px; }
+    .period-pct { font-size: 23px; }
+  }
 </style>
   <meta name="theme-color" content="#EAF4FF">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -278,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v35 LIVE</span>
+      <span class="ver-pill">v36 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -329,6 +388,58 @@
   <div class="list-card" id="timelineList">
     <div style="padding:26px; text-align:center; color:#64748B; font-weight:700;">데이터를 불러오는 중입니다...</div>
   </div>
+
+  <!-- 🏆 미국장 기간별 복리 수익률 리포트 (주간 · 월간 · 연간) -->
+  <section class="period-wrap" id="usPeriodReturnSection" aria-label="미국장 기간별 수익률">
+    <div class="period-head">
+      <div class="period-title">🏆 미국장 기간별 복리 수익률 리포트</div>
+      <div class="period-sub">실전 청산 기준 · 복리 누적 (ET)</div>
+    </div>
+    <div class="period-grid">
+      <div class="period-card c-week active" id="usPrCardWeek" onclick="toggleUsPeriodHistory('week')">
+        <div class="period-top">
+          <span class="period-label">📅 주간 수익률</span>
+          <span class="period-range" id="usPrWeekRange">이번 주</span>
+        </div>
+        <div class="period-pct flat" id="usPrWeekPct">0.00%</div>
+        <div class="period-bottom">
+          <span class="period-usd flat" id="usPrWeekUsd">청산 대기</span>
+          <span class="period-wl" id="usPrWeekWl">0전</span>
+        </div>
+      </div>
+      <div class="period-card c-month" id="usPrCardMonth" onclick="toggleUsPeriodHistory('month')">
+        <div class="period-top">
+          <span class="period-label">🗓️ 월간 수익률</span>
+          <span class="period-range" id="usPrMonthRange">이번 달</span>
+        </div>
+        <div class="period-pct flat" id="usPrMonthPct">0.00%</div>
+        <div class="period-bottom">
+          <span class="period-usd flat" id="usPrMonthUsd">청산 대기</span>
+          <span class="period-wl" id="usPrMonthWl">0전</span>
+        </div>
+      </div>
+      <div class="period-card c-year" id="usPrCardYear" onclick="toggleUsPeriodHistory('year')">
+        <div class="period-top">
+          <span class="period-label">🏆 연간 수익률</span>
+          <span class="period-range" id="usPrYearRange">올해 누적</span>
+        </div>
+        <div class="period-pct flat" id="usPrYearPct">0.00%</div>
+        <div class="period-bottom">
+          <span class="period-usd flat" id="usPrYearUsd">청산 대기</span>
+          <span class="period-wl" id="usPrYearWl">0전</span>
+        </div>
+      </div>
+    </div>
+    <div id="usPeriodHistoryBox" class="period-history-box">
+      <div class="ph-head">
+        <span class="ph-title" id="usPhTitle">📅 주간별 복리 수익률 기록 (최신순)</span>
+        <span class="period-sub" style="font-size:11px;">카드 클릭 시 전환</span>
+      </div>
+      <div class="ph-list" id="usPhList">
+        <div class="ph-empty">아직 청산 완료된 실전 기록이 없습니다.</div>
+      </div>
+    </div>
+  </section>
 
   <div class="modal-bg" id="detailModal" onclick="if(event.target===this) closeModal()">
     <div class="modal-box">
@@ -578,6 +689,161 @@ function renderBoard(state) {
 
   renderVwapRadar(state);
   renderTimeline(state);
+  renderUsPeriodReturns(state);
+}
+
+let _usPeriodCache = { week: [], month: [], year: [] };
+let _usOpenPeriodTab = "week";
+
+function _usCalcPeriodGroup(list) {
+  let mult = 1.0, usd = 0.0, w = 0, l = 0;
+  list.forEach(t => {
+    const p = Number(t.pnl_pct || 0);
+    mult *= (1.0 + p / 100.0);
+    usd += Number(t.pnl_usd || 0);
+    if (t.status === "WIN") w++; else l++;
+  });
+  const pct = list.length > 0 ? (mult - 1.0) * 100.0 : 0.0;
+  return { pct, usd, w, l, n: list.length };
+}
+
+function _usWeekBucket(dateStr) {
+  const [y, m, d] = String(dateStr).slice(0, 10).split("-").map(Number);
+  const dt = new Date(y, m - 1, d);
+  const dayIdx = (dt.getDay() + 6) % 7;
+  const mon = new Date(y, m - 1, d - dayIdx);
+  const sun = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + 6);
+  const pad2 = n => String(n).padStart(2, "0");
+  const key = `${mon.getFullYear()}-${pad2(mon.getMonth() + 1)}-${pad2(mon.getDate())}`;
+  const label = `${mon.getFullYear()}.${mon.getMonth() + 1}/${mon.getDate()} ~ ${sun.getMonth() + 1}/${sun.getDate()}`;
+  return { key, label };
+}
+
+function _renderUsPeriodHistoryBox() {
+  const titleEl = document.getElementById("usPhTitle");
+  const listEl = document.getElementById("usPhList");
+  if (!titleEl || !listEl) return;
+  ["week", "month", "year"].forEach(k => {
+    const c = document.getElementById("usPrCard" + k.charAt(0).toUpperCase() + k.slice(1));
+    if (c) c.classList.toggle("active", _usOpenPeriodTab === k);
+  });
+  const titleMap = {
+    week: "📅 주간별 복리 수익률 기록 (최신순)",
+    month: "🗓️ 월간별 복리 수익률 기록 (최신순)",
+    year: "🏆 연간별 복리 수익률 기록 (최신순)",
+  };
+  titleEl.textContent = titleMap[_usOpenPeriodTab] || "지난 기록";
+  const rows = _usPeriodCache[_usOpenPeriodTab] || [];
+  if (rows.length === 0) {
+    listEl.innerHTML = `<div class="ph-empty">아직 청산 완료된 실전 기록이 없습니다.</div>`;
+    return;
+  }
+  listEl.innerHTML = rows.map(r => {
+    const cls = r.n === 0 ? "flat" : (r.pct > 0 ? "pos" : (r.pct < 0 ? "neg" : "flat"));
+    const pctTxt = r.n === 0 ? "0.00%" : `${r.pct > 0 ? "+" : ""}${r.pct.toFixed(2)}%`;
+    const usdTxt = r.n === 0 ? "청산 대기" : `${r.usd > 0 ? "+" : (r.usd < 0 ? "-" : "")}$${Math.abs(r.usd).toFixed(2)}`;
+    const wr = r.n > 0 ? Math.round((r.w / r.n) * 100) : 0;
+    const wlTxt = r.n > 0 ? `${r.w}승 ${r.l}패 · ${wr}%` : "0전";
+    const badge = r.isCurrent ? `<span class="period-range" style="background:#EFF6FF;border-color:#93C5FD;color:#1D4ED8;">진행 중</span>` : "";
+    return `
+      <div class="ph-row">
+        <div class="ph-row-left">
+          <span>${r.label}</span>
+          ${badge}
+        </div>
+        <div class="ph-row-right">
+          <span class="period-wl">${wlTxt}</span>
+          <span class="ph-usd ${cls}">${usdTxt}</span>
+          <span class="ph-pct ${cls}">${pctTxt}</span>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function toggleUsPeriodHistory(tab) {
+  if (!tab) return;
+  _usOpenPeriodTab = tab;
+  _renderUsPeriodHistoryBox();
+}
+
+function renderUsPeriodReturns(state) {
+  try {
+    const trades = Array.isArray(state?.trades) ? state.trades : [];
+    const closed = trades.filter(t => t && (t.status === "WIN" || t.status === "LOSS") && t.sell_date);
+
+    const now = new Date();
+    const et = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const yyyy = et.getFullYear();
+    const pad2 = n => String(n).padStart(2, "0");
+    const todayEtStr = `${yyyy}-${pad2(et.getMonth() + 1)}-${pad2(et.getDate())}`;
+
+    const curWk = _usWeekBucket(todayEtStr);
+    const curMoKey = `${yyyy}-${pad2(et.getMonth() + 1)}`;
+    const curYrKey = `${yyyy}`;
+
+    const wkMap = new Map([[curWk.key, { key: curWk.key, label: curWk.label, isCurrent: true, list: [] }]]);
+    const moMap = new Map([[curMoKey, { key: curMoKey, label: `${yyyy}년 ${et.getMonth() + 1}월`, isCurrent: true, list: [] }]]);
+    const yrMap = new Map([[curYrKey, { key: curYrKey, label: `${yyyy}년`, isCurrent: true, list: [] }]]);
+
+    closed.forEach(t => {
+      const dStr = String(t.sell_date).slice(0, 10);
+      if (dStr.length < 10) return;
+      const wb = _usWeekBucket(dStr);
+      if (!wkMap.has(wb.key)) wkMap.set(wb.key, { key: wb.key, label: wb.label, isCurrent: wb.key === curWk.key, list: [] });
+      wkMap.get(wb.key).list.push(t);
+
+      const mk = dStr.slice(0, 7);
+      const [my, mm] = mk.split("-").map(Number);
+      if (!moMap.has(mk)) moMap.set(mk, { key: mk, label: `${my}년 ${mm}월`, isCurrent: mk === curMoKey, list: [] });
+      moMap.get(mk).list.push(t);
+
+      const yk = dStr.slice(0, 4);
+      if (!yrMap.has(yk)) yrMap.set(yk, { key: yk, label: `${yk}년`, isCurrent: yk === curYrKey, list: [] });
+      yrMap.get(yk).list.push(t);
+    });
+
+    const toRows = (mp) => Array.from(mp.values())
+      .sort((a, b) => b.key.localeCompare(a.key))
+      .map(g => ({ ...g, ..._usCalcPeriodGroup(g.list) }));
+
+    _usPeriodCache = {
+      week: toRows(wkMap),
+      month: toRows(moMap),
+      year: toRows(yrMap),
+    };
+
+    const wk = _usPeriodCache.week.find(x => x.key === curWk.key) || _usCalcPeriodGroup([]);
+    const mo = _usPeriodCache.month.find(x => x.key === curMoKey) || _usCalcPeriodGroup([]);
+    const yr = _usPeriodCache.year.find(x => x.key === curYrKey) || _usCalcPeriodGroup([]);
+
+    const paint = (prefix, rangeTxt, r) => {
+      const rngEl = document.getElementById(prefix + "Range");
+      const pctEl = document.getElementById(prefix + "Pct");
+      const usdEl = document.getElementById(prefix + "Usd");
+      const wlEl  = document.getElementById(prefix + "Wl");
+      if (!pctEl) return;
+      if (rngEl) rngEl.textContent = rangeTxt;
+      const cls = r.n === 0 ? "flat" : (r.pct > 0 ? "pos" : (r.pct < 0 ? "neg" : "flat"));
+      pctEl.className = "period-pct " + cls;
+      pctEl.textContent = r.n === 0 ? "0.00%" : `${r.pct > 0 ? "+" : ""}${r.pct.toFixed(2)}%`;
+      if (usdEl) {
+        usdEl.className = "period-usd " + cls;
+        usdEl.textContent = r.n === 0 ? "청산 대기" : `${r.usd > 0 ? "+" : (r.usd < 0 ? "-" : "")}$${Math.abs(r.usd).toFixed(2)}`;
+      }
+      if (wlEl) {
+        const wr = r.n > 0 ? Math.round((r.w / r.n) * 100) : 0;
+        wlEl.textContent = r.n > 0 ? `${r.w}승 ${r.l}패 · ${wr}%` : "0전";
+      }
+    };
+
+    paint("usPrWeek",  curWk.label.replace(/^\d{4}\./, ""), wk);
+    paint("usPrMonth", `${yyyy}년 ${et.getMonth() + 1}월`, mo);
+    paint("usPrYear",  `${yyyy}년 전체`, yr);
+    _renderUsPeriodHistoryBox();
+  } catch (e) {
+    console.error("[US PeriodReturn Error]", e);
+  }
 }
 
 function renderVwapRadar(state) {
