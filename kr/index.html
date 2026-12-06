@@ -1235,7 +1235,7 @@
     background: #F1F5F9; border: 1px solid #CBD5E1; color: #475569;
     font-size: 11.5px; font-weight: 800; padding: 3px 10px; border-radius: 999px; cursor: pointer;
   }
-  .ph-list { display: flex; flex-direction: column; gap: 7px; max-height: 320px; overflow-y: auto; }
+  .ph-list { display: flex; flex-direction: column; gap: 7px; height: 196px; overflow-y: auto; }
   .ph-row {
     display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
     padding: 9px 12px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0;
@@ -1466,7 +1466,7 @@
           <span class="period-krw flat" id="prWeekKrw">0원</span>
           <span class="period-wl" id="prWeekWl">0승 0패</span>
         </div>
-        <div class="period-hint">지난 주간 기록 보기 ▾</div>
+        
       </div>
       <div class="period-card c-month" id="prCardMonth" onclick="togglePeriodHistory('month')">
         <div class="period-top">
@@ -1478,7 +1478,7 @@
           <span class="period-krw flat" id="prMonthKrw">0원</span>
           <span class="period-wl" id="prMonthWl">0승 0패</span>
         </div>
-        <div class="period-hint">지난 월간 기록 보기 ▾</div>
+        
       </div>
       <div class="period-card c-year" id="prCardYear" onclick="togglePeriodHistory('year')">
         <div class="period-top">
@@ -1490,13 +1490,13 @@
           <span class="period-krw flat" id="prYearKrw">0원</span>
           <span class="period-wl" id="prYearWl">0승 0패</span>
         </div>
-        <div class="period-hint">지난 연간 기록 보기 ▾</div>
+        
       </div>
     </div>
-    <div id="periodHistoryBox" class="period-history-box" style="display:none;">
+    <div id="periodHistoryBox" class="period-history-box">
       <div class="ph-head">
         <span class="ph-title" id="phTitle">지난 기록</span>
-        <button type="button" class="ph-close" onclick="togglePeriodHistory(null)">✕ 닫기</button>
+        <span class="period-sub" style="font-size:11px;">카드 클릭 시 전환</span>
       </div>
       <div class="ph-list" id="phList"></div>
     </div>
@@ -2658,7 +2658,7 @@
   setInterval(() => { if (currentIsiData) renderMarketAlert(currentIsiData); }, 15000);
 
   let _periodHistoryCache = { week: [], month: [], year: [] };
-  let _openPeriodTab = null;
+  let _openPeriodTab = "week";
 
   function _calcPeriodGroup(list) {
     let mult = 1.0, krw = 0, w = 0, l = 0;
@@ -2733,8 +2733,8 @@
   }
 
   window.togglePeriodHistory = function(tab) {
-    if (!tab || _openPeriodTab === tab) _openPeriodTab = null;
-    else _openPeriodTab = tab;
+    if (!tab) return;
+    _openPeriodTab = tab;
     _renderPeriodHistoryBox();
   };
 
