@@ -1213,6 +1213,41 @@
     .period-grid { grid-template-columns: 1fr; gap: 10px; }
     .period-pct { font-size: 24px; }
   }
+
+  .period-card { cursor: pointer; user-select: none; }
+  .period-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08); }
+  .period-card.active { outline: 2px solid #2563EB; outline-offset: 1px; box-shadow: 0 8px 22px rgba(37, 99, 235, 0.14); }
+  .period-hint { font-size: 10.5px; color: #94A3B8; font-weight: 700; margin-top: 6px; text-align: right; }
+  .period-history-box {
+    margin-top: 14px;
+    background: #FFFFFF;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+  }
+  .ph-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px dashed #E2E8F0;
+  }
+  .ph-title { font-size: 14px; font-weight: 900; color: #0F172A; }
+  .ph-close {
+    background: #F1F5F9; border: 1px solid #CBD5E1; color: #475569;
+    font-size: 11.5px; font-weight: 800; padding: 3px 10px; border-radius: 999px; cursor: pointer;
+  }
+  .ph-list { display: flex; flex-direction: column; gap: 7px; max-height: 320px; overflow-y: auto; }
+  .ph-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding: 9px 12px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0;
+    font-size: 13px; font-weight: 700;
+  }
+  .ph-row-left { display: flex; align-items: center; gap: 8px; color: #1E293B; }
+  .ph-row-right { display: flex; align-items: center; gap: 10px; }
+  .ph-pct { font-size: 14.5px; font-weight: 900; min-width: 68px; text-align: right; }
+  .ph-pct.pos { color: #DC2626; } .ph-pct.neg { color: #2563EB; } .ph-pct.flat { color: #64748B; }
+  .ph-krw { font-size: 12.5px; font-weight: 700; min-width: 74px; text-align: right; }
+  .ph-krw.pos { color: #DC2626; } .ph-krw.neg { color: #2563EB; } .ph-krw.flat { color: #64748B; }
+  .ph-empty { text-align: center; color: #94A3B8; font-size: 12.5px; padding: 14px 0; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -1421,7 +1456,7 @@
       <div class="period-sub" id="periodReportMeta">실현 청산 기준 · 복리 누적 계산</div>
     </div>
     <div class="period-grid">
-      <div class="period-card c-week">
+      <div class="period-card c-week" id="prCardWeek" onclick="togglePeriodHistory('week')">
         <div class="period-top">
           <span class="period-label">📅 주간 수익률</span>
           <span class="period-range" id="prWeekRange">이번 주</span>
@@ -1431,8 +1466,9 @@
           <span class="period-krw flat" id="prWeekKrw">0원</span>
           <span class="period-wl" id="prWeekWl">0승 0패</span>
         </div>
+        <div class="period-hint">지난 주간 기록 보기 ▾</div>
       </div>
-      <div class="period-card c-month">
+      <div class="period-card c-month" id="prCardMonth" onclick="togglePeriodHistory('month')">
         <div class="period-top">
           <span class="period-label">🗓️ 월간 수익률</span>
           <span class="period-range" id="prMonthRange">이번 달</span>
@@ -1442,8 +1478,9 @@
           <span class="period-krw flat" id="prMonthKrw">0원</span>
           <span class="period-wl" id="prMonthWl">0승 0패</span>
         </div>
+        <div class="period-hint">지난 월간 기록 보기 ▾</div>
       </div>
-      <div class="period-card c-year">
+      <div class="period-card c-year" id="prCardYear" onclick="togglePeriodHistory('year')">
         <div class="period-top">
           <span class="period-label">🏆 연간 수익률</span>
           <span class="period-range" id="prYearRange">올해 누적</span>
@@ -1453,7 +1490,15 @@
           <span class="period-krw flat" id="prYearKrw">0원</span>
           <span class="period-wl" id="prYearWl">0승 0패</span>
         </div>
+        <div class="period-hint">지난 연간 기록 보기 ▾</div>
       </div>
+    </div>
+    <div id="periodHistoryBox" class="period-history-box" style="display:none;">
+      <div class="ph-head">
+        <span class="ph-title" id="phTitle">지난 기록</span>
+        <button type="button" class="ph-close" onclick="togglePeriodHistory(null)">✕ 닫기</button>
+      </div>
+      <div class="ph-list" id="phList"></div>
     </div>
   </section>
 
@@ -2612,6 +2657,87 @@
   }
   setInterval(() => { if (currentIsiData) renderMarketAlert(currentIsiData); }, 15000);
 
+  let _periodHistoryCache = { week: [], month: [], year: [] };
+  let _openPeriodTab = null;
+
+  function _calcPeriodGroup(list) {
+    let mult = 1.0, krw = 0, w = 0, l = 0;
+    list.forEach(t => {
+      const p = Number(t.pnl_pct || 0);
+      mult *= (1.0 + p / 100.0);
+      krw += Number(t.pnl_krw || 0);
+      if (t.status === "WIN") w++; else l++;
+    });
+    const pct = list.length > 0 ? (mult - 1.0) * 100.0 : 0.0;
+    return { pct, krw, w, l, n: list.length };
+  }
+
+  function _getWeekBucket(dateStr) {
+    const [y, m, d] = String(dateStr).slice(0, 10).split("-").map(Number);
+    const dt = new Date(y, m - 1, d);
+    const dayIdx = (dt.getDay() + 6) % 7;
+    const mon = new Date(y, m - 1, d - dayIdx);
+    const sun = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + 6);
+    const pad2 = n => String(n).padStart(2, "0");
+    const key = `${mon.getFullYear()}-${pad2(mon.getMonth() + 1)}-${pad2(mon.getDate())}`;
+    const label = `${mon.getFullYear()}.${mon.getMonth() + 1}/${mon.getDate()} ~ ${sun.getMonth() + 1}/${sun.getDate()}`;
+    return { key, label };
+  }
+
+  function _renderPeriodHistoryBox() {
+    const box = document.getElementById("periodHistoryBox");
+    const titleEl = document.getElementById("phTitle");
+    const listEl = document.getElementById("phList");
+    if (!box || !titleEl || !listEl) return;
+    ["week", "month", "year"].forEach(k => {
+      const c = document.getElementById("prCard" + k.charAt(0).toUpperCase() + k.slice(1));
+      if (c) c.classList.toggle("active", _openPeriodTab === k);
+    });
+    if (!_openPeriodTab) {
+      box.style.display = "none";
+      return;
+    }
+    const titleMap = {
+      week: "📅 주간별 복리 수익률 기록 (최신순)",
+      month: "🗓️ 월간별 복리 수익률 기록 (최신순)",
+      year: "🏆 연간별 복리 수익률 기록 (최신순)",
+    };
+    titleEl.textContent = titleMap[_openPeriodTab] || "지난 기록";
+    const rows = _periodHistoryCache[_openPeriodTab] || [];
+    if (rows.length === 0) {
+      listEl.innerHTML = `<div class="ph-empty">아직 청산 완료된 기록이 없습니다.</div>`;
+    } else {
+      listEl.innerHTML = rows.map(r => {
+        const cls = r.n === 0 ? "flat" : (r.pct > 0 ? "pos" : (r.pct < 0 ? "neg" : "flat"));
+        const pctTxt = r.n === 0 ? "0.00%" : `${r.pct > 0 ? "+" : ""}${r.pct.toFixed(2)}%`;
+        const krwTxt = r.n === 0 ? "청산 대기" : `${r.krw > 0 ? "+" : ""}${Math.round(r.krw).toLocaleString()}원`;
+        const wr = r.n > 0 ? Math.round((r.w / r.n) * 100) : 0;
+        const wlTxt = r.n > 0 ? `${r.w}승 ${r.l}패 · ${wr}%` : "0전";
+        const badge = r.isCurrent ? `<span class="period-range" style="background:#EFF6FF;border-color:#93C5FD;color:#1D4ED8;">진행 중</span>` : "";
+        return `
+          <div class="ph-row">
+            <div class="ph-row-left">
+              <span>${r.label}</span>
+              ${badge}
+            </div>
+            <div class="ph-row-right">
+              <span class="period-wl">${wlTxt}</span>
+              <span class="ph-krw ${cls}">${krwTxt}</span>
+              <span class="ph-pct ${cls}">${pctTxt}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+    box.style.display = "block";
+  }
+
+  window.togglePeriodHistory = function(tab) {
+    if (!tab || _openPeriodTab === tab) _openPeriodTab = null;
+    else _openPeriodTab = tab;
+    _renderPeriodHistoryBox();
+  };
+
   function renderPeriodReturns(isi) {
     try {
       const pb = (isi && isi.pullback_board) ? isi.pullback_board : {};
@@ -2621,33 +2747,47 @@
       const now = new Date();
       const kst = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Seoul" }));
       const yyyy = kst.getFullYear();
-      const mm = String(kst.getMonth() + 1).padStart(2, "0");
       const pad2 = n => String(n).padStart(2, "0");
+      const todayKstStr = `${yyyy}-${pad2(kst.getMonth() + 1)}-${pad2(kst.getDate())}`;
 
-      // 이번 주 월요일(KST) ~ 일요일(KST) 계산
-      const dayIdx = (kst.getDay() + 6) % 7; // Mon=0 .. Sun=6
-      const mon = new Date(kst.getFullYear(), kst.getMonth(), kst.getDate() - dayIdx);
-      const sun = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + 6);
-      const monStr = `${mon.getFullYear()}-${pad2(mon.getMonth() + 1)}-${pad2(mon.getDate())}`;
-      const sunStr = `${sun.getFullYear()}-${pad2(sun.getMonth() + 1)}-${pad2(sun.getDate())}`;
-      const monthPrefix = `${yyyy}-${mm}`;
-      const yearPrefix = `${yyyy}-`;
+      const curWk = _getWeekBucket(todayKstStr);
+      const curMoKey = `${yyyy}-${pad2(kst.getMonth() + 1)}`;
+      const curYrKey = `${yyyy}`;
 
-      const calc = (list) => {
-        let mult = 1.0, krw = 0, w = 0, l = 0;
-        list.forEach(t => {
-          const p = Number(t.pnl_pct || 0);
-          mult *= (1.0 + p / 100.0);
-          krw += Number(t.pnl_krw || 0);
-          if (t.status === "WIN") w++; else l++;
-        });
-        const pct = list.length > 0 ? (mult - 1.0) * 100.0 : 0.0;
-        return { pct, krw, w, l, n: list.length };
+      const wkMap = new Map([[curWk.key, { key: curWk.key, label: curWk.label, isCurrent: true, list: [] }]]);
+      const moMap = new Map([[curMoKey, { key: curMoKey, label: `${yyyy}년 ${kst.getMonth() + 1}월`, isCurrent: true, list: [] }]]);
+      const yrMap = new Map([[curYrKey, { key: curYrKey, label: `${yyyy}년`, isCurrent: true, list: [] }]]);
+
+      closed.forEach(t => {
+        const dStr = String(t.sell_date).slice(0, 10);
+        if (dStr.length < 10) return;
+        const wb = _getWeekBucket(dStr);
+        if (!wkMap.has(wb.key)) wkMap.set(wb.key, { key: wb.key, label: wb.label, isCurrent: wb.key === curWk.key, list: [] });
+        wkMap.get(wb.key).list.push(t);
+
+        const mk = dStr.slice(0, 7);
+        const [my, mm] = mk.split("-").map(Number);
+        if (!moMap.has(mk)) moMap.set(mk, { key: mk, label: `${my}년 ${mm}월`, isCurrent: mk === curMoKey, list: [] });
+        moMap.get(mk).list.push(t);
+
+        const yk = dStr.slice(0, 4);
+        if (!yrMap.has(yk)) yrMap.set(yk, { key: yk, label: `${yk}년`, isCurrent: yk === curYrKey, list: [] });
+        yrMap.get(yk).list.push(t);
+      });
+
+      const toRows = (mp) => Array.from(mp.values())
+        .sort((a, b) => b.key.localeCompare(a.key))
+        .map(g => ({ ...g, ..._calcPeriodGroup(g.list) }));
+
+      _periodHistoryCache = {
+        week: toRows(wkMap),
+        month: toRows(moMap),
+        year: toRows(yrMap),
       };
 
-      const wk = calc(closed.filter(t => { const d = String(t.sell_date).slice(0, 10); return d >= monStr && d <= sunStr; }));
-      const mo = calc(closed.filter(t => String(t.sell_date).slice(0, 7) === monthPrefix));
-      const yr = calc(closed.filter(t => String(t.sell_date).slice(0, 4) === String(yyyy)));
+      const wk = _periodHistoryCache.week.find(x => x.key === curWk.key) || _calcPeriodGroup([]);
+      const mo = _periodHistoryCache.month.find(x => x.key === curMoKey) || _calcPeriodGroup([]);
+      const yr = _periodHistoryCache.year.find(x => x.key === curYrKey) || _calcPeriodGroup([]);
 
       const paint = (prefix, rangeTxt, r) => {
         const rngEl = document.getElementById(prefix + "Range");
@@ -2669,9 +2809,11 @@
         }
       };
 
-      paint("prWeek",  `${mon.getMonth() + 1}/${mon.getDate()}~${sun.getMonth() + 1}/${sun.getDate()}`, wk);
+      paint("prWeek",  curWk.label.replace(/^\d{4}\./, ""), wk);
       paint("prMonth", `${yyyy}년 ${kst.getMonth() + 1}월`, mo);
       paint("prYear",  `${yyyy}년 전체`, yr);
+
+      if (_openPeriodTab) _renderPeriodHistoryBox();
     } catch (e) {
       console.error("[PeriodReturn Error]", e);
     }
