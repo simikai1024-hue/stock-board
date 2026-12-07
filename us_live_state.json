@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 23:03:01",
-  "updated_at_et": "2026-12-07 09:03:01",
-  "updated_epoch_ms": 1796652181757,
+  "updated_at_kst": "2026-12-07 23:03:18",
+  "updated_at_et": "2026-12-07 09:03:18",
+  "updated_epoch_ms": 1796652198918,
   "analyzing": {
     "active": false
   },
@@ -17,22 +17,43 @@
     "holding_symbol": "RDHL",
     "holding_qty": 185,
     "avg_price": 0.6387,
-    "current_price": 0.5434,
-    "profit_rate": -14.92,
-    "updated_kst": "23:02:50"
+    "current_price": 0.5401,
+    "profit_rate": -15.44,
+    "updated_kst": "23:03:10"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 35,
-    "total_false": 115,
+    "total_buy": 34,
+    "total_false": 116,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796652197408_CHGA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "09:03:17",
+      "time_kst": "23:03:17",
+      "symbol": "CHGA",
+      "company_name": "CHGA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.800 < VWAP $0.809)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $0.800 < VWAP $0.809)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CHGA (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $0.800 < VWAP $0.809)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796652181435_CHGA_FALSE",
       "track": "TRACK3",
@@ -2554,27 +2575,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 199주 | 매수 $0.8393 → 매도 $0.7806 (-6.99% / -11.68$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795790690579_MNDR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "09:44:50",
-      "time_kst": "23:44:50",
-      "symbol": "MNDR",
-      "company_name": "MNDR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MNDR (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
