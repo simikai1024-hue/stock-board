@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 21:01:45",
-  "updated_at_et": "2026-12-07 07:01:45",
-  "updated_epoch_ms": 1796644905156,
+  "updated_at_kst": "2026-12-07 21:02:41",
+  "updated_at_et": "2026-12-07 07:02:41",
+  "updated_epoch_ms": 1796644961037,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:01:44"
+    "updated_kst": "21:02:25"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 41,
-    "total_false": 109,
+    "total_buy": 40,
+    "total_false": 110,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796644959530_PPBT_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "07:02:39",
+      "time_kst": "21:02:39",
+      "symbol": "PPBT",
+      "company_name": "PPBT",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(3250.00M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(3250.00M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PPBT (NASDAQ)\n- 탈락 사유: 유통주식수 과다(3250.00M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796644486867_POAS_FALSE",
       "track": "TRACK3",
@@ -2558,28 +2579,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795618350016_FFAI_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "09:52:30",
-      "time_kst": "23:52:30",
-      "symbol": "FFAI",
-      "company_name": "FFAI",
-      "exchange": "ND",
-      "price": 0.1463,
-      "gain_pct": 55.64,
-      "mcap_m": 1.89,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +55.6% · 전일대비 +57.3% (VWAP $0.13↑) | 1분대금 $276K | 누적 $0.43M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: FFAI (NASDAQ) | 시총: $1.89M\n- 시가 대비: +55.64% ($0.0940 -> $0.1463)\n- 전일 종가 대비: +57.31% (전일 $0.0930)\n- 1분 거래대금: $275.8K | 누적: $0.43M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3086,17 +3085,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "21:00:27",
+    "updated_at_kst": "21:02:06",
     "candidates_scanned": 1,
     "items": [
       {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.8597,
-        "vwap": 2.8597,
-        "gain_pct": 81.0,
+        "price": 2.8816,
+        "vwap": 2.8816,
+        "gain_pct": 82.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.1,
+        "from_high_pct": -21.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
