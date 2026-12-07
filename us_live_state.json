@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 21:09:35",
-  "updated_at_et": "2026-12-07 07:09:35",
-  "updated_epoch_ms": 1796645375602,
+  "updated_at_kst": "2026-12-07 21:10:34",
+  "updated_at_et": "2026-12-07 07:10:34",
+  "updated_epoch_ms": 1796645434974,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:09:35"
+    "updated_kst": "21:10:34"
   },
   "stats": {
     "today_total": 3,
@@ -3084,17 +3084,29 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "21:08:51",
+    "updated_at_kst": "21:10:34",
     "candidates_scanned": 2,
     "items": [
       {
+        "symbol": "PPBT",
+        "stage": "HOT",
+        "price": 1.68,
+        "vwap": 1.68,
+        "gain_pct": 68.0,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -12.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
+      },
+      {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.56,
-        "vwap": 2.56,
-        "gain_pct": 62.0,
+        "price": 2.5202,
+        "vwap": 2.5202,
+        "gain_pct": 59.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.2,
+        "from_high_pct": -33.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
