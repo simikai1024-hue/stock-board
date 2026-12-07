@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 00:18:39",
-  "updated_at_et": "2026-12-07 10:18:39",
-  "updated_epoch_ms": 1796656719556,
+  "updated_at_kst": "2026-12-08 00:19:37",
+  "updated_at_et": "2026-12-07 10:19:37",
+  "updated_epoch_ms": 1796656777280,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.0943,
-    "profit_rate": -11.39,
-    "updated_kst": "00:18:38"
+    "current_price": 1.1003,
+    "profit_rate": -10.91,
+    "updated_kst": "00:19:35"
   },
   "stats": {
     "today_total": 17,
@@ -3093,44 +3093,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:17:38",
+    "updated_at_kst": "00:19:18",
     "candidates_scanned": 12,
     "items": [
       {
+        "symbol": "SXTC",
+        "stage": "WATCH",
+        "price": 4.855,
+        "vwap": 4.6715,
+        "gain_pct": 38.7,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -35.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 47,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
         "symbol": "FFAI",
         "stage": "WATCH",
-        "price": 0.1483,
-        "vwap": 0.1403,
-        "gain_pct": 38.0,
-        "vs_vwap_pct": 5.7,
-        "from_high_pct": -16.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "price": 0.1399,
+        "vwap": 0.1413,
+        "gain_pct": 30.1,
+        "vs_vwap_pct": -1.0,
+        "from_high_pct": -21.0,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00E"
       },
       {
         "symbol": "ZYN",
         "stage": "WATCH",
-        "price": 0.3524,
+        "price": 0.3501,
         "vwap": 0.3611,
-        "gain_pct": 43.0,
-        "vs_vwap_pct": -2.4,
-        "from_high_pct": -46.6,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
+        "gain_pct": 42.1,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -47.0,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
-      },
-      {
-        "symbol": "SXTC",
-        "stage": "WATCH",
-        "price": 4.96,
-        "vwap": 4.6709,
-        "gain_pct": 41.7,
-        "vs_vwap_pct": 6.2,
-        "from_high_pct": -34.3,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 40,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
