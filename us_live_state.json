@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 20:54:20",
-  "updated_at_et": "2026-12-07 06:54:20",
-  "updated_epoch_ms": 1796644460007,
+  "updated_at_kst": "2026-12-07 20:54:47",
+  "updated_at_et": "2026-12-07 06:54:47",
+  "updated_epoch_ms": 1796644487204,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "20:54:19"
+    "updated_kst": "20:54:40"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 42,
-    "total_false": 108,
+    "total_buy": 41,
+    "total_false": 109,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796644486867_POAS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "06:54:46",
+      "time_kst": "20:54:46",
+      "symbol": "POAS",
+      "company_name": "POAS",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: POAS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796416905684_FGL_FALSE",
       "track": "TRACK3",
@@ -2558,28 +2579,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: FFAI (NASDAQ) | 시총: $1.89M\n- 시가 대비: +55.64% ($0.0940 -> $0.1463)\n- 전일 종가 대비: +57.31% (전일 $0.0930)\n- 1분 거래대금: $275.8K | 누적: $0.43M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795617824629_NXAT_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-25",
-      "weekday_kr": "수",
-      "time_et": "09:43:44",
-      "time_kst": "23:43:44",
-      "symbol": "NXAT",
-      "company_name": "NXAT",
-      "exchange": "ND",
-      "price": 0.5873,
-      "gain_pct": 43.91,
-      "mcap_m": 1.59,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +43.9% · 전일대비 +38.5% (VWAP $0.54↑) | 1분대금 $255K | 누적 $0.48M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: NXAT (NASDAQ) | 시총: $1.59M\n- 시가 대비: +43.91% ($0.4081 -> $0.5873)\n- 전일 종가 대비: +38.51% (전일 $0.4240)\n- 1분 거래대금: $254.7K | 누적: $0.48M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "💰 익절 완료: 206주 | 매수 $0.5548 → 매도 $0.8314 (+49.86% / +56.98$)",
       "catalyst_type": "NO_NEWS"
     }
   ],
