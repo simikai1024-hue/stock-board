@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 21:56:06",
-  "updated_at_et": "2026-12-07 07:56:06",
-  "updated_epoch_ms": 1796648166120,
+  "updated_at_kst": "2026-12-07 21:56:45",
+  "updated_at_et": "2026-12-07 07:56:45",
+  "updated_epoch_ms": 1796648205285,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:56:04"
+    "updated_kst": "21:56:44"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 39,
-    "total_false": 111,
+    "total_buy": 38,
+    "total_false": 112,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796648204835_SXTC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "07:56:44",
+      "time_kst": "21:56:44",
+      "symbol": "SXTC",
+      "company_name": "SXTC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796645196068_PPBT_FALSE",
       "track": "TRACK3",
@@ -2556,28 +2577,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RETO (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $4.800 < VWAP $4.839)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795781439581_RETO_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "07:10:39",
-      "time_kst": "21:10:39",
-      "symbol": "RETO",
-      "company_name": "RETO",
-      "exchange": "ND",
-      "price": 5.21,
-      "gain_pct": 31.9,
-      "mcap_m": 37.98,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +31.9% · 전일대비 +36.4% (VWAP $4.86↑) | 1분대금 $234K | 누적 $4.42M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: RETO (NASDAQ) | 시총: $37.98M\n- 시가 대비: +31.90% ($3.9500 -> $5.2100)\n- 전일 종가 대비: +36.39% (전일 $3.8200)\n- 1분 거래대금: $234.4K | 누적: $4.42M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
