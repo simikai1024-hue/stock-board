@@ -1,8 +1,8 @@
 {
-  "today_et": "2026-12-04",
-  "updated_at_kst": "2026-12-05 06:04:39",
-  "updated_at_et": "2026-12-04 16:04:39",
-  "updated_epoch_ms": 1796418279358,
+  "today_et": "2026-12-07",
+  "updated_at_kst": "2026-12-07 20:50:05",
+  "updated_at_et": "2026-12-07 06:50:05",
+  "updated_epoch_ms": 1796644205362,
   "analyzing": {
     "active": false
   },
@@ -10,22 +10,22 @@
     "active": false
   },
   "account": {
-    "session_label": "장외대기",
+    "session_label": "프리장실전",
     "watchlist_count": 0,
-    "orderable_usd": 123.76,
+    "orderable_usd": 123.86,
     "daily_done": false,
     "holding_symbol": "",
     "holding_qty": 0,
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "06:04:38"
+    "updated_kst": "20:50:04"
   },
   "stats": {
-    "today_total": 30,
+    "today_total": 0,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 30,
+    "today_false": 0,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 42,
@@ -3085,22 +3085,10 @@
       "reason": "실질 시가총액 $1177.31M (기준 <= $50.0M USD 초과/초고속컷)"
     }
   ],
+  "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "06:03:32",
-    "candidates_scanned": 15,
-    "items": [
-      {
-        "symbol": "FGL",
-        "stage": "WATCH",
-        "price": 1.72,
-        "vwap": 1.496,
-        "gain_pct": 47.0,
-        "vs_vwap_pct": 15.0,
-        "from_high_pct": -20.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      }
-    ]
+    "updated_at_kst": "",
+    "candidates_scanned": 0,
+    "items": []
   }
 }
