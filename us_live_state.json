@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 23:55:57",
-  "updated_at_et": "2026-12-07 09:55:57",
-  "updated_epoch_ms": 1796655357505,
+  "updated_at_kst": "2026-12-07 23:56:20",
+  "updated_at_et": "2026-12-07 09:56:20",
+  "updated_epoch_ms": 1796655380395,
   "analyzing": {
     "active": false
   },
@@ -17,22 +17,43 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.3985,
-    "profit_rate": 13.24,
-    "updated_kst": "23:55:56"
+    "current_price": 1.3809,
+    "profit_rate": 11.81,
+    "updated_kst": "23:56:15"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 34,
-    "total_false": 116,
+    "total_buy": 33,
+    "total_false": 117,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796655378900_CCTG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "09:56:18",
+      "time_kst": "23:56:18",
+      "symbol": "CCTG",
+      "company_name": "CCTG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CCTG (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796654188352_ICCM_BUY",
       "track": "TRACK3",
@@ -2552,27 +2573,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: QNME (NASDAQ)\n- 탈락 사유: 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795801067784_ZYN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "12:37:47",
-      "time_kst": "02:37:47",
-      "symbol": "ZYN",
-      "company_name": "ZYN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZYN (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
