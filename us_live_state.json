@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:34:16",
-  "updated_at_et": "2026-12-07 08:34:16",
-  "updated_epoch_ms": 1796650456558,
+  "updated_at_kst": "2026-12-07 22:34:47",
+  "updated_at_et": "2026-12-07 08:34:47",
+  "updated_epoch_ms": 1796650487265,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:34:15"
+    "updated_kst": "22:34:33"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
-    "today_buy": 0,
+    "today_buy": 1,
     "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 36,
-    "total_false": 114,
+    "total_buy": 37,
+    "total_false": 113,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796650486637_RDHL_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "08:34:46",
+      "time_kst": "22:34:46",
+      "symbol": "RDHL",
+      "company_name": "RDHL",
+      "exchange": "ND",
+      "price": 0.6501,
+      "gain_pct": 22.66,
+      "mcap_m": 5.78,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +22.7% · 전일대비 +36.6% (VWAP $0.61↑) | 1분대금 $345K | 누적 $0.61M | 당일 SEC 공시 확인(6-K @ 08:29 ET · 14일 유증 0건)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: RDHL (NASDAQ) | 시총: $5.78M\n- 시가 대비: +22.66% ($0.5300 -> $0.6501)\n- 전일 종가 대비: +36.63% (전일 $0.4758)\n- 1분 거래대금: $344.5K | 누적: $0.61M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796650293653_POAS_FALSE",
       "track": "TRACK3",
@@ -2554,27 +2575,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1795787134775_NUR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "08:45:34",
-      "time_kst": "22:45:34",
-      "symbol": "NUR",
-      "company_name": "NUR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.93M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.93M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NUR (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.93M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3081,17 +3081,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:33:03",
+    "updated_at_kst": "22:34:33",
     "candidates_scanned": 5,
     "items": [
       {
         "symbol": "YMAT",
         "stage": "HOT",
-        "price": 5.33,
-        "vwap": 5.33,
-        "gain_pct": 1267.0,
+        "price": 5.73,
+        "vwap": 5.73,
+        "gain_pct": 1369.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -53.7,
+        "from_high_pct": -50.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.630 < VWAP $8.654)"
@@ -3099,11 +3099,11 @@
       {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.66,
-        "vwap": 2.66,
-        "gain_pct": 68.4,
+        "price": 2.5616,
+        "vwap": 2.5616,
+        "gain_pct": 62.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.0,
+        "from_high_pct": -32.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)"
@@ -3111,11 +3111,11 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 4.85,
-        "vwap": 4.85,
-        "gain_pct": 56.5,
+        "price": 4.901,
+        "vwap": 4.901,
+        "gain_pct": 58.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -35.8,
+        "from_high_pct": -35.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3123,11 +3123,11 @@
       {
         "symbol": "PPBT",
         "stage": "WATCH",
-        "price": 1.33,
-        "vwap": 1.33,
-        "gain_pct": 33.0,
+        "price": 1.31,
+        "vwap": 1.31,
+        "gain_pct": 31.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -39.0,
+        "from_high_pct": -39.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
