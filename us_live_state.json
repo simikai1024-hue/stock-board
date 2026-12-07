@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 03:43:48",
-  "updated_at_et": "2026-12-07 13:43:48",
-  "updated_epoch_ms": 1796669028611,
+  "updated_at_kst": "2026-12-08 03:44:45",
+  "updated_at_et": "2026-12-07 13:44:45",
+  "updated_epoch_ms": 1796669085509,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.3155,
-    "profit_rate": 6.52,
-    "updated_kst": "03:43:47"
+    "current_price": 1.31,
+    "profit_rate": 6.07,
+    "updated_kst": "03:44:44"
   },
   "stats": {
     "today_total": 17,
@@ -3093,20 +3093,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:42:49",
+    "updated_at_kst": "03:44:26",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "HOT",
-        "price": 0.948,
-        "vwap": 0.7406,
-        "gain_pct": 51.4,
-        "vs_vwap_pct": 28.0,
-        "from_high_pct": -6.1,
+        "price": 0.95,
+        "vwap": 0.744,
+        "gain_pct": 51.8,
+        "vs_vwap_pct": 27.7,
+        "from_high_pct": -5.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.800 < VWAP $0.809)"
+      },
+      {
+        "symbol": "ZYN",
+        "stage": "HOT",
+        "price": 0.3705,
+        "vwap": 0.3595,
+        "gain_pct": 50.4,
+        "vs_vwap_pct": 3.1,
+        "from_high_pct": -43.9,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 53,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
       },
       {
         "symbol": "ICCM",
@@ -3119,18 +3131,6 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +24.9% · 전일대비 +40.0"
-      },
-      {
-        "symbol": "ZYN",
-        "stage": "WATCH",
-        "price": 0.369,
-        "vwap": 0.3595,
-        "gain_pct": 49.8,
-        "vs_vwap_pct": 2.6,
-        "from_high_pct": -44.1,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 50,
-        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
       }
     ]
   }
