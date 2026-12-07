@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:42:27",
-  "updated_at_et": "2026-12-07 08:42:27",
-  "updated_epoch_ms": 1796650947937,
+  "updated_at_kst": "2026-12-07 22:43:24",
+  "updated_at_et": "2026-12-07 08:43:24",
+  "updated_epoch_ms": 1796651004534,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "RDHL",
     "holding_qty": 185,
     "avg_price": 0.6387,
-    "current_price": 0.7033,
-    "profit_rate": 10.11,
-    "updated_kst": "22:42:27"
+    "current_price": 0.7218,
+    "profit_rate": 13.01,
+    "updated_kst": "22:43:24"
   },
   "stats": {
     "today_total": 10,
@@ -3082,56 +3082,68 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:40:53",
+    "updated_at_kst": "22:42:29",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "YMAT",
         "stage": "HOT",
-        "price": 5.5995,
-        "vwap": 5.5995,
-        "gain_pct": 1336.1,
+        "price": 5.4018,
+        "vwap": 5.4018,
+        "gain_pct": 1285.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -51.4,
+        "from_high_pct": -53.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.630 < VWAP $8.654)"
       },
       {
-        "symbol": "SXTC",
-        "stage": "HOT",
-        "price": 5.05,
-        "vwap": 5.05,
-        "gain_pct": 62.9,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -33.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.56,
-        "vwap": 2.56,
-        "gain_pct": 62.0,
+        "price": 2.55,
+        "vwap": 2.55,
+        "gain_pct": 61.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -32.6,
+        "from_high_pct": -32.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)"
       },
       {
+        "symbol": "SXTC",
+        "stage": "HOT",
+        "price": 5.0,
+        "vwap": 5.0,
+        "gain_pct": 61.3,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -33.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
         "symbol": "PPBT",
         "stage": "WATCH",
-        "price": 1.32,
-        "vwap": 1.32,
+        "price": 1.3204,
+        "vwap": 1.3204,
         "gain_pct": 32.0,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -39.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
+      },
+      {
+        "symbol": "RDHL",
+        "stage": "WATCH",
+        "price": 0.7046,
+        "vwap": 0.7046,
+        "gain_pct": 30.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +22.7% · 전일대비 +36.6"
       }
     ]
   }
