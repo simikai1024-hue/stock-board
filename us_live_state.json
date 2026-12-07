@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:13:45",
-  "updated_at_et": "2026-12-07 08:13:45",
-  "updated_epoch_ms": 1796649225951,
+  "updated_at_kst": "2026-12-07 22:14:34",
+  "updated_at_et": "2026-12-07 08:14:34",
+  "updated_epoch_ms": 1796649274106,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:13:30"
+    "updated_kst": "22:14:32"
   },
   "stats": {
     "today_total": 6,
@@ -3082,29 +3082,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:12:52",
-    "candidates_scanned": 3,
+    "updated_at_kst": "22:14:33",
+    "candidates_scanned": 4,
     "items": [
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 5.98,
-        "vwap": 5.98,
-        "gain_pct": 92.9,
+        "price": 5.77,
+        "vwap": 5.77,
+        "gain_pct": 86.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -20.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
-        "symbol": "POAS",
-        "stage": "WATCH",
-        "price": 2.28,
-        "vwap": 2.28,
-        "gain_pct": 44.3,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -40.0,
+        "from_high_pct": -23.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3112,14 +3100,26 @@
       {
         "symbol": "PPBT",
         "stage": "WATCH",
-        "price": 1.3902,
-        "vwap": 1.3902,
-        "gain_pct": 39.0,
+        "price": 1.4001,
+        "vwap": 1.4001,
+        "gain_pct": 40.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -36.2,
+        "from_high_pct": -35.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
+      },
+      {
+        "symbol": "POAS",
+        "stage": "WATCH",
+        "price": 2.2,
+        "vwap": 2.2,
+        "gain_pct": 39.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -42.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
