@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 02:39:32",
-  "updated_at_et": "2026-12-07 12:39:32",
-  "updated_epoch_ms": 1796665172342,
+  "updated_at_kst": "2026-12-08 02:40:29",
+  "updated_at_et": "2026-12-07 12:40:29",
+  "updated_epoch_ms": 1796665229820,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.3429,
-    "profit_rate": 8.74,
-    "updated_kst": "02:39:32"
+    "current_price": 1.345,
+    "profit_rate": 8.91,
+    "updated_kst": "02:40:29"
   },
   "stats": {
     "today_total": 17,
@@ -3093,7 +3093,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:37:56",
+    "updated_at_kst": "02:39:33",
     "candidates_scanned": 12,
     "items": [
       {
@@ -3105,20 +3105,44 @@
         "vs_vwap_pct": 0.8,
         "from_high_pct": -16.9,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 57,
+        "hold_30m_pct": 63,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
       },
       {
         "symbol": "ICCM",
         "stage": "WATCH",
-        "price": 1.3329,
-        "vwap": 1.2685,
-        "gain_pct": 41.8,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -12.9,
+        "price": 1.3429,
+        "vwap": 1.2687,
+        "gain_pct": 42.9,
+        "vs_vwap_pct": 5.8,
+        "from_high_pct": -12.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +24.9% · 전일대비 +40.0"
+      },
+      {
+        "symbol": "CHGA",
+        "stage": "WATCH",
+        "price": 0.849,
+        "vwap": 0.6682,
+        "gain_pct": 35.6,
+        "vs_vwap_pct": 27.1,
+        "from_high_pct": -15.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.800 < VWAP $0.809)"
+      },
+      {
+        "symbol": "RDHL",
+        "stage": "WATCH",
+        "price": 0.6224,
+        "vwap": 0.521,
+        "gain_pct": 30.8,
+        "vs_vwap_pct": 19.5,
+        "from_high_pct": -17.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +22.7% · 전일대비 +36.6"
       }
     ]
   }
