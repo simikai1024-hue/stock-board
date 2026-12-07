@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 00:13:29",
-  "updated_at_et": "2026-12-07 10:13:29",
-  "updated_epoch_ms": 1796656409201,
+  "updated_at_kst": "2026-12-08 00:13:57",
+  "updated_at_et": "2026-12-07 10:13:57",
+  "updated_epoch_ms": 1796656437349,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.1197,
-    "profit_rate": -9.34,
-    "updated_kst": "00:13:28"
+    "current_price": 1.1013,
+    "profit_rate": -10.83,
+    "updated_kst": "00:13:48"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 33,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796656437011_FFAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "10:13:57",
+      "time_kst": "00:13:57",
+      "symbol": "FFAI",
+      "company_name": "FFAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FFAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796655378900_CCTG_FALSE",
       "track": "TRACK3",
@@ -2552,27 +2573,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.389 < VWAP $0.398)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $0.389 < VWAP $0.398)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: QNME (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $0.389 < VWAP $0.398)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796043649398_QNME_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "08:00:49",
-      "time_kst": "22:00:49",
-      "symbol": "QNME",
-      "company_name": "QNME",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: QNME (NASDAQ)\n- 탈락 사유: 유통주식수 과다(29.32M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
