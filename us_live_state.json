@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 05:54:23",
-  "updated_at_et": "2026-12-07 15:54:23",
-  "updated_epoch_ms": 1796676863733,
+  "updated_at_kst": "2026-12-08 05:55:07",
+  "updated_at_et": "2026-12-07 15:55:07",
+  "updated_epoch_ms": 1796676907675,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "정규장실전",
     "watchlist_count": 0,
-    "orderable_usd": 98.97,
+    "orderable_usd": 99.61,
     "daily_done": false,
-    "holding_symbol": "ICCM",
-    "holding_qty": 73,
-    "avg_price": 1.235,
-    "current_price": 1.23,
-    "profit_rate": -0.4,
-    "updated_kst": "05:54:22"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 0.0,
+    "profit_rate": 0.0,
+    "updated_kst": "05:55:07"
   },
   "stats": {
     "today_total": 17,
@@ -94,7 +94,7 @@
       "catalyst_hint": "📰🏛️ PR+공시 | 6-K(2026-12-07) · IceCure Reports 131% Year-Over-Year Growth in Active U.S. Commercial I",
       "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: ICCM (NASDAQ) | 시총: $7.40M\n- 시가 대비: +24.87% ($1.0650 -> $1.3299)\n- 전일 종가 대비: +40.03% (전일 $0.9497)\n- 1분 거래대금: $287.7K | 누적: $0.69M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (73주 @ 평단 $1.2350)",
+      "trade_action": "🛡️ 손절 청산: 73주 | 매수 $1.2350 → 매도 $1.2300 (-0.40% / -0.37$)",
       "catalyst_type": "PR_SEC"
     },
     {
@@ -3080,6 +3080,17 @@
     }
   ],
   "trades": [
+    {
+      "symbol": "ICCM",
+      "sell_date": "2026-12-07",
+      "sell_time_et": "15:55:06",
+      "qty": 73,
+      "buy_price": 1.235,
+      "sell_price": 1.23,
+      "pnl_pct": -0.4,
+      "pnl_usd": -0.37,
+      "status": "LOSS"
+    },
     {
       "symbol": "RDHL",
       "sell_date": "2026-12-07",
