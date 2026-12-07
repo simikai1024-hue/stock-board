@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:59:57",
-  "updated_at_et": "2026-12-07 08:59:57",
-  "updated_epoch_ms": 1796651997979,
+  "updated_at_kst": "2026-12-07 23:00:57",
+  "updated_at_et": "2026-12-07 09:00:57",
+  "updated_epoch_ms": 1796652057267,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "RDHL",
     "holding_qty": 185,
     "avg_price": 0.6387,
-    "current_price": 0.5455,
-    "profit_rate": -14.59,
-    "updated_kst": "22:59:56"
+    "current_price": 0.5473,
+    "profit_rate": -14.31,
+    "updated_kst": "23:00:55"
   },
   "stats": {
     "today_total": 11,
@@ -3081,17 +3081,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:58:35",
-    "candidates_scanned": 6,
+    "updated_at_kst": "23:00:15",
+    "candidates_scanned": 7,
     "items": [
       {
         "symbol": "YMAT",
         "stage": "HOT",
-        "price": 4.6501,
-        "vwap": 4.6501,
-        "gain_pct": 1092.6,
+        "price": 4.48,
+        "vwap": 4.48,
+        "gain_pct": 1049.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -59.6,
+        "from_high_pct": -61.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.630 < VWAP $8.654)"
@@ -3099,23 +3099,35 @@
       {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.6901,
-        "vwap": 2.6901,
-        "gain_pct": 70.3,
+        "price": 2.59,
+        "vwap": 2.59,
+        "gain_pct": 63.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -29.2,
+        "from_high_pct": -31.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)"
       },
       {
+        "symbol": "TWG",
+        "stage": "HOT",
+        "price": 3.3602,
+        "vwap": 3.3602,
+        "gain_pct": 53.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -9.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +66.5% > +30%)"
+      },
+      {
         "symbol": "SXTC",
         "stage": "WATCH",
-        "price": 4.195,
-        "vwap": 4.195,
-        "gain_pct": 35.3,
+        "price": 4.14,
+        "vwap": 4.14,
+        "gain_pct": 33.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -44.4,
+        "from_high_pct": -45.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3123,11 +3135,11 @@
       {
         "symbol": "PPBT",
         "stage": "WATCH",
-        "price": 1.31,
-        "vwap": 1.31,
-        "gain_pct": 31.0,
+        "price": 1.32,
+        "vwap": 1.32,
+        "gain_pct": 32.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -39.9,
+        "from_high_pct": -39.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
