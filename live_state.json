@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07 09:07:55",
+  "updated_at": "2026-12-07 09:08:26",
   "isi_board": {
-    "updated_at": "2026-12-07 09:07:55",
+    "updated_at": "2026-12-07 09:08:26",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-07",
     "theme_updated_at": "09:07:55",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 1.78,
       "kospi_drop30": -0.75,
       "kosdaq_drop30": -0.56,
-      "checked_at": "09:07:55"
+      "checked_at": "09:08:26"
     },
     "overnight_holding": {
       "active": true,
@@ -263,7 +263,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-07 09:07:55",
+      "updated_at": "2026-12-07 09:08:26",
       "scan_date": "2026-12-04",
       "scan_updated_at": "2026-12-04 19:20:22",
       "holding": {
@@ -604,8 +604,25 @@
       "lab_version": "NO_NEWS_VI_V2",
       "rule_summary": "09:05~13:00 무뉴스·무공시 1차 상승 VI 전수 리스트업 → 종목별 +6% 익절 · -4.5% 손절 · 15:30까지 최고가 추적",
       "today_date": "2026-12-07",
-      "today_count": 0,
-      "today_positions": [],
+      "today_count": 1,
+      "today_positions": [
+        {
+          "status": "HOLDING",
+          "code": "158430",
+          "name": "아톤",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:05)",
+          "money_eok": 210.6,
+          "entry_time": "09:08",
+          "entry_price": 8360,
+          "entry_rate": 18.41,
+          "cur_price": 8360,
+          "peak_price": 8360,
+          "cur_raw_pct": 0.0,
+          "cur_net_pct": -0.23,
+          "max_raw_pct": 0.0,
+          "updated_at": "09:08:10"
+        }
+      ],
       "stats": {
         "total_closed": 70,
         "win_count": 21,
@@ -1258,7 +1275,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-07",
-      "updated_at": "09:07:39",
+      "updated_at": "09:08:24",
       "signal_status": "WAITING",
       "active_signal": null,
       "today_closed": null,
@@ -1277,14 +1294,14 @@
           "vwap": 1232,
           "vwap_gap_pct": 0.24,
           "chg_prev_pct": -1.44,
-          "money_eok": 1068,
-          "inav": 1231.42,
-          "inav_gap_pct": 0.29,
+          "money_eok": 1100,
+          "inav": 1235.97,
+          "inav_gap_pct": -0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 56.5,
+          "pair_money_share_pct": 56.3,
           "flow_surge_mult": 1.34
         },
         "other": {
@@ -1298,17 +1315,17 @@
           "prev_close": 82330,
           "high_price": 84130,
           "low_price": 83310,
-          "vwap": 83752,
-          "vwap_gap_pct": -0.1,
+          "vwap": 83746,
+          "vwap_gap_pct": -0.09,
           "chg_prev_pct": 1.63,
-          "money_eok": 822,
-          "inav": 83905.84,
-          "inav_gap_pct": -0.28,
+          "money_eok": 855,
+          "inav": 83579.55,
+          "inav_gap_pct": 0.11,
           "above_vwap": false,
           "is_bull_candle": false,
-          "morn_above_pct": 100.0,
-          "day_above_pct": 100.0,
-          "pair_money_share_pct": 43.5,
+          "morn_above_pct": 0.0,
+          "day_above_pct": 0.0,
+          "pair_money_share_pct": 43.7,
           "flow_surge_mult": 0.75
         }
       },
@@ -1319,23 +1336,23 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2645,
+          "cur_price": 2660,
           "open_price": 2655,
           "prev_close": 2695,
-          "high_price": 2660,
+          "high_price": 2665,
           "low_price": 2625,
-          "vwap": 2640,
-          "vwap_gap_pct": 0.19,
-          "chg_prev_pct": -1.86,
-          "money_eok": 230,
-          "inav": 2646.34,
-          "inav_gap_pct": -0.05,
+          "vwap": 2641,
+          "vwap_gap_pct": 0.72,
+          "chg_prev_pct": -1.3,
+          "money_eok": 239,
+          "inav": 2658.39,
+          "inav_gap_pct": 0.06,
           "above_vwap": true,
-          "is_bull_candle": false,
+          "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 29.6,
-          "flow_surge_mult": 1.34
+          "pair_money_share_pct": 29.4,
+          "flow_surge_mult": 1.33
         },
         "other": {
           "code": "229200",
@@ -1343,23 +1360,23 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 11820,
+          "cur_price": 11780,
           "open_price": 11795,
           "prev_close": 11605,
           "high_price": 11915,
-          "low_price": 11795,
-          "vwap": 11863,
-          "vwap_gap_pct": -0.36,
-          "chg_prev_pct": 1.85,
-          "money_eok": 546,
-          "inav": 11887.64,
-          "inav_gap_pct": -0.57,
+          "low_price": 11755,
+          "vwap": 11860,
+          "vwap_gap_pct": -0.67,
+          "chg_prev_pct": 1.51,
+          "money_eok": 574,
+          "inav": 11806.54,
+          "inav_gap_pct": -0.22,
           "above_vwap": false,
-          "is_bull_candle": true,
+          "is_bull_candle": false,
           "morn_above_pct": 0.0,
           "day_above_pct": 0.0,
-          "pair_money_share_pct": 70.4,
-          "flow_surge_mult": 0.9
+          "pair_money_share_pct": 70.6,
+          "flow_surge_mult": 0.91
         }
       },
       "macro_news": {
@@ -1422,14 +1439,14 @@
           "vwap": 1232,
           "vwap_gap_pct": 0.24,
           "chg_prev_pct": -1.44,
-          "money_eok": 1068,
-          "inav": 1231.42,
-          "inav_gap_pct": 0.29,
+          "money_eok": 1100,
+          "inav": 1235.97,
+          "inav_gap_pct": -0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 56.5,
+          "pair_money_share_pct": 56.3,
           "flow_surge_mult": 1.34
         },
         "line1": "외국인이 코스피 -996억(코스닥 +115억) 순매도 우위 중이며, 미 나스닥(-2.37%)·반도체(-6.40%) 및 원/달러 1,317.0원(-4.0원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
@@ -1747,7 +1764,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-07 09:07:55",
+    "updated_at": "2026-12-07 09:08:26",
     "stats": {
       "total_closed": 27,
       "win_count": 11,
@@ -2502,7 +2519,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-07 09:07:55",
+    "updated_at": "2026-12-07 09:08:26",
     "stats": {
       "cooked_count": 26,
       "finalized_count": 26,
@@ -6433,7 +6450,7 @@
     ]
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-07 09:07:55",
+    "updated_at": "2026-12-07 09:08:26",
     "deprecated": true,
     "stats": {},
     "days": []
