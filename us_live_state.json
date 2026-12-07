@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 23:35:46",
-  "updated_at_et": "2026-12-07 09:35:46",
-  "updated_epoch_ms": 1796654146014,
+  "updated_at_kst": "2026-12-07 23:36:28",
+  "updated_at_et": "2026-12-07 09:36:28",
+  "updated_epoch_ms": 1796654188673,
   "analyzing": {
     "active": false
   },
@@ -19,12 +19,12 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:35:30"
+    "updated_kst": "23:36:14"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
-    "today_buy": 1,
+    "today_buy": 2,
     "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796654188352_ICCM_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "09:36:28",
+      "time_kst": "23:36:28",
+      "symbol": "ICCM",
+      "company_name": "ICCM",
+      "exchange": "ND",
+      "price": 1.3299,
+      "gain_pct": 24.87,
+      "mcap_m": 7.4,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +24.9% · 전일대비 +40.0% (VWAP $1.24↑) | 1분대금 $288K | 누적 $0.69M | 당일 SEC 공시 확인(6-K @ 08:40 ET · 14일 유증 0건)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: ICCM (NASDAQ) | 시총: $7.40M\n- 시가 대비: +24.87% ($1.0650 -> $1.3299)\n- 전일 종가 대비: +40.03% (전일 $0.9497)\n- 1분 거래대금: $287.7K | 누적: $0.69M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796654144488_ZYN_FALSE",
       "track": "TRACK3",
@@ -2551,27 +2572,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZYN (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.030 <= 시가 $10.200)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795799861291_RETO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "12:17:41",
-      "time_kst": "02:17:41",
-      "symbol": "RETO",
-      "company_name": "RETO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +32.2% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +32.2% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RETO (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +32.2% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
