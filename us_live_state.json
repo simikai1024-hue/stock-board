@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 03:09:37",
-  "updated_at_et": "2026-12-07 13:09:37",
-  "updated_epoch_ms": 1796666977861,
+  "updated_at_kst": "2026-12-08 03:10:35",
+  "updated_at_et": "2026-12-07 13:10:35",
+  "updated_epoch_ms": 1796667035258,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.251,
-    "profit_rate": 1.3,
-    "updated_kst": "03:09:36"
+    "current_price": 1.26,
+    "profit_rate": 2.02,
+    "updated_kst": "03:10:33"
   },
   "stats": {
     "today_total": 17,
@@ -3093,44 +3093,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:08:40",
+    "updated_at_kst": "03:10:15",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "WATCH",
-        "price": 0.8627,
-        "vwap": 0.6889,
-        "gain_pct": 37.8,
-        "vs_vwap_pct": 25.2,
-        "from_high_pct": -13.7,
+        "price": 0.8726,
+        "vwap": 0.6906,
+        "gain_pct": 39.4,
+        "vs_vwap_pct": 26.4,
+        "from_high_pct": -12.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.800 < VWAP $0.809)"
       },
       {
-        "symbol": "ICCM",
-        "stage": "WATCH",
-        "price": 1.2601,
-        "vwap": 1.27,
-        "gain_pct": 34.1,
-        "vs_vwap_pct": -0.8,
-        "from_high_pct": -17.6,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
-        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +24.9% · 전일대비 +40.0"
-      },
-      {
         "symbol": "ZYN",
         "stage": "WATCH",
-        "price": 0.3679,
+        "price": 0.3607,
         "vwap": 0.3595,
-        "gain_pct": 49.3,
-        "vs_vwap_pct": 2.3,
-        "from_high_pct": -44.3,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 80,
+        "gain_pct": 46.4,
+        "vs_vwap_pct": 0.3,
+        "from_high_pct": -17.3,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 77,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
+      },
+      {
+        "symbol": "ICCM",
+        "stage": "WATCH",
+        "price": 1.255,
+        "vwap": 1.2699,
+        "gain_pct": 33.5,
+        "vs_vwap_pct": -1.2,
+        "from_high_pct": -18.0,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +24.9% · 전일대비 +40.0"
       }
     ]
   }
