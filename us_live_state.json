@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:02:00",
-  "updated_at_et": "2026-12-07 08:02:00",
-  "updated_epoch_ms": 1796648520079,
+  "updated_at_kst": "2026-12-07 22:02:56",
+  "updated_at_et": "2026-12-07 08:02:56",
+  "updated_epoch_ms": 1796648576299,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:01:58"
+    "updated_kst": "22:02:55"
   },
   "stats": {
     "today_total": 5,
@@ -3083,17 +3083,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:01:00",
+    "updated_at_kst": "22:02:35",
     "candidates_scanned": 3,
     "items": [
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 6.46,
-        "vwap": 6.46,
-        "gain_pct": 108.4,
+        "price": 6.48,
+        "vwap": 6.48,
+        "gain_pct": 109.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.4,
+        "from_high_pct": -14.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3101,14 +3101,26 @@
       {
         "symbol": "POAS",
         "stage": "WATCH",
-        "price": 2.29,
-        "vwap": 2.29,
-        "gain_pct": 44.9,
+        "price": 2.28,
+        "vwap": 2.28,
+        "gain_pct": 44.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -39.7,
+        "from_high_pct": -40.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "PPBT",
+        "stage": "WATCH",
+        "price": 1.3097,
+        "vwap": 1.3097,
+        "gain_pct": 31.0,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -39.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
       }
     ]
   }
