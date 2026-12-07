@@ -1,20 +1,20 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07 09:34:14",
+  "updated_at": "2026-12-07 09:35:31",
   "isi_board": {
-    "updated_at": "2026-12-07 09:34:14",
+    "updated_at": "2026-12-07 09:35:31",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-07",
     "theme_updated_at": "09:34:14",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
-      "detail": "코스피 30분 급락 -1.83% · 코스닥 30분 급락 -2.17%",
-      "kospi_pct": -0.15,
-      "kosdaq_pct": 0.17,
-      "kospi_drop30": -1.83,
-      "kosdaq_drop30": -2.17,
-      "checked_at": "09:34:14"
+      "detail": "코스피 30분 급락 -1.97% · 코스닥 30분 급락 -2.36%",
+      "kospi_pct": -0.29,
+      "kosdaq_pct": -0.02,
+      "kospi_drop30": -1.97,
+      "kosdaq_drop30": -2.36,
+      "checked_at": "09:35:31"
     },
     "overnight_holding": {
       "active": true,
@@ -289,7 +289,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-07 09:34:14",
+      "updated_at": "2026-12-07 09:35:31",
       "scan_date": "2026-12-04",
       "scan_updated_at": "2026-12-04 19:20:22",
       "holding": {
@@ -504,12 +504,12 @@
         "name": "파수AI",
         "theme_name": "🔥 [보안주(정보)] 테마동반",
         "open_pct": 0.0,
-        "cur_price": 10520,
-        "cur_rate": 4.26,
-        "vwap_price": 10234,
+        "cur_price": 10490,
+        "cur_rate": 3.96,
+        "vwap_price": 10236,
         "vwap_stay_pct": 100.0,
-        "money_eok": 93.5,
-        "updated_at": "09:33:49"
+        "money_eok": 94.7,
+        "updated_at": "09:35:27"
       },
       "active_pos": null,
       "today_closed": null,
@@ -644,7 +644,7 @@
       "today_count": 6,
       "today_positions": [
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "025770",
           "name": "한국정보통신",
           "vi_tag": "⚡ 무뉴스 정적VI (09:31)",
@@ -652,12 +652,16 @@
           "entry_time": "09:34",
           "entry_price": 9000,
           "entry_rate": 11.66,
-          "cur_price": 9000,
-          "peak_price": 9000,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
-          "max_raw_pct": 0.0,
-          "updated_at": "09:34:04"
+          "cur_price": 9560,
+          "peak_price": 9560,
+          "cur_raw_pct": 6.22,
+          "cur_net_pct": 5.99,
+          "max_raw_pct": 6.22,
+          "updated_at": "09:35:27",
+          "exit_time": "09:35",
+          "exit_price": 9560,
+          "net_pnl_pct": 5.99,
+          "exit_reason": "🎯 +6.0% 칼익절"
         },
         {
           "status": "DONE",
@@ -669,10 +673,10 @@
           "entry_price": 4225,
           "entry_rate": 14.19,
           "cur_price": 4565,
-          "peak_price": 4690,
+          "peak_price": 4710,
           "cur_raw_pct": 8.05,
           "cur_net_pct": 7.82,
-          "max_raw_pct": 11.01,
+          "max_raw_pct": 11.48,
           "updated_at": "09:31:21",
           "exit_time": "09:31",
           "exit_price": 4565,
@@ -688,12 +692,12 @@
           "entry_time": "09:22",
           "entry_price": 44575,
           "entry_rate": 9.25,
-          "cur_price": 43950,
+          "cur_price": 43800,
           "peak_price": 44575,
-          "cur_raw_pct": -1.4,
-          "cur_net_pct": -1.63,
+          "cur_raw_pct": -1.74,
+          "cur_net_pct": -1.97,
           "max_raw_pct": 0.0,
-          "updated_at": "09:34:04"
+          "updated_at": "09:35:27"
         },
         {
           "status": "HOLDING",
@@ -704,12 +708,12 @@
           "entry_time": "09:17",
           "entry_price": 8900,
           "entry_rate": 19.46,
-          "cur_price": 8640,
+          "cur_price": 8590,
           "peak_price": 9140,
-          "cur_raw_pct": -2.92,
-          "cur_net_pct": -3.15,
+          "cur_raw_pct": -3.48,
+          "cur_net_pct": -3.71,
           "max_raw_pct": 2.7,
-          "updated_at": "09:34:04"
+          "updated_at": "09:35:27"
         },
         {
           "status": "HOLDING",
@@ -720,12 +724,12 @@
           "entry_time": "09:13",
           "entry_price": 15810,
           "entry_rate": 18.25,
-          "cur_price": 16080,
+          "cur_price": 16240,
           "peak_price": 16510,
-          "cur_raw_pct": 1.71,
-          "cur_net_pct": 1.48,
+          "cur_raw_pct": 2.72,
+          "cur_net_pct": 2.49,
           "max_raw_pct": 4.43,
-          "updated_at": "09:34:04"
+          "updated_at": "09:35:27"
         },
         {
           "status": "HOLDING",
@@ -736,22 +740,38 @@
           "entry_time": "09:08",
           "entry_price": 8360,
           "entry_rate": 18.41,
-          "cur_price": 8300,
+          "cur_price": 8100,
           "peak_price": 8500,
-          "cur_raw_pct": -0.72,
-          "cur_net_pct": -0.95,
+          "cur_raw_pct": -3.11,
+          "cur_net_pct": -3.34,
           "max_raw_pct": 1.67,
-          "updated_at": "09:34:04"
+          "updated_at": "09:35:27"
         }
       ],
       "stats": {
-        "total_closed": 71,
-        "win_count": 22,
+        "total_closed": 72,
+        "win_count": 23,
         "loss_count": 49,
-        "win_rate_pct": 31.0,
-        "sum_return_pct": -98.49
+        "win_rate_pct": 31.9,
+        "sum_return_pct": -92.5
       },
       "history": [
+        {
+          "date": "2026-12-07",
+          "weekday": "월",
+          "code": "025770",
+          "name": "한국정보통신",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:31)",
+          "entry_time": "09:34",
+          "exit_time": "09:35",
+          "entry_price": 9000,
+          "exit_price": 9560,
+          "peak_price": 9560,
+          "max_raw_pct": 6.22,
+          "net_pnl_pct": 5.99,
+          "exit_reason": "🎯 +6.0% 칼익절",
+          "status": "WIN"
+        },
         {
           "date": "2026-12-07",
           "weekday": "월",
@@ -762,8 +782,8 @@
           "exit_time": "09:31",
           "entry_price": 4225,
           "exit_price": 4565,
-          "peak_price": 4690,
-          "max_raw_pct": 11.01,
+          "peak_price": 4710,
+          "max_raw_pct": 11.48,
           "net_pnl_pct": 7.82,
           "exit_reason": "🎯 +6.0% 칼익절",
           "status": "WIN"
@@ -1375,28 +1395,12 @@
           "net_pnl_pct": -5.1,
           "exit_reason": "🛡️ -4.5% 손절",
           "status": "LOSS"
-        },
-        {
-          "date": "2026-12-01",
-          "weekday": "화",
-          "code": "443670",
-          "name": "에스피소프트",
-          "vi_tag": "⚡ 무뉴스 정적VI (09:04)",
-          "entry_time": "09:07",
-          "exit_time": "09:13",
-          "entry_price": 6110,
-          "exit_price": 5760,
-          "peak_price": 6110,
-          "max_raw_pct": 0.0,
-          "net_pnl_pct": -5.96,
-          "exit_reason": "🛡️ -4.5% 손절",
-          "status": "LOSS"
         }
       ]
     },
     "index_radar": {
       "today_date": "2026-12-07",
-      "updated_at": "09:33:42",
+      "updated_at": "09:35:30",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "114800",
@@ -1410,13 +1414,13 @@
         "entry_time": "09:30",
         "entry_price": 1257,
         "vwap_at_entry": 1242,
-        "vwap": 1243,
-        "vwap_gap_pct": 1.21,
+        "vwap": 1244,
+        "vwap_gap_pct": 1.13,
         "stop_loss_px": 1226,
         "cur_price": 1258,
         "cur_net_pct": 0.04,
         "max_raw_pct": 0.16,
-        "updated_at": "09:33:42"
+        "updated_at": "09:35:30"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1431,12 +1435,12 @@
           "prev_close": 1253,
           "high_price": 1260,
           "low_price": 1227,
-          "vwap": 1243,
-          "vwap_gap_pct": 1.21,
+          "vwap": 1244,
+          "vwap_gap_pct": 1.13,
           "chg_prev_pct": 0.4,
-          "money_eok": 3429,
-          "inav": 1256.41,
-          "inav_gap_pct": 0.13,
+          "money_eok": 3543,
+          "inav": 1258.72,
+          "inav_gap_pct": -0.06,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1450,17 +1454,17 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 82130,
+          "cur_price": 82090,
           "open_price": 84000,
           "prev_close": 82330,
           "high_price": 84130,
-          "low_price": 82035,
-          "vwap": 83036,
-          "vwap_gap_pct": -1.09,
-          "chg_prev_pct": -0.24,
-          "money_eok": 2886,
-          "inav": 82240.95,
-          "inav_gap_pct": -0.13,
+          "low_price": 81980,
+          "vwap": 83004,
+          "vwap_gap_pct": -1.1,
+          "chg_prev_pct": -0.29,
+          "money_eok": 2985,
+          "inav": 82074.44,
+          "inav_gap_pct": 0.02,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
@@ -1476,23 +1480,23 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2700,
+          "cur_price": 2705,
           "open_price": 2655,
           "prev_close": 2695,
-          "high_price": 2705,
+          "high_price": 2710,
           "low_price": 2625,
-          "vwap": 2657,
-          "vwap_gap_pct": 1.62,
-          "chg_prev_pct": 0.19,
-          "money_eok": 592,
-          "inav": 2701.94,
-          "inav_gap_pct": -0.07,
+          "vwap": 2659,
+          "vwap_gap_pct": 1.73,
+          "chg_prev_pct": 0.37,
+          "money_eok": 613,
+          "inav": 2711.21,
+          "inav_gap_pct": -0.23,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
-          "day_above_pct": 92.9,
-          "pair_money_share_pct": 30.1,
-          "flow_surge_mult": 1.36
+          "day_above_pct": 93.1,
+          "pair_money_share_pct": 30.3,
+          "flow_surge_mult": 1.37
         },
         "other": {
           "code": "229200",
@@ -1500,35 +1504,35 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 11590,
+          "cur_price": 11585,
           "open_price": 11795,
           "prev_close": 11605,
           "high_price": 11915,
-          "low_price": 11590,
-          "vwap": 11786,
+          "low_price": 11570,
+          "vwap": 11781,
           "vwap_gap_pct": -1.66,
-          "chg_prev_pct": -0.13,
-          "money_eok": 1373,
-          "inav": 11634.51,
-          "inav_gap_pct": -0.38,
+          "chg_prev_pct": -0.17,
+          "money_eok": 1409,
+          "inav": 11603.76,
+          "inav_gap_pct": -0.16,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 3.8,
-          "day_above_pct": 3.7,
-          "pair_money_share_pct": 69.9,
+          "day_above_pct": 3.2,
+          "pair_money_share_pct": 69.7,
           "flow_surge_mult": 0.9
         }
       },
       "macro_news": {
         "bizdate": "20261207",
-        "kospi_foreign_eok": -2817,
-        "kospi_inst_eok": 3172,
-        "kospi_personal_eok": -850,
-        "kosdaq_foreign_eok": 193,
-        "kosdaq_inst_eok": -4,
-        "usdkrw": 1315.9,
-        "usdkrw_chg": -5.1,
-        "usdkrw_pct": -0.39,
+        "kospi_foreign_eok": -2787,
+        "kospi_inst_eok": 3347,
+        "kospi_personal_eok": -1104,
+        "kosdaq_foreign_eok": 159,
+        "kosdaq_inst_eok": 8,
+        "usdkrw": 1317.0,
+        "usdkrw_chg": -4.0,
+        "usdkrw_pct": -0.3,
         "nasdaq_pct": -2.37,
         "sox_pct": -6.4,
         "macro_score": -2,
@@ -1538,25 +1542,25 @@
         "news_label": "경계·하방 재료 우위",
         "headlines": [
           {
+            "title": "삼전닉스 상승폭 반납…美 반도체주 급락 속 방향성 탐색[핫종목]",
+            "press": "뉴스1",
+            "time": "09:25",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/421/0009329816"
+          },
+          {
+            "title": "1.9% 상승 출발한 코스피…美 AI 악재에 오름폭 대부분 반납",
+            "press": "조선비즈",
+            "time": "09:25",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/366/0001209814"
+          },
+          {
             "title": "비트코인 급락…연말 목표가도 ‘뚝’[코인뉴스]",
             "press": "데일리안",
             "time": "09:22",
             "tone": "DN",
             "url": "https://n.news.naver.com/mnews/article/119/0003163209"
-          },
-          {
-            "title": "'오픈AI 악재'에 개미들 비명 터졌는데…또 삼전닉스에 날아든 '희소식'",
-            "press": "한국경제TV",
-            "time": "09:20",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/215/0001275221"
-          },
-          {
-            "title": "“금리 인상 끝 보인다”…한투證, 반도체·바이오·2차전지 주목",
-            "press": "디지털데일리",
-            "time": "09:13",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/138/0002251154"
           }
         ]
       },
@@ -1576,12 +1580,12 @@
           "prev_close": 1253,
           "high_price": 1260,
           "low_price": 1227,
-          "vwap": 1243,
-          "vwap_gap_pct": 1.21,
+          "vwap": 1244,
+          "vwap_gap_pct": 1.13,
           "chg_prev_pct": 0.4,
-          "money_eok": 3429,
-          "inav": 1256.41,
-          "inav_gap_pct": 0.13,
+          "money_eok": 3543,
+          "inav": 1258.72,
+          "inav_gap_pct": -0.06,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1589,7 +1593,7 @@
           "pair_money_share_pct": 54.3,
           "flow_surge_mult": 1.29
         },
-        "line1": "외국인이 코스피 -2,817억(코스닥 +193억) 대량 순매도 출회 중이며, 미 나스닥(-2.37%)·반도체(-6.40%) 및 원/달러 1,315.9원(-5.1원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,787억(코스닥 +159억) 대량 순매도 출회 중이며, 미 나스닥(-2.37%)·반도체(-6.40%) 및 원/달러 1,317.0원(-4.0원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 평소 대비 1.29배 자금이 집중되며 당일 VWAP 상단 체류 100%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1904,7 +1908,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-07 09:34:14",
+    "updated_at": "2026-12-07 09:35:31",
     "stats": {
       "total_closed": 27,
       "win_count": 11,
@@ -2659,7 +2663,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-07 09:34:14",
+    "updated_at": "2026-12-07 09:35:31",
     "stats": {
       "cooked_count": 26,
       "finalized_count": 26,
@@ -6590,7 +6594,7 @@
     ]
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-07 09:34:14",
+    "updated_at": "2026-12-07 09:35:31",
     "deprecated": true,
     "stats": {},
     "days": []
