@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 00:13:57",
-  "updated_at_et": "2026-12-07 10:13:57",
-  "updated_epoch_ms": 1796656437349,
+  "updated_at_kst": "2026-12-08 00:14:47",
+  "updated_at_et": "2026-12-07 10:14:47",
+  "updated_epoch_ms": 1796656487998,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.1013,
-    "profit_rate": -10.83,
-    "updated_kst": "00:13:48"
+    "current_price": 1.06,
+    "profit_rate": -14.17,
+    "updated_kst": "00:14:47"
   },
   "stats": {
     "today_total": 17,
@@ -3093,20 +3093,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:12:50",
-    "candidates_scanned": 11,
+    "updated_at_kst": "00:14:29",
+    "candidates_scanned": 12,
     "items": [
       {
-        "symbol": "ZYN",
-        "stage": "WATCH",
-        "price": 0.3683,
-        "vwap": 0.3611,
-        "gain_pct": 49.5,
-        "vs_vwap_pct": 2.0,
-        "from_high_pct": -15.5,
+        "symbol": "FFAI",
+        "stage": "HOT",
+        "price": 0.1671,
+        "vwap": 0.1315,
+        "gain_pct": 55.4,
+        "vs_vwap_pct": 27.1,
+        "from_high_pct": -0.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
+        "symbol": "ZYN",
+        "stage": "HOT",
+        "price": 0.3697,
+        "vwap": 0.3611,
+        "gain_pct": 50.0,
+        "vs_vwap_pct": 2.4,
+        "from_high_pct": -44.0,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
+      },
+      {
+        "symbol": "SXTC",
+        "stage": "WATCH",
+        "price": 4.8845,
+        "vwap": 4.6681,
+        "gain_pct": 39.6,
+        "vs_vwap_pct": 4.6,
+        "from_high_pct": -35.3,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
