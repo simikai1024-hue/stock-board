@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-08 01:13:48",
-  "updated_at_et": "2026-12-07 11:13:48",
-  "updated_epoch_ms": 1796660028076,
+  "updated_at_kst": "2026-12-08 01:14:44",
+  "updated_at_et": "2026-12-07 11:14:44",
+  "updated_epoch_ms": 1796660084468,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "ICCM",
     "holding_qty": 73,
     "avg_price": 1.235,
-    "current_price": 1.2088,
-    "profit_rate": -2.12,
-    "updated_kst": "01:13:46"
+    "current_price": 1.215,
+    "profit_rate": -1.62,
+    "updated_kst": "01:14:44"
   },
   "stats": {
     "today_total": 17,
@@ -3093,20 +3093,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:12:32",
+    "updated_at_kst": "01:14:08",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "TWG",
         "stage": "HOT",
-        "price": 2.935,
-        "vwap": 2.8656,
-        "gain_pct": 72.6,
-        "vs_vwap_pct": 2.4,
-        "from_high_pct": -21.1,
+        "price": 2.9596,
+        "vwap": 2.8657,
+        "gain_pct": 74.1,
+        "vs_vwap_pct": 3.3,
+        "from_high_pct": -20.4,
         "hold_15m_pct": 87,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +66.5% > +30%)"
+      },
+      {
+        "symbol": "ZYN",
+        "stage": "WATCH",
+        "price": 0.3679,
+        "vwap": 0.3594,
+        "gain_pct": 49.3,
+        "vs_vwap_pct": 2.4,
+        "from_high_pct": -44.3,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +44.6% > +30%)"
       }
     ]
   }
