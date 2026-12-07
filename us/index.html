@@ -337,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v36 LIVE</span>
+      <span class="ver-pill">v37 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -515,7 +515,7 @@ function isTrack3Row(v) {
 function getCatType(v) {
   const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
   // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
-  if (/유증|424B/i.test(txt)) return "OFFERING";
+  if (/유증\s*차단|최근\s*\d+일\s*유증\s*차단|424B/i.test(txt)) return "OFFERING";
   if (/유통주식|유통\s*초과|Float/i.test(txt)) {
     if (/당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt)) return "SEC_FLOAT";
     return "FLOAT_OVER";
@@ -868,7 +868,7 @@ function renderVwapRadar(state) {
     const px = Number(it.price || 0);
     const rawNote = String(it.note || "");
     const note = rawNote.replace(/</g, "&lt;");
-    const hasSec = /당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(rawNote) && !/유증|424B|공시\s*없음|8-K\/6-K\s*없음|미확인/i.test(rawNote);
+    const hasSec = /당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(rawNote) && !/유증\s*차단|424B|공시\s*없음|8-K\/6-K\s*없음|미확인/i.test(rawNote);
     const secTag = hasSec
       ? `<span class="cat-badge cat-sec-hit">🏛️ SEC 공시</span>`
       : `<span class="cat-badge cat-muted">공시없음</span>`;
