@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 23:02:51",
-  "updated_at_et": "2026-12-07 09:02:51",
-  "updated_epoch_ms": 1796652171750,
+  "updated_at_kst": "2026-12-07 23:03:01",
+  "updated_at_et": "2026-12-07 09:03:01",
+  "updated_epoch_ms": 1796652181757,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "23:02:50"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 10,
+    "today_false": 11,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 36,
-    "total_false": 114,
+    "total_buy": 35,
+    "total_false": 115,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796652181435_CHGA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "09:03:01",
+      "time_kst": "23:03:01",
+      "symbol": "CHGA",
+      "company_name": "CHGA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CHGA (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796651936351_TWG_FALSE",
       "track": "TRACK3",
@@ -2552,27 +2573,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MNDR (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +54.5% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795790204865_DCX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "09:36:44",
-      "time_kst": "23:36:44",
-      "symbol": "DCX",
-      "company_name": "DCX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 당일 SEC 공시 존재(6-K 2026-11-27 — 트랙1 전담)",
-      "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(6-K 2026-11-27 — 트랙1 전담)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DCX (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(6-K 2026-11-27 — 트랙1 전담)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
