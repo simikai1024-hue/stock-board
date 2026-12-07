@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-07",
-  "updated_at_kst": "2026-12-07 22:30:58",
-  "updated_at_et": "2026-12-07 08:30:58",
-  "updated_epoch_ms": 1796650258020,
+  "updated_at_kst": "2026-12-07 22:31:33",
+  "updated_at_et": "2026-12-07 08:31:33",
+  "updated_epoch_ms": 1796650293971,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:30:38"
+    "updated_kst": "22:31:19"
   },
   "stats": {
-    "today_total": 8,
+    "today_total": 9,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 36,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796650293653_POAS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-07",
+      "weekday_kr": "월",
+      "time_et": "08:31:33",
+      "time_kst": "22:31:33",
+      "symbol": "POAS",
+      "company_name": "POAS",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: POAS (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.532 <= 시가 $2.670)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796650257677_INTZ_FALSE",
       "track": "TRACK3",
@@ -2554,27 +2575,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NUR (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.93M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1795785420443_UFG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-27",
-      "weekday_kr": "금",
-      "time_et": "08:17:00",
-      "time_kst": "22:17:00",
-      "symbol": "UFG",
-      "company_name": "UFG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.870 < VWAP $2.916)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $2.870 < VWAP $2.916)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UFG (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $2.870 < VWAP $2.916)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3081,17 +3081,17 @@
   ],
   "trades": [],
   "vwap_radar": {
-    "updated_at_kst": "22:29:39",
-    "candidates_scanned": 4,
+    "updated_at_kst": "22:31:19",
+    "candidates_scanned": 5,
     "items": [
       {
         "symbol": "YMAT",
         "stage": "HOT",
-        "price": 5.9397,
-        "vwap": 5.9397,
-        "gain_pct": 1423.4,
+        "price": 6.205,
+        "vwap": 6.205,
+        "gain_pct": 1491.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -48.4,
+        "from_high_pct": -46.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.630 < VWAP $8.654)"
@@ -3099,11 +3099,11 @@
       {
         "symbol": "POAS",
         "stage": "HOT",
-        "price": 2.63,
-        "vwap": 2.63,
-        "gain_pct": 66.5,
+        "price": 2.64,
+        "vwap": 2.64,
+        "gain_pct": 67.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.8,
+        "from_high_pct": -30.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3111,11 +3111,11 @@
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 4.85,
-        "vwap": 4.85,
-        "gain_pct": 56.5,
+        "price": 4.78,
+        "vwap": 4.78,
+        "gain_pct": 54.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -35.8,
+        "from_high_pct": -36.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3123,11 +3123,11 @@
       {
         "symbol": "PPBT",
         "stage": "WATCH",
-        "price": 1.3199,
-        "vwap": 1.3199,
-        "gain_pct": 32.0,
+        "price": 1.3303,
+        "vwap": 1.3303,
+        "gain_pct": 33.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -39.5,
+        "from_high_pct": -39.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)"
