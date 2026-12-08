@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 21:13:50",
-  "updated_at_et": "2026-12-08 07:13:50",
-  "updated_epoch_ms": 1796732030297,
+  "updated_at_kst": "2026-12-08 21:14:36",
+  "updated_at_et": "2026-12-08 07:14:36",
+  "updated_epoch_ms": 1796732076342,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:13:49"
+    "updated_kst": "21:14:33"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 32,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796732074793_FGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "07:14:34",
+      "time_kst": "21:14:34",
+      "symbol": "FGL",
+      "company_name": "FGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796731608302_CHGA_FALSE",
       "track": "TRACK3",
@@ -2552,27 +2573,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796045371895_HCAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "08:29:31",
-      "time_kst": "22:29:31",
-      "symbol": "HCAI",
-      "company_name": "HCAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
