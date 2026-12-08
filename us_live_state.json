@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 22:16:42",
-  "updated_at_et": "2026-12-08 08:16:42",
-  "updated_epoch_ms": 1796735802281,
+  "updated_at_kst": "2026-12-08 22:17:43",
+  "updated_at_et": "2026-12-08 08:17:43",
+  "updated_epoch_ms": 1796735863748,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:16:40"
+    "updated_kst": "22:17:43"
   },
   "stats": {
     "today_total": 7,
@@ -3101,32 +3101,20 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:15:23",
+    "updated_at_kst": "22:17:00",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "HOT",
-        "price": 1.2184,
-        "vwap": 1.2184,
-        "gain_pct": 94.6,
+        "price": 1.23,
+        "vwap": 1.23,
+        "gain_pct": 96.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -24.3,
+        "from_high_pct": -23.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)"
-      },
-      {
-        "symbol": "IMCC",
-        "stage": "WATCH",
-        "price": 0.4868,
-        "vwap": 0.4868,
-        "gain_pct": 33.3,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
