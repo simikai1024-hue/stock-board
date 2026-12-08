@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 04:32:51",
-  "updated_at_et": "2026-12-08 14:32:51",
-  "updated_epoch_ms": 1796758371859,
+  "updated_at_kst": "2026-12-09 04:33:55",
+  "updated_at_et": "2026-12-08 14:33:55",
+  "updated_epoch_ms": 1796758435492,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:32:51"
+    "updated_kst": "04:33:54"
   },
   "stats": {
     "today_total": 17,
@@ -3096,17 +3096,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:31:28",
+    "updated_at_kst": "04:33:14",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "MYSE",
         "stage": "HOT",
-        "price": 1.2312,
-        "vwap": 1.0237,
-        "gain_pct": 81.9,
-        "vs_vwap_pct": 20.3,
-        "from_high_pct": -6.7,
+        "price": 1.2212,
+        "vwap": 1.0241,
+        "gain_pct": 80.4,
+        "vs_vwap_pct": 19.2,
+        "from_high_pct": -7.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3114,14 +3114,26 @@
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4363,
-        "vwap": 0.4023,
-        "gain_pct": 40.9,
-        "vs_vwap_pct": 8.5,
-        "from_high_pct": -20.2,
+        "price": 0.4394,
+        "vwap": 0.4024,
+        "gain_pct": 41.9,
+        "vs_vwap_pct": 9.2,
+        "from_high_pct": -19.7,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "FAMI",
+        "stage": "WATCH",
+        "price": 0.403,
+        "vwap": 0.3744,
+        "gain_pct": 296.7,
+        "vs_vwap_pct": 7.6,
+        "from_high_pct": -19.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
       }
     ]
   }
