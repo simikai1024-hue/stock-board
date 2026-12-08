@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 21:06:48",
-  "updated_at_et": "2026-12-08 07:06:48",
-  "updated_epoch_ms": 1796731608619,
+  "updated_at_kst": "2026-12-08 21:07:48",
+  "updated_at_et": "2026-12-08 07:07:48",
+  "updated_epoch_ms": 1796731668189,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:06:47"
+    "updated_kst": "21:07:46"
   },
   "stats": {
     "today_total": 3,
@@ -3102,8 +3102,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:05:19",
-    "candidates_scanned": 1,
-    "items": []
+    "updated_at_kst": "21:07:06",
+    "candidates_scanned": 2,
+    "items": [
+      {
+        "symbol": "CHGA",
+        "stage": "HOT",
+        "price": 1.4003,
+        "vwap": 1.4003,
+        "gain_pct": 123.7,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -13.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)"
+      }
+    ]
   }
 }
