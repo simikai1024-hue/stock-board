@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08 15:20:33",
+  "updated_at": "2026-12-08 15:25:41",
   "isi_board": {
-    "updated_at": "2026-12-08 15:20:33",
+    "updated_at": "2026-12-08 15:25:41",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-08",
-    "theme_updated_at": "15:20:32",
+    "theme_updated_at": "15:25:41",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 3.03,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:20:33"
+      "checked_at": "15:25:41"
     },
     "overnight_holding": {
       "active": false
@@ -32,7 +32,7 @@
           "rate": 27.5,
           "money_eok": 270,
           "vwap": 15714,
-          "vol_ratio": 2323,
+          "vol_ratio": 2351,
           "upper_wick": 4.7,
           "prog_money": 0
         },
@@ -43,7 +43,7 @@
           "rate": 6.6,
           "money_eok": 198,
           "vwap": 25282,
-          "vol_ratio": 210,
+          "vol_ratio": 211,
           "upper_wick": 7.7,
           "prog_money": 46
         },
@@ -55,7 +55,7 @@
             "rate": 27.5,
             "money_eok": 270,
             "vwap": 15714,
-            "vol_ratio": 2323,
+            "vol_ratio": 2351,
             "upper_wick": 4.7,
             "prog_money": 0,
             "is_our_leader": true,
@@ -94,7 +94,7 @@
             "rate": 6.6,
             "money_eok": 198,
             "vwap": 25282,
-            "vol_ratio": 210,
+            "vol_ratio": 211,
             "upper_wick": 7.7,
             "prog_money": 46,
             "is_our_leader": false,
@@ -114,7 +114,7 @@
           "rate": 27.5,
           "money_eok": 270,
           "vwap": 15714,
-          "vol_ratio": 2323,
+          "vol_ratio": 2351,
           "upper_wick": 4.7,
           "prog_money": 0
         },
@@ -137,7 +137,7 @@
             "rate": 27.5,
             "money_eok": 270,
             "vwap": 15714,
-            "vol_ratio": 2323,
+            "vol_ratio": 2351,
             "upper_wick": 4.7,
             "prog_money": 0,
             "is_our_leader": true,
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-08 15:20:33",
+      "updated_at": "2026-12-08 15:25:41",
       "scan_date": "2026-12-07",
       "scan_updated_at": "2026-12-07 19:20:27",
       "holding": {
@@ -459,7 +459,7 @@
         "cur_net_pct": 0.87,
         "max_raw_pct": 4.63,
         "trail_armed": false,
-        "updated_at": "15:20:29"
+        "updated_at": "15:24:47"
       },
       "today_closed": null,
       "stats": {
@@ -744,7 +744,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-08",
-      "updated_at": "15:20:27",
+      "updated_at": "15:25:37",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -788,8 +788,8 @@
           "vwap_gap_pct": -1.66,
           "chg_prev_pct": -1.74,
           "money_eok": 14665,
-          "inav": 1241.31,
-          "inav_gap_pct": -0.02,
+          "inav": 1240.88,
+          "inav_gap_pct": 0.01,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
@@ -838,8 +838,8 @@
           "vwap_gap_pct": -4.16,
           "chg_prev_pct": -4.02,
           "money_eok": 1860,
-          "inav": 2634.23,
-          "inav_gap_pct": -0.35,
+          "inav": 2632.08,
+          "inav_gap_pct": -0.27,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 23.1,
@@ -850,14 +850,14 @@
       },
       "macro_news": {
         "bizdate": "20261208",
-        "kospi_foreign_eok": -11444,
-        "kospi_inst_eok": 4112,
-        "kospi_personal_eok": -1792,
-        "kosdaq_foreign_eok": -692,
-        "kosdaq_inst_eok": 622,
-        "usdkrw": 1319.8,
-        "usdkrw_chg": 6.8,
-        "usdkrw_pct": 0.52,
+        "kospi_foreign_eok": -11366,
+        "kospi_inst_eok": 4113,
+        "kospi_personal_eok": -1884,
+        "kosdaq_foreign_eok": -710,
+        "kosdaq_inst_eok": 703,
+        "usdkrw": 1320.2,
+        "usdkrw_chg": 7.2,
+        "usdkrw_pct": 0.55,
         "nasdaq_pct": -1.49,
         "sox_pct": -3.96,
         "macro_score": -4,
@@ -866,6 +866,13 @@
         "news_dir": "NEUTRAL",
         "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "\"코스닥, 내년 주도주 소부장·바이오·로봇…IR 연 4회 필요\"[센터장의 뷰]",
+            "press": "이데일리",
+            "time": "15:12",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/018/0006422116"
+          },
           {
             "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
             "press": "매일경제",
@@ -879,13 +886,6 @@
             "time": "14:54",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/015/0005363289"
-          },
-          {
-            "title": "노후자산, AI거품론에 앤트로픽 협상력 '이중 변수'",
-            "press": "머니투데이",
-            "time": "14:49",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/008/0005452332"
           }
         ]
       },
@@ -918,7 +918,7 @@
           "pair_money_share_pct": 68.5,
           "flow_surge_mult": 0.89
         },
-        "line1": "외국인이 코스피 -1조 1,444억(코스닥 -692억) 대량 순매도 출회 중이며, 미 나스닥(-1.49%)·반도체(-3.96%) 및 원/달러 1,319.8원(+6.8원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -1조 1,366억(코스닥 -710억) 대량 순매도 출회 중이며, 미 나스닥(-1.49%)·반도체(-3.96%) 및 원/달러 1,320.2원(+7.2원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "차트상 KODEX 코스닥150 쪽이 VWAP 상단 99% 체류 중이나, 외국인 수급·매크로 방향과 정면 충돌하고 있어 장중 되돌림(휩소) 가능성에 유의해야 하는 구간입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1151,7 +1151,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-08 15:20:33",
+    "updated_at": "2026-12-08 15:25:41",
     "stats": {
       "total_closed": 28,
       "win_count": 11,
@@ -1903,7 +1903,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-08 15:20:33",
+    "updated_at": "2026-12-08 15:25:41",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -1921,7 +1921,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-08 15:20:33",
+    "updated_at": "2026-12-08 15:25:41",
     "deprecated": true,
     "stats": {},
     "days": []
