@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 01:38:10",
-  "updated_at_et": "2026-12-08 11:38:10",
-  "updated_epoch_ms": 1796747890923,
+  "updated_at_kst": "2026-12-09 01:39:14",
+  "updated_at_et": "2026-12-08 11:39:14",
+  "updated_epoch_ms": 1796747954426,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:38:10"
+    "updated_kst": "01:39:13"
   },
   "stats": {
     "today_total": 16,
@@ -3096,17 +3096,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:37:31",
+    "updated_at_kst": "01:39:14",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.5984,
-        "vwap": 0.4833,
-        "gain_pct": 163.6,
-        "vs_vwap_pct": 23.8,
-        "from_high_pct": -7.9,
+        "price": 0.6,
+        "vwap": 0.4837,
+        "gain_pct": 164.3,
+        "vs_vwap_pct": 24.0,
+        "from_high_pct": -7.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3114,14 +3114,38 @@
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.2066,
-        "vwap": 0.1705,
-        "gain_pct": 103.3,
-        "vs_vwap_pct": 21.2,
-        "from_high_pct": 0.0,
+        "price": 0.2042,
+        "vwap": 0.1736,
+        "gain_pct": 101.0,
+        "vs_vwap_pct": 17.6,
+        "from_high_pct": -7.2,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
+        "symbol": "IMCC",
+        "stage": "WATCH",
+        "price": 0.4042,
+        "vwap": 0.4018,
+        "gain_pct": 30.5,
+        "vs_vwap_pct": 0.6,
+        "from_high_pct": -26.1,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MYSE",
+        "stage": "WATCH",
+        "price": 0.9449,
+        "vwap": 0.9737,
+        "gain_pct": 39.6,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -16.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 80,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
