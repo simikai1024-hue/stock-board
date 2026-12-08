@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 21:06:27",
-  "updated_at_et": "2026-12-08 07:06:27",
-  "updated_epoch_ms": 1796731587163,
+  "updated_at_kst": "2026-12-08 21:06:48",
+  "updated_at_et": "2026-12-08 07:06:48",
+  "updated_epoch_ms": 1796731608619,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:06:26"
+    "updated_kst": "21:06:47"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 32,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796731608302_CHGA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "07:06:48",
+      "time_kst": "21:06:48",
+      "symbol": "CHGA",
+      "company_name": "CHGA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
+      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CHGA (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796731585661_CHGA_FALSE",
       "track": "TRACK3",
@@ -2552,28 +2573,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $6.140 < VWAP $6.173)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796045273950_HCAI_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "08:27:53",
-      "time_kst": "22:27:53",
-      "symbol": "HCAI",
-      "company_name": "HCAI",
-      "exchange": "ND",
-      "price": 5.49,
-      "gain_pct": 135.62,
-      "mcap_m": 3.0,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +135.6% · 전일대비 +128.8% (VWAP $5.31↑) | 1분대금 $277K | 누적 $0.29M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: HCAI (NASDAQ) | 시총: $3.00M\n- 시가 대비: +135.62% ($2.3300 -> $5.4900)\n- 전일 종가 대비: +128.75% (전일 $2.4000)\n- 1분 거래대금: $276.7K | 누적: $0.29M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
