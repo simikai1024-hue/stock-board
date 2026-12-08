@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 03:26:18",
-  "updated_at_et": "2026-12-08 13:26:18",
-  "updated_epoch_ms": 1796754378723,
+  "updated_at_kst": "2026-12-09 03:26:59",
+  "updated_at_et": "2026-12-08 13:26:59",
+  "updated_epoch_ms": 1796754419360,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:26:18"
+    "updated_kst": "03:26:39"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 28,
-    "total_false": 122,
+    "total_buy": 27,
+    "total_false": 123,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796754417839_ZBAO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "13:26:57",
+      "time_kst": "03:26:57",
+      "symbol": "ZBAO",
+      "company_name": "ZBAO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZBAO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796745949445_FAMI_FALSE",
       "track": "TRACK3",
@@ -2546,27 +2567,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TPST (NASDAQ)\n- 탈락 사유: 유통주식수 과다(14.91M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796130720955_TPST_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "08:12:00",
-      "time_kst": "22:12:00",
-      "symbol": "TPST",
-      "company_name": "TPST",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.323 < VWAP $0.326)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $0.323 < VWAP $0.326)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TPST (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $0.323 < VWAP $0.326)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3096,17 +3096,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:24:35",
+    "updated_at_kst": "03:26:19",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.4125,
-        "vwap": 0.3753,
-        "gain_pct": 306.0,
-        "vs_vwap_pct": 9.9,
-        "from_high_pct": -17.5,
+        "price": 0.4114,
+        "vwap": 0.3755,
+        "gain_pct": 304.9,
+        "vs_vwap_pct": 9.6,
+        "from_high_pct": -17.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
@@ -3114,11 +3114,11 @@
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.5507,
-        "vwap": 0.4925,
-        "gain_pct": 142.6,
-        "vs_vwap_pct": 11.8,
-        "from_high_pct": -15.3,
+        "price": 0.5426,
+        "vwap": 0.4927,
+        "gain_pct": 139.0,
+        "vs_vwap_pct": 10.1,
+        "from_high_pct": -16.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3127,22 +3127,22 @@
         "symbol": "MYSE",
         "stage": "HOT",
         "price": 1.059,
-        "vwap": 0.9708,
+        "vwap": 0.9713,
         "gain_pct": 56.4,
-        "vs_vwap_pct": 9.1,
+        "vs_vwap_pct": 9.0,
         "from_high_pct": -6.3,
-        "hold_15m_pct": 87,
+        "hold_15m_pct": 100,
         "hold_30m_pct": 67,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4075,
+        "price": 0.4054,
         "vwap": 0.4021,
-        "gain_pct": 31.6,
-        "vs_vwap_pct": 1.3,
-        "from_high_pct": -25.5,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 0.8,
+        "from_high_pct": -25.9,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
