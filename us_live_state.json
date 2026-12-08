@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 21:39:13",
-  "updated_at_et": "2026-12-08 07:39:13",
-  "updated_epoch_ms": 1796733553176,
+  "updated_at_kst": "2026-12-08 21:39:45",
+  "updated_at_et": "2026-12-08 07:39:45",
+  "updated_epoch_ms": 1796733585033,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:39:11"
+    "updated_kst": "21:39:29"
   },
   "stats": {
-    "today_total": 4,
+    "today_total": 5,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 4,
+    "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 32,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796733583516_FRSX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "07:39:43",
+      "time_kst": "21:39:43",
+      "symbol": "FRSX",
+      "company_name": "FRSX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FRSX (NASDAQ)\n- 탈락 사유: 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796732074793_FGL_FALSE",
       "track": "TRACK3",
@@ -2551,28 +2572,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BOXL (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.284 < VWAP $1.351)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796046230381_BOXL_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "08:43:50",
-      "time_kst": "22:43:50",
-      "symbol": "BOXL",
-      "company_name": "BOXL",
-      "exchange": "ND",
-      "price": 1.1312,
-      "gain_pct": 38.17,
-      "mcap_m": 0.96,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +38.2% · 전일대비 +38.8% (VWAP $1.03↑) | 1분대금 $251K | 누적 $0.45M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: BOXL (NASDAQ) | 시총: $0.96M\n- 시가 대비: +38.17% ($0.8187 -> $1.1312)\n- 전일 종가 대비: +38.80% (전일 $0.8150)\n- 1분 거래대금: $250.8K | 누적: $0.45M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3102,17 +3101,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:37:48",
+    "updated_at_kst": "21:39:30",
     "candidates_scanned": 3,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "HOT",
-        "price": 1.24,
-        "vwap": 1.24,
-        "gain_pct": 98.1,
+        "price": 1.25,
+        "vwap": 1.25,
+        "gain_pct": 99.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -23.0,
+        "from_high_pct": -22.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)"
