@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 23:33:53",
-  "updated_at_et": "2026-12-08 09:33:53",
-  "updated_epoch_ms": 1796740433137,
+  "updated_at_kst": "2026-12-08 23:34:40",
+  "updated_at_et": "2026-12-08 09:34:40",
+  "updated_epoch_ms": 1796740480793,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:33:52"
+    "updated_kst": "23:34:33"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 32,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796740480491_TWG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "09:34:40",
+      "time_kst": "23:34:40",
+      "symbol": "TWG",
+      "company_name": "TWG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TWG (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796735437302_IMCC_FALSE",
       "track": "TRACK3",
@@ -2551,27 +2572,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "💰 익절 완료: 41주 | 매수 $3.7050 → 매도 $4.0514 (+9.35% / +14.20$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796047256190_GLXG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "09:00:56",
-      "time_kst": "23:00:56",
-      "symbol": "GLXG",
-      "company_name": "GLXG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.538 <= 시가 $1.564)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $1.538 <= 시가 $1.564)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GLXG (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $1.538 <= 시가 $1.564)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
