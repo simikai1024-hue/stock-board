@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 02:08:37",
-  "updated_at_et": "2026-12-08 12:08:37",
-  "updated_epoch_ms": 1796749717801,
+  "updated_at_kst": "2026-12-09 02:09:45",
+  "updated_at_et": "2026-12-08 12:09:45",
+  "updated_epoch_ms": 1796749785002,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:08:37"
+    "updated_kst": "02:09:43"
   },
   "stats": {
     "today_total": 16,
@@ -3096,17 +3096,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:07:57",
+    "updated_at_kst": "02:09:44",
     "candidates_scanned": 12,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.5361,
-        "vwap": 0.4894,
-        "gain_pct": 136.2,
-        "vs_vwap_pct": 9.6,
-        "from_high_pct": -17.5,
+        "price": 0.5284,
+        "vwap": 0.4895,
+        "gain_pct": 132.8,
+        "vs_vwap_pct": 7.9,
+        "from_high_pct": -18.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3114,11 +3114,11 @@
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.228,
-        "vwap": 0.1842,
-        "gain_pct": 124.4,
-        "vs_vwap_pct": 23.8,
-        "from_high_pct": -6.0,
+        "price": 0.2325,
+        "vwap": 0.1852,
+        "gain_pct": 128.8,
+        "vs_vwap_pct": 25.6,
+        "from_high_pct": -4.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
@@ -3126,13 +3126,25 @@
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4143,
+        "price": 0.4029,
         "vwap": 0.4018,
-        "gain_pct": 33.8,
-        "vs_vwap_pct": 3.1,
-        "from_high_pct": -24.3,
+        "gain_pct": 30.1,
+        "vs_vwap_pct": 0.3,
+        "from_high_pct": -26.3,
         "hold_15m_pct": 87,
         "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "RPGL",
+        "stage": "WATCH",
+        "price": 16.625,
+        "vwap": 16.6592,
+        "gain_pct": 58.2,
+        "vs_vwap_pct": -0.2,
+        "from_high_pct": -20.3,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 70,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
