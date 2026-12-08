@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 05:57:54",
-  "updated_at_et": "2026-12-08 15:57:54",
-  "updated_epoch_ms": 1796763474438,
+  "updated_at_kst": "2026-12-09 05:58:57",
+  "updated_at_et": "2026-12-08 15:58:57",
+  "updated_epoch_ms": 1796763537425,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:57:54"
+    "updated_kst": "05:58:57"
   },
   "stats": {
     "today_total": 17,
@@ -3096,14 +3096,14 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:56:56",
+    "updated_at_kst": "05:58:26",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "MYSE",
         "stage": "HOT",
         "price": 1.355,
-        "vwap": 1.1234,
+        "vwap": 1.1239,
         "gain_pct": 100.2,
         "vs_vwap_pct": 20.6,
         "from_high_pct": -14.8,
@@ -3112,28 +3112,28 @@
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "FAMI",
-        "stage": "HOT",
-        "price": 0.3789,
-        "vwap": 0.3808,
-        "gain_pct": 272.9,
-        "vs_vwap_pct": -0.5,
-        "from_high_pct": -31.1,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
-      },
-      {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4342,
+        "price": 0.43,
         "vwap": 0.4075,
-        "gain_pct": 40.2,
-        "vs_vwap_pct": 6.6,
-        "from_high_pct": -20.6,
+        "gain_pct": 38.8,
+        "vs_vwap_pct": 5.5,
+        "from_high_pct": -21.4,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "FAMI",
+        "stage": "WATCH",
+        "price": 0.3769,
+        "vwap": 0.3808,
+        "gain_pct": 271.0,
+        "vs_vwap_pct": -1.0,
+        "from_high_pct": -31.5,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
       }
     ]
   }
