@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 00:07:56",
-  "updated_at_et": "2026-12-08 10:07:56",
-  "updated_epoch_ms": 1796742476436,
+  "updated_at_kst": "2026-12-09 00:08:43",
+  "updated_at_et": "2026-12-08 10:08:43",
+  "updated_epoch_ms": 1796742523647,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:07:56"
+    "updated_kst": "00:08:36"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 31,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796742523299_DAIC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "10:08:43",
+      "time_kst": "00:08:43",
+      "symbol": "DAIC",
+      "company_name": "DAIC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DAIC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796742035698_MYND_FALSE",
       "track": "TRACK3",
@@ -2548,28 +2569,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796116802737_LICN_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "04:20:02",
-      "time_kst": "18:20:02",
-      "symbol": "LICN",
-      "company_name": "LICN",
-      "exchange": "ND",
-      "price": 1.9762,
-      "gain_pct": 26.68,
-      "mcap_m": 0.32,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +26.7% · 전일대비 +46.4% (VWAP $1.76↑) | 1분대금 $272K | 누적 $1.17M | AKAN수준 무뉴스·무공시 통과",
-      "catalyst_hint": "📰🏛️ PR+공시 | 6-K(2026-11-30) · Lichen International Limited Enters into Hong Kong Financial Market –",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: LICN (NASDAQ) | 시총: $0.32M\n- 시가 대비: +26.68% ($1.5600 -> $1.9762)\n- 전일 종가 대비: +46.39% (전일 $1.3500)\n- 1분 거래대금: $272.0K | 누적: $1.17M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "PR_SEC"
     }
   ],
   "hardcuts": [
