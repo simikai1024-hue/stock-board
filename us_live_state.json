@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 22:35:11",
-  "updated_at_et": "2026-12-08 08:35:11",
-  "updated_epoch_ms": 1796736911375,
+  "updated_at_kst": "2026-12-08 22:36:14",
+  "updated_at_et": "2026-12-08 08:36:14",
+  "updated_epoch_ms": 1796736974885,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:35:11"
+    "updated_kst": "22:36:14"
   },
   "stats": {
     "today_total": 7,
@@ -3101,32 +3101,20 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:34:13",
+    "updated_at_kst": "22:35:54",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "HOT",
-        "price": 1.2101,
-        "vwap": 1.2101,
-        "gain_pct": 93.3,
+        "price": 1.2,
+        "vwap": 1.2,
+        "gain_pct": 91.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -24.8,
+        "from_high_pct": -25.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)"
-      },
-      {
-        "symbol": "STAK",
-        "stage": "HOT",
-        "price": 4.18,
-        "vwap": 4.18,
-        "gain_pct": 58.3,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -2.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(10.01M주 > 10.0M주, 기준:Float) · 당일 08:00E"
       }
     ]
   }
