@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 23:36:33",
-  "updated_at_et": "2026-12-08 09:36:33",
-  "updated_epoch_ms": 1796740593652,
+  "updated_at_kst": "2026-12-08 23:37:25",
+  "updated_at_et": "2026-12-08 09:37:25",
+  "updated_epoch_ms": 1796740645052,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:36:32"
+    "updated_kst": "23:37:09"
   },
   "stats": {
-    "today_total": 10,
+    "today_total": 11,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 10,
+    "today_false": 11,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 31,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796740643533_STAK_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "09:37:23",
+      "time_kst": "23:37:23",
+      "symbol": "STAK",
+      "company_name": "STAK",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +33.3% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +33.3% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: STAK (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +33.3% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796740533612_AUID_FALSE",
       "track": "TRACK3",
@@ -2550,27 +2571,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "SEC"
-    },
-    {
-      "id": "v_1796059851754_BGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-11-30",
-      "weekday_kr": "월",
-      "time_et": "12:30:51",
-      "time_kst": "02:30:51",
-      "symbol": "BGL",
-      "company_name": "BGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(24.81M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(24.81M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BGL (NASDAQ)\n- 탈락 사유: 유통주식수 과다(24.81M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
