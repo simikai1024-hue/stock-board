@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 21:43:35",
-  "updated_at_et": "2026-12-08 07:43:35",
-  "updated_epoch_ms": 1796733815572,
+  "updated_at_kst": "2026-12-08 21:44:33",
+  "updated_at_et": "2026-12-08 07:44:33",
+  "updated_epoch_ms": 1796733873885,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:43:34"
+    "updated_kst": "21:44:32"
   },
   "stats": {
     "today_total": 5,
@@ -3101,20 +3101,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:42:58",
+    "updated_at_kst": "21:44:32",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "CHGA",
         "stage": "HOT",
-        "price": 1.2501,
-        "vwap": 1.2501,
-        "gain_pct": 99.7,
+        "price": 1.26,
+        "vwap": 1.26,
+        "gain_pct": 101.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.3,
+        "from_high_pct": -21.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)"
+      },
+      {
+        "symbol": "FRSX",
+        "stage": "WATCH",
+        "price": 5.22,
+        "vwap": 5.22,
+        "gain_pct": 34.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -1.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00"
       }
     ]
   }
