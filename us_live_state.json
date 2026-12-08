@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 04:04:29",
-  "updated_at_et": "2026-12-08 14:04:29",
-  "updated_epoch_ms": 1796756669555,
+  "updated_at_kst": "2026-12-09 04:05:25",
+  "updated_at_et": "2026-12-08 14:05:25",
+  "updated_epoch_ms": 1796756725593,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:04:28"
+    "updated_kst": "04:05:24"
   },
   "stats": {
     "today_total": 17,
@@ -3096,17 +3096,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:02:46",
+    "updated_at_kst": "04:04:29",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.5143,
+        "price": 0.516,
         "vwap": 0.4934,
-        "gain_pct": 126.6,
-        "vs_vwap_pct": 4.2,
-        "from_high_pct": -20.9,
+        "gain_pct": 127.3,
+        "vs_vwap_pct": 4.6,
+        "from_high_pct": -20.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3114,13 +3114,25 @@
       {
         "symbol": "MYSE",
         "stage": "HOT",
-        "price": 1.095,
-        "vwap": 0.9867,
-        "gain_pct": 61.8,
-        "vs_vwap_pct": 11.0,
-        "from_high_pct": -8.0,
+        "price": 1.0988,
+        "vwap": 0.9871,
+        "gain_pct": 62.3,
+        "vs_vwap_pct": 11.3,
+        "from_high_pct": -7.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "IMCC",
+        "stage": "WATCH",
+        "price": 0.4026,
+        "vwap": 0.4022,
+        "gain_pct": 30.0,
+        "vs_vwap_pct": 0.1,
+        "from_high_pct": -26.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 80,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
