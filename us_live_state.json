@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 00:08:43",
-  "updated_at_et": "2026-12-08 10:08:43",
-  "updated_epoch_ms": 1796742523647,
+  "updated_at_kst": "2026-12-09 00:09:34",
+  "updated_at_et": "2026-12-08 10:09:34",
+  "updated_epoch_ms": 1796742574330,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:08:36"
+    "updated_kst": "00:09:34"
   },
   "stats": {
     "today_total": 13,
@@ -3098,20 +3098,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:07:19",
-    "candidates_scanned": 8,
+    "updated_at_kst": "00:08:57",
+    "candidates_scanned": 9,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.5286,
-        "vwap": 0.4474,
-        "gain_pct": 132.9,
-        "vs_vwap_pct": 18.1,
-        "from_high_pct": -8.9,
+        "price": 0.5204,
+        "vwap": 0.4477,
+        "gain_pct": 129.3,
+        "vs_vwap_pct": 16.2,
+        "from_high_pct": -10.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
+      },
+      {
+        "symbol": "DAIC",
+        "stage": "HOT",
+        "price": 0.7798,
+        "vwap": 0.5833,
+        "gain_pct": 63.1,
+        "vs_vwap_pct": 33.7,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "MYND",
