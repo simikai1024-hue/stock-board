@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 00:37:22",
-  "updated_at_et": "2026-12-08 10:37:22",
-  "updated_epoch_ms": 1796744242521,
+  "updated_at_kst": "2026-12-09 00:38:18",
+  "updated_at_et": "2026-12-08 10:38:18",
+  "updated_epoch_ms": 1796744298018,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:37:22"
+    "updated_kst": "00:38:02"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 30,
-    "total_false": 120,
+    "total_buy": 29,
+    "total_false": 121,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796744296497_MYSE_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-08",
+      "weekday_kr": "화",
+      "time_et": "10:38:16",
+      "time_kst": "00:38:16",
+      "symbol": "MYSE",
+      "company_name": "MYSE",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYSE (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796744128476_RPGL_FALSE",
       "track": "TRACK3",
@@ -2547,27 +2568,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "SEC"
-    },
-    {
-      "id": "v_1796126991771_BAOS_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "07:09:51",
-      "time_kst": "21:09:51",
-      "symbol": "BAOS",
-      "company_name": "BAOS",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(32.87M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(32.87M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BAOS (NASDAQ)\n- 탈락 사유: 유통주식수 과다(32.87M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3097,29 +3097,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:36:20",
+    "updated_at_kst": "00:38:03",
     "candidates_scanned": 10,
     "items": [
       {
         "symbol": "MYND",
         "stage": "HOT",
-        "price": 3.04,
-        "vwap": 2.5235,
-        "gain_pct": 204.0,
-        "vs_vwap_pct": 20.5,
-        "from_high_pct": -8.4,
+        "price": 2.7401,
+        "vwap": 2.5452,
+        "gain_pct": 174.0,
+        "vs_vwap_pct": 7.7,
+        "from_high_pct": -17.5,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.4811,
-        "vwap": 0.4556,
-        "gain_pct": 111.9,
-        "vs_vwap_pct": 5.6,
-        "from_high_pct": -17.1,
+        "price": 0.4901,
+        "vwap": 0.4559,
+        "gain_pct": 115.9,
+        "vs_vwap_pct": 7.5,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3139,11 +3139,11 @@
       {
         "symbol": "DAIC",
         "stage": "WATCH",
-        "price": 0.6553,
-        "vwap": 0.6377,
-        "gain_pct": 37.1,
-        "vs_vwap_pct": 2.8,
-        "from_high_pct": -18.1,
+        "price": 0.6527,
+        "vwap": 0.6378,
+        "gain_pct": 36.5,
+        "vs_vwap_pct": 2.3,
+        "from_high_pct": -18.4,
         "hold_15m_pct": 93,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
