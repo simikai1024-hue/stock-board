@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 01:06:44",
-  "updated_at_et": "2026-12-08 11:06:44",
-  "updated_epoch_ms": 1796746004073,
+  "updated_at_kst": "2026-12-09 01:07:44",
+  "updated_at_et": "2026-12-08 11:07:44",
+  "updated_epoch_ms": 1796746064600,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:06:43"
+    "updated_kst": "01:07:44"
   },
   "stats": {
     "today_total": 16,
@@ -3096,43 +3096,55 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:05:18",
-    "candidates_scanned": 11,
+    "updated_at_kst": "01:07:06",
+    "candidates_scanned": 12,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.6131,
-        "vwap": 0.4646,
-        "gain_pct": 170.1,
-        "vs_vwap_pct": 32.0,
-        "from_high_pct": -4.0,
+        "price": 0.6195,
+        "vwap": 0.4663,
+        "gain_pct": 172.9,
+        "vs_vwap_pct": 32.9,
+        "from_high_pct": -3.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
       },
       {
+        "symbol": "FAMI",
+        "stage": "HOT",
+        "price": 0.1601,
+        "vwap": 0.1456,
+        "gain_pct": 57.6,
+        "vs_vwap_pct": 9.9,
+        "from_high_pct": -7.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 67,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
         "symbol": "MYSE",
         "stage": "WATCH",
-        "price": 0.9692,
-        "vwap": 0.9472,
-        "gain_pct": 43.2,
-        "vs_vwap_pct": 2.3,
+        "price": 0.969,
+        "vwap": 0.9477,
+        "gain_pct": 43.1,
+        "vs_vwap_pct": 2.2,
         "from_high_pct": -14.2,
         "hold_15m_pct": 80,
-        "hold_30m_pct": 87,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4105,
+        "price": 0.414,
         "vwap": 0.4016,
-        "gain_pct": 32.5,
-        "vs_vwap_pct": 2.2,
-        "from_high_pct": -25.0,
+        "gain_pct": 33.7,
+        "vs_vwap_pct": 3.1,
+        "from_high_pct": -24.3,
         "hold_15m_pct": 60,
-        "hold_30m_pct": 53,
+        "hold_30m_pct": 60,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
