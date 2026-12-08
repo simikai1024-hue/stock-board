@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 01:03:41",
-  "updated_at_et": "2026-12-08 11:03:41",
-  "updated_epoch_ms": 1796745821503,
+  "updated_at_kst": "2026-12-09 01:04:39",
+  "updated_at_et": "2026-12-08 11:04:39",
+  "updated_epoch_ms": 1796745879880,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:03:41"
+    "updated_kst": "01:04:38"
   },
   "stats": {
     "today_total": 15,
@@ -3097,17 +3097,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:02:00",
+    "updated_at_kst": "01:03:42",
     "candidates_scanned": 11,
     "items": [
       {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.6082,
-        "vwap": 0.4607,
-        "gain_pct": 167.9,
-        "vs_vwap_pct": 32.0,
-        "from_high_pct": -3.1,
+        "price": 0.6089,
+        "vwap": 0.4625,
+        "gain_pct": 168.2,
+        "vs_vwap_pct": 31.7,
+        "from_high_pct": -4.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
@@ -3115,13 +3115,25 @@
       {
         "symbol": "MYSE",
         "stage": "WATCH",
-        "price": 0.9361,
-        "vwap": 0.947,
-        "gain_pct": 38.3,
-        "vs_vwap_pct": -1.2,
-        "from_high_pct": -17.2,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 90,
+        "price": 0.9369,
+        "vwap": 0.9471,
+        "gain_pct": 38.4,
+        "vs_vwap_pct": -1.1,
+        "from_high_pct": -17.1,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "IMCC",
+        "stage": "WATCH",
+        "price": 0.4051,
+        "vwap": 0.4016,
+        "gain_pct": 30.8,
+        "vs_vwap_pct": 0.9,
+        "from_high_pct": -25.9,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 47,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
