@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-08 23:35:33",
-  "updated_at_et": "2026-12-08 09:35:33",
-  "updated_epoch_ms": 1796740533942,
+  "updated_at_kst": "2026-12-08 23:36:33",
+  "updated_at_et": "2026-12-08 09:36:33",
+  "updated_epoch_ms": 1796740593652,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:35:33"
+    "updated_kst": "23:36:32"
   },
   "stats": {
     "today_total": 10,
@@ -3100,44 +3100,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:34:53",
+    "updated_at_kst": "23:36:32",
     "candidates_scanned": 7,
     "items": [
       {
-        "symbol": "TWG",
-        "stage": "HOT",
-        "price": 3.4992,
-        "vwap": 2.8825,
-        "gain_pct": 56.9,
-        "vs_vwap_pct": 21.4,
-        "from_high_pct": 0.0,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
         "symbol": "AUID",
         "stage": "HOT",
-        "price": 0.3979,
-        "vwap": 0.4009,
-        "gain_pct": 75.3,
-        "vs_vwap_pct": -0.7,
-        "from_high_pct": -8.0,
+        "price": 0.4689,
+        "vwap": 0.4027,
+        "gain_pct": 106.6,
+        "vs_vwap_pct": 16.4,
+        "from_high_pct": -3.8,
         "hold_15m_pct": 80,
         "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.96M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+        "note": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +80.7% > +30%)"
       },
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.4203,
-        "vwap": 0.3962,
-        "gain_pct": 35.7,
-        "vs_vwap_pct": 6.1,
-        "from_high_pct": -23.2,
+        "price": 0.417,
+        "vwap": 0.3969,
+        "gain_pct": 34.6,
+        "vs_vwap_pct": 5.1,
+        "from_high_pct": -23.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "TWG",
+        "stage": "WATCH",
+        "price": 3.2001,
+        "vwap": 2.9956,
+        "gain_pct": 43.5,
+        "vs_vwap_pct": 6.8,
+        "from_high_pct": -9.9,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $3.220 < VWAP $3.309)"
+      },
+      {
+        "symbol": "STAK",
+        "stage": "WATCH",
+        "price": 2.86,
+        "vwap": 2.8997,
+        "gain_pct": 40.9,
+        "vs_vwap_pct": -1.4,
+        "from_high_pct": -39.9,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(10.01M주 > 10.0M주, 기준:Float) · 당일 08:00E"
       }
     ]
   }
