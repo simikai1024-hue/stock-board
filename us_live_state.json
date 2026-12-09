@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:31:19",
-  "updated_at_et": "2026-12-09 15:31:19",
-  "updated_epoch_ms": 1796848279912,
+  "updated_at_kst": "2026-12-10 05:31:35",
+  "updated_at_et": "2026-12-09 15:31:35",
+  "updated_epoch_ms": 1796848295295,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "05:31:19"
   },
   "stats": {
-    "today_total": 38,
+    "today_total": 39,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 38,
+    "today_false": 39,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796848293628_CIFU_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "15:31:33",
+      "time_kst": "05:31:33",
+      "symbol": "CIFU",
+      "company_name": "CIFU",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CIFU (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796846607148_MIND_FALSE",
       "track": "TRACK3",
@@ -2534,28 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796231622802_OXBR_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "12:13:42",
-      "time_kst": "02:13:42",
-      "symbol": "OXBR",
-      "company_name": "OXBR",
-      "exchange": "ND",
-      "price": 0.7,
-      "gain_pct": 61.48,
-      "mcap_m": 5.73,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +61.5% · 전일대비 +82.8% (VWAP $0.58↑) | 1분대금 $310K | 누적 $3.71M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "🏛️ SEC 공시 | DEF 14A(2026-12-01)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: OXBR (NASDAQ) | 시총: $5.73M\n- 시가 대비: +61.48% ($0.4335 -> $0.7000)\n- 전일 종가 대비: +82.77% (전일 $0.3830)\n- 1분 거래대금: $309.7K | 누적: $3.71M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "💰 익절 완료: 173주 | 매수 $0.5637 → 매도 $0.5731 (+1.67% / +1.63$)",
-      "catalyst_type": "SEC"
     }
   ],
   "hardcuts": [
