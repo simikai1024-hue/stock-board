@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:35:52",
-  "updated_at_et": "2026-12-09 15:35:52",
-  "updated_epoch_ms": 1796848552178,
+  "updated_at_kst": "2026-12-10 05:36:48",
+  "updated_at_et": "2026-12-09 15:36:48",
+  "updated_epoch_ms": 1796848608493,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 1.1193,
-    "profit_rate": 13.91,
-    "updated_kst": "05:35:50"
+    "current_price": 1.115,
+    "profit_rate": 13.47,
+    "updated_kst": "05:36:48"
   },
   "stats": {
     "today_total": 40,
@@ -3106,8 +3106,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:34:16",
+    "updated_at_kst": "05:35:52",
     "candidates_scanned": 15,
-    "items": []
+    "items": [
+      {
+        "symbol": "FAMI",
+        "stage": "HOT",
+        "price": 1.2702,
+        "vwap": 0.6983,
+        "gain_pct": 235.1,
+        "vs_vwap_pct": 81.9,
+        "from_high_pct": -19.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.80M > $10.0M, 13.93M주×$1.35, 기준:Fl"
+      }
+    ]
   }
 }
