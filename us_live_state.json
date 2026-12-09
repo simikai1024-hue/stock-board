@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:54:13",
-  "updated_at_et": "2026-12-09 15:54:13",
-  "updated_epoch_ms": 1796849653779,
+  "updated_at_kst": "2026-12-10 05:54:36",
+  "updated_at_et": "2026-12-09 15:54:36",
+  "updated_epoch_ms": 1796849676962,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.9826,
     "current_price": 1.165,
     "profit_rate": 18.56,
-    "updated_kst": "05:54:13"
+    "updated_kst": "05:54:33"
   },
   "stats": {
-    "today_total": 42,
+    "today_total": 43,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 42,
+    "today_false": 43,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 15,
-    "total_false": 135,
+    "total_buy": 14,
+    "total_false": 136,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796849675445_PLU_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "15:54:35",
+      "time_kst": "05:54:35",
+      "symbol": "PLU",
+      "company_name": "PLU",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLU (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796849139615_CIFC_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(88.33M주 > 10.0M주, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(88.33M주 > 10.0M주, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INV (NASDAQ)\n- 탈락 사유: 유통주식수 과다(88.33M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796299217885_FGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-03",
-      "weekday_kr": "목",
-      "time_et": "07:00:17",
-      "time_kst": "21:00:17",
-      "symbol": "FGL",
-      "company_name": "FGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
