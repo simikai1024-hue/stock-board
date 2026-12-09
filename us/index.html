@@ -337,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v37 LIVE</span>
+      <span class="ver-pill">v38 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -632,19 +632,19 @@ function renderBoard(state) {
   const todayChron = [...todayT3].sort((a, b) => String(a.time_et || "").localeCompare(String(b.time_et || "")));
 
   const nnCnt = todayChron.filter(v => getCatType(v) === "NO_NEWS").length;
-  const prCnt = todayChron.filter(v => ["PR","SEC","PR_SEC"].includes(getCatType(v))).length;
+  const todaySecOnly = todayChron.filter(v => ["SEC", "PR_SEC", "SEC_FLOAT"].includes(getCatType(v)));
 
-  document.getElementById("hlTitle").innerText = `⚡ ${fmtShortDate(latestDate)} '흥 칫 뿡' 포착 종목 (미국 동부시간)`;
-  document.getElementById("cntTotal").innerText = `🟣 총 ${todayChron.length}건`;
+  document.getElementById("hlTitle").innerText = `🏛️ ${fmtShortDate(latestDate)} 당일 SEC 공시 포착 종목 (미국 동부시간)`;
+  document.getElementById("cntTotal").innerText = `🟣 전체 포착 ${todayChron.length}건`;
   document.getElementById("cntNoNews").innerText = `⚡ 무뉴스 ${nnCnt}건`;
-  document.getElementById("cntPrSec").innerText = `📰 PR·공시 ${prCnt}건`;
+  document.getElementById("cntPrSec").innerText = `🏛️ SEC 공시 ${todaySecOnly.length}건`;
 
   const strip = document.getElementById("hlStrip");
-  if (todayChron.length === 0) {
-    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 '흥 칫 뿡'에 포착된 종목이 아직 없습니다. 포착되면 즉시 여기에 시간순으로 쌓입니다!</div>`;
+  if (todaySecOnly.length === 0) {
+    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 당일 SEC 공시가 확인된 포착 종목이 아직 없습니다. (전체 포착 ${todayChron.length}건은 하단 리스트 참고)</div>`;
   } else {
     strip.innerHTML = "";
-    todayChron.forEach((v, idx) => {
+    todaySecOnly.forEach((v, idx) => {
       const ct = getCatType(v);
       const div = document.createElement("div");
       div.className = "hl-item";
