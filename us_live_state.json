@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:00:10",
-  "updated_at_et": "2026-12-09 13:00:10",
-  "updated_epoch_ms": 1796839210941,
+  "updated_at_kst": "2026-12-10 03:00:59",
+  "updated_at_et": "2026-12-09 13:00:59",
+  "updated_epoch_ms": 1796839259490,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:00:10"
+    "updated_kst": "03:00:48"
   },
   "stats": {
-    "today_total": 8,
+    "today_total": 9,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 24,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796839256517_LIMN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:00:56",
+      "time_kst": "03:00:56",
+      "symbol": "LIMN",
+      "company_name": "LIMN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIMN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796832655466_FFAI_FALSE",
       "track": "TRACK3",
@@ -2546,27 +2567,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OMH (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(424B5 2026-12-01 — 트랙1 전담)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796138927974_BIAF_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "10:28:47",
-      "time_kst": "00:28:47",
-      "symbol": "BIAF",
-      "company_name": "BIAF",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
-      "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BIAF (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3118,8 +3118,45 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "",
-    "candidates_scanned": 0,
-    "items": []
+    "updated_at_kst": "03:00:11",
+    "candidates_scanned": 6,
+    "items": [
+      {
+        "symbol": "FAMI",
+        "stage": "HOT",
+        "price": 0.6787,
+        "vwap": 0.6208,
+        "gain_pct": 79.0,
+        "vs_vwap_pct": 9.3,
+        "from_high_pct": -20.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
+        "symbol": "DTSS",
+        "stage": "HOT",
+        "price": 0.919,
+        "vwap": 0.8434,
+        "gain_pct": 65.6,
+        "vs_vwap_pct": 9.0,
+        "from_high_pct": -17.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MOBX",
+        "stage": "HOT",
+        "price": 1.56,
+        "vwap": 1.5514,
+        "gain_pct": 66.8,
+        "vs_vwap_pct": 0.6,
+        "from_high_pct": -18.8,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 63,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      }
+    ]
   }
 }
