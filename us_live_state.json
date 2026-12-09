@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 00:31:02",
-  "updated_at_et": "2026-12-09 10:31:02",
-  "updated_epoch_ms": 1796830262390,
+  "updated_at_kst": "2026-12-10 00:32:00",
+  "updated_at_et": "2026-12-09 10:32:00",
+  "updated_epoch_ms": 1796830320802,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "MOBX",
     "holding_qty": 57,
     "avg_price": 1.7289,
-    "current_price": 1.51,
-    "profit_rate": -12.66,
-    "updated_kst": "00:31:01"
+    "current_price": 1.499,
+    "profit_rate": -13.3,
+    "updated_kst": "00:31:59"
   },
   "stats": {
     "today_total": 7,
@@ -3096,7 +3096,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:30:00",
+    "updated_at_kst": "00:31:41",
     "candidates_scanned": 5,
     "items": [
       {
@@ -3110,6 +3110,18 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      },
+      {
+        "symbol": "DTSS",
+        "stage": "WATCH",
+        "price": 0.7301,
+        "vwap": 0.7107,
+        "gain_pct": 31.5,
+        "vs_vwap_pct": 2.7,
+        "from_high_pct": -12.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
   }
