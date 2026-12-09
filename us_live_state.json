@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:12:50",
-  "updated_at_et": "2026-12-09 15:12:50",
-  "updated_epoch_ms": 1796847170793,
+  "updated_at_kst": "2026-12-10 05:13:48",
+  "updated_at_et": "2026-12-09 15:13:48",
+  "updated_epoch_ms": 1796847228586,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 1.03,
-    "profit_rate": 4.82,
-    "updated_kst": "05:12:49"
+    "current_price": 1.0193,
+    "profit_rate": 3.73,
+    "updated_kst": "05:13:48"
   },
   "stats": {
     "today_total": 38,
@@ -3107,21 +3107,9 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:11:34",
+    "updated_at_kst": "05:13:10",
     "candidates_scanned": 15,
     "items": [
-      {
-        "symbol": "BOXL",
-        "stage": "WATCH",
-        "price": 0.28,
-        "vwap": 0.2687,
-        "gain_pct": 40.0,
-        "vs_vwap_pct": 4.2,
-        "from_high_pct": -15.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
       {
         "symbol": "BNKK",
         "stage": "WATCH",
@@ -3133,6 +3121,30 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "BOXL",
+        "stage": "WATCH",
+        "price": 0.2633,
+        "vwap": 0.2688,
+        "gain_pct": 31.7,
+        "vs_vwap_pct": -2.1,
+        "from_high_pct": -20.2,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "ESLA",
+        "stage": "WATCH",
+        "price": 0.4549,
+        "vwap": 0.438,
+        "gain_pct": 30.7,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -3.2,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Fl"
       }
     ]
   }
