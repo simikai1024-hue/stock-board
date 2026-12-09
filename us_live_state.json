@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:03:20",
-  "updated_at_et": "2026-12-09 15:03:20",
-  "updated_epoch_ms": 1796846600371,
+  "updated_at_kst": "2026-12-10 05:03:27",
+  "updated_at_et": "2026-12-09 15:03:27",
+  "updated_epoch_ms": 1796846607493,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "05:03:20"
   },
   "stats": {
-    "today_total": 37,
+    "today_total": 38,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 37,
+    "today_false": 38,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796846607148_MIND_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "15:03:27",
+      "time_kst": "05:03:27",
+      "symbol": "MIND",
+      "company_name": "MIND",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($27.56M > $10.0M, 8.92M주×$3.09, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($27.56M > $10.0M, 8.92M주×$3.09, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIND (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($27.56M > $10.0M, 8.92M주×$3.09, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796846478200_ESLA_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "💰 익절 완료: 173주 | 매수 $0.5637 → 매도 $0.5731 (+1.67% / +1.63$)",
       "catalyst_type": "SEC"
-    },
-    {
-      "id": "v_1796230141643_BYAH_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "11:49:01",
-      "time_kst": "01:49:01",
-      "symbol": "BYAH",
-      "company_name": "BYAH",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +52.5% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +52.5% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BYAH (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.5% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
