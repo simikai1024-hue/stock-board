@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:28:14",
-  "updated_at_et": "2026-12-09 14:28:14",
-  "updated_epoch_ms": 1796844494495,
+  "updated_at_kst": "2026-12-10 04:28:25",
+  "updated_at_et": "2026-12-09 14:28:25",
+  "updated_epoch_ms": 1796844505994,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "04:28:13"
   },
   "stats": {
-    "today_total": 29,
+    "today_total": 30,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 29,
+    "today_false": 30,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796844504450_RPGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:28:24",
+      "time_kst": "04:28:24",
+      "symbol": "RPGL",
+      "company_name": "RPGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($19.72M > $10.0M, 1.01M주×$19.52, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($19.72M > $10.0M, 1.01M주×$19.52, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RPGL (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($19.72M > $10.0M, 1.01M주×$19.52, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796844031268_TANH_FALSE",
       "track": "TRACK3",
@@ -2537,28 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 유통주식수 과다(53.76M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 245주 | 매수 $0.5109 → 매도 $0.4009 (-21.53% / -26.95$)"
-    },
-    {
-      "id": "v_1796222030124_OMH_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:33:50",
-      "time_kst": "23:33:50",
-      "symbol": "OMH",
-      "company_name": "OMH",
-      "exchange": "ND",
-      "price": 11.24,
-      "gain_pct": 11.95,
-      "mcap_m": 23.93,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +12.0% · 전일대비 +0.2% (VWAP $10.60↑) | 1분대금 $538K | 누적 $1.51M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "🏛️ SEC 공시 | 3(2026-12-01), 424B5(2026-12-01)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: OMH (NASDAQ) | 시총: $23.93M\n- 시가 대비: +11.95% ($10.0400 -> $11.2400)\n- 전일 종가 대비: +0.18% (전일 $11.2200)\n- 1분 거래대금: $537.7K | 누적: $1.51M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (15주 @ 평단 $11.0950)",
-      "catalyst_type": "SEC"
     }
   ],
   "hardcuts": [
