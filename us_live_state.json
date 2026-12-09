@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:53:11",
-  "updated_at_et": "2026-12-09 14:53:11",
-  "updated_epoch_ms": 1796845991887,
+  "updated_at_kst": "2026-12-10 04:53:35",
+  "updated_at_et": "2026-12-09 14:53:35",
+  "updated_epoch_ms": 1796846015181,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9633,
-    "profit_rate": -1.96,
-    "updated_kst": "04:53:11"
+    "current_price": 0.96,
+    "profit_rate": -2.3,
+    "updated_kst": "04:53:31"
   },
   "stats": {
-    "today_total": 35,
+    "today_total": 36,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 35,
+    "today_false": 36,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796846013518_VELL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:53:33",
+      "time_kst": "04:53:33",
+      "symbol": "VELL",
+      "company_name": "VELL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG VELO ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG VELO ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VELL (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG VELO ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796845936356_CNTY_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ANPA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.50M주 > 10.0M주, 기준:SharesOut)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796223917162_UK_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "10:05:17",
-      "time_kst": "00:05:17",
-      "symbol": "UK",
-      "company_name": "UK",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $1.180 <= 시가 $1.550)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
