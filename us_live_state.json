@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-09 23:16:51",
-  "updated_at_et": "2026-12-09 09:16:51",
-  "updated_epoch_ms": 1796825811977,
+  "updated_at_kst": "2026-12-09 23:17:24",
+  "updated_at_et": "2026-12-09 09:17:24",
+  "updated_epoch_ms": 1796825844809,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:16:50"
+    "updated_kst": "23:17:08"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 26,
-    "total_false": 124,
+    "total_buy": 25,
+    "total_false": 125,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796825843306_HUBC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "09:17:23",
+      "time_kst": "23:17:23",
+      "symbol": "HUBC",
+      "company_name": "HUBC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HUBC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796825259772_CODX_FALSE",
       "track": "TRACK3",
@@ -2546,27 +2567,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRUG (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(8-K 2026-12-01 — 트랙1 전담)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796132722825_PARA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "08:45:22",
-      "time_kst": "22:45:22",
-      "symbol": "PARA",
-      "company_name": "PARA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.879 < VWAP $2.889)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $2.879 < VWAP $2.889)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PARA (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $2.879 < VWAP $2.889)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3096,20 +3096,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:15:51",
-    "candidates_scanned": 2,
+    "updated_at_kst": "23:17:23",
+    "candidates_scanned": 3,
     "items": [
       {
         "symbol": "CODX",
         "stage": "HOT",
-        "price": 3.2201,
-        "vwap": 3.2201,
-        "gain_pct": 172.9,
+        "price": 3.06,
+        "vwap": 3.06,
+        "gain_pct": 159.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.3,
+        "from_high_pct": -15.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B3 @ 2026-12"
+      },
+      {
+        "symbol": "HUBC",
+        "stage": "HOT",
+        "price": 1.0284,
+        "vwap": 1.0284,
+        "gain_pct": 55.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -9.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "MOBX",
