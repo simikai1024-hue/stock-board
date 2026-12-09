@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-09 23:57:01",
-  "updated_at_et": "2026-12-09 09:57:01",
-  "updated_epoch_ms": 1796828221170,
+  "updated_at_kst": "2026-12-09 23:57:03",
+  "updated_at_et": "2026-12-09 09:57:03",
+  "updated_epoch_ms": 1796828223853,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "23:57:00"
   },
   "stats": {
-    "today_total": 6,
+    "today_total": 7,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 6,
+    "today_false": 7,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 25,
-    "total_false": 125,
+    "total_buy": 24,
+    "total_false": 126,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796828222324_FAMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "09:57:02",
+      "time_kst": "23:57:02",
+      "symbol": "FAMI",
+      "company_name": "FAMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796828158189_CODX_FALSE",
       "track": "TRACK3",
@@ -2544,27 +2565,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BIAF (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796135695077_TXXH_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "09:34:55",
-      "time_kst": "23:34:55",
-      "symbol": "TXXH",
-      "company_name": "TXXH",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TXXH (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: 21SHARES 2X LONG HYPE ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
