@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:09:28",
-  "updated_at_et": "2026-12-09 14:09:28",
-  "updated_epoch_ms": 1796843368976,
+  "updated_at_kst": "2026-12-10 04:10:04",
+  "updated_at_et": "2026-12-09 14:10:04",
+  "updated_epoch_ms": 1796843404833,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.8599,
-    "profit_rate": -12.49,
-    "updated_kst": "04:09:27"
+    "current_price": 0.86,
+    "profit_rate": -12.48,
+    "updated_kst": "04:09:48"
   },
   "stats": {
-    "today_total": 27,
+    "today_total": 28,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 27,
+    "today_false": 28,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 16,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796843403190_BDRX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:10:03",
+      "time_kst": "04:10:03",
+      "symbol": "BDRX",
+      "company_name": "BDRX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BDRX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796842910404_ASSX_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIXI (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796221435944_UK_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:23:55",
-      "time_kst": "23:23:55",
-      "symbol": "UK",
-      "company_name": "UK",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
