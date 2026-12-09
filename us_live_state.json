@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:01:40",
-  "updated_at_et": "2026-12-09 14:01:40",
-  "updated_epoch_ms": 1796842900057,
+  "updated_at_kst": "2026-12-10 04:01:50",
+  "updated_at_et": "2026-12-09 14:01:50",
+  "updated_epoch_ms": 1796842910730,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "04:01:39"
   },
   "stats": {
-    "today_total": 26,
+    "today_total": 27,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 26,
+    "today_false": 27,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 17,
-    "total_false": 133,
+    "total_buy": 16,
+    "total_false": 134,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796842910404_ASSX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:01:50",
+      "time_kst": "04:01:50",
+      "symbol": "ASSX",
+      "company_name": "ASSX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG ASST DAILY TARGET ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG ASST DAILY TARGET ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ASSX (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG ASST DAILY TARGET ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796842851196_CODX_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.661 < VWAP $1.729)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796220479125_BOXL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:07:59",
-      "time_kst": "23:07:59",
-      "symbol": "BOXL",
-      "company_name": "BOXL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $0.670 < VWAP $0.715)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $0.670 < VWAP $0.715)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BOXL (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $0.670 < VWAP $0.715)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
