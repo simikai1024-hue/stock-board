@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:31:06",
-  "updated_at_et": "2026-12-09 13:31:06",
-  "updated_epoch_ms": 1796841066173,
+  "updated_at_kst": "2026-12-10 03:32:06",
+  "updated_at_et": "2026-12-09 13:32:06",
+  "updated_epoch_ms": 1796841126279,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9228,
-    "profit_rate": -6.09,
-    "updated_kst": "03:31:05"
+    "current_price": 0.9158,
+    "profit_rate": -6.8,
+    "updated_kst": "03:32:04"
   },
   "stats": {
     "today_total": 18,
@@ -3114,17 +3114,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:29:32",
+    "updated_at_kst": "03:31:07",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.6509,
+        "price": 0.659,
         "vwap": 0.6215,
-        "gain_pct": 71.7,
-        "vs_vwap_pct": 4.7,
-        "from_high_pct": -23.4,
+        "gain_pct": 73.8,
+        "vs_vwap_pct": 6.0,
+        "from_high_pct": -22.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
@@ -3132,13 +3132,25 @@
       {
         "symbol": "MOBX",
         "stage": "HOT",
-        "price": 1.7201,
-        "vwap": 1.5539,
-        "gain_pct": 83.9,
-        "vs_vwap_pct": 10.7,
-        "from_high_pct": -10.4,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 83,
+        "price": 1.695,
+        "vwap": 1.555,
+        "gain_pct": 81.2,
+        "vs_vwap_pct": 9.0,
+        "from_high_pct": -11.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "DTSS",
+        "stage": "HOT",
+        "price": 0.9269,
+        "vwap": 0.8922,
+        "gain_pct": 67.0,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -25.2,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
