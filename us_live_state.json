@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:45:11",
-  "updated_at_et": "2026-12-09 15:45:11",
-  "updated_epoch_ms": 1796849111597,
+  "updated_at_kst": "2026-12-10 05:45:39",
+  "updated_at_et": "2026-12-09 15:45:39",
+  "updated_epoch_ms": 1796849139967,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 1.15,
-    "profit_rate": 17.04,
-    "updated_kst": "05:45:10"
+    "current_price": 1.13,
+    "profit_rate": 15.0,
+    "updated_kst": "05:45:29"
   },
   "stats": {
-    "today_total": 41,
+    "today_total": 42,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 41,
+    "today_false": 42,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796849139615_CIFC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "15:45:39",
+      "time_kst": "05:45:39",
+      "symbol": "CIFC",
+      "company_name": "CIFC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CIFC (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796848648570_RENX_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796294518347_BFLR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-03",
-      "weekday_kr": "목",
-      "time_et": "05:41:58",
-      "time_kst": "19:41:58",
-      "symbol": "BFLR",
-      "company_name": "BFLR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(73.31M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(73.31M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BFLR (NASDAQ)\n- 탈락 사유: 유통주식수 과다(73.31M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3105,17 +3105,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:43:53",
+    "updated_at_kst": "05:45:31",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 1.285,
-        "vwap": 0.7154,
-        "gain_pct": 239.0,
-        "vs_vwap_pct": 79.6,
-        "from_high_pct": -18.7,
+        "price": 1.61,
+        "vwap": 0.7163,
+        "gain_pct": 324.7,
+        "vs_vwap_pct": 124.8,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.80M > $10.0M, 13.93M주×$1.35, 기준:Fl"
