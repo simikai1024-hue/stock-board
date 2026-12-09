@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:59:44",
-  "updated_at_et": "2026-12-09 13:59:44",
-  "updated_epoch_ms": 1796842784954,
+  "updated_at_kst": "2026-12-10 04:00:01",
+  "updated_at_et": "2026-12-09 14:00:01",
+  "updated_epoch_ms": 1796842801247,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "03:59:43"
   },
   "stats": {
-    "today_total": 24,
+    "today_total": 25,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 24,
+    "today_false": 25,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 19,
-    "total_false": 131,
+    "total_buy": 18,
+    "total_false": 132,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796842799423_BLIN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:59:59",
+      "time_kst": "03:59:59",
+      "symbol": "BLIN",
+      "company_name": "BLIN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BLIN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796842602751_BNKK_FALSE",
       "track": "TRACK3",
@@ -2536,28 +2557,6 @@
       "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +72.2% · 전일대비 +49.1% (VWAP $0.72↑) | 1분대금 $391K | 누적 $0.63M | 공식PR 0건 통과 (SEC 허용)",
       "catalyst_hint": "🏛️ SEC 공시 | 8-K(2026-12-02), 8-K(2026-12-02)",
       "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: BOXL (NASDAQ) | 시총: $0.69M\n- 시가 대비: +72.22% ($0.4762 -> $0.8201)\n- 전일 종가 대비: +49.11% (전일 $0.5500)\n- 1분 거래대금: $390.8K | 누적: $0.63M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "SEC"
-    },
-    {
-      "id": "v_1796220142174_UK_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:02:22",
-      "time_kst": "23:02:22",
-      "symbol": "UK",
-      "company_name": "UK",
-      "exchange": "ND",
-      "price": 1.9826,
-      "gain_pct": 65.22,
-      "mcap_m": 1.34,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +65.2% · 전일대비 +78.6% (VWAP $1.77↑) | 1분대금 $422K | 누적 $0.62M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "🏛️ SEC 공시 | 6-K(2026-12-01), 8-K(2026-12-02)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: UK (NASDAQ) | 시총: $1.34M\n- 시가 대비: +65.22% ($1.2000 -> $1.9826)\n- 전일 종가 대비: +78.61% (전일 $1.1100)\n- 1분 거래대금: $421.5K | 누적: $0.62M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "SEC"
