@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 01:10:50",
-  "updated_at_et": "2026-12-09 11:10:50",
-  "updated_epoch_ms": 1796832650979,
+  "updated_at_kst": "2026-12-10 01:10:56",
+  "updated_at_et": "2026-12-09 11:10:56",
+  "updated_epoch_ms": 1796832656966,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "01:10:50"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 24,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796832655466_FFAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "11:10:55",
+      "time_kst": "01:10:55",
+      "symbol": "FFAI",
+      "company_name": "FFAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FFAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796828222324_FAMI_FALSE",
       "track": "TRACK3",
@@ -2544,27 +2565,6 @@
       "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
       "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BIAF (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 공식PR 존재(Business Wire: bioAffinity Technologies Receives No)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796137842476_BIAF_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "10:10:42",
-      "time_kst": "00:10:42",
-      "symbol": "BIAF",
-      "company_name": "BIAF",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BIAF (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.835 < VWAP $1.909)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
