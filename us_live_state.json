@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:22:36",
-  "updated_at_et": "2026-12-09 15:22:36",
-  "updated_epoch_ms": 1796847756869,
+  "updated_at_kst": "2026-12-10 05:23:35",
+  "updated_at_et": "2026-12-09 15:23:35",
+  "updated_epoch_ms": 1796847815173,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.99,
-    "profit_rate": 0.75,
-    "updated_kst": "05:22:36"
+    "current_price": 0.9949,
+    "profit_rate": 1.25,
+    "updated_kst": "05:23:33"
   },
   "stats": {
     "today_total": 38,
@@ -3107,20 +3107,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:21:19",
+    "updated_at_kst": "05:22:57",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BNKK",
         "stage": "WATCH",
-        "price": 0.8599,
-        "vwap": 0.758,
-        "gain_pct": 38.2,
-        "vs_vwap_pct": 13.4,
-        "from_high_pct": -3.4,
+        "price": 0.8485,
+        "vwap": 0.7581,
+        "gain_pct": 36.4,
+        "vs_vwap_pct": 11.9,
+        "from_high_pct": -4.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "ESLA",
+        "stage": "WATCH",
+        "price": 0.4549,
+        "vwap": 0.4381,
+        "gain_pct": 30.7,
+        "vs_vwap_pct": 3.8,
+        "from_high_pct": -3.2,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Fl"
       }
     ]
   }
