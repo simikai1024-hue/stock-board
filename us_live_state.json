@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:38:20",
-  "updated_at_et": "2026-12-09 15:38:20",
-  "updated_epoch_ms": 1796848700596,
+  "updated_at_kst": "2026-12-10 05:39:19",
+  "updated_at_et": "2026-12-09 15:39:19",
+  "updated_epoch_ms": 1796848759900,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 1.11,
-    "profit_rate": 12.97,
-    "updated_kst": "05:38:20"
+    "current_price": 1.105,
+    "profit_rate": 12.46,
+    "updated_kst": "05:39:19"
   },
   "stats": {
     "today_total": 41,
@@ -3105,20 +3105,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:37:26",
+    "updated_at_kst": "05:39:02",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 1.2612,
-        "vwap": 0.7043,
-        "gain_pct": 232.7,
-        "vs_vwap_pct": 79.1,
-        "from_high_pct": -20.2,
+        "price": 1.2302,
+        "vwap": 0.7071,
+        "gain_pct": 224.5,
+        "vs_vwap_pct": 74.0,
+        "from_high_pct": -22.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.80M > $10.0M, 13.93M주×$1.35, 기준:Fl"
+      },
+      {
+        "symbol": "ESLA",
+        "stage": "WATCH",
+        "price": 0.4549,
+        "vwap": 0.4384,
+        "gain_pct": 30.7,
+        "vs_vwap_pct": 3.8,
+        "from_high_pct": -3.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Fl"
       }
     ]
   }
