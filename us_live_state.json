@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-09 22:24:08",
-  "updated_at_et": "2026-12-09 08:24:08",
-  "updated_epoch_ms": 1796822648395,
+  "updated_at_kst": "2026-12-09 22:25:05",
+  "updated_at_et": "2026-12-09 08:25:05",
+  "updated_epoch_ms": 1796822705397,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:24:06"
+    "updated_kst": "22:24:47"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 27,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796822705036_MOBX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "08:25:05",
+      "time_kst": "22:25:05",
+      "symbol": "MOBX",
+      "company_name": "MOBX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MOBX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796754417839_ZBAO_FALSE",
       "track": "TRACK3",
@@ -2544,27 +2565,6 @@
       "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 공식PR 존재(GlobeNewswire: ConnectAndSell Launches the CAS AI D)",
       "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 공식PR 존재(GlobeNewswire: ConnectAndSell Launches the CAS AI D)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PARA (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 공식PR 존재(GlobeNewswire: ConnectAndSell Launches the CAS AI D)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796130729523_TPST_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "08:12:09",
-      "time_kst": "22:12:09",
-      "symbol": "TPST",
-      "company_name": "TPST",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.91M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(14.91M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TPST (NASDAQ)\n- 탈락 사유: 유통주식수 과다(14.91M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
