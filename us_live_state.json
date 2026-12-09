@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 02:51:07",
-  "updated_at_et": "2026-12-09 12:51:07",
-  "updated_epoch_ms": 1796838667833,
+  "updated_at_kst": "2026-12-10 02:52:07",
+  "updated_at_et": "2026-12-09 12:52:07",
+  "updated_epoch_ms": 1796838727338,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:51:07"
+    "updated_kst": "02:52:05"
   },
   "stats": {
     "today_total": 8,
@@ -3118,13 +3118,13 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:50:03",
+    "updated_at_kst": "02:52:06",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.6445,
+        "price": 0.6446,
         "vwap": 0.6204,
         "gain_pct": 70.0,
         "vs_vwap_pct": 3.9,
@@ -3136,13 +3136,25 @@
       {
         "symbol": "DTSS",
         "stage": "HOT",
-        "price": 0.8807,
+        "price": 0.8687,
         "vwap": 0.8405,
-        "gain_pct": 58.7,
-        "vs_vwap_pct": 4.8,
-        "from_high_pct": -20.7,
+        "gain_pct": 56.5,
+        "vs_vwap_pct": 3.4,
+        "from_high_pct": -21.7,
         "hold_15m_pct": 80,
         "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MOBX",
+        "stage": "WATCH",
+        "price": 1.58,
+        "vwap": 1.5512,
+        "gain_pct": 68.9,
+        "vs_vwap_pct": 1.9,
+        "from_high_pct": -17.7,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 37,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
