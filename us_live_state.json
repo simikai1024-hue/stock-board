@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:42:06",
-  "updated_at_et": "2026-12-09 14:42:06",
-  "updated_epoch_ms": 1796845326693,
+  "updated_at_kst": "2026-12-10 04:42:38",
+  "updated_at_et": "2026-12-09 14:42:38",
+  "updated_epoch_ms": 1796845358559,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9311,
-    "profit_rate": -5.24,
-    "updated_kst": "04:42:06"
+    "current_price": 0.9399,
+    "profit_rate": -4.35,
+    "updated_kst": "04:42:26"
   },
   "stats": {
-    "today_total": 32,
+    "today_total": 33,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 32,
+    "today_false": 33,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796845356917_ZBAO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:42:36",
+      "time_kst": "04:42:36",
+      "symbol": "ZBAO",
+      "company_name": "ZBAO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZBAO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796845207246_CETY_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796222497518_EZGO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:41:37",
-      "time_kst": "23:41:37",
-      "symbol": "EZGO",
-      "company_name": "EZGO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3109,21 +3109,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:40:50",
+    "updated_at_kst": "04:42:28",
     "candidates_scanned": 15,
-    "items": [
-      {
-        "symbol": "BNKK",
-        "stage": "WATCH",
-        "price": 0.8248,
-        "vwap": 0.7247,
-        "gain_pct": 32.6,
-        "vs_vwap_pct": 13.8,
-        "from_high_pct": -7.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      }
-    ]
+    "items": []
   }
 }
