@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:19:46",
-  "updated_at_et": "2026-12-09 14:19:46",
-  "updated_epoch_ms": 1796843986330,
+  "updated_at_kst": "2026-12-10 04:20:32",
+  "updated_at_et": "2026-12-09 14:20:32",
+  "updated_epoch_ms": 1796844032777,
   "analyzing": {
     "active": false
   },
@@ -17,22 +17,43 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9346,
-    "profit_rate": -4.88,
-    "updated_kst": "04:19:46"
+    "current_price": 0.9095,
+    "profit_rate": -7.44,
+    "updated_kst": "04:20:23"
   },
   "stats": {
-    "today_total": 28,
+    "today_total": 29,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 28,
+    "today_false": 29,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 16,
-    "total_false": 134,
+    "total_buy": 15,
+    "total_false": 135,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796844031268_TANH_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:20:31",
+      "time_kst": "04:20:31",
+      "symbol": "TANH",
+      "company_name": "TANH",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TANH (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796843403190_BDRX_FALSE",
       "track": "TRACK3",
@@ -2538,27 +2559,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 실전매수 체결 완료 (15주 @ 평단 $11.0950)",
       "catalyst_type": "SEC"
-    },
-    {
-      "id": "v_1796221915010_AIXI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:31:55",
-      "time_kst": "23:31:55",
-      "symbol": "AIXI",
-      "company_name": "AIXI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIXI (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +61.4% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3110,7 +3110,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:18:10",
+    "updated_at_kst": "04:19:47",
     "candidates_scanned": 15,
     "items": []
   }
