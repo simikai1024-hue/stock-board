@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:36:48",
-  "updated_at_et": "2026-12-09 15:36:48",
-  "updated_epoch_ms": 1796848608493,
+  "updated_at_kst": "2026-12-10 05:37:28",
+  "updated_at_et": "2026-12-09 15:37:28",
+  "updated_epoch_ms": 1796848648920,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 1.115,
-    "profit_rate": 13.47,
-    "updated_kst": "05:36:48"
+    "current_price": 1.11,
+    "profit_rate": 12.97,
+    "updated_kst": "05:37:25"
   },
   "stats": {
-    "today_total": 40,
+    "today_total": 41,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 40,
+    "today_false": 41,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796848648570_RENX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "15:37:28",
+      "time_kst": "05:37:28",
+      "symbol": "RENX",
+      "company_name": "RENX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RENX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796848488004_FAMI_FALSE",
       "track": "TRACK3",
@@ -2533,28 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BFLR (NASDAQ)\n- 탈락 사유: 유통주식수 과다(73.31M주 > 10.0M주, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796244005424_OXBR_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "15:40:05",
-      "time_kst": "05:40:05",
-      "symbol": "OXBR",
-      "company_name": "OXBR",
-      "exchange": "ND",
-      "price": 0.7702,
-      "gain_pct": 77.67,
-      "mcap_m": 6.3,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +77.7% · 전일대비 +101.1% (VWAP $0.64↑) | 1분대금 $222K | 누적 $1.91M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "🏛️ SEC 공시 | DEF 14A(2026-12-01)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: OXBR (NASDAQ) | 시총: $6.30M\n- 시가 대비: +77.67% ($0.4335 -> $0.7702)\n- 전일 종가 대비: +101.10% (전일 $0.3830)\n- 1분 거래대금: $221.8K | 누적: $1.91M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "SEC"
     }
   ],
   "hardcuts": [
@@ -3106,17 +3105,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:35:52",
+    "updated_at_kst": "05:37:26",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 1.2702,
-        "vwap": 0.6983,
-        "gain_pct": 235.1,
-        "vs_vwap_pct": 81.9,
-        "from_high_pct": -19.6,
+        "price": 1.2612,
+        "vwap": 0.7043,
+        "gain_pct": 232.7,
+        "vs_vwap_pct": 79.1,
+        "from_high_pct": -20.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.80M > $10.0M, 13.93M주×$1.35, 기준:Fl"
