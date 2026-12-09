@@ -1,8 +1,8 @@
 {
-  "today_et": "2026-12-08",
-  "updated_at_kst": "2026-12-09 06:04:23",
-  "updated_at_et": "2026-12-08 16:04:23",
-  "updated_epoch_ms": 1796763863380,
+  "today_et": "2026-12-09",
+  "updated_at_kst": "2026-12-09 20:50:05",
+  "updated_at_et": "2026-12-09 06:50:05",
+  "updated_epoch_ms": 1796817005252,
   "analyzing": {
     "active": false
   },
@@ -10,22 +10,22 @@
     "active": false
   },
   "account": {
-    "session_label": "장외대기",
+    "session_label": "프리장실전",
     "watchlist_count": 0,
-    "orderable_usd": 99.85,
+    "orderable_usd": 99.53,
     "daily_done": false,
     "holding_symbol": "",
     "holding_qty": 0,
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "06:04:23"
+    "updated_kst": "20:50:04"
   },
   "stats": {
-    "today_total": 17,
+    "today_total": 0,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 17,
+    "today_false": 0,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 27,
@@ -3096,33 +3096,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "06:03:40",
-    "candidates_scanned": 13,
-    "items": [
-      {
-        "symbol": "MYSE",
-        "stage": "HOT",
-        "price": 1.33,
-        "vwap": 1.1248,
-        "gain_pct": 96.5,
-        "vs_vwap_pct": 18.2,
-        "from_high_pct": -16.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
-        "symbol": "IMCC",
-        "stage": "WATCH",
-        "price": 0.4121,
-        "vwap": 0.4075,
-        "gain_pct": 33.1,
-        "vs_vwap_pct": 1.1,
-        "from_high_pct": -24.7,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      }
-    ]
+    "updated_at_kst": "",
+    "candidates_scanned": 0,
+    "items": []
   }
 }
