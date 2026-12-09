@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 01:11:50",
-  "updated_at_et": "2026-12-09 11:11:50",
-  "updated_epoch_ms": 1796832710548,
+  "updated_at_kst": "2026-12-10 01:12:50",
+  "updated_at_et": "2026-12-09 11:12:50",
+  "updated_epoch_ms": 1796832770127,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "MOBX",
     "holding_qty": 57,
     "avg_price": 1.7289,
-    "current_price": 1.495,
-    "profit_rate": -13.53,
-    "updated_kst": "01:11:50"
+    "current_price": 1.4902,
+    "profit_rate": -13.81,
+    "updated_kst": "01:12:48"
   },
   "stats": {
     "today_total": 8,
@@ -3096,17 +3096,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:10:31",
-    "candidates_scanned": 5,
+    "updated_at_kst": "01:12:10",
+    "candidates_scanned": 6,
     "items": [
+      {
+        "symbol": "FFAI",
+        "stage": "HOT",
+        "price": 0.1599,
+        "vwap": 0.1116,
+        "gain_pct": 74.8,
+        "vs_vwap_pct": 43.3,
+        "from_high_pct": -0.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC"
+      },
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.6422,
-        "vwap": 0.6116,
-        "gain_pct": 69.4,
-        "vs_vwap_pct": 5.0,
-        "from_high_pct": -24.4,
+        "price": 0.6479,
+        "vwap": 0.6121,
+        "gain_pct": 70.9,
+        "vs_vwap_pct": 5.9,
+        "from_high_pct": -23.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
