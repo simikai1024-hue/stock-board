@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:28:13",
-  "updated_at_et": "2026-12-09 13:28:13",
-  "updated_epoch_ms": 1796840893870,
+  "updated_at_kst": "2026-12-10 03:29:04",
+  "updated_at_et": "2026-12-09 13:29:04",
+  "updated_epoch_ms": 1796840944489,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.9826,
     "current_price": 0.99,
     "profit_rate": 0.75,
-    "updated_kst": "03:28:12"
+    "updated_kst": "03:28:50"
   },
   "stats": {
-    "today_total": 17,
+    "today_total": 18,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 21,
-    "total_false": 129,
+    "total_buy": 20,
+    "total_false": 130,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796840944124_CRMN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:29:04",
+      "time_kst": "03:29:04",
+      "symbol": "CRMN",
+      "company_name": "CRMN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CRMN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796840828640_CHSN_FALSE",
       "track": "TRACK3",
@@ -2542,28 +2563,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: IMCC (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $2.580 < VWAP $2.639)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796215480027_IMCC_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "07:44:40",
-      "time_kst": "21:44:40",
-      "symbol": "IMCC",
-      "company_name": "IMCC",
-      "exchange": "ND",
-      "price": 3.3085,
-      "gain_pct": 105.5,
-      "mcap_m": 2.03,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +105.5% · 전일대비 +105.5% (VWAP $3.25↑) | 1분대금 $404K | 누적 $0.42M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: IMCC (NASDAQ) | 시총: $2.03M\n- 시가 대비: +105.50% ($1.6100 -> $3.3085)\n- 전일 종가 대비: +105.50% (전일 $1.6100)\n- 1분 거래대금: $403.6K | 누적: $0.42M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "모의검증 (주문미실행)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
