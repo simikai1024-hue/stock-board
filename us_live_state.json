@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:39:46",
-  "updated_at_et": "2026-12-09 14:39:46",
-  "updated_epoch_ms": 1796845186540,
+  "updated_at_kst": "2026-12-10 04:40:07",
+  "updated_at_et": "2026-12-09 14:40:07",
+  "updated_epoch_ms": 1796845207584,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9083,
-    "profit_rate": -7.56,
-    "updated_kst": "04:39:32"
+    "current_price": 0.9199,
+    "profit_rate": -6.38,
+    "updated_kst": "04:39:51"
   },
   "stats": {
-    "today_total": 31,
+    "today_total": 32,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 31,
+    "today_false": 32,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796845207246_CETY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:40:07",
+      "time_kst": "04:40:07",
+      "symbol": "CETY",
+      "company_name": "CETY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CETY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796845186202_PUR_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +135.5% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796222487877_EZGO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:41:27",
-      "time_kst": "23:41:27",
-      "symbol": "EZGO",
-      "company_name": "EZGO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.890 <= 시가 $2.920)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $2.890 <= 시가 $2.920)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.890 <= 시가 $2.920)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
