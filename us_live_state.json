@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 00:13:32",
-  "updated_at_et": "2026-12-09 10:13:32",
-  "updated_epoch_ms": 1796829212928,
+  "updated_at_kst": "2026-12-10 00:14:32",
+  "updated_at_et": "2026-12-09 10:14:32",
+  "updated_epoch_ms": 1796829272827,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "MOBX",
     "holding_qty": 57,
     "avg_price": 1.7289,
-    "current_price": 1.4901,
-    "profit_rate": -13.81,
-    "updated_kst": "00:13:32"
+    "current_price": 1.5107,
+    "profit_rate": -12.62,
+    "updated_kst": "00:14:31"
   },
   "stats": {
     "today_total": 7,
@@ -3096,8 +3096,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:12:10",
+    "updated_at_kst": "00:13:53",
     "candidates_scanned": 5,
-    "items": []
+    "items": [
+      {
+        "symbol": "FAMI",
+        "stage": "WATCH",
+        "price": 0.4999,
+        "vwap": 0.4205,
+        "gain_pct": 31.9,
+        "vs_vwap_pct": 18.9,
+        "from_high_pct": -0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
+      }
+    ]
   }
 }
