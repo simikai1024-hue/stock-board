@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 05:57:31",
-  "updated_at_et": "2026-12-09 15:57:31",
-  "updated_epoch_ms": 1796849851749,
+  "updated_at_kst": "2026-12-10 05:58:12",
+  "updated_at_et": "2026-12-09 15:58:12",
+  "updated_epoch_ms": 1796849892124,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "정규장실전",
     "watchlist_count": 0,
-    "orderable_usd": 67.0,
+    "orderable_usd": 78.85,
     "daily_done": false,
-    "holding_symbol": "DTSS",
-    "holding_qty": 67,
-    "avg_price": 0.9826,
-    "current_price": 1.2,
-    "profit_rate": 22.12,
-    "updated_kst": "05:57:30"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 1.175,
+    "profit_rate": 19.58,
+    "updated_kst": "05:58:11"
   },
   "stats": {
     "today_total": 43,
@@ -850,7 +850,7 @@
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DTSS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+      "trade_action": "💰 익절 완료: 67주 | 매수 $0.9826 → 매도 $1.1750 (+19.58% / +12.89$)"
     },
     {
       "id": "v_1796826636355_HUBC_FALSE",
@@ -3059,6 +3059,17 @@
     }
   ],
   "trades": [
+    {
+      "symbol": "DTSS",
+      "sell_date": "2026-12-09",
+      "sell_time_et": "15:58:11",
+      "qty": 67,
+      "buy_price": 0.9826,
+      "sell_price": 1.175,
+      "pnl_pct": 19.58,
+      "pnl_usd": 12.89,
+      "status": "WIN"
+    },
     {
       "symbol": "FFAI",
       "sell_date": "2026-12-09",
