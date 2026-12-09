@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:55:47",
-  "updated_at_et": "2026-12-09 13:55:47",
-  "updated_epoch_ms": 1796842547840,
+  "updated_at_kst": "2026-12-10 03:55:52",
+  "updated_at_et": "2026-12-09 13:55:52",
+  "updated_epoch_ms": 1796842552512,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "03:55:46"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 20,
-    "total_false": 130,
+    "total_buy": 19,
+    "total_false": 131,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796842552126_MUG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:55:52",
+      "time_kst": "03:55:52",
+      "symbol": "MUG",
+      "company_name": "MUG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796841911264_GDC_FALSE",
       "track": "TRACK3",
@@ -2540,28 +2561,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.430 < VWAP $1.590)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796216640606_EZGO_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "08:04:00",
-      "time_kst": "22:04:00",
-      "symbol": "EZGO",
-      "company_name": "EZGO",
-      "exchange": "ND",
-      "price": 2.17,
-      "gain_pct": 68.22,
-      "mcap_m": 3.84,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "👀 [04:00~06:59 관전전용·매수OFF] 🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +68.2% · 전일대비 +75.0% (VWAP $1.77↑) | 1분대금 $417K | 누적 $0.80M | 공식PR 0건 통과 (SEC 허용)",
-      "catalyst_hint": "🏛️ SEC 공시 | 6-K(2026-12-02), 6-K(2026-12-02)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 관전 전용 포착(매수OFF)]\n- 종목: EZGO (NASDAQ) | 시총: $3.84M\n- 시가 대비: +68.22% ($1.2900 -> $2.1700)\n- 전일 종가 대비: +75.00% (전일 $1.2400)\n- 1분 거래대금: $416.7K | 누적: $0.80M\n- 전략 집행: 관전 전용 (07:00 ET부터 실매수)",
-      "engine": "트랙3 모의",
-      "trade_action": "💰 익절 완료: 23주 | 매수 $4.2773 → 매도 $5.3200 (+24.38% / +23.98$)",
-      "catalyst_type": "SEC"
     }
   ],
   "hardcuts": [
