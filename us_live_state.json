@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 04:38:54",
-  "updated_at_et": "2026-12-09 14:38:54",
-  "updated_epoch_ms": 1796845134634,
+  "updated_at_kst": "2026-12-10 04:39:46",
+  "updated_at_et": "2026-12-09 14:39:46",
+  "updated_epoch_ms": 1796845186540,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.8997,
-    "profit_rate": -8.44,
-    "updated_kst": "04:38:53"
+    "current_price": 0.9083,
+    "profit_rate": -7.56,
+    "updated_kst": "04:39:32"
   },
   "stats": {
-    "today_total": 30,
+    "today_total": 31,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 30,
+    "today_false": 31,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 15,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796845186202_PUR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "14:39:46",
+      "time_kst": "04:39:46",
+      "symbol": "PUR",
+      "company_name": "PUR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PUR (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796844504450_RPGL_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.890 <= 시가 $2.920)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796222043398_AMOD_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "09:34:03",
-      "time_kst": "23:34:03",
-      "symbol": "AMOD",
-      "company_name": "AMOD",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(53.76M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(53.76M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 유통주식수 과다(53.76M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 245주 | 매수 $0.5109 → 매도 $0.4009 (-21.53% / -26.95$)"
     }
   ],
   "hardcuts": [
@@ -3109,17 +3109,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:37:35",
+    "updated_at_kst": "04:39:14",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BNKK",
         "stage": "WATCH",
-        "price": 0.8088,
-        "vwap": 0.7193,
-        "gain_pct": 30.0,
+        "price": 0.8122,
+        "vwap": 0.7227,
+        "gain_pct": 30.6,
         "vs_vwap_pct": 12.4,
-        "from_high_pct": -9.1,
+        "from_high_pct": -8.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
