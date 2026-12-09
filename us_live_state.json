@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:33:05",
-  "updated_at_et": "2026-12-09 13:33:05",
-  "updated_epoch_ms": 1796841185903,
+  "updated_at_kst": "2026-12-10 03:33:38",
+  "updated_at_et": "2026-12-09 13:33:38",
+  "updated_epoch_ms": 1796841218634,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "DTSS",
     "holding_qty": 67,
     "avg_price": 0.9826,
-    "current_price": 0.9402,
-    "profit_rate": -4.32,
-    "updated_kst": "03:33:04"
+    "current_price": 0.945,
+    "profit_rate": -3.83,
+    "updated_kst": "03:33:23"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 20,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796841217119_OMSW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:33:37",
+      "time_kst": "03:33:37",
+      "symbol": "OMSW",
+      "company_name": "OMSW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — SEC CIK 미확인 (당일 공시 확인 불가)",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — SEC CIK 미확인 (당일 공시 확인 불가)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OMSW (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — SEC CIK 미확인 (당일 공시 확인 불가)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796840944124_CRMN_FALSE",
       "track": "TRACK3",
@@ -2542,27 +2563,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796215580921_IMCC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "07:46:20",
-      "time_kst": "21:46:20",
-      "symbol": "IMCC",
-      "company_name": "IMCC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $2.580 < VWAP $2.639)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $2.580 < VWAP $2.639)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: IMCC (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $2.580 < VWAP $2.639)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
