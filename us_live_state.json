@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 01:26:24",
-  "updated_at_et": "2026-12-09 11:26:24",
-  "updated_epoch_ms": 1796833584748,
+  "updated_at_kst": "2026-12-10 01:27:00",
+  "updated_at_et": "2026-12-09 11:27:00",
+  "updated_epoch_ms": 1796833620704,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "정규장실전",
     "watchlist_count": 0,
-    "orderable_usd": 99.53,
+    "orderable_usd": 84.88,
     "daily_done": false,
-    "holding_symbol": "MOBX",
-    "holding_qty": 57,
-    "avg_price": 1.7289,
-    "current_price": 1.49,
-    "profit_rate": -13.82,
-    "updated_kst": "01:26:23"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 0.0,
+    "profit_rate": 0.0,
+    "updated_kst": "01:27:00"
   },
   "stats": {
     "today_total": 8,
@@ -199,7 +199,7 @@
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MOBX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+      "trade_action": "🛡️ 손절 청산: 57주 | 매수 $1.7289 → 매도 $1.4810 (-14.34% / -14.13$)"
     },
     {
       "id": "v_1796754417839_ZBAO_FALSE",
@@ -3073,6 +3073,17 @@
   ],
   "trades": [
     {
+      "symbol": "MOBX",
+      "sell_date": "2026-12-09",
+      "sell_time_et": "11:27:00",
+      "qty": 57,
+      "buy_price": 1.7289,
+      "sell_price": 1.481,
+      "pnl_pct": -14.34,
+      "pnl_usd": -14.13,
+      "status": "LOSS"
+    },
+    {
       "symbol": "ICCM",
       "sell_date": "2026-12-07",
       "sell_time_et": "15:55:06",
@@ -3096,17 +3107,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:25:07",
+    "updated_at_kst": "01:26:43",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "FFAI",
         "stage": "HOT",
-        "price": 0.164,
-        "vwap": 0.126,
-        "gain_pct": 79.2,
-        "vs_vwap_pct": 30.1,
-        "from_high_pct": -15.0,
+        "price": 0.1721,
+        "vwap": 0.1269,
+        "gain_pct": 88.1,
+        "vs_vwap_pct": 35.7,
+        "from_high_pct": -10.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC"
@@ -3114,11 +3125,11 @@
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.6302,
-        "vwap": 0.6127,
-        "gain_pct": 66.2,
-        "vs_vwap_pct": 2.8,
-        "from_high_pct": -25.9,
+        "price": 0.6187,
+        "vwap": 0.6128,
+        "gain_pct": 63.2,
+        "vs_vwap_pct": 1.0,
+        "from_high_pct": -27.2,
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
