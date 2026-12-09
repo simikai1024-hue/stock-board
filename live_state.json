@@ -1,11 +1,11 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09 15:22:22",
+  "updated_at": "2026-12-09 15:27:36",
   "isi_board": {
-    "updated_at": "2026-12-09 15:22:22",
+    "updated_at": "2026-12-09 15:27:36",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-09",
-    "theme_updated_at": "15:22:21",
+    "theme_updated_at": "15:27:36",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.69,
       "kospi_drop30": -0.11,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:22:22"
+      "checked_at": "15:27:36"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-09 15:22:22",
+      "updated_at": "2026-12-09 15:27:36",
       "scan_date": "2026-12-08",
       "scan_updated_at": "2026-12-08 19:20:29",
       "holding": {
@@ -495,7 +495,7 @@
         "cur_net_pct": -0.64,
         "max_raw_pct": 0.92,
         "trail_armed": false,
-        "updated_at": "15:22:18"
+        "updated_at": "15:24:46"
       },
       "today_closed": null,
       "stats": {
@@ -892,7 +892,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-09",
-      "updated_at": "15:22:16",
+      "updated_at": "15:27:26",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -927,8 +927,8 @@
           "vwap_gap_pct": 0.32,
           "chg_prev_pct": 1.69,
           "money_eok": 9143,
-          "inav": 1258.28,
-          "inav_gap_pct": 0.14,
+          "inav": 1258.98,
+          "inav_gap_pct": 0.08,
           "above_vwap": true,
           "is_bull_candle": false,
           "morn_above_pct": 15.4,
@@ -1001,8 +1001,8 @@
           "vwap_gap_pct": 0.11,
           "chg_prev_pct": 1.71,
           "money_eok": 1668,
-          "inav": 2678.67,
-          "inav_gap_pct": -0.32,
+          "inav": 2675.44,
+          "inav_gap_pct": -0.2,
           "above_vwap": true,
           "is_bull_candle": false,
           "morn_above_pct": 76.9,
@@ -1018,16 +1018,16 @@
         "kospi_personal_eok": 3359,
         "kosdaq_foreign_eok": -1306,
         "kosdaq_inst_eok": 811,
-        "usdkrw": 1319.2,
-        "usdkrw_chg": -0.3,
-        "usdkrw_pct": -0.02,
+        "usdkrw": 1319.8,
+        "usdkrw_chg": 0.3,
+        "usdkrw_pct": 0.02,
         "nasdaq_pct": 0.84,
         "sox_pct": -0.65,
         "macro_score": -3,
         "macro_dir": "DN",
         "macro_label": "수급·매크로 하방 압력",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
           {
             "title": "“이게 진짜 국장”…토스트 알바생 영상 뜨자 난데없이 ‘상한가’ 찍은 종목 정체가",
@@ -1044,10 +1044,10 @@
             "url": "https://n.news.naver.com/mnews/article/215/0001275569"
           },
           {
-            "title": "삼전 19조 빅딜에 상한가 찍은 ‘삼성공조’…“삼성과 무관합니다” 결국 상승폭 반토막",
+            "title": "삼전 빅딜에 상한가 찍은 이 종목…알고보니 ‘이름만 삼성’에 반토막",
             "press": "매일경제",
             "time": "14:51",
-            "tone": "UP",
+            "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/009/0005775474"
           }
         ]
@@ -1055,7 +1055,7 @@
       "synthesis": {
         "grade": "CONFLICT",
         "badge": "🟡 차트·수급 엇갈림 (가짜 움직임 주의)",
-        "agree_count": 2,
+        "agree_count": 1,
         "conflict_macro": true,
         "lead_etf": {
           "code": "229200",
@@ -1081,7 +1081,7 @@
           "pair_money_share_pct": 70.8,
           "flow_surge_mult": 0.93
         },
-        "line1": "외국인이 코스피 -1조 331억(코스닥 -1,306억) 대량 순매도 출회 중이며, 미 나스닥(+0.84%)·반도체(-0.65%) 및 원/달러 1,319.2원(-0.3원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -1조 331억(코스닥 -1,306억) 대량 순매도 출회 중이며, 미 나스닥(+0.84%)·반도체(-0.65%) 및 원/달러 1,319.8원(+0.3원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "차트상 KODEX 코스닥150 쪽이 VWAP 상단 64% 체류 중이나, 외국인 수급·매크로 방향과 정면 충돌하고 있어 장중 되돌림(휩소) 가능성에 유의해야 하는 구간입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1347,7 +1347,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-09 15:22:22",
+    "updated_at": "2026-12-09 15:27:36",
     "stats": {
       "total_closed": 29,
       "win_count": 12,
@@ -2118,7 +2118,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-09 15:22:22",
+    "updated_at": "2026-12-09 15:27:36",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2136,7 +2136,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-09 15:22:22",
+    "updated_at": "2026-12-09 15:27:36",
     "deprecated": true,
     "stats": {},
     "days": []
