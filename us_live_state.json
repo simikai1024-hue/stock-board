@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:00:59",
-  "updated_at_et": "2026-12-09 13:00:59",
-  "updated_epoch_ms": 1796839259490,
+  "updated_at_kst": "2026-12-10 03:01:09",
+  "updated_at_et": "2026-12-09 13:01:09",
+  "updated_epoch_ms": 1796839269742,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:00:48"
+    "updated_kst": "03:01:07"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 24,
-    "total_false": 126,
+    "total_buy": 23,
+    "total_false": 127,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796839266985_JEM_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:01:06",
+      "time_kst": "03:01:06",
+      "symbol": "JEM",
+      "company_name": "JEM",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JEM (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796839256517_LIMN_FALSE",
       "track": "TRACK3",
@@ -2544,27 +2565,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $9.300 < VWAP $9.525)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $9.300 < VWAP $9.525)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OMH (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $9.300 < VWAP $9.525)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796139800822_OMH_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "10:43:20",
-      "time_kst": "00:43:20",
-      "symbol": "OMH",
-      "company_name": "OMH",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 당일 SEC 공시 존재(424B5 2026-12-01 — 트랙1 전담)",
-      "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(424B5 2026-12-01 — 트랙1 전담)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OMH (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(424B5 2026-12-01 — 트랙1 전담)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
