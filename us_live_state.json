@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-10 03:26:18",
-  "updated_at_et": "2026-12-09 13:26:18",
-  "updated_epoch_ms": 1796840778191,
+  "updated_at_kst": "2026-12-10 03:27:10",
+  "updated_at_et": "2026-12-09 13:27:10",
+  "updated_epoch_ms": 1796840830156,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.9826,
     "current_price": 0.99,
     "profit_rate": 0.75,
-    "updated_kst": "03:26:17"
+    "updated_kst": "03:26:55"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 21,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796840828640_CHSN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "13:27:08",
+      "time_kst": "03:27:08",
+      "symbol": "CHSN",
+      "company_name": "CHSN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CHSN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796840295873_GOVX_FALSE",
       "track": "TRACK3",
@@ -2543,27 +2564,6 @@
       "engine": "트랙3 모의",
       "trade_action": "모의검증 (주문미실행)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796215386656_TWG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-02",
-      "weekday_kr": "수",
-      "time_et": "07:43:06",
-      "time_kst": "21:43:06",
-      "symbol": "TWG",
-      "company_name": "TWG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +64.4% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +64.4% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TWG (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +64.4% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3115,7 +3115,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:24:43",
+    "updated_at_kst": "03:26:24",
     "candidates_scanned": 13,
     "items": [
       {
@@ -3133,11 +3133,11 @@
       {
         "symbol": "FAMI",
         "stage": "HOT",
-        "price": 0.65,
+        "price": 0.6477,
         "vwap": 0.6214,
-        "gain_pct": 71.5,
-        "vs_vwap_pct": 4.6,
-        "from_high_pct": -23.5,
+        "gain_pct": 70.9,
+        "vs_vwap_pct": 4.2,
+        "from_high_pct": -23.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00E"
@@ -3145,11 +3145,11 @@
       {
         "symbol": "MOBX",
         "stage": "HOT",
-        "price": 1.5808,
+        "price": 1.6298,
         "vwap": 1.5516,
-        "gain_pct": 69.0,
-        "vs_vwap_pct": 1.9,
-        "from_high_pct": -17.7,
+        "gain_pct": 74.2,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -15.1,
         "hold_15m_pct": 87,
         "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
