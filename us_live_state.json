@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-09",
-  "updated_at_kst": "2026-12-09 23:30:27",
-  "updated_at_et": "2026-12-09 09:30:27",
-  "updated_epoch_ms": 1796826627487,
+  "updated_at_kst": "2026-12-09 23:30:37",
+  "updated_at_et": "2026-12-09 09:30:37",
+  "updated_epoch_ms": 1796826637883,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:30:27"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 25,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796826636355_HUBC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-09",
+      "weekday_kr": "수",
+      "time_et": "09:30:36",
+      "time_kst": "23:30:36",
+      "symbol": "HUBC",
+      "company_name": "HUBC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +49.2% > +30%)",
+      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +49.2% > +30%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HUBC (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +49.2% > +30%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796825843306_HUBC_FALSE",
       "track": "TRACK3",
@@ -2544,27 +2565,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.970 < VWAP $1.984)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.970 < VWAP $1.984)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRUG (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.970 < VWAP $1.984)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796134186434_TRUG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-01",
-      "weekday_kr": "화",
-      "time_et": "09:09:46",
-      "time_kst": "23:09:46",
-      "symbol": "TRUG",
-      "company_name": "TRUG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 무뉴스 탈락 — 당일 SEC 공시 존재(8-K 2026-12-01 — 트랙1 전담)",
-      "catalyst_hint": "⛔ 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(8-K 2026-12-01 — 트랙1 전담)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRUG (NASDAQ)\n- 탈락 사유: 무뉴스 탈락 — 당일 SEC 공시 존재(8-K 2026-12-01 — 트랙1 전담)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
