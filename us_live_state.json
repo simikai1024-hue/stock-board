@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-11 03:10:07",
-  "updated_at_et": "2026-12-10 13:10:07",
-  "updated_epoch_ms": 1796926207045,
+  "updated_at_kst": "2026-12-11 03:10:54",
+  "updated_at_et": "2026-12-10 13:10:54",
+  "updated_epoch_ms": 1796926254206,
   "analyzing": {
     "active": false
   },
@@ -19,12 +19,12 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:10:05"
+    "updated_kst": "03:10:42"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
-    "today_buy": 0,
+    "today_buy": 1,
     "today_false": 25,
     "today_hardcut": 0,
     "total_verdicts": 150,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796926252636_NXL_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "13:10:52",
+      "time_kst": "03:10:52",
+      "symbol": "NXL",
+      "company_name": "NXL",
+      "exchange": "ND",
+      "price": 1.805,
+      "gain_pct": 37.79,
+      "mcap_m": 2.23,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +37.8% · 전일대비 +48.0% (VWAP $1.61↑) | 1분대금 $242K | 누적 $1.15M | 당일 SEC 공시 확인(8-K @ 09:35 ET · 14일 유증 0건) · 🔥 100일 바닥 확인(최저 대비 +0.0% · 1/100위)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: NXL (NASDAQ) | 시총: $2.23M\n- 시가 대비: +37.79% ($1.3100 -> $1.8050)\n- 전일 종가 대비: +47.95% (전일 $1.2200)\n- 1분 거래대금: $241.7K | 누적: $1.15M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796924207847_YXT_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796391741688_MIRA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "08:42:21",
-      "time_kst": "22:42:21",
-      "symbol": "MIRA",
-      "company_name": "MIRA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3116,17 +3116,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:08:24",
+    "updated_at_kst": "03:10:07",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "YSXT",
         "stage": "HOT",
-        "price": 3.45,
-        "vwap": 2.23,
-        "gain_pct": 551.1,
-        "vs_vwap_pct": 54.7,
-        "from_high_pct": -8.0,
+        "price": 3.97,
+        "vwap": 2.2787,
+        "gain_pct": 649.2,
+        "vs_vwap_pct": 74.2,
+        "from_high_pct": -7.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.70M > $10.0M, 9.41M주×$1.35, 기준:Flo"
@@ -3146,11 +3146,11 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.2555,
+        "price": 0.2535,
         "vwap": 0.2272,
-        "gain_pct": 150.0,
-        "vs_vwap_pct": 12.5,
-        "from_high_pct": -18.8,
+        "gain_pct": 148.0,
+        "vs_vwap_pct": 11.6,
+        "from_high_pct": -19.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3158,11 +3158,11 @@
       {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.7119,
+        "price": 0.7167,
         "vwap": 0.6628,
-        "gain_pct": 66.0,
-        "vs_vwap_pct": 7.4,
-        "from_high_pct": -24.3,
+        "gain_pct": 67.1,
+        "vs_vwap_pct": 8.1,
+        "from_high_pct": -23.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3192,25 +3192,25 @@
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "YXT",
+        "symbol": "NXL",
         "stage": "WATCH",
-        "price": 1.295,
-        "vwap": 1.2428,
-        "gain_pct": 42.6,
-        "vs_vwap_pct": 4.2,
-        "from_high_pct": -13.1,
+        "price": 1.7292,
+        "vwap": 1.4233,
+        "gain_pct": 41.7,
+        "vs_vwap_pct": 21.5,
+        "from_high_pct": -18.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
+        "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
-        "symbol": "NXL",
+        "symbol": "YXT",
         "stage": "WATCH",
-        "price": 1.6996,
-        "vwap": 1.4217,
-        "gain_pct": 39.3,
-        "vs_vwap_pct": 19.5,
-        "from_high_pct": -19.8,
+        "price": 1.28,
+        "vwap": 1.2436,
+        "gain_pct": 40.9,
+        "vs_vwap_pct": 2.9,
+        "from_high_pct": -14.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3218,25 +3218,25 @@
       {
         "symbol": "LICN",
         "stage": "WATCH",
-        "price": 1.8626,
-        "vwap": 1.7852,
-        "gain_pct": 36.0,
-        "vs_vwap_pct": 4.3,
-        "from_high_pct": -22.4,
+        "price": 1.87,
+        "vwap": 1.7853,
+        "gain_pct": 36.5,
+        "vs_vwap_pct": 4.7,
+        "from_high_pct": -22.1,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
         "symbol": "JUNS",
         "stage": "WATCH",
-        "price": 1.0699,
-        "vwap": 1.0685,
-        "gain_pct": 87.0,
-        "vs_vwap_pct": 0.1,
-        "from_high_pct": -21.9,
+        "price": 1.105,
+        "vwap": 1.0689,
+        "gain_pct": 93.2,
+        "vs_vwap_pct": 3.4,
+        "from_high_pct": -19.3,
         "hold_15m_pct": 73,
-        "hold_30m_pct": 67,
+        "hold_30m_pct": 70,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
