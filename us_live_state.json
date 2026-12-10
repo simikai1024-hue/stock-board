@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-11 01:18:30",
-  "updated_at_et": "2026-12-10 11:18:30",
-  "updated_epoch_ms": 1796919510006,
+  "updated_at_kst": "2026-12-11 01:19:28",
+  "updated_at_et": "2026-12-10 11:19:28",
+  "updated_epoch_ms": 1796919568866,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:18:29"
+    "updated_kst": "01:19:13"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 5,
-    "total_false": 145,
+    "total_buy": 4,
+    "total_false": 146,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796919568425_JUNS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "11:19:28",
+      "time_kst": "01:19:28",
+      "symbol": "JUNS",
+      "company_name": "JUNS",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JUNS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796915993134_JZ_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796389969106_MIRA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "08:12:49",
-      "time_kst": "22:12:49",
-      "symbol": "MIRA",
-      "company_name": "MIRA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 유통주식수 과다(38.69M주 > 10.0M주, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3116,7 +3116,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:17:36",
+    "updated_at_kst": "01:19:15",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3134,11 +3134,11 @@
       {
         "symbol": "CNEY",
         "stage": "HOT",
-        "price": 1.2212,
-        "vwap": 0.9537,
-        "gain_pct": 290.9,
-        "vs_vwap_pct": 28.0,
-        "from_high_pct": -22.7,
+        "price": 1.2588,
+        "vwap": 0.9549,
+        "gain_pct": 302.9,
+        "vs_vwap_pct": 31.8,
+        "from_high_pct": -20.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisco"
@@ -3146,11 +3146,11 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.2755,
-        "vwap": 0.2219,
-        "gain_pct": 169.6,
-        "vs_vwap_pct": 24.1,
-        "from_high_pct": -12.4,
+        "price": 0.2642,
+        "vwap": 0.2222,
+        "gain_pct": 158.5,
+        "vs_vwap_pct": 18.9,
+        "from_high_pct": -16.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3158,11 +3158,11 @@
       {
         "symbol": "PDC",
         "stage": "HOT",
-        "price": 0.8192,
-        "vwap": 0.7314,
-        "gain_pct": 91.9,
-        "vs_vwap_pct": 12.0,
-        "from_high_pct": -17.9,
+        "price": 0.8441,
+        "vwap": 0.7322,
+        "gain_pct": 97.7,
+        "vs_vwap_pct": 15.3,
+        "from_high_pct": -15.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3170,13 +3170,13 @@
       {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.6599,
-        "vwap": 0.6339,
-        "gain_pct": 53.9,
-        "vs_vwap_pct": 4.1,
-        "from_high_pct": -29.8,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
+        "price": 0.6556,
+        "vwap": 0.634,
+        "gain_pct": 52.9,
+        "vs_vwap_pct": 3.4,
+        "from_high_pct": -30.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
