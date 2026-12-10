@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10 14:39:47",
+  "updated_at": "2026-12-10 14:40:06",
   "isi_board": {
-    "updated_at": "2026-12-10 14:39:47",
+    "updated_at": "2026-12-10 14:40:06",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-10",
     "theme_updated_at": "14:39:46",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 1.27,
       "kospi_drop30": -0.27,
       "kosdaq_drop30": -0.14,
-      "checked_at": "14:39:47"
+      "checked_at": "14:40:06"
     },
     "overnight_holding": {
       "active": true,
@@ -276,7 +276,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-10 14:39:47",
+      "updated_at": "2026-12-10 14:40:06",
       "scan_date": "2026-12-09",
       "scan_updated_at": "2026-12-09 19:20:34",
       "holding": {
@@ -559,7 +559,7 @@
         "cur_net_pct": 3.33,
         "max_raw_pct": 6.12,
         "trail_armed": true,
-        "updated_at": "14:39:41"
+        "updated_at": "14:40:02"
       },
       "today_closed": null,
       "stats": {
@@ -620,7 +620,7 @@
           "exit_reason": "🎯 +6.0% 칼익절"
         },
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "067290",
           "name": "JW신약",
           "vi_tag": "⚡ 무뉴스 정적VI (09:57)",
@@ -628,12 +628,16 @@
           "entry_time": "09:59",
           "entry_price": 2540,
           "entry_rate": 9.96,
-          "cur_price": 2430,
+          "cur_price": 2425,
           "peak_price": 2670,
-          "cur_raw_pct": -4.33,
-          "cur_net_pct": -4.56,
+          "cur_raw_pct": -4.53,
+          "cur_net_pct": -4.76,
           "max_raw_pct": 5.12,
-          "updated_at": "14:39:42"
+          "updated_at": "14:40:02",
+          "exit_time": "14:40",
+          "exit_price": 2425,
+          "net_pnl_pct": -4.76,
+          "exit_reason": "🛡️ -4.5% 손절"
         },
         {
           "status": "DONE",
@@ -697,13 +701,29 @@
         }
       ],
       "stats": {
-        "total_closed": 19,
+        "total_closed": 20,
         "win_count": 7,
-        "loss_count": 12,
-        "win_rate_pct": 36.8,
-        "sum_return_pct": 0.81
+        "loss_count": 13,
+        "win_rate_pct": 35.0,
+        "sum_return_pct": -3.95
       },
       "history": [
+        {
+          "date": "2026-12-10",
+          "weekday": "목",
+          "code": "067290",
+          "name": "JW신약",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:57)",
+          "entry_time": "09:59",
+          "exit_time": "14:40",
+          "entry_price": 2540,
+          "exit_price": 2425,
+          "peak_price": 2670,
+          "max_raw_pct": 5.12,
+          "net_pnl_pct": -4.76,
+          "exit_reason": "🛡️ -4.5% 손절",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-10",
           "weekday": "목",
@@ -1012,7 +1032,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-10",
-      "updated_at": "14:39:34",
+      "updated_at": "14:40:05",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1031,7 +1051,7 @@
           "vwap": 1231,
           "vwap_gap_pct": 0.24,
           "chg_prev_pct": -1.91,
-          "money_eok": 10023,
+          "money_eok": 10027,
           "inav": 1232.2,
           "inav_gap_pct": 0.15,
           "above_vwap": true,
@@ -1047,17 +1067,17 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 83735,
+          "cur_price": 83685,
           "open_price": 84610,
           "prev_close": 82025,
           "high_price": 85255,
           "low_price": 82515,
           "vwap": 83806,
-          "vwap_gap_pct": -0.08,
-          "chg_prev_pct": 2.08,
-          "money_eok": 12141,
+          "vwap_gap_pct": -0.14,
+          "chg_prev_pct": 2.02,
+          "money_eok": 12147,
           "inav": 83825.94,
-          "inav_gap_pct": -0.11,
+          "inav_gap_pct": -0.17,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 30.8,
@@ -1097,17 +1117,17 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 11870,
+          "cur_price": 11860,
           "open_price": 11995,
           "prev_close": 11715,
           "high_price": 12195,
           "low_price": 11625,
           "vwap": 11884,
-          "vwap_gap_pct": -0.12,
-          "chg_prev_pct": 1.32,
-          "money_eok": 4641,
+          "vwap_gap_pct": -0.2,
+          "chg_prev_pct": 1.24,
+          "money_eok": 4645,
           "inav": 11893.62,
-          "inav_gap_pct": -0.2,
+          "inav_gap_pct": -0.28,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 34.6,
@@ -1469,7 +1489,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-10 14:39:47",
+    "updated_at": "2026-12-10 14:40:06",
     "stats": {
       "total_closed": 29,
       "win_count": 12,
@@ -2257,7 +2277,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-10 14:39:47",
+    "updated_at": "2026-12-10 14:40:06",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2275,7 +2295,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-10 14:39:47",
+    "updated_at": "2026-12-10 14:40:06",
     "deprecated": true,
     "stats": {},
     "days": []
