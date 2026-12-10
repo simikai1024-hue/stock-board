@@ -337,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v38 LIVE</span>
+      <span class="ver-pill">v39 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -351,6 +351,10 @@
     <div id="radarLeftTxt">📡 상태 불러오는 중...</div>
     <div class="pos-badge" id="radarPosPill">🎯 흥칫뿡 대기 중</div>
   </div>
+  <div style="margin:-4px 0 12px; padding:8px 14px; border-radius:12px; background:#F8FAFC; border:1px solid #E2E8F0; font-size:12px; font-weight:700; color:#475569; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
+    <span>🎯 <b>실전 전략</b>: 흥칫뿡(시총 $50M↓ · +20%↑) → <b>유통시총 $10M↓</b> · <b>08:00 ET+ SEC 8-K/6-K</b>(14일 유증 0건)</span>
+    <span style="color:#1D4ED8;">+51% 익절 / -20% 손절 / 15:58 ET 청산 · 04:00~07:59 ET 관전</span>
+  </div>
 
   <div class="highlight-card">
     <div class="hl-head">
@@ -362,7 +366,7 @@
       </div>
     </div>
     <div class="hl-strip" id="hlStrip">
-      <div class="hl-empty">오늘 아직 '흥 칫 뿡'에 포착된 종목이 없습니다. 포착되면 즉시 매수 + 재료(PR·공시·무뉴스) + 연구소장 검수가 여기에 쌓입니다.</div>
+      <div class="hl-empty">오늘 당일 SEC 공시(8-K/6-K)가 확인된 포착 종목만 여기에 표시됩니다. (04:00~07:59 ET 관전 기록 · 08:00 ET~ 실전 매수)</div>
     </div>
   </div>
 
@@ -379,8 +383,8 @@
   <div class="bar-row">
     <div class="tab-group">
       <button id="fAll" class="tab-btn active" onclick="setFilter('all')">🟣 흥칫뿡 전체</button>
-      <button id="fNoNews" class="tab-btn" onclick="setFilter('nonews')">⚡ 무뉴스만</button>
-      <button id="fPrSec" class="tab-btn" onclick="setFilter('prsec')">📰 PR·공시만</button>
+      <button id="fPrSec" class="tab-btn" onclick="setFilter('prsec')">🏛️ SEC 공시만</button>
+      <button id="fNoNews" class="tab-btn" onclick="setFilter('nonews')">⚡ 공시없음만</button>
     </div>
     <button id="sortBtn" class="sort-btn" onclick="toggleSort()">⬇️ 최신 순서대로 (최근→과거)</button>
   </div>
@@ -516,7 +520,7 @@ function getCatType(v) {
   const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
   // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
   if (/유증\s*차단|최근\s*\d+일\s*유증\s*차단|424B/i.test(txt)) return "OFFERING";
-  if (/유통주식|유통\s*초과|Float/i.test(txt)) {
+  if (/유통주식|유통시총|유통\s*초과|Float/i.test(txt)) {
     if (/당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt)) return "SEC_FLOAT";
     return "FLOAT_OVER";
   }
@@ -895,7 +899,7 @@ function renderTimeline(state) {
   let rows = allT3.filter(v => {
     const ct = getCatType(v);
     if (filterMode === "nonews") return ct === "NO_NEWS";
-    if (filterMode === "prsec") return ["PR","SEC","PR_SEC"].includes(ct);
+    if (filterMode === "prsec") return ["SEC","PR_SEC","SEC_FLOAT"].includes(ct);
     return true;
   });
 
