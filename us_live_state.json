@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 20:35:13",
-  "updated_at_et": "2026-12-10 06:35:13",
-  "updated_epoch_ms": 1796902513990,
+  "updated_at_kst": "2026-12-10 20:36:00",
+  "updated_at_et": "2026-12-10 06:36:00",
+  "updated_epoch_ms": 1796902560085,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "20:35:13"
+    "updated_kst": "20:35:57"
   },
   "stats": {
-    "today_total": 6,
+    "today_total": 7,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 6,
+    "today_false": 7,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 11,
-    "total_false": 139,
+    "total_buy": 10,
+    "total_false": 140,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796902558442_PDC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "06:35:58",
+      "time_kst": "20:35:58",
+      "symbol": "PDC",
+      "company_name": "PDC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PDC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796900928282_APUS_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: QCLS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796310421015_GIXI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-03",
-      "weekday_kr": "목",
-      "time_et": "10:07:01",
-      "time_kst": "00:07:01",
-      "symbol": "GIXI",
-      "company_name": "GIXI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $4.039 <= 시가 $5.555)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $4.039 <= 시가 $5.555)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GIXI (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $4.039 <= 시가 $5.555)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3116,17 +3116,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "20:33:53",
+    "updated_at_kst": "20:35:36",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.7575,
-        "vwap": 0.7575,
-        "gain_pct": 148.4,
+        "price": 0.7473,
+        "vwap": 0.7473,
+        "gain_pct": 145.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.5,
+        "from_high_pct": -20.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3134,11 +3134,11 @@
       {
         "symbol": "MOBX",
         "stage": "HOT",
-        "price": 2.03,
-        "vwap": 2.03,
-        "gain_pct": 117.0,
+        "price": 1.98,
+        "vwap": 1.98,
+        "gain_pct": 111.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.0,
+        "from_high_pct": -8.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
