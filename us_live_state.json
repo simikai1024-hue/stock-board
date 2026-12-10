@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 23:06:13",
-  "updated_at_et": "2026-12-10 09:06:13",
-  "updated_epoch_ms": 1796911573604,
+  "updated_at_kst": "2026-12-10 23:06:44",
+  "updated_at_et": "2026-12-10 09:06:44",
+  "updated_epoch_ms": 1796911604381,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:06:13"
+    "updated_kst": "23:06:35"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 7,
-    "total_false": 143,
+    "total_buy": 6,
+    "total_false": 144,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796911602594_CNEY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "09:06:42",
+      "time_kst": "23:06:42",
+      "symbol": "CNEY",
+      "company_name": "CNEY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796910440429_ICCM_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $3.073 < VWAP $3.158)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796388381955_VBIO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "07:46:21",
-      "time_kst": "21:46:21",
-      "symbol": "VBIO",
-      "company_name": "VBIO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3116,39 +3116,39 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:04:53",
+    "updated_at_kst": "23:06:36",
     "candidates_scanned": 12,
     "items": [
       {
-        "symbol": "CNEY",
-        "stage": "HOT",
-        "price": 0.9325,
-        "vwap": 0.9325,
-        "gain_pct": 142.7,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Fl"
-      },
-      {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.7154,
-        "vwap": 0.7154,
-        "gain_pct": 134.6,
+        "price": 0.7178,
+        "vwap": 0.7178,
+        "gain_pct": 135.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -23.9,
+        "from_high_pct": -23.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       },
       {
+        "symbol": "CNEY",
+        "stage": "HOT",
+        "price": 0.8944,
+        "vwap": 0.8944,
+        "gain_pct": 132.8,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -14.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Fl"
+      },
+      {
         "symbol": "MOBX",
         "stage": "HOT",
-        "price": 2.0316,
-        "vwap": 2.0316,
-        "gain_pct": 117.2,
+        "price": 2.0304,
+        "vwap": 2.0304,
+        "gain_pct": 117.1,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -17.1,
         "hold_15m_pct": 100,
@@ -3158,11 +3158,11 @@
       {
         "symbol": "PDC",
         "stage": "HOT",
-        "price": 0.6452,
-        "vwap": 0.6452,
-        "gain_pct": 58.8,
+        "price": 0.6351,
+        "vwap": 0.6351,
+        "gain_pct": 56.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -16.8,
+        "from_high_pct": -18.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3170,11 +3170,11 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.1674,
-        "vwap": 0.1674,
-        "gain_pct": 55.0,
+        "price": 0.1683,
+        "vwap": 0.1683,
+        "gain_pct": 55.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -35.1,
+        "from_high_pct": -34.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
