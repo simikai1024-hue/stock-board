@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 18:11:14",
-  "updated_at_et": "2026-12-10 04:11:14",
-  "updated_epoch_ms": 1796893874534,
+  "updated_at_kst": "2026-12-10 18:11:56",
+  "updated_at_et": "2026-12-10 04:11:56",
+  "updated_epoch_ms": 1796893916325,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:11:13"
+    "updated_kst": "18:11:49"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 14,
-    "total_false": 136,
+    "total_buy": 13,
+    "total_false": 137,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796893915983_INV_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "04:11:55",
+      "time_kst": "18:11:55",
+      "symbol": "INV",
+      "company_name": "INV",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INV (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796893284178_TOPP_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INV (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796306887358_GIXI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-03",
-      "weekday_kr": "목",
-      "time_et": "09:08:07",
-      "time_kst": "23:08:07",
-      "symbol": "GIXI",
-      "company_name": "GIXI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GIXI (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
