@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 22:28:07",
-  "updated_at_et": "2026-12-10 08:28:07",
-  "updated_epoch_ms": 1796909287707,
+  "updated_at_kst": "2026-12-10 22:28:27",
+  "updated_at_et": "2026-12-10 08:28:27",
+  "updated_epoch_ms": 1796909307568,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "22:28:07"
   },
   "stats": {
-    "today_total": 13,
+    "today_total": 14,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796909306037_NXL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "08:28:26",
+      "time_kst": "22:28:26",
+      "symbol": "NXL",
+      "company_name": "NXL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NXL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796907767531_OLOX_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DPU (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.300 < VWAP $1.386)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796385627443_EHGO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "07:00:27",
-      "time_kst": "21:00:27",
-      "symbol": "EHGO",
-      "company_name": "EHGO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EHGO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3116,17 +3116,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:26:25",
+    "updated_at_kst": "22:28:08",
     "candidates_scanned": 10,
     "items": [
       {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.7469,
-        "vwap": 0.7469,
-        "gain_pct": 144.9,
+        "price": 0.7301,
+        "vwap": 0.7301,
+        "gain_pct": 139.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -20.6,
+        "from_high_pct": -22.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3134,11 +3134,11 @@
       {
         "symbol": "MOBX",
         "stage": "HOT",
-        "price": 2.1401,
-        "vwap": 2.1401,
-        "gain_pct": 128.8,
+        "price": 2.15,
+        "vwap": 2.15,
+        "gain_pct": 129.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -12.6,
+        "from_high_pct": -12.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3146,11 +3146,11 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.2237,
-        "vwap": 0.2237,
-        "gain_pct": 107.1,
+        "price": 0.2135,
+        "vwap": 0.2135,
+        "gain_pct": 97.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -13.3,
+        "from_high_pct": -17.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3158,11 +3158,11 @@
       {
         "symbol": "CNEY",
         "stage": "HOT",
-        "price": 0.7405,
-        "vwap": 0.7405,
-        "gain_pct": 92.7,
+        "price": 0.7235,
+        "vwap": 0.7235,
+        "gain_pct": 88.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -29.5,
+        "from_high_pct": -31.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Fl"
@@ -3170,11 +3170,11 @@
       {
         "symbol": "PDC",
         "stage": "HOT",
-        "price": 0.653,
-        "vwap": 0.653,
-        "gain_pct": 60.7,
+        "price": 0.6586,
+        "vwap": 0.6586,
+        "gain_pct": 62.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.8,
+        "from_high_pct": -15.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
