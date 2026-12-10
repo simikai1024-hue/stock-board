@@ -337,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v39 LIVE</span>
+      <span class="ver-pill">v40 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -352,8 +352,8 @@
     <div class="pos-badge" id="radarPosPill">🎯 흥칫뿡 대기 중</div>
   </div>
   <div style="margin:-4px 0 12px; padding:8px 14px; border-radius:12px; background:#F8FAFC; border:1px solid #E2E8F0; font-size:12px; font-weight:700; color:#475569; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
-    <span>🎯 <b>실전 전략</b>: 흥칫뿡(시총 $50M↓ · +20%↑) → <b>유통시총 $10M↓</b> · <b>08:00 ET+ SEC 8-K/6-K</b>(14일 유증 0건)</span>
-    <span style="color:#1D4ED8;">+51% 익절 / -20% 손절 / 15:58 ET 청산 · 04:00~07:59 ET 관전</span>
+    <span>🔥 <b>실전 A공식</b>: 흥칫뿡(시총 $50M↓·+20%↑·분당 $20만↑) → <b>100일 바닥(+1%↓)</b> · <b>전일거래 20일평균 1.5배↑</b> · <b>유통시총 $10M↓</b></span>
+    <span style="color:#1D4ED8;">04:00~10:05 ET 실전 · +51% 익절 / -20% 손절 / 15:58 ET 청산</span>
   </div>
 
   <div class="highlight-card">
@@ -366,7 +366,7 @@
       </div>
     </div>
     <div class="hl-strip" id="hlStrip">
-      <div class="hl-empty">오늘 당일 SEC 공시(8-K/6-K)가 확인된 포착 종목만 여기에 표시됩니다. (04:00~07:59 ET 관전 기록 · 08:00 ET~ 실전 매수)</div>
+      <div class="hl-empty">오늘 A공식(100일 바닥 + 전일거래 1.5배↑)을 통과한 핵심 포착 종목만 여기에 표시됩니다. (04:00~10:05 ET 실전 가동)</div>
     </div>
   </div>
 
@@ -383,8 +383,8 @@
   <div class="bar-row">
     <div class="tab-group">
       <button id="fAll" class="tab-btn active" onclick="setFilter('all')">🟣 흥칫뿡 전체</button>
-      <button id="fPrSec" class="tab-btn" onclick="setFilter('prsec')">🏛️ SEC 공시만</button>
-      <button id="fNoNews" class="tab-btn" onclick="setFilter('nonews')">⚡ 공시없음만</button>
+      <button id="fPrSec" class="tab-btn" onclick="setFilter('prsec')">🔥 A공식 통과만</button>
+      <button id="fNoNews" class="tab-btn" onclick="setFilter('nonews')">⚡ 탈락·기타만</button>
     </div>
     <button id="sortBtn" class="sort-btn" onclick="toggleSort()">⬇️ 최신 순서대로 (최근→과거)</button>
   </div>
@@ -519,6 +519,8 @@ function isTrack3Row(v) {
 function getCatType(v) {
   const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
   // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
+  if (/A공식\s*통과/i.test(txt) || String(v.decision || "").toUpperCase() === "BUY") return "SEC";
+  if (/100일\s*바닥\s*미달|전일\s*매집거래량\s*미달/i.test(txt)) return "FILTERED";
   if (/유증\s*차단|최근\s*\d+일\s*유증\s*차단|424B/i.test(txt)) return "OFFERING";
   if (/유통주식|유통시총|유통\s*초과|Float/i.test(txt)) {
     if (/당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt)) return "SEC_FLOAT";
@@ -541,7 +543,7 @@ function getCatType(v) {
 }
 
 function catBadgeHtml(ct) {
-  if (ct === "SEC" || ct === "PR_SEC") return `<span class="cat-badge cat-sec-hit">🏛️ SEC 공시</span>`;
+  if (ct === "SEC" || ct === "PR_SEC") return `<span class="cat-badge cat-sec-hit">🔥 A공식 통과</span>`;
   if (ct === "SEC_FLOAT") return `<span class="cat-badge cat-sec-hit">🏛️ SEC·유통초과</span>`;
   if (ct === "OFFERING")   return `<span class="cat-badge cat-muted">유증차단</span>`;
   if (ct === "FLOAT_OVER") return `<span class="cat-badge cat-muted">유통초과</span>`;
@@ -638,14 +640,14 @@ function renderBoard(state) {
   const nnCnt = todayChron.filter(v => getCatType(v) === "NO_NEWS").length;
   const todaySecOnly = todayChron.filter(v => ["SEC", "PR_SEC", "SEC_FLOAT"].includes(getCatType(v)));
 
-  document.getElementById("hlTitle").innerText = `🏛️ ${fmtShortDate(latestDate)} 당일 SEC 공시 포착 종목 (미국 동부시간)`;
+  document.getElementById("hlTitle").innerText = `🔥 ${fmtShortDate(latestDate)} A공식 통과 · 핵심 포착 종목 (미국 동부시간)`;
   document.getElementById("cntTotal").innerText = `🟣 전체 포착 ${todayChron.length}건`;
-  document.getElementById("cntNoNews").innerText = `⚡ 무뉴스 ${nnCnt}건`;
-  document.getElementById("cntPrSec").innerText = `🏛️ SEC 공시 ${todaySecOnly.length}건`;
+  document.getElementById("cntNoNews").innerText = `⚡ 필터탈락 ${todayChron.length - todaySecOnly.length}건`;
+  document.getElementById("cntPrSec").innerText = `🔥 A공식 통과 ${todaySecOnly.length}건`;
 
   const strip = document.getElementById("hlStrip");
   if (todaySecOnly.length === 0) {
-    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 당일 SEC 공시가 확인된 포착 종목이 아직 없습니다. (전체 포착 ${todayChron.length}건은 하단 리스트 참고)</div>`;
+    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 A공식(100일 바닥 + 전일거래 1.5배↑) 통과 종목이 아직 없습니다. (전체 포착 ${todayChron.length}건은 하단 리스트 참고)</div>`;
   } else {
     strip.innerHTML = "";
     todaySecOnly.forEach((v, idx) => {
