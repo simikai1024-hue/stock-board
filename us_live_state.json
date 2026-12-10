@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 21:19:45",
-  "updated_at_et": "2026-12-10 07:19:45",
-  "updated_epoch_ms": 1796905185281,
+  "updated_at_kst": "2026-12-10 21:20:07",
+  "updated_at_et": "2026-12-10 07:20:07",
+  "updated_epoch_ms": 1796905207389,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:19:44"
+    "updated_kst": "21:20:06"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 9,
-    "total_false": 141,
+    "total_buy": 8,
+    "total_false": 142,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796905206968_CNEY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-10",
+      "weekday_kr": "목",
+      "time_et": "07:20:06",
+      "time_kst": "21:20:06",
+      "symbol": "CNEY",
+      "company_name": "CNEY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Float) · 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Float) · 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Float) · 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796905009562_NXAT_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시간대 외(15:55:01 ET)",
       "catalyst_hint": "⛔ 탈락 사유: 시간대 외(15:55:01 ET)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INV (NASDAQ)\n- 탈락 사유: 시간대 외(15:55:01 ET)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796330259312_INV_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-03",
-      "weekday_kr": "목",
-      "time_et": "15:37:39",
-      "time_kst": "05:37:39",
-      "symbol": "INV",
-      "company_name": "INV",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INV (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +65.4% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
