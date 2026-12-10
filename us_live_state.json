@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 21:22:11",
-  "updated_at_et": "2026-12-10 07:22:11",
-  "updated_epoch_ms": 1796905331789,
+  "updated_at_kst": "2026-12-10 21:23:14",
+  "updated_at_et": "2026-12-10 07:23:14",
+  "updated_epoch_ms": 1796905394430,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:22:11"
+    "updated_kst": "21:23:13"
   },
   "stats": {
     "today_total": 12,
@@ -3116,17 +3116,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:20:49",
+    "updated_at_kst": "21:22:35",
     "candidates_scanned": 9,
     "items": [
       {
         "symbol": "TOPP",
         "stage": "HOT",
-        "price": 0.7627,
-        "vwap": 0.7627,
-        "gain_pct": 150.1,
+        "price": 0.7586,
+        "vwap": 0.7586,
+        "gain_pct": 148.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.9,
+        "from_high_pct": -19.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "MOBX",
+        "stage": "HOT",
+        "price": 2.2203,
+        "vwap": 2.2203,
+        "gain_pct": 137.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -3.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
@@ -3134,35 +3146,23 @@
       {
         "symbol": "CNEY",
         "stage": "HOT",
-        "price": 0.8899,
-        "vwap": 0.8899,
-        "gain_pct": 131.6,
+        "price": 0.7652,
+        "vwap": 0.7652,
+        "gain_pct": 99.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.2,
+        "from_high_pct": -27.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.00M > $10.0M, 11.62M주×$0.95, 기준:Fl"
       },
       {
-        "symbol": "MOBX",
-        "stage": "HOT",
-        "price": 2.1511,
-        "vwap": 2.1511,
-        "gain_pct": 130.0,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
-      },
-      {
         "symbol": "PDC",
-        "stage": "WATCH",
-        "price": 0.5778,
-        "vwap": 0.5778,
-        "gain_pct": 42.2,
+        "stage": "HOT",
+        "price": 0.6373,
+        "vwap": 0.6373,
+        "gain_pct": 56.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.7,
+        "from_high_pct": -11.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
