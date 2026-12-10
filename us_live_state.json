@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-10",
-  "updated_at_kst": "2026-12-10 23:51:10",
-  "updated_at_et": "2026-12-10 09:51:10",
-  "updated_epoch_ms": 1796914270935,
+  "updated_at_kst": "2026-12-10 23:52:13",
+  "updated_at_et": "2026-12-10 09:52:13",
+  "updated_epoch_ms": 1796914333736,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:51:09"
+    "updated_kst": "23:52:12"
   },
   "stats": {
     "today_total": 19,
@@ -3116,31 +3116,55 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:50:06",
-    "candidates_scanned": 13,
+    "updated_at_kst": "23:51:51",
+    "candidates_scanned": 14,
     "items": [
       {
         "symbol": "CNEY",
         "stage": "HOT",
-        "price": 1.16,
-        "vwap": 0.821,
-        "gain_pct": 271.3,
-        "vs_vwap_pct": 41.3,
-        "from_high_pct": -8.7,
+        "price": 1.12,
+        "vwap": 0.8242,
+        "gain_pct": 258.5,
+        "vs_vwap_pct": 35.9,
+        "from_high_pct": -11.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisco"
       },
       {
-        "symbol": "OLOX",
+        "symbol": "YSXT",
         "stage": "HOT",
-        "price": 0.2471,
-        "vwap": 0.1917,
-        "gain_pct": 141.8,
-        "vs_vwap_pct": 28.9,
-        "from_high_pct": -5.0,
+        "price": 1.43,
+        "vwap": 0.696,
+        "gain_pct": 169.9,
+        "vs_vwap_pct": 105.5,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.70M > $10.0M, 9.41M주×$1.35, 기준:Flo"
+      },
+      {
+        "symbol": "OLOX",
+        "stage": "HOT",
+        "price": 0.2464,
+        "vwap": 0.1923,
+        "gain_pct": 141.1,
+        "vs_vwap_pct": 28.1,
+        "from_high_pct": -5.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
+      },
+      {
+        "symbol": "LICN",
+        "stage": "WATCH",
+        "price": 1.8,
+        "vwap": 1.7985,
+        "gain_pct": 31.4,
+        "vs_vwap_pct": 0.1,
+        "from_high_pct": -25.0,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 67,
         "note": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음"
       }
     ]
