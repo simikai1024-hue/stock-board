@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:32:07",
-  "updated_at_et": "2026-12-11 09:32:07",
-  "updated_epoch_ms": 1796999527284,
+  "updated_at_kst": "2026-12-11 23:32:10",
+  "updated_at_et": "2026-12-11 09:32:10",
+  "updated_epoch_ms": 1796999530951,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:31:56"
   },
   "stats": {
-    "today_total": 35,
+    "today_total": 36,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 34,
+    "today_false": 35,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796999530621_OLOX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:32:10",
+      "time_kst": "23:32:10",
+      "symbol": "OLOX",
+      "company_name": "OLOX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OLOX (NASDAQ)\n- 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796999525638_OLOX_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796731608302_CHGA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "07:06:48",
-      "time_kst": "21:06:48",
-      "symbol": "CHGA",
-      "company_name": "CHGA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CHGA (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.379 < VWAP $1.386)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
