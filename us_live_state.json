@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 03:39:14",
-  "updated_at_et": "2026-12-11 13:39:14",
-  "updated_epoch_ms": 1797014354879,
+  "updated_at_kst": "2026-12-12 03:40:14",
+  "updated_at_et": "2026-12-11 13:40:14",
+  "updated_epoch_ms": 1797014414665,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:39:14"
+    "updated_kst": "03:40:14"
   },
   "stats": {
     "today_total": 49,
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:38:17",
+    "updated_at_kst": "03:39:54",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 4.035,
-        "vwap": 3.6169,
-        "gain_pct": 174.5,
-        "vs_vwap_pct": 11.6,
-        "from_high_pct": -12.3,
+        "price": 3.9901,
+        "vwap": 3.6181,
+        "gain_pct": 171.4,
+        "vs_vwap_pct": 10.3,
+        "from_high_pct": -13.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3156,26 +3156,14 @@
       {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.0,
+        "price": 1.02,
         "vwap": 0.9454,
-        "gain_pct": 33.3,
-        "vs_vwap_pct": 5.8,
-        "from_high_pct": -49.7,
+        "gain_pct": 36.0,
+        "vs_vwap_pct": 7.9,
+        "from_high_pct": -48.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
-      },
-      {
-        "symbol": "PMEC",
-        "stage": "WATCH",
-        "price": 0.435,
-        "vwap": 0.3742,
-        "gain_pct": 31.6,
-        "vs_vwap_pct": 16.3,
-        "from_high_pct": -26.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
       },
       {
         "symbol": "VEEA",
@@ -3188,6 +3176,30 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · "
+      },
+      {
+        "symbol": "PMEC",
+        "stage": "WATCH",
+        "price": 0.4302,
+        "vwap": 0.3742,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 15.0,
+        "from_high_pct": -27.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
+      },
+      {
+        "symbol": "ELPW",
+        "stage": "WATCH",
+        "price": 1.23,
+        "vwap": 1.1653,
+        "gain_pct": 57.7,
+        "vs_vwap_pct": 5.6,
+        "from_high_pct": -27.2,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 47,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)"
       }
     ]
   }
