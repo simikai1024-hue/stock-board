@@ -337,7 +337,7 @@
   <div class="top-header">
     <div class="brand-wrap">
       <div class="brand-title">🇺🇸 미국장 달의 검 · 흥칫뿡 전용 신호판</div>
-      <span class="ver-pill">v41 LIVE</span>
+      <span class="ver-pill">v42 LIVE</span>
     </div>
     <div class="header-tools">
       <span class="clock-chip" id="dualClockLbl">🇺🇸 --:-- ET</span>
@@ -352,8 +352,8 @@
     <div class="pos-badge" id="radarPosPill">🎯 흥칫뿡 대기 중</div>
   </div>
   <div style="margin:-4px 0 12px; padding:8px 14px; border-radius:12px; background:#F8FAFC; border:1px solid #E2E8F0; font-size:12px; font-weight:700; color:#475569; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
-    <span>🔥 <b>실전 A공식</b>: 흥칫뿡(시총 $50M↓·+20%↑·분당 $20만↑) → <b>100일 바닥(+5%↓)</b> · <b>전일 20일 최고거래량</b> · <b>유통시총 $10M↓</b></span>
-    <span style="color:#1D4ED8;">04:00~10:05 ET 실전 · +51% 익절 / -20% 손절 / 15:58 ET 청산</span>
+    <span>🔥 <b>실전 A공식</b>: 흥칫뿡(시총 $50M↓·+20%↑·분당 $20만↑) → <b>100일 바닥(+30%↓)</b> · <b>전일 20일 최고거래량</b> · <b>유통시총 $10M↓</b> · <b>7일 상폐차단</b></span>
+    <span style="color:#1D4ED8;">04:00~15:45 ET 풀타임 실전 · +51% 익절 / -20% 손절 / 15:58 ET 청산</span>
   </div>
 
   <div class="highlight-card">
@@ -366,7 +366,7 @@
       </div>
     </div>
     <div class="hl-strip" id="hlStrip">
-      <div class="hl-empty">오늘 A공식(100일 바닥 +5%↓ · 전일 20일 최고거래량 · 유통시총 $10M↓) 통과 종목만 여기에 표시됩니다. (04:00~10:05 ET 실전)</div>
+      <div class="hl-empty">오늘 A공식(100일 바닥 +30%↓ · 전일 20일 최고거래량 · 유통시총 $10M↓ · 7일 상폐차단) 통과 종목만 여기에 표시됩니다. (04:00~15:45 ET 풀타임)</div>
     </div>
   </div>
 
@@ -520,7 +520,7 @@ function getCatType(v) {
   const txt = `${v.catalyst_hint || ""} ${v.reason || ""} ${v.nblm_summary || ""}`;
   // 1) 부정·차단 사유 먼저 정확히 분류 (절대 SEC 공시로 오분류 금지!)
   if (/A공식\s*통과/i.test(txt) || String(v.decision || "").toUpperCase() === "BUY") return "SEC";
-  if (/100일\s*바닥\s*미달|전일\s*매집거래량\s*미달|전일\s*거래량\s*감소|20일\s*최고\s*거래량\s*미달/i.test(txt)) return "FILTERED";
+  if (/100일\s*바닥\s*미달|전일\s*매집거래량\s*미달|전일\s*거래량\s*감소|20일\s*최고\s*거래량\s*미달|상폐\/미달\s*통보\s*차단/i.test(txt)) return "FILTERED";
   if (/유증\s*차단|최근\s*\d+일\s*유증\s*차단|424B/i.test(txt)) return "OFFERING";
   if (/유통주식|유통시총|유통\s*초과|Float/i.test(txt)) {
     if (/당일\s*SEC\s*공시\s*확인|\b(8-K|6-K)\s*@\s*\d{2}:\d{2}/i.test(txt)) return "SEC_FLOAT";
@@ -647,7 +647,7 @@ function renderBoard(state) {
 
   const strip = document.getElementById("hlStrip");
   if (todaySecOnly.length === 0) {
-    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 A공식(100일 바닥 +5%↓ · 전일 20일 최고거래량) 통과 종목이 아직 없습니다. (전체 포착 ${todayChron.length}건은 하단 리스트 참고)</div>`;
+    strip.innerHTML = `<div class="hl-empty">${fmtShortDate(latestDate)} 기준 A공식(100일 바닥 +30%↓ · 전일 20일 최고거래량 · 7일 상폐차단) 통과 종목이 아직 없습니다. (전체 포착 ${todayChron.length}건은 하단 리스트 참고)</div>`;
   } else {
     strip.innerHTML = "";
     todaySecOnly.forEach((v, idx) => {
