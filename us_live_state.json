@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:34:43",
-  "updated_at_et": "2026-12-11 09:34:43",
-  "updated_epoch_ms": 1796999683928,
+  "updated_at_kst": "2026-12-11 23:35:11",
+  "updated_at_et": "2026-12-11 09:35:11",
+  "updated_epoch_ms": 1796999711649,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:34:42"
+    "updated_kst": "23:35:04"
   },
   "stats": {
-    "today_total": 37,
+    "today_total": 38,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 36,
+    "today_false": 37,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796999710111_NXL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:35:10",
+      "time_kst": "23:35:10",
+      "symbol": "NXL",
+      "company_name": "NXL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NXL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796999556834_XTLB_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(10.01M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(10.01M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: STAK (NASDAQ)\n- 탈락 사유: 유통주식수 과다(10.01M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796733583516_FRSX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "07:39:43",
-      "time_kst": "21:39:43",
-      "symbol": "FRSX",
-      "company_name": "FRSX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FRSX (NASDAQ)\n- 탈락 사유: 유통주식수 과다(355.28M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
