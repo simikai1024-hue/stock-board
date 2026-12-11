@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 19:26:09",
-  "updated_at_et": "2026-12-11 05:26:09",
-  "updated_epoch_ms": 1796984769282,
+  "updated_at_kst": "2026-12-11 19:26:59",
+  "updated_at_et": "2026-12-11 05:26:59",
+  "updated_epoch_ms": 1796984819672,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "19:26:08"
+    "updated_kst": "19:26:52"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796984819221_DRMA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "05:26:59",
+      "time_kst": "19:26:59",
+      "symbol": "DRMA",
+      "company_name": "DRMA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 3,248,100 <= 전전일 9,446,300 · 100일저 +0.0%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 3,248,100 <= 전전일 9,446,300 · 100일저 +0.0%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DRMA (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 3,248,100 <= 전전일 9,446,300 · 100일저 +0.0%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796984577788_PMEC_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +52.3% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796400960843_JAGX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "11:16:00",
-      "time_kst": "01:16:00",
-      "symbol": "JAGX",
-      "company_name": "JAGX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JAGX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3140,17 +3140,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "19:25:04",
+    "updated_at_kst": "19:26:53",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "TRNR",
         "stage": "HOT",
-        "price": 0.9955,
-        "vwap": 0.9955,
-        "gain_pct": 239.2,
+        "price": 0.9399,
+        "vwap": 0.9399,
+        "gain_pct": 220.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.4,
+        "from_high_pct": -34.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18."
@@ -3158,11 +3158,11 @@
       {
         "symbol": "BRNX",
         "stage": "HOT",
-        "price": 0.8158,
-        "vwap": 0.8158,
-        "gain_pct": 63.6,
+        "price": 0.7712,
+        "vwap": 0.7712,
+        "gain_pct": 54.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -41.6,
+        "from_high_pct": -44.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +11.6% · 2/100위 · 전일거래 0.8"
@@ -3170,26 +3170,14 @@
       {
         "symbol": "SDA",
         "stage": "WATCH",
-        "price": 0.3587,
-        "vwap": 0.3587,
-        "gain_pct": 37.4,
+        "price": 0.3799,
+        "vwap": 0.3799,
+        "gain_pct": 45.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.7,
+        "from_high_pct": -18.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Fl"
-      },
-      {
-        "symbol": "PMEC",
-        "stage": "WATCH",
-        "price": 0.4105,
-        "vwap": 0.4105,
-        "gain_pct": 35.7,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -30.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +26.8% · 15/100위 · 전일거래 0."
       }
     ]
   }
