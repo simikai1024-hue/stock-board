@@ -1338,9 +1338,9 @@
     <div class="section-head">
       <div style="display:flex; align-items:center; gap:9px; flex-wrap:wrap;">
         <h2 class="section-title" id="pullback-heading">🎯 눌림목 2파 종가베팅 실전 현황</h2>
-        <span class="lab-safety-pill" style="background:#ECFDF5; color:#047857; border-color:#6EE7B7;">🔥 19:30~19:48 10분할 실전 매수 · 익일 +6.0% / -4.5%</span>
+        <span class="lab-safety-pill" style="background:#ECFDF5; color:#047857; border-color:#6EE7B7;">🔥 19:20 Tradable #1 실전 매수 · 익일 +6.0% / -4.5%</span>
       </div>
-      <span class="section-sub" id="pbUpdateLbl">최근 1~4일 +18%↑(250억↑) 급등 후 거래량 45%↓ 눌림 1등 선정 · 클릭 시 코드 복사</span>
+      <span class="section-sub" id="pbUpdateLbl">시총 5,000억↓ · 순이익률 1%↑ · 시장경보(주의·경고·과열) 제외 · 단기과열 차단(5일≤40% · 20일선≤45%)</span>
     </div>
 
     <div class="lab-card" style="border-style:solid; border-color:#10B981;">
@@ -1355,8 +1355,8 @@
           <div class="lab-kpi-val" id="pbWinStats">0.0% (0전 0승 0패)</div>
         </div>
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">⚙️ 실전 매매 공식</div>
-          <div class="lab-kpi-rule">19:30~19:48 2분간격 10분할 매수 → 익일 +6.0% 지정가 매복 · -4.5% 하드방어선</div>
+          <div class="lab-kpi-lbl">⚙️ 실전 매매 공식 (4중 방패)</div>
+          <div class="lab-kpi-rule">순이익률 1%↑ · 시장경보 제외 · 단기과열 차단(5일≤40%·20MA≤45%) → 19:20 Tradable #1 매수 · 익일 +6.0% / -4.5%</div>
         </div>
       </div>
 
@@ -1365,7 +1365,7 @@
         <div>
           <div class="lab-status-tag" id="pbHoldingTag">🕒 눌림목 실전 포지션 불러오는 중...</div>
           <div style="font-size:16px; font-weight:900; color:var(--text-main);" id="pbHoldingMain">데이터 수신 대기 중</div>
-          <div style="font-size:12.5px; font-weight:700; color:var(--text-muted); margin-top:4px;" id="pbHoldingSub">매일 19:30 애프터마켓 10분할 매수 자동 실행</div>
+          <div style="font-size:12.5px; font-weight:700; color:var(--text-muted); margin-top:4px;" id="pbHoldingSub">매일 19:20 애프터마켓 Tradable #1 (거래가능 최고순위) 자동 매수</div>
         </div>
         <div id="pbHoldingAction"></div>
       </div>
@@ -1373,7 +1373,7 @@
       <!-- 3) 당일 눌림목 후보 TOP 5 -->
       <div style="margin-block-end:14px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
-          <div style="font-size:14px; font-weight:900; color:#0F172A;">📋 당일 눌림목 후보 TOP 5 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(1위 자동 매수 대상 · 클릭 시 코드 복사)</span></div>
+          <div style="font-size:14px; font-weight:900; color:#0F172A;">📋 당일 눌림목 후보 TOP 5 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(거래가능 1순위 자동 매수 · 클릭 시 코드 복사)</span></div>
           <span style="font-size:12px; font-weight:700; color:#0369A1;" id="pbScanDateLbl">스캔 대기 중</span>
         </div>
         <div id="pbTop5List" style="display:flex; flex-direction:column; gap:7px;">
@@ -2488,9 +2488,9 @@
     } else {
       if (tagEl) {
         tagEl.className = "lab-status-tag";
-        tagEl.textContent = "🕒 현재 눌림목 무보유 · 19:30~19:48 10분할 매수 대기";
+        tagEl.textContent = "🕒 현재 눌림목 무보유 · 19:20 Tradable #1 매수 대기";
       }
-      if (mainEl) mainEl.textContent = "오늘 19:30 눌림목 1위 종목 10분할 매수 대기 중";
+      if (mainEl) mainEl.textContent = "오늘 19:20 눌림목 거래가능 1순위 자동 매수 대기 중";
       if (subEl) subEl.textContent = "조건 충족 종목이 0개면 매수하지 않고 현금 100%를 보존합니다.";
       if (actEl) actEl.innerHTML = "";
     }
