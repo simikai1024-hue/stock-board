@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 01:05:11",
-  "updated_at_et": "2026-12-11 11:05:11",
-  "updated_epoch_ms": 1797005111789,
+  "updated_at_kst": "2026-12-12 01:06:15",
+  "updated_at_et": "2026-12-11 11:06:15",
+  "updated_epoch_ms": 1797005175257,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:05:11"
+    "updated_kst": "01:06:14"
   },
   "stats": {
     "today_total": 48,
@@ -3138,53 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:03:55",
+    "updated_at_kst": "01:05:34",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "ELPW",
-        "stage": "HOT",
-        "price": 1.43,
-        "vwap": 0.8082,
-        "gain_pct": 83.3,
-        "vs_vwap_pct": 76.9,
-        "from_high_pct": -15.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)"
-      },
-      {
-        "symbol": "OLOX",
-        "stage": "HOT",
-        "price": 0.3711,
-        "vwap": 0.345,
-        "gain_pct": 61.1,
-        "vs_vwap_pct": 7.6,
-        "from_high_pct": -16.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 77,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
-      },
-      {
-        "symbol": "CABO",
-        "stage": "HOT",
-        "price": 3.5999,
-        "vwap": 3.4996,
-        "gain_pct": 144.9,
-        "vs_vwap_pct": 2.9,
-        "from_high_pct": -21.7,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
-      },
-      {
         "symbol": "GVH",
         "stage": "WATCH",
-        "price": 1.01,
-        "vwap": 0.9404,
-        "gain_pct": 44.3,
-        "vs_vwap_pct": 7.4,
-        "from_high_pct": -15.8,
+        "price": 1.02,
+        "vwap": 0.9419,
+        "gain_pct": 45.7,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -15.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
@@ -3192,14 +3156,38 @@
       {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.0312,
-        "vwap": 0.8718,
-        "gain_pct": 37.5,
-        "vs_vwap_pct": 18.3,
-        "from_high_pct": -48.1,
+        "price": 1.065,
+        "vwap": 0.8734,
+        "gain_pct": 42.0,
+        "vs_vwap_pct": 21.9,
+        "from_high_pct": -46.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
+      },
+      {
+        "symbol": "ELPW",
+        "stage": "WATCH",
+        "price": 1.07,
+        "vwap": 0.9355,
+        "gain_pct": 37.2,
+        "vs_vwap_pct": 14.4,
+        "from_high_pct": -36.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)"
+      },
+      {
+        "symbol": "CABO",
+        "stage": "WATCH",
+        "price": 3.4,
+        "vwap": 3.5001,
+        "gain_pct": 131.3,
+        "vs_vwap_pct": -2.9,
+        "from_high_pct": -26.1,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       }
     ]
   }
