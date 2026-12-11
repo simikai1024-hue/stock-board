@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:53:34",
-  "updated_at_et": "2026-12-11 09:53:34",
-  "updated_epoch_ms": 1797000814597,
+  "updated_at_kst": "2026-12-11 23:53:46",
+  "updated_at_et": "2026-12-11 09:53:46",
+  "updated_epoch_ms": 1797000826482,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:53:34"
   },
   "stats": {
-    "today_total": 40,
+    "today_total": 41,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 39,
+    "today_false": 40,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797000824903_NXL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:53:44",
+      "time_kst": "23:53:44",
+      "symbol": "NXL",
+      "company_name": "NXL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NXL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797000703207_XTLB_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TWG (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796740480491_TWG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "09:34:40",
-      "time_kst": "23:34:40",
-      "symbol": "TWG",
-      "company_name": "TWG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TWG (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
