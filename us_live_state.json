@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 00:35:18",
-  "updated_at_et": "2026-12-11 10:35:18",
-  "updated_epoch_ms": 1797003318545,
+  "updated_at_kst": "2026-12-12 00:36:05",
+  "updated_at_et": "2026-12-11 10:36:05",
+  "updated_epoch_ms": 1797003365318,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:35:18"
+    "updated_kst": "00:35:55"
   },
   "stats": {
-    "today_total": 46,
+    "today_total": 47,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 45,
+    "today_false": 46,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797003363737_VEEA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "10:36:03",
+      "time_kst": "00:36:03",
+      "symbol": "VEEA",
+      "company_name": "VEEA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · 전일거래 0.5x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · 전일거래 0.5x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VEEA (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · 전일거래 0.5x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797003148987_GVH_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYSE (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796744128476_RPGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "10:35:28",
-      "time_kst": "00:35:28",
-      "symbol": "RPGL",
-      "company_name": "RPGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RPGL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3138,53 +3138,53 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:33:42",
+    "updated_at_kst": "00:35:19",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 3.9991,
-        "vwap": 2.4145,
-        "gain_pct": 172.0,
-        "vs_vwap_pct": 65.6,
-        "from_high_pct": -2.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 93,
-        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
-      },
-      {
-        "symbol": "XTLB",
-        "stage": "HOT",
-        "price": 1.84,
-        "vwap": 1.7187,
-        "gain_pct": 50.8,
-        "vs_vwap_pct": 7.1,
-        "from_high_pct": -13.6,
+        "price": 3.7122,
+        "vwap": 2.9178,
+        "gain_pct": 152.5,
+        "vs_vwap_pct": 27.2,
+        "from_high_pct": -14.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.3496,
-        "vwap": 0.3438,
-        "gain_pct": 51.7,
-        "vs_vwap_pct": 1.7,
-        "from_high_pct": -21.1,
+        "price": 0.3455,
+        "vwap": 0.3439,
+        "gain_pct": 50.0,
+        "vs_vwap_pct": 0.5,
+        "from_high_pct": -22.0,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
       },
       {
+        "symbol": "XTLB",
+        "stage": "WATCH",
+        "price": 1.8185,
+        "vwap": 1.7196,
+        "gain_pct": 49.1,
+        "vs_vwap_pct": 5.8,
+        "from_high_pct": -14.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
+      },
+      {
         "symbol": "GVH",
         "stage": "WATCH",
-        "price": 0.9339,
-        "vwap": 0.8287,
-        "gain_pct": 33.4,
-        "vs_vwap_pct": 12.7,
-        "from_high_pct": -8.4,
+        "price": 0.9523,
+        "vwap": 0.8342,
+        "gain_pct": 36.1,
+        "vs_vwap_pct": 14.2,
+        "from_high_pct": -6.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
@@ -3192,13 +3192,13 @@
       {
         "symbol": "BRNX",
         "stage": "WATCH",
-        "price": 0.7499,
-        "vwap": 0.7131,
+        "price": 0.75,
+        "vwap": 0.7133,
         "gain_pct": 34.7,
-        "vs_vwap_pct": 5.2,
+        "vs_vwap_pct": 5.1,
         "from_high_pct": -46.3,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 90,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)"
       }
     ]
