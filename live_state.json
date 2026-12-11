@@ -1,20 +1,20 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 15:21:43",
+  "updated_at": "2026-12-11 15:25:55",
   "isi_board": {
-    "updated_at": "2026-12-11 15:21:43",
+    "updated_at": "2026-12-11 15:25:55",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-11",
-    "theme_updated_at": "15:21:42",
+    "theme_updated_at": "15:25:55",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
       "detail": "코스피 -5.30%",
       "kospi_pct": -5.3,
       "kosdaq_pct": -3.49,
-      "kospi_drop30": -0.41,
-      "kosdaq_drop30": -0.58,
-      "checked_at": "15:21:43"
+      "kospi_drop30": -0.35,
+      "kosdaq_drop30": -0.42,
+      "checked_at": "15:25:55"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-11 15:21:43",
+      "updated_at": "2026-12-11 15:25:55",
       "scan_date": "2026-12-10",
       "scan_updated_at": "2026-12-10 19:20:34",
       "holding": {
@@ -1058,7 +1058,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-11",
-      "updated_at": "15:21:38",
+      "updated_at": "15:25:49",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1078,8 +1078,8 @@
           "vwap_gap_pct": 1.08,
           "chg_prev_pct": 6.25,
           "money_eok": 9353,
-          "inav": 1309.29,
-          "inav_gap_pct": -0.02,
+          "inav": 1307.56,
+          "inav_gap_pct": 0.11,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
@@ -1128,8 +1128,8 @@
           "vwap_gap_pct": 0.8,
           "chg_prev_pct": 4.91,
           "money_eok": 1806,
-          "inav": 2783.11,
-          "inav_gap_pct": -0.29,
+          "inav": 2774.64,
+          "inav_gap_pct": 0.01,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 26.9,
@@ -1164,14 +1164,14 @@
       },
       "macro_news": {
         "bizdate": "20261211",
-        "kospi_foreign_eok": -24797,
-        "kospi_inst_eok": -6273,
-        "kospi_personal_eok": 22365,
-        "kosdaq_foreign_eok": -2539,
-        "kosdaq_inst_eok": -1100,
-        "usdkrw": 1327.3,
-        "usdkrw_chg": -5.2,
-        "usdkrw_pct": -0.39,
+        "kospi_foreign_eok": -24801,
+        "kospi_inst_eok": -6353,
+        "kospi_personal_eok": 22447,
+        "kosdaq_foreign_eok": -2542,
+        "kosdaq_inst_eok": -1104,
+        "usdkrw": 1328.0,
+        "usdkrw_chg": -4.5,
+        "usdkrw_pct": -0.34,
         "nasdaq_pct": -3.03,
         "sox_pct": -4.69,
         "macro_score": -3,
@@ -1188,18 +1188,18 @@
             "url": "https://n.news.naver.com/mnews/article/011/0004691911"
           },
           {
+            "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
+            "press": "매일경제",
+            "time": "15:10",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/009/0005776623"
+          },
+          {
             "title": "\"부채 위기, 이미 시작\"…코스피, 증안펀드 투입 시점은 [딥시그널]",
             "press": "한국경제TV",
             "time": "14:56",
             "tone": "DN",
             "url": "https://n.news.naver.com/mnews/article/215/0001275885"
-          },
-          {
-            "title": "주가는 식었는데 TSMC 역대 11월 최대 매출…대만 AI 공급망의 ‘엇갈린 신호’",
-            "press": "한국경제TV",
-            "time": "14:39",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/215/0001275880"
           }
         ]
       },
@@ -1223,8 +1223,8 @@
           "vwap_gap_pct": 1.08,
           "chg_prev_pct": 6.25,
           "money_eok": 9353,
-          "inav": 1309.29,
-          "inav_gap_pct": -0.02,
+          "inav": 1307.56,
+          "inav_gap_pct": 0.11,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
@@ -1232,7 +1232,7 @@
           "pair_money_share_pct": 42.4,
           "flow_surge_mult": 0.95
         },
-        "line1": "외국인이 코스피 -2조 4,797억(코스닥 -2,539억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,327.3원(-5.2원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -2조 4,801억(코스닥 -2,542억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,328.0원(-4.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 42% 기록되며 당일 VWAP 상단 체류 83%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1551,7 +1551,7 @@
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-11 15:21:43",
+    "updated_at": "2026-12-11 15:25:55",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -2390,7 +2390,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-11 15:21:43",
+    "updated_at": "2026-12-11 15:25:55",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2408,7 +2408,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-11 15:21:43",
+    "updated_at": "2026-12-11 15:25:55",
     "deprecated": true,
     "stats": {},
     "days": []
