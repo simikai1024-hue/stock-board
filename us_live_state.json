@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 00:56:57",
-  "updated_at_et": "2026-12-11 10:56:57",
-  "updated_epoch_ms": 1797004617424,
+  "updated_at_kst": "2026-12-12 00:57:59",
+  "updated_at_et": "2026-12-11 10:57:59",
+  "updated_epoch_ms": 1797004679990,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:56:57"
+    "updated_kst": "00:57:39"
   },
   "stats": {
-    "today_total": 47,
+    "today_total": 48,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 46,
+    "today_false": 47,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797004679664_ELPW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "10:57:59",
+      "time_kst": "00:57:59",
+      "symbol": "ELPW",
+      "company_name": "ELPW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797003363737_VEEA_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796744296497_MYSE_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "10:38:16",
-      "time_kst": "00:38:16",
-      "symbol": "MYSE",
-      "company_name": "MYSE",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYSE (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:55:24",
+    "updated_at_kst": "00:56:58",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 3.63,
-        "vwap": 3.4898,
-        "gain_pct": 146.9,
-        "vs_vwap_pct": 4.0,
-        "from_high_pct": -21.1,
+        "price": 3.647,
+        "vwap": 3.4954,
+        "gain_pct": 148.1,
+        "vs_vwap_pct": 4.3,
+        "from_high_pct": -20.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3168,26 +3168,38 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.352,
+        "price": 0.3599,
         "vwap": 0.3442,
-        "gain_pct": 52.8,
-        "vs_vwap_pct": 2.3,
-        "from_high_pct": -20.5,
-        "hold_15m_pct": 87,
+        "gain_pct": 56.2,
+        "vs_vwap_pct": 4.6,
+        "from_high_pct": -18.8,
+        "hold_15m_pct": 93,
         "hold_30m_pct": 77,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
       },
       {
         "symbol": "XTLB",
         "stage": "WATCH",
-        "price": 1.77,
+        "price": 1.7402,
         "vwap": 1.7211,
-        "gain_pct": 45.1,
-        "vs_vwap_pct": 2.8,
-        "from_high_pct": -16.9,
+        "gain_pct": 42.6,
+        "vs_vwap_pct": 1.1,
+        "from_high_pct": -18.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
+      },
+      {
+        "symbol": "ELPW",
+        "stage": "WATCH",
+        "price": 1.0551,
+        "vwap": 0.7734,
+        "gain_pct": 35.3,
+        "vs_vwap_pct": 36.4,
+        "from_high_pct": -37.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.8% · 저가 +23.7% · 9/100"
       }
     ]
   }
