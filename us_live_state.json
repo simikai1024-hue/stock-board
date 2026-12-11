@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 04:01:55",
-  "updated_at_et": "2026-12-11 14:01:55",
-  "updated_epoch_ms": 1797015715027,
+  "updated_at_kst": "2026-12-12 04:02:50",
+  "updated_at_et": "2026-12-11 14:02:50",
+  "updated_epoch_ms": 1797015770304,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:01:53"
+    "updated_kst": "04:02:48"
   },
   "stats": {
     "today_total": 50,
@@ -3138,29 +3138,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:00:14",
+    "updated_at_kst": "04:01:55",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 4.2679,
-        "vwap": 3.6506,
-        "gain_pct": 190.3,
-        "vs_vwap_pct": 16.9,
-        "from_high_pct": -7.2,
+        "price": 4.2299,
+        "vwap": 3.6515,
+        "gain_pct": 187.7,
+        "vs_vwap_pct": 15.8,
+        "from_high_pct": -8.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
+        "symbol": "RMSG",
+        "stage": "HOT",
+        "price": 0.2959,
+        "vwap": 0.2806,
+        "gain_pct": 70.2,
+        "vs_vwap_pct": 5.4,
+        "from_high_pct": -12.5,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · "
+      },
+      {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.07,
-        "vwap": 0.9461,
-        "gain_pct": 42.6,
-        "vs_vwap_pct": 13.1,
-        "from_high_pct": -46.1,
+        "price": 1.08,
+        "vwap": 0.9462,
+        "gain_pct": 44.0,
+        "vs_vwap_pct": 14.1,
+        "from_high_pct": -45.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
@@ -3168,26 +3180,14 @@
       {
         "symbol": "PMEC",
         "stage": "WATCH",
-        "price": 0.4634,
+        "price": 0.4622,
         "vwap": 0.3753,
-        "gain_pct": 40.2,
-        "vs_vwap_pct": 23.5,
-        "from_high_pct": -21.5,
+        "gain_pct": 39.8,
+        "vs_vwap_pct": 23.1,
+        "from_high_pct": -21.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
-      },
-      {
-        "symbol": "RMSG",
-        "stage": "WATCH",
-        "price": 0.2779,
-        "vwap": 0.2798,
-        "gain_pct": 59.8,
-        "vs_vwap_pct": -0.7,
-        "from_high_pct": -17.8,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 87,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · "
       }
     ]
   }
