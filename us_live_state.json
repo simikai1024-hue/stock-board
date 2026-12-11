@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 05:20:37",
-  "updated_at_et": "2026-12-11 15:20:37",
-  "updated_epoch_ms": 1797020437692,
+  "updated_at_kst": "2026-12-12 05:21:38",
+  "updated_at_et": "2026-12-11 15:21:38",
+  "updated_epoch_ms": 1797020498928,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:20:36"
+    "updated_kst": "05:21:38"
   },
   "stats": {
     "today_total": 50,
@@ -3138,32 +3138,20 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:19:03",
+    "updated_at_kst": "05:20:37",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 3.91,
-        "vwap": 3.7017,
-        "gain_pct": 166.0,
-        "vs_vwap_pct": 5.6,
-        "from_high_pct": -15.0,
+        "price": 3.871,
+        "vwap": 3.7019,
+        "gain_pct": 163.3,
+        "vs_vwap_pct": 4.6,
+        "from_high_pct": -15.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
-      },
-      {
-        "symbol": "PASW",
-        "stage": "HOT",
-        "price": 1.1369,
-        "vwap": 0.9597,
-        "gain_pct": 51.6,
-        "vs_vwap_pct": 18.5,
-        "from_high_pct": -42.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
       },
       {
         "symbol": "GVH",
@@ -3178,6 +3166,18 @@
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
       },
       {
+        "symbol": "PASW",
+        "stage": "WATCH",
+        "price": 1.11,
+        "vwap": 0.9598,
+        "gain_pct": 48.0,
+        "vs_vwap_pct": 15.7,
+        "from_high_pct": -44.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
+      },
+      {
         "symbol": "XTLB",
         "stage": "WATCH",
         "price": 1.725,
@@ -3186,17 +3186,17 @@
         "vs_vwap_pct": 0.8,
         "from_high_pct": -19.0,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
       },
       {
         "symbol": "PMEC",
         "stage": "WATCH",
-        "price": 0.4577,
+        "price": 0.4649,
         "vwap": 0.3764,
-        "gain_pct": 38.5,
-        "vs_vwap_pct": 21.6,
-        "from_high_pct": -22.5,
+        "gain_pct": 40.7,
+        "vs_vwap_pct": 23.5,
+        "from_high_pct": -21.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
