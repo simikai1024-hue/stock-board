@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 21:00:21",
-  "updated_at_et": "2026-12-11 07:00:21",
-  "updated_epoch_ms": 1796990421602,
+  "updated_at_kst": "2026-12-11 21:01:11",
+  "updated_at_et": "2026-12-11 07:01:11",
+  "updated_epoch_ms": 1796990471571,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:00:21"
+    "updated_kst": "21:01:11"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796990471243_TRNR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "07:01:11",
+      "time_kst": "21:01:11",
+      "symbol": "TRNR",
+      "company_name": "TRNR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRNR (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796987566158_XTLB_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: POAS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796416905684_FGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "15:41:45",
-      "time_kst": "05:41:45",
-      "symbol": "FGL",
-      "company_name": "FGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FGL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
