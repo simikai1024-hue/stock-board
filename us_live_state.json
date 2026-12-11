@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 00:33:23",
-  "updated_at_et": "2026-12-11 10:33:23",
-  "updated_epoch_ms": 1797003203751,
+  "updated_at_kst": "2026-12-12 00:34:19",
+  "updated_at_et": "2026-12-11 10:34:19",
+  "updated_epoch_ms": 1797003259809,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:33:22"
+    "updated_kst": "00:34:19"
   },
   "stats": {
     "today_total": 46,
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:32:07",
+    "updated_at_kst": "00:33:42",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 4.08,
-        "vwap": 2.4134,
-        "gain_pct": 177.6,
-        "vs_vwap_pct": 69.1,
-        "from_high_pct": 0.0,
+        "price": 3.9991,
+        "vwap": 2.4145,
+        "gain_pct": 172.0,
+        "vs_vwap_pct": 65.6,
+        "from_high_pct": -2.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3156,11 +3156,11 @@
       {
         "symbol": "XTLB",
         "stage": "HOT",
-        "price": 1.9015,
-        "vwap": 1.7173,
-        "gain_pct": 55.9,
-        "vs_vwap_pct": 10.7,
-        "from_high_pct": -10.7,
+        "price": 1.84,
+        "vwap": 1.7187,
+        "gain_pct": 50.8,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -13.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
@@ -3168,25 +3168,37 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.3551,
+        "price": 0.3496,
         "vwap": 0.3438,
-        "gain_pct": 54.1,
-        "vs_vwap_pct": 3.3,
-        "from_high_pct": -19.8,
+        "gain_pct": 51.7,
+        "vs_vwap_pct": 1.7,
+        "from_high_pct": -21.1,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
       },
       {
+        "symbol": "GVH",
+        "stage": "WATCH",
+        "price": 0.9339,
+        "vwap": 0.8287,
+        "gain_pct": 33.4,
+        "vs_vwap_pct": 12.7,
+        "from_high_pct": -8.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
+      },
+      {
         "symbol": "BRNX",
         "stage": "WATCH",
-        "price": 0.7529,
-        "vwap": 0.713,
-        "gain_pct": 35.2,
-        "vs_vwap_pct": 5.6,
-        "from_high_pct": -46.1,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 87,
+        "price": 0.7499,
+        "vwap": 0.7131,
+        "gain_pct": 34.7,
+        "vs_vwap_pct": 5.2,
+        "from_high_pct": -46.3,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)"
       }
     ]
