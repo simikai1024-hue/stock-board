@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 19:56:07",
-  "updated_at_et": "2026-12-11 05:56:07",
-  "updated_epoch_ms": 1796986567232,
+  "updated_at_kst": "2026-12-11 19:57:02",
+  "updated_at_et": "2026-12-11 05:57:02",
+  "updated_epoch_ms": 1796986622321,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "19:56:05"
+    "updated_kst": "19:57:01"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796986567825_PTIV_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "05:56:07",
+      "time_kst": "19:56:07",
+      "symbol": "PTIV",
+      "company_name": "PTIV",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PTIV (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796986322263_RZAI_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
       "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GOVX (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $8.650 < VWAP $15.976)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796405388838_JAGX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "12:29:48",
-      "time_kst": "02:29:48",
-      "symbol": "JAGX",
-      "company_name": "JAGX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $7.288 < VWAP $9.261)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $7.288 < VWAP $9.261)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JAGX (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $7.288 < VWAP $9.261)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
