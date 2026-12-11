@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 03:47:39",
-  "updated_at_et": "2026-12-11 13:47:39",
-  "updated_epoch_ms": 1797014859659,
+  "updated_at_kst": "2026-12-12 03:48:42",
+  "updated_at_et": "2026-12-11 13:48:42",
+  "updated_epoch_ms": 1797014922029,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:47:38"
+    "updated_kst": "03:48:40"
   },
   "stats": {
     "today_total": 50,
@@ -3138,29 +3138,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:46:46",
+    "updated_at_kst": "03:48:20",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 3.92,
-        "vwap": 3.6252,
-        "gain_pct": 166.7,
-        "vs_vwap_pct": 8.1,
-        "from_high_pct": -14.8,
+        "price": 3.86,
+        "vwap": 3.6285,
+        "gain_pct": 162.6,
+        "vs_vwap_pct": 6.4,
+        "from_high_pct": -16.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
+        "symbol": "RMSG",
+        "stage": "HOT",
+        "price": 0.279,
+        "vwap": 0.2492,
+        "gain_pct": 60.4,
+        "vs_vwap_pct": 11.9,
+        "from_high_pct": -3.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · "
+      },
+      {
         "symbol": "PMEC",
         "stage": "WATCH",
-        "price": 0.4604,
-        "vwap": 0.3744,
-        "gain_pct": 39.3,
-        "vs_vwap_pct": 23.0,
-        "from_high_pct": -22.0,
+        "price": 0.4535,
+        "vwap": 0.3745,
+        "gain_pct": 37.2,
+        "vs_vwap_pct": 21.1,
+        "from_high_pct": -23.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
@@ -3168,11 +3180,11 @@
       {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.0201,
+        "price": 1.0103,
         "vwap": 0.9456,
-        "gain_pct": 36.0,
-        "vs_vwap_pct": 7.9,
-        "from_high_pct": -48.7,
+        "gain_pct": 34.7,
+        "vs_vwap_pct": 6.8,
+        "from_high_pct": -49.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
@@ -3188,6 +3200,18 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · "
+      },
+      {
+        "symbol": "BRNX",
+        "stage": "WATCH",
+        "price": 0.7243,
+        "vwap": 0.7129,
+        "gain_pct": 30.1,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -48.2,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)"
       }
     ]
   }
