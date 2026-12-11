@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 00:30:21",
-  "updated_at_et": "2026-12-11 10:30:21",
-  "updated_epoch_ms": 1797003021963,
+  "updated_at_kst": "2026-12-12 00:30:47",
+  "updated_at_et": "2026-12-11 10:30:47",
+  "updated_epoch_ms": 1797003047279,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:30:21"
+    "updated_kst": "00:30:43"
   },
   "stats": {
-    "today_total": 44,
+    "today_total": 45,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 43,
+    "today_false": 44,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797003045952_BRNX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "10:30:45",
+      "time_kst": "00:30:45",
+      "symbol": "BRNX",
+      "company_name": "BRNX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BRNX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797001915468_CABO_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DAIC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796742035698_MYND_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "10:00:35",
-      "time_kst": "00:00:35",
-      "symbol": "MYND",
-      "company_name": "MYND",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3138,16 +3138,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:28:43",
+    "updated_at_kst": "00:30:23",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
         "price": 4.08,
-        "vwap": 2.4131,
+        "vwap": 2.4106,
         "gain_pct": 177.6,
-        "vs_vwap_pct": 69.1,
+        "vs_vwap_pct": 69.2,
         "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
@@ -3156,11 +3156,11 @@
       {
         "symbol": "XTLB",
         "stage": "HOT",
-        "price": 1.83,
-        "vwap": 1.7143,
-        "gain_pct": 50.0,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -14.1,
+        "price": 1.885,
+        "vwap": 1.7147,
+        "gain_pct": 54.5,
+        "vs_vwap_pct": 9.9,
+        "from_high_pct": -11.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
@@ -3168,11 +3168,11 @@
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.3577,
-        "vwap": 0.3432,
-        "gain_pct": 55.2,
-        "vs_vwap_pct": 4.2,
-        "from_high_pct": -19.3,
+        "price": 0.3645,
+        "vwap": 0.3435,
+        "gain_pct": 58.2,
+        "vs_vwap_pct": 6.1,
+        "from_high_pct": -17.7,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
