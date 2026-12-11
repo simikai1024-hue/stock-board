@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:45:57",
-  "updated_at_et": "2026-12-11 09:45:57",
-  "updated_epoch_ms": 1797000357618,
+  "updated_at_kst": "2026-12-11 23:47:00",
+  "updated_at_et": "2026-12-11 09:47:00",
+  "updated_epoch_ms": 1797000420692,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:45:57"
+    "updated_kst": "23:47:00"
   },
   "stats": {
     "today_total": 38,
@@ -3138,7 +3138,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:44:16",
+    "updated_at_kst": "23:45:59",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3155,14 +3155,38 @@
       },
       {
         "symbol": "XTLB",
-        "stage": "WATCH",
-        "price": 1.775,
-        "vwap": 1.6462,
-        "gain_pct": 45.5,
-        "vs_vwap_pct": 7.8,
-        "from_high_pct": -16.7,
+        "stage": "HOT",
+        "price": 1.8488,
+        "vwap": 1.6508,
+        "gain_pct": 51.5,
+        "vs_vwap_pct": 12.0,
+        "from_high_pct": -13.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외"
+      },
+      {
+        "symbol": "PASW",
+        "stage": "WATCH",
+        "price": 0.975,
+        "vwap": 0.835,
+        "gain_pct": 30.0,
+        "vs_vwap_pct": 16.8,
+        "from_high_pct": -50.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +11.9% · 저가 +11.9% · 5/100"
+      },
+      {
+        "symbol": "OLOX",
+        "stage": "WATCH",
+        "price": 0.3,
+        "vwap": 0.268,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 11.9,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외"
       }
     ]
