@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 05:06:05",
-  "updated_at_et": "2026-12-11 15:06:05",
-  "updated_epoch_ms": 1797019565309,
+  "updated_at_kst": "2026-12-12 05:07:08",
+  "updated_at_et": "2026-12-11 15:07:08",
+  "updated_epoch_ms": 1797019628637,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:06:03"
+    "updated_kst": "05:07:07"
   },
   "stats": {
     "today_total": 50,
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:05:04",
+    "updated_at_kst": "05:06:37",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 4.018,
-        "vwap": 3.6987,
-        "gain_pct": 173.3,
-        "vs_vwap_pct": 8.6,
-        "from_high_pct": -12.7,
+        "price": 3.98,
+        "vwap": 3.6982,
+        "gain_pct": 170.7,
+        "vs_vwap_pct": 7.6,
+        "from_high_pct": -13.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3156,11 +3156,11 @@
       {
         "symbol": "PASW",
         "stage": "HOT",
-        "price": 1.205,
-        "vwap": 0.9555,
-        "gain_pct": 60.6,
-        "vs_vwap_pct": 26.1,
-        "from_high_pct": -39.3,
+        "price": 1.235,
+        "vwap": 0.9559,
+        "gain_pct": 64.6,
+        "vs_vwap_pct": 29.2,
+        "from_high_pct": -37.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
@@ -3168,11 +3168,11 @@
       {
         "symbol": "GVH",
         "stage": "HOT",
-        "price": 1.095,
-        "vwap": 1.0061,
-        "gain_pct": 56.5,
-        "vs_vwap_pct": 8.8,
-        "from_high_pct": -12.4,
+        "price": 1.09,
+        "vwap": 1.0062,
+        "gain_pct": 55.7,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -12.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
@@ -3180,11 +3180,11 @@
       {
         "symbol": "PMEC",
         "stage": "WATCH",
-        "price": 0.465,
+        "price": 0.4612,
         "vwap": 0.3762,
-        "gain_pct": 40.7,
-        "vs_vwap_pct": 23.6,
-        "from_high_pct": -21.2,
+        "gain_pct": 39.5,
+        "vs_vwap_pct": 22.6,
+        "from_high_pct": -21.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
@@ -3192,14 +3192,26 @@
       {
         "symbol": "VEEA",
         "stage": "WATCH",
-        "price": 3.2387,
-        "vwap": 3.0809,
-        "gain_pct": 33.3,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -3.3,
+        "price": 3.225,
+        "vwap": 3.0815,
+        "gain_pct": 32.7,
+        "vs_vwap_pct": 4.7,
+        "from_high_pct": -3.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · "
+      },
+      {
+        "symbol": "XTLB",
+        "stage": "WATCH",
+        "price": 1.7415,
+        "vwap": 1.7105,
+        "gain_pct": 42.7,
+        "vs_vwap_pct": 1.8,
+        "from_high_pct": -18.2,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 73,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
       },
       {
         "symbol": "BRNX",
@@ -3210,20 +3222,8 @@
         "vs_vwap_pct": 3.4,
         "from_high_pct": -47.2,
         "hold_15m_pct": 93,
-        "hold_30m_pct": 77,
+        "hold_30m_pct": 80,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.6%)"
-      },
-      {
-        "symbol": "XTLB",
-        "stage": "WATCH",
-        "price": 1.7411,
-        "vwap": 1.7105,
-        "gain_pct": 42.7,
-        "vs_vwap_pct": 1.8,
-        "from_high_pct": -18.3,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 67,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
       }
     ]
   }
