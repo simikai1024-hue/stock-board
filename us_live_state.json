@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:57:35",
-  "updated_at_et": "2026-12-11 09:57:35",
-  "updated_epoch_ms": 1797001055023,
+  "updated_at_kst": "2026-12-11 23:58:10",
+  "updated_at_et": "2026-12-11 09:58:10",
+  "updated_epoch_ms": 1797001090842,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:57:34"
+    "updated_kst": "23:57:55"
   },
   "stats": {
-    "today_total": 41,
+    "today_total": 42,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 40,
+    "today_false": 41,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797001090466_GNLN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:58:10",
+      "time_kst": "23:58:10",
+      "symbol": "GNLN",
+      "company_name": "GNLN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797000824903_NXL_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AUID (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +80.7% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796740516396_TWG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-08",
-      "weekday_kr": "화",
-      "time_et": "09:35:16",
-      "time_kst": "23:35:16",
-      "symbol": "TWG",
-      "company_name": "TWG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TWG (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $3.220 < VWAP $3.309)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:56:13",
+    "updated_at_kst": "23:57:57",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.376,
-        "vwap": 0.3003,
-        "gain_pct": 63.2,
-        "vs_vwap_pct": 25.2,
-        "from_high_pct": -2.0,
+        "price": 0.3865,
+        "vwap": 0.3022,
+        "gain_pct": 67.8,
+        "vs_vwap_pct": 27.9,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
@@ -3156,38 +3156,38 @@
       {
         "symbol": "XTLB",
         "stage": "HOT",
-        "price": 1.86,
-        "vwap": 1.6921,
-        "gain_pct": 52.5,
-        "vs_vwap_pct": 9.9,
-        "from_high_pct": -12.7,
+        "price": 1.925,
+        "vwap": 1.6934,
+        "gain_pct": 57.8,
+        "vs_vwap_pct": 13.7,
+        "from_high_pct": -9.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
       },
       {
-        "symbol": "NXL",
-        "stage": "WATCH",
-        "price": 2.4661,
-        "vwap": 2.2015,
-        "gain_pct": 41.7,
-        "vs_vwap_pct": 12.0,
-        "from_high_pct": -0.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · "
-      },
-      {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.0175,
-        "vwap": 0.8423,
-        "gain_pct": 35.6,
-        "vs_vwap_pct": 20.8,
-        "from_high_pct": -48.8,
+        "price": 1.0389,
+        "vwap": 0.8437,
+        "gain_pct": 38.5,
+        "vs_vwap_pct": 23.1,
+        "from_high_pct": -47.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +11.9% · 저가 +11.9% · 5/100"
+      },
+      {
+        "symbol": "NXL",
+        "stage": "WATCH",
+        "price": 2.3501,
+        "vwap": 2.2305,
+        "gain_pct": 35.1,
+        "vs_vwap_pct": 5.4,
+        "from_high_pct": -5.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · "
       }
     ]
   }
