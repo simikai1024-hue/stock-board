@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 01:08:25",
-  "updated_at_et": "2026-12-11 11:08:25",
-  "updated_epoch_ms": 1797005305201,
+  "updated_at_kst": "2026-12-12 01:09:29",
+  "updated_at_et": "2026-12-11 11:09:29",
+  "updated_epoch_ms": 1797005369621,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:08:24"
+    "updated_kst": "01:09:29"
   },
   "stats": {
     "today_total": 48,
@@ -3138,20 +3138,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:07:20",
+    "updated_at_kst": "01:09:09",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "GVH",
-        "stage": "WATCH",
-        "price": 1.035,
-        "vwap": 0.943,
-        "gain_pct": 47.9,
-        "vs_vwap_pct": 9.8,
-        "from_high_pct": -13.8,
+        "stage": "HOT",
+        "price": 1.085,
+        "vwap": 0.9459,
+        "gain_pct": 55.0,
+        "vs_vwap_pct": 14.7,
+        "from_high_pct": -9.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +7.7%)"
+      },
+      {
+        "symbol": "PASW",
+        "stage": "WATCH",
+        "price": 1.0342,
+        "vwap": 0.8757,
+        "gain_pct": 37.9,
+        "vs_vwap_pct": 18.1,
+        "from_high_pct": -47.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
       },
       {
         "symbol": "ELPW",
@@ -3164,18 +3176,6 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)"
-      },
-      {
-        "symbol": "PASW",
-        "stage": "WATCH",
-        "price": 1.0212,
-        "vwap": 0.874,
-        "gain_pct": 36.1,
-        "vs_vwap_pct": 16.8,
-        "from_high_pct": -48.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
       }
     ]
   }
