@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 22:19:20",
+  "updated_at": "2026-12-12 07:40:04",
   "isi_board": {
-    "updated_at": "2026-12-11 22:19:20",
+    "updated_at": "2026-12-12 07:40:04",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-11",
-    "theme_updated_at": "22:19:20 (☁️깃허브 자동)",
+    "theme_updated_at": "07:40:04 (☁️깃허브 자동)",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
@@ -1111,7 +1111,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-11",
-      "updated_at": "22:19:20 (☁️깃허브 자동)",
+      "updated_at": "07:40:04 (☁️깃허브 자동)",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1204,42 +1204,42 @@
         "kospi_inst_eok": -5203,
         "kosdaq_foreign_eok": -2319,
         "kosdaq_inst_eok": -1309,
-        "usdkrw": 1325.6,
-        "usdkrw_chg": -6.9,
-        "nasdaq_pct": -3.03,
-        "sox_pct": -4.69,
-        "macro_dir": "DN",
-        "macro_label": "수급·매크로 하방 압력",
+        "usdkrw": 1327.0,
+        "usdkrw_chg": -5.5,
+        "nasdaq_pct": 1.09,
+        "sox_pct": 4.24,
+        "macro_dir": "NEUTRAL",
+        "macro_label": "수급·매크로 중립",
         "news_dir": "DN",
         "news_label": "경계·하방 재료 우위",
         "headlines": [
           {
-            "title": "\"폭락장 뚫었다\"…상장 첫날 세 배로 날아오른 새내기주 [종목+]",
-            "press": "한국경제",
-            "time": "22:01",
+            "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
+            "press": "아시아경제",
+            "time": "07:16",
             "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/015/0005364924"
+            "url": "https://n.news.naver.com/mnews/article/277/0005855437"
           },
           {
-            "title": "‘7만전자’ 외쳤던 전문가, 이젠 ‘4만전자’?…직접 밝힌 이유가",
+            "title": "반도체 반등에 나스닥 1%↑…\"1월까지 변동성 이어질 것\"[월스트리트in]",
             "press": "이데일리",
-            "time": "21:32",
+            "time": "06:48",
             "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/018/0006424223"
+            "url": "https://n.news.naver.com/mnews/article/018/0006424260"
           },
           {
-            "title": "반도체 고점론에 개미들 불안한데…최태원이 꺼낸 숫자",
-            "press": "한국경제TV",
-            "time": "21:00",
+            "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+            "press": "매일경제",
+            "time": "06:14",
             "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/215/0001275937"
+            "url": "https://n.news.naver.com/mnews/article/009/0005776864"
           }
         ]
       },
       "synthesis": {
-        "grade": "STRONG",
-        "badge": "🟢 3박자 일치 · 코스피 하락 강력 우위",
-        "agree_count": 3,
+        "grade": "GOOD",
+        "badge": "🔵 수급·VWAP 동조 · 코스피 하락 우위",
+        "agree_count": 2,
         "conflict_macro": false,
         "lead_etf": {
           "code": "114800",
@@ -1261,7 +1261,7 @@
           "pair_money_share_pct": 42.2,
           "flow_surge_mult": 0.94
         },
-        "line1": "외국인이 코스피 -2조 6,647억(코스닥 -2,319억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,325.6원 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2조 6,647억(코스닥 -2,319억) 대량 순매도 출회 중이며, 미 나스닥(+1.09%)·반도체(+4.24%) 및 원/달러 1,327.0원 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 평소 대비 0.94배 자금이 집중되며 당일 VWAP 상단 체류 83%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
