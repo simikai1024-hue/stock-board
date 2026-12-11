@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 18:30:26",
-  "updated_at_et": "2026-12-11 04:30:26",
-  "updated_epoch_ms": 1796981426212,
+  "updated_at_kst": "2026-12-11 18:31:09",
+  "updated_at_et": "2026-12-11 04:31:09",
+  "updated_epoch_ms": 1796981469198,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "프리장실전",
     "watchlist_count": 0,
-    "orderable_usd": 153.6,
+    "orderable_usd": 122.79,
     "daily_done": false,
-    "holding_symbol": "FBLG",
-    "holding_qty": 313,
-    "avg_price": 0.4498,
-    "current_price": 0.38,
-    "profit_rate": -15.52,
-    "updated_kst": "18:30:25"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 0.3638,
+    "profit_rate": -19.12,
+    "updated_kst": "18:31:07"
   },
   "stats": {
     "today_total": 5,
@@ -52,7 +52,7 @@
       "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
       "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: FBLG (NASDAQ) | 시총: $4.12M\n- 시가 대비: +40.92% ($0.3250 -> $0.4580)\n- 전일 종가 대비: +46.89% (전일 $0.3118)\n- 1분 거래대금: $275.8K | 누적: $0.62M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (313주 @ 평단 $0.4498)",
+      "trade_action": "🛡️ 손절 청산: 313주 | 매수 $0.4498 → 매도 $0.3638 (-19.12% / -26.92$)",
       "catalyst_type": "NO_NEWS"
     },
     {
@@ -3062,6 +3062,17 @@
   ],
   "trades": [
     {
+      "symbol": "FBLG",
+      "sell_date": "2026-12-11",
+      "sell_time_et": "04:31:07",
+      "qty": 313,
+      "buy_price": 0.4498,
+      "sell_price": 0.3638,
+      "pnl_pct": -19.12,
+      "pnl_usd": -26.92,
+      "status": "LOSS"
+    },
+    {
       "symbol": "NXL",
       "sell_date": "2026-12-10",
       "sell_time_et": "15:39:59",
@@ -3129,17 +3140,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:28:55",
+    "updated_at_kst": "18:30:27",
     "candidates_scanned": 5,
     "items": [
       {
         "symbol": "TRNR",
         "stage": "HOT",
-        "price": 1.16,
-        "vwap": 1.16,
-        "gain_pct": 295.2,
+        "price": 1.2897,
+        "vwap": 1.2897,
+        "gain_pct": 339.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.9,
+        "from_high_pct": -9.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18."
@@ -3147,11 +3158,11 @@
       {
         "symbol": "SDA",
         "stage": "HOT",
-        "price": 0.4189,
-        "vwap": 0.4189,
-        "gain_pct": 60.5,
+        "price": 0.4085,
+        "vwap": 0.4085,
+        "gain_pct": 56.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.7,
+        "from_high_pct": -12.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Fl"
