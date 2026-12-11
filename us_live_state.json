@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 21:31:01",
-  "updated_at_et": "2026-12-11 07:31:01",
-  "updated_epoch_ms": 1796992261579,
+  "updated_at_kst": "2026-12-11 21:31:04",
+  "updated_at_et": "2026-12-11 07:31:04",
+  "updated_epoch_ms": 1796992264517,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:30:59"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796992264178_UK_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "07:31:04",
+      "time_kst": "21:31:04",
+      "symbol": "UK",
+      "company_name": "UK",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UK (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796991958983_OBAI_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
       "catalyst_hint": "⛔ 탈락 사유: 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +37.1% > +30%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796645196068_PPBT_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-07",
-      "weekday_kr": "월",
-      "time_et": "07:06:36",
-      "time_kst": "21:06:36",
-      "symbol": "PPBT",
-      "company_name": "PPBT",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | VWAP 하회 차단(현재 $1.548 < VWAP $1.572)",
-      "catalyst_hint": "⛔ 탈락 사유: VWAP 하회 차단(현재 $1.548 < VWAP $1.572)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PPBT (NASDAQ)\n- 탈락 사유: VWAP 하회 차단(현재 $1.548 < VWAP $1.572)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
