@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:27:50",
-  "updated_at_et": "2026-12-11 09:27:50",
-  "updated_epoch_ms": 1796999270197,
+  "updated_at_kst": "2026-12-11 23:27:56",
+  "updated_at_et": "2026-12-11 09:27:56",
+  "updated_epoch_ms": 1796999276358,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:27:48"
   },
   "stats": {
-    "today_total": 31,
+    "today_total": 32,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 30,
+    "today_false": 31,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796999274833_GNLN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:27:54",
+      "time_kst": "23:27:54",
+      "symbol": "GNLN",
+      "company_name": "GNLN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
+      "catalyst_hint": "⛔ 탈락 사유: 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796997733409_GNLN_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FFAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796655378900_CCTG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-07",
-      "weekday_kr": "월",
-      "time_et": "09:56:18",
-      "time_kst": "23:56:18",
-      "symbol": "CCTG",
-      "company_name": "CCTG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CCTG (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:26:21",
+    "updated_at_kst": "23:27:50",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 1.2514,
-        "vwap": 1.2514,
-        "gain_pct": 151.2,
+        "price": 1.3286,
+        "vwap": 1.3286,
+        "gain_pct": 166.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -28.3,
+        "from_high_pct": -23.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외"
@@ -3156,11 +3156,11 @@
       {
         "symbol": "TRNR",
         "stage": "WATCH",
-        "price": 0.4212,
-        "vwap": 0.4212,
-        "gain_pct": 43.5,
+        "price": 0.4206,
+        "vwap": 0.4206,
+        "gain_pct": 43.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -70.5,
+        "from_high_pct": -70.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18."
