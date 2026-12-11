@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 00:04:31",
-  "updated_at_et": "2026-12-11 10:04:31",
-  "updated_epoch_ms": 1797001471667,
+  "updated_at_kst": "2026-12-12 00:05:36",
+  "updated_at_et": "2026-12-11 10:05:36",
+  "updated_epoch_ms": 1797001536125,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:04:30"
+    "updated_kst": "00:05:34"
   },
   "stats": {
     "today_total": 43,
@@ -3138,44 +3138,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:02:55",
+    "updated_at_kst": "00:04:31",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "OLOX",
         "stage": "HOT",
-        "price": 0.4155,
-        "vwap": 0.3247,
-        "gain_pct": 80.3,
-        "vs_vwap_pct": 28.0,
-        "from_high_pct": -6.2,
+        "price": 0.4139,
+        "vwap": 0.3288,
+        "gain_pct": 79.6,
+        "vs_vwap_pct": 25.9,
+        "from_high_pct": -6.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.5% > +30% · 5/100위 · "
       },
       {
-        "symbol": "PASW",
-        "stage": "HOT",
-        "price": 1.1397,
-        "vwap": 0.8513,
-        "gain_pct": 51.9,
-        "vs_vwap_pct": 33.9,
-        "from_high_pct": -42.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
-      },
-      {
         "symbol": "XTLB",
-        "stage": "HOT",
-        "price": 1.845,
-        "vwap": 1.7008,
-        "gain_pct": 51.2,
-        "vs_vwap_pct": 8.5,
-        "from_high_pct": -13.4,
+        "stage": "WATCH",
+        "price": 1.8,
+        "vwap": 1.7026,
+        "gain_pct": 47.5,
+        "vs_vwap_pct": 5.7,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준"
+      },
+      {
+        "symbol": "PASW",
+        "stage": "WATCH",
+        "price": 1.0713,
+        "vwap": 0.8602,
+        "gain_pct": 42.8,
+        "vs_vwap_pct": 24.5,
+        "from_high_pct": -46.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
       }
     ]
   }
