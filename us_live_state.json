@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-12 03:34:07",
-  "updated_at_et": "2026-12-11 13:34:07",
-  "updated_epoch_ms": 1797014047105,
+  "updated_at_kst": "2026-12-12 03:35:13",
+  "updated_at_et": "2026-12-11 13:35:13",
+  "updated_epoch_ms": 1797014113647,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:34:06"
+    "updated_kst": "03:35:12"
   },
   "stats": {
     "today_total": 49,
@@ -3138,17 +3138,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:33:10",
+    "updated_at_kst": "03:34:51",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 4.0499,
-        "vwap": 3.6167,
-        "gain_pct": 175.5,
-        "vs_vwap_pct": 12.0,
-        "from_high_pct": -12.0,
+        "price": 3.9569,
+        "vwap": 3.6177,
+        "gain_pct": 169.2,
+        "vs_vwap_pct": 9.4,
+        "from_high_pct": -14.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3156,7 +3156,7 @@
       {
         "symbol": "PASW",
         "stage": "WATCH",
-        "price": 1.02,
+        "price": 1.0202,
         "vwap": 0.9453,
         "gain_pct": 36.0,
         "vs_vwap_pct": 7.9,
@@ -3164,6 +3164,18 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9%)"
+      },
+      {
+        "symbol": "PMEC",
+        "stage": "WATCH",
+        "price": 0.4399,
+        "vwap": 0.3741,
+        "gain_pct": 33.1,
+        "vs_vwap_pct": 17.6,
+        "from_high_pct": -25.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
       },
       {
         "symbol": "VEEA",
@@ -3176,18 +3188,6 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.8% > +30% · 14/100위 · "
-      },
-      {
-        "symbol": "PMEC",
-        "stage": "WATCH",
-        "price": 0.43,
-        "vwap": 0.3741,
-        "gain_pct": 30.1,
-        "vs_vwap_pct": 14.9,
-        "from_high_pct": -27.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)"
       }
     ]
   }
