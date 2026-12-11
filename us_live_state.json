@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 18:10:07",
-  "updated_at_et": "2026-12-11 04:10:07",
-  "updated_epoch_ms": 1796980207135,
+  "updated_at_kst": "2026-12-11 18:10:54",
+  "updated_at_et": "2026-12-11 04:10:54",
+  "updated_epoch_ms": 1796980254627,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:10:06"
+    "updated_kst": "18:10:47"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796980253119_SDA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "04:10:53",
+      "time_kst": "18:10:53",
+      "symbol": "SDA",
+      "company_name": "SDA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SDA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796979848171_TRNR_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: 시가 갭상승 과열 차단(시가 +36.4% > +30%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796394666308_PLAG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-04",
-      "weekday_kr": "금",
-      "time_et": "09:31:06",
-      "time_kst": "23:31:06",
-      "symbol": "PLAG",
-      "company_name": "PLAG",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLAG (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $0.572 <= 시가 $0.573)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3128,8 +3128,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:08:45",
+    "updated_at_kst": "18:10:29",
     "candidates_scanned": 3,
-    "items": []
+    "items": [
+      {
+        "symbol": "TRNR",
+        "stage": "HOT",
+        "price": 0.8206,
+        "vwap": 0.8206,
+        "gain_pct": 179.6,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -12.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18."
+      }
+    ]
   }
 }
