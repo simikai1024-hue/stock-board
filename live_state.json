@@ -1,20 +1,20 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 15:25:55",
+  "updated_at": "2026-12-11 15:30:17",
   "isi_board": {
-    "updated_at": "2026-12-11 15:25:55",
+    "updated_at": "2026-12-11 15:30:17",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-11",
-    "theme_updated_at": "15:25:55",
+    "theme_updated_at": "15:30:16",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
-      "detail": "코스피 -5.30%",
-      "kospi_pct": -5.3,
-      "kosdaq_pct": -3.49,
-      "kospi_drop30": -0.35,
-      "kosdaq_drop30": -0.42,
-      "checked_at": "15:25:55"
+      "detail": "코스피 -5.29% · 코스닥 -3.52%",
+      "kospi_pct": -5.29,
+      "kosdaq_pct": -3.52,
+      "kospi_drop30": -0.31,
+      "kosdaq_drop30": -0.43,
+      "checked_at": "15:30:17"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-11 15:25:55",
+      "updated_at": "2026-12-11 15:30:17",
       "scan_date": "2026-12-10",
       "scan_updated_at": "2026-12-10 19:20:34",
       "holding": {
@@ -1058,7 +1058,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-11",
-      "updated_at": "15:25:49",
+      "updated_at": "15:30:15",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1069,23 +1069,23 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1309,
+          "cur_price": 1307,
           "open_price": 1287,
           "prev_close": 1232,
           "high_price": 1310,
           "low_price": 1279,
           "vwap": 1295,
-          "vwap_gap_pct": 1.08,
-          "chg_prev_pct": 6.25,
-          "money_eok": 9353,
-          "inav": 1307.56,
-          "inav_gap_pct": 0.11,
+          "vwap_gap_pct": 0.93,
+          "chg_prev_pct": 6.09,
+          "money_eok": 9476,
+          "inav": 1306.58,
+          "inav_gap_pct": 0.03,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
           "day_above_pct": 82.7,
-          "pair_money_share_pct": 42.4,
-          "flow_surge_mult": 0.95
+          "pair_money_share_pct": 42.7,
+          "flow_surge_mult": 0.96
         },
         "other": {
           "code": "069500",
@@ -1108,8 +1108,8 @@
           "is_bull_candle": false,
           "morn_above_pct": 50.0,
           "day_above_pct": 17.3,
-          "pair_money_share_pct": 57.6,
-          "flow_surge_mult": 1.04
+          "pair_money_share_pct": 57.3,
+          "flow_surge_mult": 1.03
         }
       },
       "kosdaq_pair": {
@@ -1119,23 +1119,23 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2775,
+          "cur_price": 2770,
           "open_price": 2765,
           "prev_close": 2645,
           "high_price": 2800,
           "low_price": 2705,
-          "vwap": 2753,
-          "vwap_gap_pct": 0.8,
-          "chg_prev_pct": 4.91,
-          "money_eok": 1806,
-          "inav": 2774.64,
-          "inav_gap_pct": 0.01,
+          "vwap": 2754,
+          "vwap_gap_pct": 0.58,
+          "chg_prev_pct": 4.73,
+          "money_eok": 1828,
+          "inav": 2773.3,
+          "inav_gap_pct": -0.12,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 26.9,
           "day_above_pct": 64.7,
-          "pair_money_share_pct": 30.0,
-          "flow_surge_mult": 1.26
+          "pair_money_share_pct": 30.2,
+          "flow_surge_mult": 1.27
         },
         "other": {
           "code": "229200",
@@ -1158,7 +1158,7 @@
           "is_bull_candle": false,
           "morn_above_pct": 69.2,
           "day_above_pct": 39.7,
-          "pair_money_share_pct": 70.0,
+          "pair_money_share_pct": 69.8,
           "flow_surge_mult": 0.92
         }
       },
@@ -1169,17 +1169,24 @@
         "kospi_personal_eok": 22447,
         "kosdaq_foreign_eok": -2542,
         "kosdaq_inst_eok": -1104,
-        "usdkrw": 1328.0,
-        "usdkrw_chg": -4.5,
-        "usdkrw_pct": -0.34,
+        "usdkrw": 1327.9,
+        "usdkrw_chg": -4.6,
+        "usdkrw_pct": -0.35,
         "nasdaq_pct": -3.03,
         "sox_pct": -4.69,
         "macro_score": -3,
         "macro_dir": "DN",
         "macro_label": "수급·매크로 하방 압력",
-        "news_dir": "NEUTRAL",
-        "news_label": "호악재 혼조",
+        "news_dir": "UP",
+        "news_label": "호재·반등 재료 우위",
         "headlines": [
+          {
+            "title": "블랙록이 예견했다 “신흥국 증시, 외국인 복귀 조건 이미 갖춰…금융위기급 저평가” [투자360]",
+            "press": "헤럴드경제",
+            "time": "15:23",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/016/0002735917"
+          },
           {
             "title": "‘만스피’ 꿈꾸던 개미들 어쩌나 “내년 4000피도 가능”…월가가 경고한 ‘최악의 시나리오’",
             "press": "서울경제",
@@ -1193,13 +1200,6 @@
             "time": "15:10",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/009/0005776623"
-          },
-          {
-            "title": "\"부채 위기, 이미 시작\"…코스피, 증안펀드 투입 시점은 [딥시그널]",
-            "press": "한국경제TV",
-            "time": "14:56",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/215/0001275885"
           }
         ]
       },
@@ -1214,26 +1214,26 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1309,
+          "cur_price": 1307,
           "open_price": 1287,
           "prev_close": 1232,
           "high_price": 1310,
           "low_price": 1279,
           "vwap": 1295,
-          "vwap_gap_pct": 1.08,
-          "chg_prev_pct": 6.25,
-          "money_eok": 9353,
-          "inav": 1307.56,
-          "inav_gap_pct": 0.11,
+          "vwap_gap_pct": 0.93,
+          "chg_prev_pct": 6.09,
+          "money_eok": 9476,
+          "inav": 1306.58,
+          "inav_gap_pct": 0.03,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
           "day_above_pct": 82.7,
-          "pair_money_share_pct": 42.4,
-          "flow_surge_mult": 0.95
+          "pair_money_share_pct": 42.7,
+          "flow_surge_mult": 0.96
         },
-        "line1": "외국인이 코스피 -2조 4,801억(코스닥 -2,542억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,328.0원(-4.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 42% 기록되며 당일 VWAP 상단 체류 83%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line1": "외국인이 코스피 -2조 4,801억(코스닥 -2,542억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,327.9원(-4.6원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 43% 기록되며 당일 VWAP 상단 체류 83%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1551,7 +1551,7 @@
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-11 15:25:55",
+    "updated_at": "2026-12-11 15:30:17",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -2390,7 +2390,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-11 15:25:55",
+    "updated_at": "2026-12-11 15:30:17",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2408,7 +2408,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-11 15:25:55",
+    "updated_at": "2026-12-11 15:30:17",
     "deprecated": true,
     "stats": {},
     "days": []
