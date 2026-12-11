@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 23:31:37",
-  "updated_at_et": "2026-12-11 09:31:37",
-  "updated_epoch_ms": 1796999497679,
+  "updated_at_kst": "2026-12-11 23:32:04",
+  "updated_at_et": "2026-12-11 09:32:04",
+  "updated_epoch_ms": 1796999524008,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:31:37"
+    "updated_kst": "23:31:56"
   },
   "stats": {
-    "today_total": 32,
+    "today_total": 33,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 31,
+    "today_false": 32,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1796999523676_GNLN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-11",
+      "weekday_kr": "금",
+      "time_et": "09:32:03",
+      "time_kst": "23:32:03",
+      "symbol": "GNLN",
+      "company_name": "GNLN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1796999274833_GNLN_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(14.96M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(14.96M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AUID (NASDAQ)\n- 탈락 사유: 유통주식수 과다(14.96M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796656437011_FFAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-07",
-      "weekday_kr": "월",
-      "time_et": "10:13:57",
-      "time_kst": "00:13:57",
-      "symbol": "FFAI",
-      "company_name": "FFAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FFAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
