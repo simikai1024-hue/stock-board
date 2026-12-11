@@ -1,23 +1,41 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 15:33:56",
+  "updated_at": "2026-12-11 19:39:58",
   "isi_board": {
-    "updated_at": "2026-12-11 15:33:56",
+    "updated_at": "2026-12-11 19:39:58",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-11",
-    "theme_updated_at": "15:33:55",
+    "theme_updated_at": "15:35:09",
     "market_alert": {
       "level": "danger",
       "title": "🚨 국장 급락 경보!",
       "detail": "코스피 -5.36% · 코스닥 -3.53%",
       "kospi_pct": -5.36,
       "kosdaq_pct": -3.53,
-      "kospi_drop30": -0.32,
-      "kosdaq_drop30": -0.34,
-      "checked_at": "15:33:56"
+      "kospi_drop30": 0.0,
+      "kosdaq_drop30": 0.0,
+      "checked_at": "19:39:58"
     },
     "overnight_holding": {
-      "active": false
+      "active": true,
+      "code": "264850",
+      "name": "이랜시스",
+      "buy_date": "2026-12-11",
+      "strategy": "ISI_LEADER_OVERNIGHT",
+      "theme_name": "눌림목2파(2일조정·거래량15%·순이익6.2%)",
+      "rank_type": "방송 1위 메인 대장주",
+      "init_qty": 11,
+      "buy_price": 6881,
+      "vwap_price": 6490,
+      "target_tp_pct": 6.0,
+      "target_sell_px": 7290,
+      "stop_loss_px": 6490,
+      "ambush_sell_ord_no": "",
+      "ambush_stex": "",
+      "ambush_sell_px": 0,
+      "ambush_buy_p": 6881.0,
+      "ambush_init_qty": 11,
+      "weekday_short": "금"
     },
     "top3_themes": [
       {
@@ -268,47 +286,65 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-11 15:33:56",
-      "scan_date": "2026-12-10",
-      "scan_updated_at": "2026-12-10 19:20:34",
+      "updated_at": "2026-12-11 19:39:58",
+      "scan_date": "2026-12-11",
+      "scan_updated_at": "2026-12-11 19:20:33",
       "holding": {
-        "active": false
+        "active": true,
+        "code": "264850",
+        "name": "이랜시스",
+        "buy_date": "2026-12-11",
+        "strategy": "ISI_LEADER_OVERNIGHT",
+        "theme_name": "눌림목2파(2일조정·거래량15%·순이익6.2%)",
+        "rank_type": "방송 1위 메인 대장주",
+        "init_qty": 11,
+        "buy_price": 6881,
+        "vwap_price": 6490,
+        "target_tp_pct": 6.0,
+        "target_sell_px": 7290,
+        "stop_loss_px": 6490,
+        "ambush_sell_ord_no": "",
+        "ambush_stex": "",
+        "ambush_sell_px": 0,
+        "ambush_buy_p": 6881.0,
+        "ambush_init_qty": 11,
+        "weekday_short": "금"
       },
       "top5_candidates": [
         {
-          "code": "443670",
-          "name": "에스피소프트",
-          "close": 9160,
-          "vwap": 8725,
-          "mcap_uk": 2199,
-          "net_margin_pct": 4.95,
-          "score": 83.91,
-          "surge_date": "20261208",
-          "surge_gain": 27.1,
-          "surge_amt_uk": 3743.0,
-          "days_since": 2,
-          "vol_ratio": 14.7,
-          "today_chg": 0.1,
-          "ma5_gap": 8.6,
-          "theme_name": "눌림목2파(2일조정·거래량15%·순이익5.0%)",
-          "rank": 1
-        },
-        {
           "code": "264850",
           "name": "이랜시스",
-          "close": 7180,
+          "close": 6870,
           "vwap": 6490,
-          "mcap_uk": 2175,
+          "mcap_uk": 2081,
           "net_margin_pct": 6.22,
-          "score": 54.62,
+          "score": 75.75,
           "surge_date": "20261209",
           "surge_gain": 20.6,
           "surge_amt_uk": 1337.0,
-          "days_since": 1,
+          "days_since": 2,
+          "vol_ratio": 15.4,
+          "today_chg": -4.6,
+          "ma5_gap": 5.3,
+          "theme_name": "눌림목2파(2일조정·거래량15%·순이익6.2%)",
+          "rank": 1
+        },
+        {
+          "code": "004310",
+          "name": "현대약품",
+          "close": 8150,
+          "vwap": 7365,
+          "mcap_uk": 2605,
+          "net_margin_pct": 3.04,
+          "score": 56.19,
+          "surge_date": "20261209",
+          "surge_gain": 29.7,
+          "surge_amt_uk": 1779.0,
+          "days_since": 2,
           "vol_ratio": 33.2,
-          "today_chg": 1.4,
-          "ma5_gap": 14.7,
-          "theme_name": "눌림목2파(1일조정·거래량33%·순이익6.2%)",
+          "today_chg": -1.2,
+          "ma5_gap": 8.6,
+          "theme_name": "눌림목2파(2일조정·거래량33%·순이익3.0%)",
           "rank": 2
         }
       ],
@@ -321,6 +357,23 @@
         "cum_return_pct": 16.19
       },
       "trades": [
+        {
+          "status": "HOLDING",
+          "buy_date": "2026-12-11",
+          "buy_weekday": "금",
+          "sell_date": "",
+          "sell_weekday": "",
+          "sell_time": "",
+          "code": "264850",
+          "name": "이랜시스",
+          "theme_name": "눌림목2파(2일조정·거래량15%·순이익6.2%)",
+          "qty": 11,
+          "buy_price": 6881,
+          "sell_price": 7290,
+          "stop_loss_px": 6490,
+          "pnl_pct": 0.0,
+          "pnl_krw": 0
+        },
         {
           "status": "LOSS",
           "buy_date": "2026-12-10",
@@ -1058,7 +1111,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-11",
-      "updated_at": "15:33:54",
+      "updated_at": "15:35:06",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1078,8 +1131,8 @@
           "vwap_gap_pct": 0.93,
           "chg_prev_pct": 6.09,
           "money_eok": 9476,
-          "inav": 1304.78,
-          "inav_gap_pct": 0.17,
+          "inav": 1305.01,
+          "inav_gap_pct": 0.15,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
@@ -1128,8 +1181,8 @@
           "vwap_gap_pct": 0.58,
           "chg_prev_pct": 4.73,
           "money_eok": 1828,
-          "inav": 2775.75,
-          "inav_gap_pct": -0.21,
+          "inav": 2779.99,
+          "inav_gap_pct": -0.36,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 26.9,
@@ -1169,9 +1222,9 @@
         "kospi_personal_eok": 23549,
         "kosdaq_foreign_eok": -2419,
         "kosdaq_inst_eok": -1304,
-        "usdkrw": 1327.5,
-        "usdkrw_chg": -5.0,
-        "usdkrw_pct": -0.38,
+        "usdkrw": 1327.6,
+        "usdkrw_chg": -4.9,
+        "usdkrw_pct": -0.37,
         "nasdaq_pct": -3.03,
         "sox_pct": -4.69,
         "macro_score": -3,
@@ -1223,8 +1276,8 @@
           "vwap_gap_pct": 0.93,
           "chg_prev_pct": 6.09,
           "money_eok": 9476,
-          "inav": 1304.78,
-          "inav_gap_pct": 0.17,
+          "inav": 1305.01,
+          "inav_gap_pct": 0.15,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 50.0,
@@ -1232,7 +1285,7 @@
           "pair_money_share_pct": 42.2,
           "flow_surge_mult": 0.95
         },
-        "line1": "외국인이 코스피 -2조 6,918억(코스닥 -2,419억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,327.5원(-5.0원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2조 6,918억(코스닥 -2,419억) 대량 순매도 출회 중이며, 미 나스닥(-3.03%)·반도체(-4.69%) 및 원/달러 1,327.6원(-4.9원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 42% 기록되며 당일 VWAP 상단 체류 83%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1270,6 +1323,23 @@
       "total_pnl_krw": -820
     },
     "trades": [
+      {
+        "status": "HOLDING",
+        "buy_date": "2026-12-11",
+        "buy_weekday": "금",
+        "sell_date": "",
+        "sell_time": "",
+        "code": "264850",
+        "name": "이랜시스",
+        "theme_name": "눌림목2파(2일조정·거래량15%·순이익6.2%)",
+        "qty": 11,
+        "buy_price": 6881,
+        "sell_price": 7290,
+        "vwap_price": 6490,
+        "stop_loss_px": 6490,
+        "pnl_pct": 0.0,
+        "pnl_krw": 0
+      },
       {
         "status": "LOSS",
         "buy_date": "2026-12-10",
@@ -1548,10 +1618,28 @@
       "pnl_pct": -5.11,
       "buy_price": 9159,
       "qty": 9
+    },
+    {
+      "id": "1796985595510_264850_BUY",
+      "type": "BUY",
+      "auto_copy": false,
+      "time": "2026-12-11 19:39:54",
+      "name": "이랜시스",
+      "code": "264850",
+      "price": 6881,
+      "flu_rt": -3.92,
+      "val_uk": 0.0,
+      "target_price": 7220,
+      "stop_price": 6670,
+      "ammo_title": "👑 [ISI 종가베팅] 눌림목2파(2일조정·거래량15%·순이익6.2%) 1등 대장주 | 매수 6,881원(11주) → 익일 +6.0%(7,290원) 매복 타깃 (VWAP 6,490원)",
+      "ammo_date": "2026-12-11",
+      "note": "🌙 익일 +6.0%(7,290원) 그물망 익절 대기 | 방어선 6,490원",
+      "buy_price": 6881,
+      "qty": 11
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-11 15:33:56",
+    "updated_at": "2026-12-11 19:39:58",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -1563,6 +1651,23 @@
       "total_pnl_krw": -25198
     },
     "rows": [
+      {
+        "date": "2026-12-11",
+        "weekday": "금요일",
+        "weekday_short": "금",
+        "code": "264850",
+        "name": "이랜시스",
+        "buy_price": 6881,
+        "sell_price": 0,
+        "qty": 11,
+        "pnl_pct": 0.0,
+        "pnl_krw": 0,
+        "status": "OPEN",
+        "buy_time": "19:39:54",
+        "sell_time": "",
+        "reason": "👑 [ISI 종가베팅] 눌림목2파(2일조정·거래량15%·순이익6.2%) 1등 대장주 | 매수 6,881원(11주) → 익일 +6.0%(7,290원) 매복 타깃 (VWAP 6,490원)",
+        "note": "🌙 익일 +6.0%(7,290원) 그물망 익절 대기 | 방어선 6,490원"
+      },
       {
         "date": "2026-12-11",
         "weekday": "금요일",
@@ -2390,7 +2495,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-11 15:33:56",
+    "updated_at": "2026-12-11 19:39:58",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2408,7 +2513,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-11 15:33:56",
+    "updated_at": "2026-12-11 19:39:58",
     "deprecated": true,
     "stats": {},
     "days": []
