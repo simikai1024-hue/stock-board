@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-11",
-  "updated_at_kst": "2026-12-11 19:27:53",
-  "updated_at_et": "2026-12-11 05:27:53",
-  "updated_epoch_ms": 1796984873529,
+  "updated_at_kst": "2026-12-11 19:28:48",
+  "updated_at_et": "2026-12-11 05:28:48",
+  "updated_epoch_ms": 1796984928625,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "19:27:52"
+    "updated_kst": "19:28:48"
   },
   "stats": {
     "today_total": 10,
@@ -3140,44 +3140,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "19:26:53",
-    "candidates_scanned": 7,
+    "updated_at_kst": "19:28:30",
+    "candidates_scanned": 8,
     "items": [
       {
         "symbol": "TRNR",
         "stage": "HOT",
-        "price": 0.9399,
-        "vwap": 0.9399,
-        "gain_pct": 220.2,
+        "price": 0.9626,
+        "vwap": 0.9626,
+        "gain_pct": 228.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.3,
+        "from_high_pct": -32.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18."
       },
       {
-        "symbol": "BRNX",
-        "stage": "HOT",
-        "price": 0.7712,
-        "vwap": 0.7712,
-        "gain_pct": 54.6,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -44.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +11.6% · 2/100위 · 전일거래 0.8"
-      },
-      {
         "symbol": "SDA",
         "stage": "WATCH",
-        "price": 0.3799,
-        "vwap": 0.3799,
-        "gain_pct": 45.6,
+        "price": 0.3822,
+        "vwap": 0.3822,
+        "gain_pct": 46.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.1,
+        "from_high_pct": -17.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Fl"
+      },
+      {
+        "symbol": "DRMA",
+        "stage": "WATCH",
+        "price": 0.238,
+        "vwap": 0.238,
+        "gain_pct": 40.0,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -9.9,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 3,248,100 <= 전전일 9,446,300 · 100"
+      },
+      {
+        "symbol": "BRNX",
+        "stage": "WATCH",
+        "price": 0.6926,
+        "vwap": 0.6926,
+        "gain_pct": 38.9,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -50.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +11.6% · 2/100위 · 전일거래 0.8"
       }
     ]
   }
