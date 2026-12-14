@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 04:04:21",
-  "updated_at_et": "2026-12-14 14:04:21",
-  "updated_epoch_ms": 1797275061795,
+  "updated_at_kst": "2026-12-15 04:04:32",
+  "updated_at_et": "2026-12-14 14:04:32",
+  "updated_epoch_ms": 1797275072163,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "04:04:20"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 23,
+    "today_false": 24,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797275071809_MSAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-14",
+      "weekday_kr": "월",
+      "time_et": "14:04:31",
+      "time_kst": "04:04:31",
+      "symbol": "MSAI",
+      "company_name": "MSAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MSAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797274518877_MSAI_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ASSX (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG ASST DAILY TARGET ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796842851196_CODX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "14:00:51",
-      "time_kst": "04:00:51",
-      "symbol": "CODX",
-      "company_name": "CODX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B3 @ 2026-12-03)",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B3 @ 2026-12-03)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CODX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B3 @ 2026-12-03)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3162,7 +3162,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:02:35",
+    "updated_at_kst": "04:04:22",
     "candidates_scanned": 15,
     "items": []
   }
