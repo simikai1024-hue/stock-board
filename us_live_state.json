@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 00:14:39",
-  "updated_at_et": "2026-12-14 10:14:39",
-  "updated_epoch_ms": 1797261279509,
+  "updated_at_kst": "2026-12-15 00:15:37",
+  "updated_at_et": "2026-12-14 10:15:37",
+  "updated_epoch_ms": 1797261337487,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "YAAS",
     "holding_qty": 31,
     "avg_price": 2.99,
-    "current_price": 3.22,
-    "profit_rate": 7.69,
-    "updated_kst": "00:14:39"
+    "current_price": 2.9412,
+    "profit_rate": -1.63,
+    "updated_kst": "00:15:37"
   },
   "stats": {
     "today_total": 21,
@@ -3151,32 +3151,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:13:46",
+    "updated_at_kst": "00:15:18",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "GNLN",
+        "symbol": "YAAS",
         "stage": "HOT",
-        "price": 2.1389,
-        "vwap": 2.0816,
-        "gain_pct": 86.0,
-        "vs_vwap_pct": 2.8,
-        "from_high_pct": -13.1,
+        "price": 3.619,
+        "vwap": 3.0485,
+        "gain_pct": 119.3,
+        "vs_vwap_pct": 18.7,
+        "from_high_pct": -1.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.6% · 전일대비 +87.0% "
+      },
+      {
+        "symbol": "GNLN",
+        "stage": "WATCH",
+        "price": 2.0201,
+        "vwap": 2.082,
+        "gain_pct": 75.7,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -17.9,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
       },
       {
         "symbol": "YMAT",
         "stage": "WATCH",
-        "price": 2.78,
+        "price": 2.77,
         "vwap": 2.7267,
-        "gain_pct": 31.1,
-        "vs_vwap_pct": 2.0,
-        "from_high_pct": -28.5,
+        "gain_pct": 30.7,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -28.8,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
+      },
+      {
+        "symbol": "ESYN",
+        "stage": "WATCH",
+        "price": 2.44,
+        "vwap": 1.7085,
+        "gain_pct": 165.2,
+        "vs_vwap_pct": 42.8,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 64,
+        "hold_30m_pct": 64,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
       }
     ]
   }
