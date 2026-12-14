@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 01:40:27",
-  "updated_at_et": "2026-12-14 11:40:27",
-  "updated_epoch_ms": 1797266427387,
+  "updated_at_kst": "2026-12-15 01:41:32",
+  "updated_at_et": "2026-12-14 11:41:32",
+  "updated_epoch_ms": 1797266492906,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:40:27"
+    "updated_kst": "01:41:31"
   },
   "stats": {
     "today_total": 23,
@@ -3162,20 +3162,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:39:04",
+    "updated_at_kst": "01:40:49",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "ESYN",
         "stage": "HOT",
-        "price": 3.9998,
-        "vwap": 3.5244,
-        "gain_pct": 334.8,
-        "vs_vwap_pct": 13.5,
-        "from_high_pct": -15.4,
+        "price": 3.63,
+        "vwap": 3.5293,
+        "gain_pct": 294.6,
+        "vs_vwap_pct": 2.9,
+        "from_high_pct": -23.3,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 87,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
+      },
+      {
+        "symbol": "EPSM",
+        "stage": "HOT",
+        "price": 1.44,
+        "vwap": 1.2114,
+        "gain_pct": 102.0,
+        "vs_vwap_pct": 18.9,
+        "from_high_pct": -0.7,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 91,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +35.0% > +30% · 13/100위 · "
       }
     ]
   }
