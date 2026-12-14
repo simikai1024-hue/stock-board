@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 05:43:50",
-  "updated_at_et": "2026-12-14 15:43:50",
-  "updated_epoch_ms": 1797281030859,
+  "updated_at_kst": "2026-12-15 05:44:53",
+  "updated_at_et": "2026-12-14 15:44:53",
+  "updated_epoch_ms": 1797281093194,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:43:50"
+    "updated_kst": "05:44:52"
   },
   "stats": {
     "today_total": 30,
@@ -3162,8 +3162,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:42:50",
+    "updated_at_kst": "05:44:22",
     "candidates_scanned": 15,
-    "items": []
+    "items": [
+      {
+        "symbol": "MSAI",
+        "stage": "WATCH",
+        "price": 4.078,
+        "vwap": 3.9654,
+        "gain_pct": 79.6,
+        "vs_vwap_pct": 2.8,
+        "from_high_pct": -7.1,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)"
+      }
+    ]
   }
 }
