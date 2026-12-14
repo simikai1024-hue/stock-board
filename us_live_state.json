@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 02:34:06",
-  "updated_at_et": "2026-12-14 12:34:06",
-  "updated_epoch_ms": 1797269646449,
+  "updated_at_kst": "2026-12-15 02:35:13",
+  "updated_at_et": "2026-12-14 12:35:13",
+  "updated_epoch_ms": 1797269713093,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:34:06"
+    "updated_kst": "02:35:11"
   },
   "stats": {
     "today_total": 23,
@@ -3162,31 +3162,43 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:32:32",
+    "updated_at_kst": "02:34:08",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EPSM",
         "stage": "HOT",
-        "price": 1.8699,
-        "vwap": 1.5804,
-        "gain_pct": 162.3,
-        "vs_vwap_pct": 18.3,
-        "from_high_pct": -2.6,
+        "price": 1.69,
+        "vwap": 1.5904,
+        "gain_pct": 137.0,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -12.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +35.0% > +30% · 13/100위 · "
       },
       {
+        "symbol": "CNEY",
+        "stage": "WATCH",
+        "price": 2.9988,
+        "vwap": 2.7393,
+        "gain_pct": 34.5,
+        "vs_vwap_pct": 9.5,
+        "from_high_pct": -9.1,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 73,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($37.07M > $10.0M, 11.62M주×$3.19, 기준:Fl"
+      },
+      {
         "symbol": "FFAI",
         "stage": "WATCH",
-        "price": 0.1161,
+        "price": 0.1156,
         "vwap": 0.1173,
-        "gain_pct": 30.6,
-        "vs_vwap_pct": -1.0,
-        "from_high_pct": -42.3,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
+        "gain_pct": 30.0,
+        "vs_vwap_pct": -1.4,
+        "from_high_pct": -42.5,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
       }
     ]
