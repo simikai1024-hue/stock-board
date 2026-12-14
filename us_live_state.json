@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-14 18:32:05",
-  "updated_at_et": "2026-12-14 04:32:05",
-  "updated_epoch_ms": 1797240725850,
+  "updated_at_kst": "2026-12-14 18:33:04",
+  "updated_at_et": "2026-12-14 04:33:04",
+  "updated_epoch_ms": 1797240784644,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:32:05"
+    "updated_kst": "18:33:04"
   },
   "stats": {
     "today_total": 4,
@@ -3138,29 +3138,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:30:23",
+    "updated_at_kst": "18:32:05",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 1.92,
-        "vwap": 1.92,
-        "gain_pct": 295.9,
+        "price": 1.8604,
+        "vwap": 1.8604,
+        "gain_pct": 283.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.9,
+        "from_high_pct": -14.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
       },
       {
+        "symbol": "XPON",
+        "stage": "WATCH",
+        "price": 3.12,
+        "vwap": 3.12,
+        "gain_pct": 37.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -4.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +27.2%)"
+      },
+      {
         "symbol": "FFAI",
         "stage": "WATCH",
-        "price": 0.1288,
-        "vwap": 0.1288,
-        "gain_pct": 30.2,
+        "price": 0.13,
+        "vwap": 0.13,
+        "gain_pct": 31.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -36.0,
+        "from_high_pct": -35.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
