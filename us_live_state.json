@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 00:41:20",
-  "updated_at_et": "2026-12-14 10:41:20",
-  "updated_epoch_ms": 1797262880247,
+  "updated_at_kst": "2026-12-15 00:41:44",
+  "updated_at_et": "2026-12-14 10:41:44",
+  "updated_epoch_ms": 1797262904441,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "",
     "holding_qty": 0,
     "avg_price": 0.0,
-    "current_price": 4.6,
-    "profit_rate": 53.85,
-    "updated_kst": "00:41:19"
+    "current_price": 0.0,
+    "profit_rate": 0.0,
+    "updated_kst": "00:41:38"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 19,
+    "today_false": 20,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797262904119_CNEY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-14",
+      "weekday_kr": "월",
+      "time_et": "10:41:44",
+      "time_kst": "00:41:44",
+      "symbol": "CNEY",
+      "company_name": "CNEY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($37.07M > $10.0M, 11.62M주×$3.19, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($37.07M > $10.0M, 11.62M주×$3.19, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($37.07M > $10.0M, 11.62M주×$3.19, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797261272927_YAAS_BUY",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
       "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: COIA (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796842552126_MUG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "13:55:52",
-      "time_kst": "03:55:52",
-      "symbol": "MUG",
-      "company_name": "MUG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
