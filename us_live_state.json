@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 00:13:45",
-  "updated_at_et": "2026-12-14 10:13:45",
-  "updated_epoch_ms": 1797261225831,
+  "updated_at_kst": "2026-12-15 00:14:34",
+  "updated_at_et": "2026-12-14 10:14:34",
+  "updated_epoch_ms": 1797261274464,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:13:44"
+    "updated_kst": "00:14:25"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
-    "today_buy": 1,
+    "today_buy": 2,
     "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 3,
-    "total_false": 147,
+    "total_buy": 4,
+    "total_false": 146,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797261272927_YAAS_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-14",
+      "weekday_kr": "월",
+      "time_et": "10:14:32",
+      "time_kst": "00:14:32",
+      "symbol": "YAAS",
+      "company_name": "YAAS",
+      "exchange": "ND",
+      "price": 3.085,
+      "gain_pct": 91.61,
+      "mcap_m": 8.08,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.6% · 전일대비 +87.0% (VWAP $2.60↑) | 1분대금 $393K | 누적 $0.67M | 🔥 A공식 통과(100일바닥 +15.4% · 20일최고거래량 22.9x)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: YAAS (NASDAQ) | 시총: $8.08M\n- 시가 대비: +91.61% ($1.6100 -> $3.0850)\n- 전일 종가 대비: +86.97% (전일 $1.6500)\n- 1분 거래대금: $392.6K | 누적: $0.67M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797260566104_ESYN_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MU DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796841911264_GDC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "13:45:11",
-      "time_kst": "03:45:11",
-      "symbol": "GDC",
-      "company_name": "GDC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GDC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3150,17 +3150,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:12:03",
+    "updated_at_kst": "00:13:46",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 2.1998,
-        "vwap": 2.0813,
-        "gain_pct": 91.3,
-        "vs_vwap_pct": 5.7,
-        "from_high_pct": -10.6,
+        "price": 2.1389,
+        "vwap": 2.0816,
+        "gain_pct": 86.0,
+        "vs_vwap_pct": 2.8,
+        "from_high_pct": -13.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
@@ -3168,13 +3168,13 @@
       {
         "symbol": "YMAT",
         "stage": "WATCH",
-        "price": 2.755,
-        "vwap": 2.7266,
-        "gain_pct": 30.0,
-        "vs_vwap_pct": 1.0,
-        "from_high_pct": -29.2,
+        "price": 2.78,
+        "vwap": 2.7267,
+        "gain_pct": 31.1,
+        "vs_vwap_pct": 2.0,
+        "from_high_pct": -28.5,
         "hold_15m_pct": 93,
-        "hold_30m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
       }
     ]
