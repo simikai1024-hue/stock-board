@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 00:28:03",
-  "updated_at_et": "2026-12-14 10:28:03",
-  "updated_epoch_ms": 1797262083743,
+  "updated_at_kst": "2026-12-15 00:29:01",
+  "updated_at_et": "2026-12-14 10:29:01",
+  "updated_epoch_ms": 1797262141538,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "YAAS",
     "holding_qty": 31,
     "avg_price": 2.99,
-    "current_price": 3.4295,
-    "profit_rate": 14.7,
-    "updated_kst": "00:28:02"
+    "current_price": 3.365,
+    "profit_rate": 12.54,
+    "updated_kst": "00:29:01"
   },
   "stats": {
     "today_total": 21,
@@ -3151,32 +3151,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:26:28",
+    "updated_at_kst": "00:28:03",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "ESYN",
+        "stage": "HOT",
+        "price": 3.89,
+        "vwap": 2.8088,
+        "gain_pct": 322.8,
+        "vs_vwap_pct": 38.5,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 79,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
+      },
+      {
         "symbol": "YAAS",
         "stage": "HOT",
-        "price": 3.1738,
-        "vwap": 3.1962,
-        "gain_pct": 92.4,
-        "vs_vwap_pct": -0.7,
-        "from_high_pct": -17.8,
+        "price": 3.4295,
+        "vwap": 3.2014,
+        "gain_pct": 107.8,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -11.2,
         "hold_15m_pct": 80,
         "hold_30m_pct": 90,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.6% · 전일대비 +87.0% "
-      },
-      {
-        "symbol": "ESYN",
-        "stage": "WATCH",
-        "price": 3.44,
-        "vwap": 2.6732,
-        "gain_pct": 273.9,
-        "vs_vwap_pct": 28.7,
-        "from_high_pct": 0.0,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 78,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
       }
     ]
   }
