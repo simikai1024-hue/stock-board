@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 14:36:24",
+  "updated_at": "2026-12-14 14:37:49",
   "isi_board": {
-    "updated_at": "2026-12-14 14:36:24",
+    "updated_at": "2026-12-14 14:37:49",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-14",
     "theme_updated_at": "14:36:22",
@@ -10,11 +10,11 @@
       "level": "none",
       "title": "",
       "detail": "",
-      "kospi_pct": 1.06,
-      "kosdaq_pct": 3.2,
-      "kospi_drop30": -0.56,
-      "kosdaq_drop30": -0.44,
-      "checked_at": "14:36:24"
+      "kospi_pct": 1.09,
+      "kosdaq_pct": 3.23,
+      "kospi_drop30": -0.53,
+      "kosdaq_drop30": -0.41,
+      "checked_at": "14:37:49"
     },
     "overnight_holding": {
       "active": true,
@@ -289,7 +289,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-14 14:36:24",
+      "updated_at": "2026-12-14 14:37:49",
       "scan_date": "2026-12-11",
       "scan_updated_at": "2026-12-11 19:20:33",
       "holding": {
@@ -563,12 +563,12 @@
         "vwap_price": 68407,
         "peak_price": 70500,
         "stop_loss_px": 66700,
-        "cur_price": 69400,
-        "cur_raw_pct": -0.72,
-        "cur_net_pct": -0.95,
+        "cur_price": 69500,
+        "cur_raw_pct": -0.57,
+        "cur_net_pct": -0.8,
         "max_raw_pct": 0.86,
         "trail_armed": false,
-        "updated_at": "14:36:03"
+        "updated_at": "14:37:30"
       },
       "today_closed": null,
       "stats": {
@@ -589,7 +589,7 @@
       "today_count": 13,
       "today_positions": [
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "376900",
           "name": "로킷헬스케어",
           "vi_tag": "⚡ 무뉴스 정적VI (12:50)",
@@ -597,12 +597,16 @@
           "entry_time": "12:53",
           "entry_price": 24100,
           "entry_rate": 12.09,
-          "cur_price": 23050,
+          "cur_price": 23000,
           "peak_price": 24150,
-          "cur_raw_pct": -4.36,
-          "cur_net_pct": -4.59,
+          "cur_raw_pct": -4.56,
+          "cur_net_pct": -4.79,
           "max_raw_pct": 0.21,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36",
+          "exit_time": "14:37",
+          "exit_price": 23000,
+          "net_pnl_pct": -4.79,
+          "exit_reason": "🛡️ -4.5% 손절"
         },
         {
           "status": "HOLDING",
@@ -613,12 +617,12 @@
           "entry_time": "12:48",
           "entry_price": 29800,
           "entry_rate": 11.19,
-          "cur_price": 29850,
+          "cur_price": 29650,
           "peak_price": 30300,
-          "cur_raw_pct": 0.17,
-          "cur_net_pct": -0.06,
+          "cur_raw_pct": -0.5,
+          "cur_net_pct": -0.73,
           "max_raw_pct": 1.68,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         },
         {
           "status": "HOLDING",
@@ -629,12 +633,12 @@
           "entry_time": "12:42",
           "entry_price": 11060,
           "entry_rate": 11.04,
-          "cur_price": 10800,
+          "cur_price": 10760,
           "peak_price": 11270,
-          "cur_raw_pct": -2.35,
-          "cur_net_pct": -2.58,
+          "cur_raw_pct": -2.71,
+          "cur_net_pct": -2.94,
           "max_raw_pct": 1.9,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         },
         {
           "status": "DONE",
@@ -690,7 +694,7 @@
           "cur_raw_pct": 0.49,
           "cur_net_pct": 0.26,
           "max_raw_pct": 3.57,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         },
         {
           "status": "DONE",
@@ -721,12 +725,12 @@
           "entry_time": "10:14",
           "entry_price": 58900,
           "entry_rate": 10.92,
-          "cur_price": 59400,
+          "cur_price": 59300,
           "peak_price": 61000,
-          "cur_raw_pct": 0.85,
-          "cur_net_pct": 0.62,
+          "cur_raw_pct": 0.68,
+          "cur_net_pct": 0.45,
           "max_raw_pct": 3.57,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         },
         {
           "status": "DONE",
@@ -782,7 +786,7 @@
           "cur_raw_pct": -1.81,
           "cur_net_pct": -2.04,
           "max_raw_pct": 2.36,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         },
         {
           "status": "DONE",
@@ -813,22 +817,38 @@
           "entry_time": "09:12",
           "entry_price": 6630,
           "entry_rate": 8.51,
-          "cur_price": 6500,
+          "cur_price": 6510,
           "peak_price": 6770,
-          "cur_raw_pct": -1.96,
-          "cur_net_pct": -2.19,
+          "cur_raw_pct": -1.81,
+          "cur_net_pct": -2.04,
           "max_raw_pct": 2.11,
-          "updated_at": "14:36:04"
+          "updated_at": "14:37:36"
         }
       ],
       "stats": {
-        "total_closed": 32,
+        "total_closed": 33,
         "win_count": 13,
-        "loss_count": 19,
-        "win_rate_pct": 40.6,
-        "sum_return_pct": 8.36
+        "loss_count": 20,
+        "win_rate_pct": 39.4,
+        "sum_return_pct": 3.57
       },
       "history": [
+        {
+          "date": "2026-12-14",
+          "weekday": "월",
+          "code": "376900",
+          "name": "로킷헬스케어",
+          "vi_tag": "⚡ 무뉴스 정적VI (12:50)",
+          "entry_time": "12:53",
+          "exit_time": "14:37",
+          "entry_price": 24100,
+          "exit_price": 23000,
+          "peak_price": 24150,
+          "max_raw_pct": 0.21,
+          "net_pnl_pct": -4.79,
+          "exit_reason": "🛡️ -4.5% 손절",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-14",
           "weekday": "월",
@@ -1345,7 +1365,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-14",
-      "updated_at": "14:35:52",
+      "updated_at": "14:37:48",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1364,14 +1384,14 @@
           "vwap": 1285,
           "vwap_gap_pct": 0.93,
           "chg_prev_pct": -0.77,
-          "money_eok": 8267,
-          "inav": 1295.59,
-          "inav_gap_pct": 0.11,
+          "money_eok": 8363,
+          "inav": 1297.04,
+          "inav_gap_pct": -0.0,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 53.8,
-          "day_above_pct": 70.7,
-          "pair_money_share_pct": 41.4,
+          "day_above_pct": 70.8,
+          "pair_money_share_pct": 41.5,
           "flow_surge_mult": 0.93
         },
         "other": {
@@ -1380,22 +1400,22 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 79500,
+          "cur_price": 79455,
           "open_price": 80235,
           "prev_close": 78885,
           "high_price": 80835,
-          "low_price": 79415,
-          "vwap": 80109,
-          "vwap_gap_pct": -0.76,
-          "chg_prev_pct": 0.78,
-          "money_eok": 11708,
-          "inav": 79563.26,
-          "inav_gap_pct": -0.08,
+          "low_price": 79380,
+          "vwap": 80103,
+          "vwap_gap_pct": -0.81,
+          "chg_prev_pct": 0.72,
+          "money_eok": 11802,
+          "inav": 79468.28,
+          "inav_gap_pct": -0.02,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 50.0,
           "day_above_pct": 35.0,
-          "pair_money_share_pct": 58.6,
+          "pair_money_share_pct": 58.5,
           "flow_surge_mult": 1.06
         }
       },
@@ -1406,22 +1426,22 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 11670,
+          "cur_price": 11680,
           "open_price": 11495,
           "prev_close": 11250,
           "high_price": 11825,
           "low_price": 11480,
           "vwap": 11675,
-          "vwap_gap_pct": -0.04,
-          "chg_prev_pct": 3.73,
-          "money_eok": 4580,
-          "inav": 11706.1,
-          "inav_gap_pct": -0.31,
-          "above_vwap": false,
+          "vwap_gap_pct": 0.04,
+          "chg_prev_pct": 3.82,
+          "money_eok": 4590,
+          "inav": 11692.99,
+          "inav_gap_pct": -0.11,
+          "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
-          "day_above_pct": 92.7,
-          "pair_money_share_pct": 76.4,
+          "day_above_pct": 92.2,
+          "pair_money_share_pct": 76.3,
           "flow_surge_mult": 1.0
         },
         "other": {
@@ -1438,27 +1458,27 @@
           "vwap": 2664,
           "vwap_gap_pct": -0.15,
           "chg_prev_pct": -3.97,
-          "money_eok": 1416,
-          "inav": 2664.83,
-          "inav_gap_pct": -0.18,
+          "money_eok": 1427,
+          "inav": 2671.43,
+          "inav_gap_pct": -0.43,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 42.3,
-          "day_above_pct": 7.6,
-          "pair_money_share_pct": 23.6,
-          "flow_surge_mult": 0.99
+          "day_above_pct": 7.9,
+          "pair_money_share_pct": 23.7,
+          "flow_surge_mult": 1.0
         }
       },
       "macro_news": {
         "bizdate": "20261214",
-        "kospi_foreign_eok": -8458,
-        "kospi_inst_eok": 3195,
-        "kospi_personal_eok": -3565,
-        "kosdaq_foreign_eok": 1343,
-        "kosdaq_inst_eok": 766,
-        "usdkrw": 1321.9,
-        "usdkrw_chg": -5.6,
-        "usdkrw_pct": -0.42,
+        "kospi_foreign_eok": -8532,
+        "kospi_inst_eok": 3216,
+        "kospi_personal_eok": -3553,
+        "kosdaq_foreign_eok": 1351,
+        "kosdaq_inst_eok": 767,
+        "usdkrw": 1321.8,
+        "usdkrw_chg": -5.7,
+        "usdkrw_pct": -0.43,
         "nasdaq_pct": 1.09,
         "sox_pct": 4.24,
         "macro_score": 1,
@@ -1501,26 +1521,26 @@
           "market": "KOSDAQ",
           "dir": "UP",
           "dir_label": "코스닥 상승",
-          "cur_price": 11670,
+          "cur_price": 11680,
           "open_price": 11495,
           "prev_close": 11250,
           "high_price": 11825,
           "low_price": 11480,
           "vwap": 11675,
-          "vwap_gap_pct": -0.04,
-          "chg_prev_pct": 3.73,
-          "money_eok": 4580,
-          "inav": 11706.1,
-          "inav_gap_pct": -0.31,
-          "above_vwap": false,
+          "vwap_gap_pct": 0.04,
+          "chg_prev_pct": 3.82,
+          "money_eok": 4590,
+          "inav": 11692.99,
+          "inav_gap_pct": -0.11,
+          "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
-          "day_above_pct": 92.7,
-          "pair_money_share_pct": 76.4,
+          "day_above_pct": 92.2,
+          "pair_money_share_pct": 76.3,
           "flow_surge_mult": 1.0
         },
-        "line1": "외국인이 코스피 -8,458억(코스닥 +1,343억) 대량 순매도 출회 중이며, 미 나스닥(+1.09%)·반도체(+4.24%) 및 원/달러 1,321.9원(-5.6원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 거래대금 점유율 76% 기록되며 당일 VWAP 상단 체류 93%를 기록해 해당 방향이 우위를 점하고 있습니다."
+        "line1": "외국인이 코스피 -8,532억(코스닥 +1,351억) 대량 순매도 출회 중이며, 미 나스닥(+1.09%)·반도체(+4.24%) 및 원/달러 1,321.8원(-5.7원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 거래대금 점유율 76% 기록되며 당일 VWAP 상단 체류 92%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1834,7 +1854,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-14 14:36:24",
+    "updated_at": "2026-12-14 14:37:49",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -2690,7 +2710,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-14 14:36:24",
+    "updated_at": "2026-12-14 14:37:49",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2708,7 +2728,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-14 14:36:24",
+    "updated_at": "2026-12-14 14:37:49",
     "deprecated": true,
     "stats": {},
     "days": []
