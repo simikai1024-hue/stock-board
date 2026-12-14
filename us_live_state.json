@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-14 20:34:57",
-  "updated_at_et": "2026-12-14 06:34:57",
-  "updated_epoch_ms": 1797248097137,
+  "updated_at_kst": "2026-12-14 20:35:40",
+  "updated_at_et": "2026-12-14 06:35:40",
+  "updated_epoch_ms": 1797248140623,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "프리장실전",
     "watchlist_count": 0,
-    "orderable_usd": 123.4,
+    "orderable_usd": 97.4,
     "daily_done": false,
-    "holding_symbol": "KAPA",
-    "holding_qty": 245,
-    "avg_price": 0.4882,
-    "current_price": 0.4037,
-    "profit_rate": -17.31,
-    "updated_kst": "20:34:55"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 0.0,
+    "profit_rate": 0.0,
+    "updated_kst": "20:35:40"
   },
   "stats": {
     "today_total": 6,
@@ -52,7 +52,7 @@
       "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
       "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: KAPA (NASDAQ) | 시총: $2.58M\n- 시가 대비: +27.60% ($0.3605 -> $0.4600)\n- 전일 종가 대비: +43.30% (전일 $0.3210)\n- 1분 거래대금: $241.6K | 누적: $0.75M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (245주 @ 평단 $0.4882)",
+      "trade_action": "🛡️ 손절 청산: 245주 | 매수 $0.4882 → 매도 $0.3838 (-21.38% / -25.58$)",
       "catalyst_type": "NO_NEWS"
     },
     {
@@ -3061,6 +3061,17 @@
   ],
   "trades": [
     {
+      "symbol": "KAPA",
+      "sell_date": "2026-12-14",
+      "sell_time_et": "06:35:39",
+      "qty": 245,
+      "buy_price": 0.4882,
+      "sell_price": 0.3838,
+      "pnl_pct": -21.38,
+      "pnl_usd": -25.58,
+      "status": "LOSS"
+    },
+    {
       "symbol": "FBLG",
       "sell_date": "2026-12-11",
       "sell_time_et": "04:31:07",
@@ -3139,29 +3150,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "20:33:37",
+    "updated_at_kst": "20:35:16",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 1.9398,
-        "vwap": 1.9398,
-        "gain_pct": 300.0,
+        "price": 1.8414,
+        "vwap": 1.8414,
+        "gain_pct": 279.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.0,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
       },
       {
         "symbol": "XPON",
-        "stage": "WATCH",
-        "price": 3.1801,
-        "vwap": 3.1801,
-        "gain_pct": 40.1,
+        "stage": "HOT",
+        "price": 3.41,
+        "vwap": 3.41,
+        "gain_pct": 50.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -2.7,
+        "from_high_pct": -2.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +27.2%)"
@@ -3169,11 +3180,11 @@
       {
         "symbol": "KAPA",
         "stage": "WATCH",
-        "price": 0.4153,
-        "vwap": 0.4153,
-        "gain_pct": 38.9,
+        "price": 0.3925,
+        "vwap": 0.3925,
+        "gain_pct": 31.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.1,
+        "from_high_pct": -26.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +27.6% · 전일대비 +43.3% "
