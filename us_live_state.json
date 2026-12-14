@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 04:08:50",
-  "updated_at_et": "2026-12-14 14:08:50",
-  "updated_epoch_ms": 1797275330550,
+  "updated_at_kst": "2026-12-15 04:09:51",
+  "updated_at_et": "2026-12-14 14:09:51",
+  "updated_epoch_ms": 1797275391064,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:08:49"
+    "updated_kst": "04:09:49"
   },
   "stats": {
     "today_total": 27,
@@ -3162,8 +3162,33 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:07:47",
+    "updated_at_kst": "04:09:30",
     "candidates_scanned": 15,
-    "items": []
+    "items": [
+      {
+        "symbol": "FAMI",
+        "stage": "HOT",
+        "price": 0.3588,
+        "vwap": 0.2954,
+        "gain_pct": 57.4,
+        "vs_vwap_pct": 21.5,
+        "from_high_pct": -2.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +187.5% > +30% · 97/100위 ·"
+      },
+      {
+        "symbol": "FFAI",
+        "stage": "WATCH",
+        "price": 0.1198,
+        "vwap": 0.1172,
+        "gain_pct": 34.8,
+        "vs_vwap_pct": 2.2,
+        "from_high_pct": -40.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
+      }
+    ]
   }
 }
