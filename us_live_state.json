@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-14 20:16:30",
-  "updated_at_et": "2026-12-14 06:16:30",
-  "updated_epoch_ms": 1797246990028,
+  "updated_at_kst": "2026-12-14 20:17:14",
+  "updated_at_et": "2026-12-14 06:17:14",
+  "updated_epoch_ms": 1797247034316,
   "analyzing": {
     "active": false
   },
@@ -19,12 +19,12 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "20:16:28"
+    "updated_kst": "20:17:05"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
-    "today_buy": 0,
+    "today_buy": 1,
     "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797247032765_KAPA_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-14",
+      "weekday_kr": "월",
+      "time_et": "06:17:12",
+      "time_kst": "20:17:12",
+      "symbol": "KAPA",
+      "company_name": "KAPA",
+      "exchange": "NY",
+      "price": 0.46,
+      "gain_pct": 27.6,
+      "mcap_m": 2.58,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +27.6% · 전일대비 +43.3% (VWAP $0.43↑) | 1분대금 $242K | 누적 $0.75M | 🔥 A공식 통과(100일바닥 +7.4% · 20일최고거래량 755.4x) · ✅ 상폐취소/유지호재 확인(8-K 2026-12-11)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: KAPA (NASDAQ) | 시총: $2.58M\n- 시가 대비: +27.60% ($0.3605 -> $0.4600)\n- 전일 종가 대비: +43.30% (전일 $0.3210)\n- 1분 거래대금: $241.6K | 누적: $0.75M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797240833381_YMAT_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(13.93M주 > 10.0M주, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796828158189_CODX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "09:55:58",
-      "time_kst": "23:55:58",
-      "symbol": "CODX",
-      "company_name": "CODX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 시가 하회(음봉) 차단(현재 $2.110 <= 시가 $2.680)",
-      "catalyst_hint": "⛔ 탈락 사유: 시가 하회(음봉) 차단(현재 $2.110 <= 시가 $2.680)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CODX (NASDAQ)\n- 탈락 사유: 시가 하회(음봉) 차단(현재 $2.110 <= 시가 $2.680)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
