@@ -1,20 +1,20 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 14:21:00",
+  "updated_at": "2026-12-14 14:29:02",
   "isi_board": {
-    "updated_at": "2026-12-14 14:21:00",
+    "updated_at": "2026-12-14 14:29:02",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-14",
-    "theme_updated_at": "14:20:59",
+    "theme_updated_at": "14:29:02",
     "market_alert": {
       "level": "none",
       "title": "",
       "detail": "",
-      "kospi_pct": 1.28,
-      "kosdaq_pct": 3.42,
-      "kospi_drop30": -0.35,
-      "kosdaq_drop30": -0.22,
-      "checked_at": "14:21:00"
+      "kospi_pct": 1.18,
+      "kosdaq_pct": 3.41,
+      "kospi_drop30": -0.45,
+      "kosdaq_drop30": -0.23,
+      "checked_at": "14:29:02"
     },
     "overnight_holding": {
       "active": true,
@@ -44,40 +44,40 @@
       {
         "rank": 1,
         "theme_name": "보안주(정보)",
-        "theme_money": 8111,
+        "theme_money": 8130,
         "is_surging": true,
         "leader": {
           "code": "041460",
           "name": "한국전자인증",
-          "close": 5920,
-          "rate": 25.0,
-          "money_eok": 1513,
-          "vwap": 5706,
-          "vol_ratio": 172,
-          "upper_wick": 10.3,
+          "close": 5960,
+          "rate": 25.9,
+          "money_eok": 1522,
+          "vwap": 5707,
+          "vol_ratio": 174,
+          "upper_wick": 7.1,
           "prog_money": 0
         },
         "second": {
           "code": "488280",
           "name": "에스투더블유",
-          "close": 18880,
-          "rate": 9.2,
-          "money_eok": 460,
-          "vwap": 19030,
-          "vol_ratio": 96,
-          "upper_wick": 47.5,
+          "close": 18760,
+          "rate": 8.5,
+          "money_eok": 463,
+          "vwap": 19029,
+          "vol_ratio": 97,
+          "upper_wick": 51.5,
           "prog_money": 18
         },
         "stocks": [
           {
             "code": "041460",
             "name": "한국전자인증",
-            "close": 5920,
-            "rate": 25.0,
-            "money_eok": 1513,
-            "vwap": 5706,
-            "vol_ratio": 172,
-            "upper_wick": 10.3,
+            "close": 5960,
+            "rate": 25.9,
+            "money_eok": 1522,
+            "vwap": 5707,
+            "vol_ratio": 174,
+            "upper_wick": 7.1,
             "prog_money": 0,
             "is_our_leader": true,
             "is_second": false
@@ -100,9 +100,9 @@
             "name": "휴네시온",
             "close": 5210,
             "rate": 24.1,
-            "money_eok": 141,
-            "vwap": 5035,
-            "vol_ratio": 147,
+            "money_eok": 147,
+            "vwap": 5043,
+            "vol_ratio": 153,
             "upper_wick": 17.1,
             "prog_money": -1,
             "is_our_leader": false,
@@ -111,12 +111,12 @@
           {
             "code": "488280",
             "name": "에스투더블유",
-            "close": 18880,
-            "rate": 9.2,
-            "money_eok": 460,
-            "vwap": 19030,
-            "vol_ratio": 96,
-            "upper_wick": 47.5,
+            "close": 18760,
+            "rate": 8.5,
+            "money_eok": 463,
+            "vwap": 19029,
+            "vol_ratio": 97,
+            "upper_wick": 51.5,
             "prog_money": 18,
             "is_our_leader": false,
             "is_second": true
@@ -125,18 +125,100 @@
       },
       {
         "rank": 2,
+        "theme_name": "블록체인",
+        "theme_money": 2425,
+        "is_surging": true,
+        "leader": {
+          "code": "041460",
+          "name": "한국전자인증",
+          "close": 5960,
+          "rate": 25.9,
+          "money_eok": 1522,
+          "vwap": 5707,
+          "vol_ratio": 174,
+          "upper_wick": 7.1,
+          "prog_money": 0
+        },
+        "second": {
+          "code": "039420",
+          "name": "케이엘넷",
+          "close": 2800,
+          "rate": 4.1,
+          "money_eok": 87,
+          "vwap": 2947,
+          "vol_ratio": 9714,
+          "upper_wick": 63.4,
+          "prog_money": 0
+        },
+        "stocks": [
+          {
+            "code": "041460",
+            "name": "한국전자인증",
+            "close": 5960,
+            "rate": 25.9,
+            "money_eok": 1522,
+            "vwap": 5707,
+            "vol_ratio": 174,
+            "upper_wick": 7.1,
+            "prog_money": 0,
+            "is_our_leader": true,
+            "is_second": false
+          },
+          {
+            "code": "042510",
+            "name": "라온시큐어",
+            "close": 28400,
+            "rate": 15.9,
+            "money_eok": 572,
+            "vwap": 28060,
+            "vol_ratio": 119,
+            "upper_wick": 28.6,
+            "prog_money": 14,
+            "is_our_leader": false,
+            "is_second": false
+          },
+          {
+            "code": "150900",
+            "name": "파수AI",
+            "close": 11260,
+            "rate": 13.3,
+            "money_eok": 118,
+            "vwap": 10877,
+            "vol_ratio": 44,
+            "upper_wick": 13.0,
+            "prog_money": -2,
+            "is_our_leader": false,
+            "is_second": false
+          },
+          {
+            "code": "039420",
+            "name": "케이엘넷",
+            "close": 2800,
+            "rate": 4.1,
+            "money_eok": 87,
+            "vwap": 2947,
+            "vol_ratio": 9714,
+            "upper_wick": 63.4,
+            "prog_money": 0,
+            "is_our_leader": false,
+            "is_second": true
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "theme_name": "창투사",
-        "theme_money": 2293,
+        "theme_money": 2301,
         "is_surging": true,
         "leader": {
           "code": "289080",
           "name": "SV인베스트먼트",
-          "close": 3030,
-          "rate": 22.2,
-          "money_eok": 699,
-          "vwap": 3093,
-          "vol_ratio": 789,
-          "upper_wick": 49.4,
+          "close": 3000,
+          "rate": 21.0,
+          "money_eok": 703,
+          "vwap": 3092,
+          "vol_ratio": 794,
+          "upper_wick": 57.1,
           "prog_money": -22
         },
         "second": {
@@ -146,7 +228,7 @@
           "rate": 6.3,
           "money_eok": 67,
           "vwap": 7064,
-          "vol_ratio": 228,
+          "vol_ratio": 229,
           "upper_wick": 76.4,
           "prog_money": -4
         },
@@ -154,12 +236,12 @@
           {
             "code": "289080",
             "name": "SV인베스트먼트",
-            "close": 3030,
-            "rate": 22.2,
-            "money_eok": 699,
-            "vwap": 3093,
-            "vol_ratio": 789,
-            "upper_wick": 49.4,
+            "close": 3000,
+            "rate": 21.0,
+            "money_eok": 703,
+            "vwap": 3092,
+            "vol_ratio": 794,
+            "upper_wick": 57.1,
             "prog_money": -22,
             "is_our_leader": true,
             "is_second": false
@@ -167,12 +249,12 @@
           {
             "code": "027360",
             "name": "아주IB투자",
-            "close": 3930,
-            "rate": 17.5,
-            "money_eok": 730,
+            "close": 3925,
+            "rate": 17.3,
+            "money_eok": 733,
             "vwap": 3851,
-            "vol_ratio": 428,
-            "upper_wick": 25.9,
+            "vol_ratio": 429,
+            "upper_wick": 26.8,
             "prog_money": -49,
             "is_our_leader": false,
             "is_second": false
@@ -180,12 +262,12 @@
           {
             "code": "330730",
             "name": "스톤브릿지벤처스",
-            "close": 5620,
-            "rate": 16.5,
-            "money_eok": 251,
-            "vwap": 5538,
-            "vol_ratio": 386,
-            "upper_wick": 30.6,
+            "close": 5640,
+            "rate": 16.9,
+            "money_eok": 273,
+            "vwap": 5548,
+            "vol_ratio": 418,
+            "upper_wick": 28.8,
             "prog_money": -2,
             "is_our_leader": false,
             "is_second": false
@@ -197,91 +279,9 @@
             "rate": 6.3,
             "money_eok": 67,
             "vwap": 7064,
-            "vol_ratio": 228,
+            "vol_ratio": 229,
             "upper_wick": 76.4,
             "prog_money": -4,
-            "is_our_leader": false,
-            "is_second": true
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "theme_name": "블록체인",
-        "theme_money": 2413,
-        "is_surging": true,
-        "leader": {
-          "code": "041460",
-          "name": "한국전자인증",
-          "close": 5920,
-          "rate": 25.0,
-          "money_eok": 1513,
-          "vwap": 5706,
-          "vol_ratio": 172,
-          "upper_wick": 10.3,
-          "prog_money": 0
-        },
-        "second": {
-          "code": "039420",
-          "name": "케이엘넷",
-          "close": 2795,
-          "rate": 3.9,
-          "money_eok": 87,
-          "vwap": 2947,
-          "vol_ratio": 9710,
-          "upper_wick": 64.5,
-          "prog_money": 0
-        },
-        "stocks": [
-          {
-            "code": "041460",
-            "name": "한국전자인증",
-            "close": 5920,
-            "rate": 25.0,
-            "money_eok": 1513,
-            "vwap": 5706,
-            "vol_ratio": 172,
-            "upper_wick": 10.3,
-            "prog_money": 0,
-            "is_our_leader": true,
-            "is_second": false
-          },
-          {
-            "code": "042510",
-            "name": "라온시큐어",
-            "close": 28350,
-            "rate": 15.7,
-            "money_eok": 571,
-            "vwap": 28059,
-            "vol_ratio": 118,
-            "upper_wick": 29.6,
-            "prog_money": 14,
-            "is_our_leader": false,
-            "is_second": false
-          },
-          {
-            "code": "150900",
-            "name": "파수AI",
-            "close": 11230,
-            "rate": 13.0,
-            "money_eok": 117,
-            "vwap": 10875,
-            "vol_ratio": 44,
-            "upper_wick": 15.1,
-            "prog_money": -2,
-            "is_our_leader": false,
-            "is_second": false
-          },
-          {
-            "code": "039420",
-            "name": "케이엘넷",
-            "close": 2795,
-            "rate": 3.9,
-            "money_eok": 87,
-            "vwap": 2947,
-            "vol_ratio": 9710,
-            "upper_wick": 64.5,
-            "prog_money": 0,
             "is_our_leader": false,
             "is_second": true
           }
@@ -289,7 +289,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-14 14:21:00",
+      "updated_at": "2026-12-14 14:29:02",
       "scan_date": "2026-12-11",
       "scan_updated_at": "2026-12-11 19:20:33",
       "holding": {
@@ -560,7 +560,7 @@
         "entry_price": 69900,
         "entry_rate": 8.88,
         "vwap_at_entry": 67463,
-        "vwap_price": 68392,
+        "vwap_price": 68402,
         "peak_price": 70500,
         "stop_loss_px": 66700,
         "cur_price": 69700,
@@ -568,7 +568,7 @@
         "cur_net_pct": -0.52,
         "max_raw_pct": 0.86,
         "trail_armed": false,
-        "updated_at": "14:20:50"
+        "updated_at": "14:28:52"
       },
       "today_closed": null,
       "stats": {
@@ -597,12 +597,12 @@
           "entry_time": "12:53",
           "entry_price": 24100,
           "entry_rate": 12.09,
-          "cur_price": 23450,
+          "cur_price": 23200,
           "peak_price": 24150,
-          "cur_raw_pct": -2.7,
-          "cur_net_pct": -2.93,
+          "cur_raw_pct": -3.73,
+          "cur_net_pct": -3.96,
           "max_raw_pct": 0.21,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "HOLDING",
@@ -618,7 +618,7 @@
           "cur_raw_pct": 0.34,
           "cur_net_pct": 0.11,
           "max_raw_pct": 1.68,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "HOLDING",
@@ -629,12 +629,12 @@
           "entry_time": "12:42",
           "entry_price": 11060,
           "entry_rate": 11.04,
-          "cur_price": 10930,
+          "cur_price": 10890,
           "peak_price": 11270,
-          "cur_raw_pct": -1.18,
-          "cur_net_pct": -1.41,
+          "cur_raw_pct": -1.54,
+          "cur_net_pct": -1.77,
           "max_raw_pct": 1.9,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "DONE",
@@ -690,7 +690,7 @@
           "cur_raw_pct": 0.86,
           "cur_net_pct": 0.63,
           "max_raw_pct": 3.57,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "DONE",
@@ -721,12 +721,12 @@
           "entry_time": "10:14",
           "entry_price": 58900,
           "entry_rate": 10.92,
-          "cur_price": 59500,
+          "cur_price": 59200,
           "peak_price": 61000,
-          "cur_raw_pct": 1.02,
-          "cur_net_pct": 0.79,
+          "cur_raw_pct": 0.51,
+          "cur_net_pct": 0.28,
           "max_raw_pct": 3.57,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "DONE",
@@ -777,12 +777,12 @@
           "entry_time": "09:35",
           "entry_price": 27550,
           "entry_rate": 15.76,
-          "cur_price": 27150,
+          "cur_price": 27100,
           "peak_price": 28200,
-          "cur_raw_pct": -1.45,
-          "cur_net_pct": -1.68,
+          "cur_raw_pct": -1.63,
+          "cur_net_pct": -1.86,
           "max_raw_pct": 2.36,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         },
         {
           "status": "DONE",
@@ -818,7 +818,7 @@
           "cur_raw_pct": -2.56,
           "cur_net_pct": -2.79,
           "max_raw_pct": 2.11,
-          "updated_at": "14:20:51"
+          "updated_at": "14:28:53"
         }
       ],
       "stats": {
@@ -1345,7 +1345,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-14",
-      "updated_at": "14:20:43",
+      "updated_at": "14:28:46",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1356,22 +1356,22 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1294,
+          "cur_price": 1295,
           "open_price": 1283,
           "prev_close": 1307,
           "high_price": 1296,
           "low_price": 1273,
           "vwap": 1284,
-          "vwap_gap_pct": 0.78,
-          "chg_prev_pct": -0.99,
-          "money_eok": 7983,
-          "inav": 1293.3,
-          "inav_gap_pct": 0.05,
+          "vwap_gap_pct": 0.86,
+          "chg_prev_pct": -0.92,
+          "money_eok": 8090,
+          "inav": 1294.49,
+          "inav_gap_pct": 0.04,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 53.8,
-          "day_above_pct": 69.3,
-          "pair_money_share_pct": 42.0,
+          "day_above_pct": 70.0,
+          "pair_money_share_pct": 41.7,
           "flow_surge_mult": 0.94
         },
         "other": {
@@ -1380,22 +1380,22 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 79650,
+          "cur_price": 79575,
           "open_price": 80235,
           "prev_close": 78885,
           "high_price": 80835,
           "low_price": 79505,
-          "vwap": 80143,
-          "vwap_gap_pct": -0.62,
-          "chg_prev_pct": 0.97,
-          "money_eok": 11040,
-          "inav": 79710.45,
-          "inav_gap_pct": -0.08,
+          "vwap": 80131,
+          "vwap_gap_pct": -0.69,
+          "chg_prev_pct": 0.87,
+          "money_eok": 11299,
+          "inav": 79621.53,
+          "inav_gap_pct": -0.06,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 50.0,
-          "day_above_pct": 36.8,
-          "pair_money_share_pct": 58.0,
+          "day_above_pct": 35.9,
+          "pair_money_share_pct": 58.3,
           "flow_surge_mult": 1.05
         }
       },
@@ -1411,16 +1411,16 @@
           "prev_close": 11250,
           "high_price": 11825,
           "low_price": 11480,
-          "vwap": 11674,
-          "vwap_gap_pct": 0.27,
+          "vwap": 11675,
+          "vwap_gap_pct": 0.26,
           "chg_prev_pct": 4.04,
-          "money_eok": 4455,
-          "inav": 11725.44,
-          "inav_gap_pct": -0.17,
+          "money_eok": 4514,
+          "inav": 11728.68,
+          "inav_gap_pct": -0.2,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
-          "day_above_pct": 92.7,
+          "day_above_pct": 92.9,
           "pair_money_share_pct": 76.5,
           "flow_surge_mult": 1.0
         },
@@ -1438,35 +1438,42 @@
           "vwap": 2664,
           "vwap_gap_pct": -0.34,
           "chg_prev_pct": -4.15,
-          "money_eok": 1365,
-          "inav": 2659.45,
-          "inav_gap_pct": -0.17,
+          "money_eok": 1384,
+          "inav": 2658.72,
+          "inav_gap_pct": -0.14,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 42.3,
-          "day_above_pct": 7.6,
+          "day_above_pct": 7.4,
           "pair_money_share_pct": 23.5,
-          "flow_surge_mult": 0.98
+          "flow_surge_mult": 0.99
         }
       },
       "macro_news": {
         "bizdate": "20261214",
-        "kospi_foreign_eok": -7606,
-        "kospi_inst_eok": 2702,
-        "kospi_personal_eok": -3513,
-        "kosdaq_foreign_eok": 1354,
-        "kosdaq_inst_eok": 730,
-        "usdkrw": 1321.2,
-        "usdkrw_chg": -6.3,
-        "usdkrw_pct": -0.47,
+        "kospi_foreign_eok": -7874,
+        "kospi_inst_eok": 2913,
+        "kospi_personal_eok": -3644,
+        "kosdaq_foreign_eok": 1370,
+        "kosdaq_inst_eok": 749,
+        "usdkrw": 1321.6,
+        "usdkrw_chg": -5.9,
+        "usdkrw_pct": -0.44,
         "nasdaq_pct": 1.09,
         "sox_pct": 4.24,
         "macro_score": 1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "DN",
+        "news_label": "경계·하방 재료 우위",
         "headlines": [
+          {
+            "title": "현직 펀드매니저들은 삼전닉스 팔았을까, 담았을까…직접 물어보니",
+            "press": "매일경제",
+            "time": "14:15",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/009/0005777513"
+          },
           {
             "title": "한울앤제주, 최대주주 측 지분 12% 보호예수 해제⋯CB 상환 재원될까",
             "press": "아이뉴스24",
@@ -1480,20 +1487,13 @@
             "time": "13:44",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/014/0005618777"
-          },
-          {
-            "title": "\"산타 기다리는 개미들 어쩌나\"…월가서 나온 암울한 전망",
-            "press": "한국경제TV",
-            "time": "13:29",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/215/0001276103"
           }
         ]
       },
       "synthesis": {
-        "grade": "GOOD",
-        "badge": "🔵 수급·VWAP 동조 · 코스닥 상승 우위",
-        "agree_count": 2,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간 (신중 관찰)",
+        "agree_count": 1,
         "conflict_macro": false,
         "lead_etf": {
           "code": "229200",
@@ -1506,21 +1506,21 @@
           "prev_close": 11250,
           "high_price": 11825,
           "low_price": 11480,
-          "vwap": 11674,
-          "vwap_gap_pct": 0.27,
+          "vwap": 11675,
+          "vwap_gap_pct": 0.26,
           "chg_prev_pct": 4.04,
-          "money_eok": 4455,
-          "inav": 11725.44,
-          "inav_gap_pct": -0.17,
+          "money_eok": 4514,
+          "inav": 11728.68,
+          "inav_gap_pct": -0.2,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
-          "day_above_pct": 92.7,
+          "day_above_pct": 92.9,
           "pair_money_share_pct": 76.5,
           "flow_surge_mult": 1.0
         },
-        "line1": "외국인이 코스피 -7,606억(코스닥 +1,354억) 대량 순매도 출회 중이며, 미 나스닥(+1.09%)·반도체(+4.24%) 및 원/달러 1,321.2원(-6.3원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 거래대금 점유율 76% 기록되며 당일 VWAP 상단 체류 93%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line1": "외국인이 코스피 -7,874억(코스닥 +1,370억) 대량 순매도 출회 중이며, 미 나스닥(+1.09%)·반도체(+4.24%) 및 원/달러 1,321.6원(-5.9원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 거래대금 점유율 76% 기록되며 당일 VWAP 상단 체류 93%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1834,7 +1834,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-14 14:21:00",
+    "updated_at": "2026-12-14 14:29:02",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -2690,7 +2690,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-14 14:21:00",
+    "updated_at": "2026-12-14 14:29:02",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2708,7 +2708,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-14 14:21:00",
+    "updated_at": "2026-12-14 14:29:02",
     "deprecated": true,
     "stats": {},
     "days": []
