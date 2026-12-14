@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-14 23:46:43",
-  "updated_at_et": "2026-12-14 09:46:43",
-  "updated_epoch_ms": 1797259603081,
+  "updated_at_kst": "2026-12-14 23:47:40",
+  "updated_at_et": "2026-12-14 09:47:40",
+  "updated_epoch_ms": 1797259660083,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:46:41"
+    "updated_kst": "23:47:39"
   },
   "stats": {
     "today_total": 19,
@@ -3150,32 +3150,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:45:23",
+    "updated_at_kst": "23:47:01",
     "candidates_scanned": 14,
     "items": [
       {
+        "symbol": "BYSI",
+        "stage": "HOT",
+        "price": 0.8358,
+        "vwap": 0.8066,
+        "gain_pct": 146.2,
+        "vs_vwap_pct": 3.6,
+        "from_high_pct": -11.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.95M > $10.0M, 32.97M주×$0.79, 기준:Fl"
+      },
+      {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 2.3002,
-        "vwap": 2.0459,
-        "gain_pct": 100.0,
-        "vs_vwap_pct": 12.4,
-        "from_high_pct": -6.5,
-        "hold_15m_pct": 80,
+        "price": 2.1499,
+        "vwap": 2.0534,
+        "gain_pct": 86.9,
+        "vs_vwap_pct": 4.7,
+        "from_high_pct": -12.6,
+        "hold_15m_pct": 87,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
       },
       {
         "symbol": "FFAI",
         "stage": "WATCH",
-        "price": 0.1256,
+        "price": 0.128,
         "vwap": 0.1175,
-        "gain_pct": 41.3,
-        "vs_vwap_pct": 6.9,
-        "from_high_pct": -37.6,
+        "gain_pct": 44.0,
+        "vs_vwap_pct": 8.9,
+        "from_high_pct": -36.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
+      },
+      {
+        "symbol": "AKAN",
+        "stage": "WATCH",
+        "price": 1.9,
+        "vwap": 1.8521,
+        "gain_pct": 31.0,
+        "vs_vwap_pct": 2.6,
+        "from_high_pct": -13.2,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 ·"
       }
     ]
   }
