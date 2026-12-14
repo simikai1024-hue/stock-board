@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-14 21:32:20",
-  "updated_at_et": "2026-12-14 07:32:20",
-  "updated_epoch_ms": 1797251540622,
+  "updated_at_kst": "2026-12-14 21:33:13",
+  "updated_at_et": "2026-12-14 07:33:13",
+  "updated_epoch_ms": 1797251593441,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:32:19"
+    "updated_kst": "21:33:02"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 6,
+    "today_false": 7,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797251593115_SPRC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-14",
+      "weekday_kr": "월",
+      "time_et": "07:33:13",
+      "time_kst": "21:33:13",
+      "symbol": "SPRC",
+      "company_name": "SPRC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPRC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797250232405_STI_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIMN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796832655466_FFAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "11:10:55",
-      "time_kst": "01:10:55",
-      "symbol": "FFAI",
-      "company_name": "FFAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FFAI (NASDAQ)\n- 탈락 사유: 유통주식수 과다(12.73M주 > 10.0M주, 기준:Float) · 🏛️ 당일 SEC 공시 확인(8-K @ 08:30 ET · 14일 유증 0건)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 490주 | 매수 $0.1727 → 매도 $0.1382 (-19.98% / -16.91$)"
     }
   ],
   "hardcuts": [
