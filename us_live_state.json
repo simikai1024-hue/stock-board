@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 01:21:36",
-  "updated_at_et": "2026-12-14 11:21:36",
-  "updated_epoch_ms": 1797265296489,
+  "updated_at_kst": "2026-12-15 01:22:37",
+  "updated_at_et": "2026-12-14 11:22:37",
+  "updated_epoch_ms": 1797265357838,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:21:35"
+    "updated_kst": "01:22:37"
   },
   "stats": {
     "today_total": 22,
@@ -3162,7 +3162,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:20:34",
+    "updated_at_kst": "01:22:17",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3180,14 +3180,26 @@
       {
         "symbol": "CNEY",
         "stage": "WATCH",
-        "price": 2.9,
-        "vwap": 2.7694,
-        "gain_pct": 30.0,
-        "vs_vwap_pct": 4.7,
-        "from_high_pct": -12.1,
+        "price": 2.91,
+        "vwap": 2.7726,
+        "gain_pct": 30.5,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -11.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($37.07M > $10.0M, 11.62M주×$3.19, 기준:Fl"
+      },
+      {
+        "symbol": "ESYN",
+        "stage": "WATCH",
+        "price": 3.4799,
+        "vwap": 3.405,
+        "gain_pct": 278.2,
+        "vs_vwap_pct": 2.2,
+        "from_high_pct": -26.4,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 43,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
       }
     ]
   }
