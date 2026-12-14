@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 10:41:35",
+  "updated_at": "2026-12-14 10:42:39",
   "isi_board": {
-    "updated_at": "2026-12-14 10:41:35",
+    "updated_at": "2026-12-14 10:42:39",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-14",
     "theme_updated_at": "10:41:35",
@@ -10,11 +10,11 @@
       "level": "none",
       "title": "",
       "detail": "",
-      "kospi_pct": 1.59,
-      "kosdaq_pct": 3.15,
-      "kospi_drop30": -0.83,
-      "kosdaq_drop30": -0.5,
-      "checked_at": "10:41:35"
+      "kospi_pct": 1.61,
+      "kosdaq_pct": 3.17,
+      "kospi_drop30": -0.81,
+      "kosdaq_drop30": -0.43,
+      "checked_at": "10:42:39"
     },
     "overnight_holding": {
       "active": true,
@@ -289,7 +289,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-14 10:41:35",
+      "updated_at": "2026-12-14 10:42:39",
       "scan_date": "2026-12-11",
       "scan_updated_at": "2026-12-11 19:20:33",
       "holding": {
@@ -560,15 +560,15 @@
         "entry_price": 69900,
         "entry_rate": 8.88,
         "vwap_at_entry": 67463,
-        "vwap_price": 67863,
-        "peak_price": 70300,
+        "vwap_price": 67871,
+        "peak_price": 70500,
         "stop_loss_px": 66700,
-        "cur_price": 70300,
-        "cur_raw_pct": 0.57,
-        "cur_net_pct": 0.34,
-        "max_raw_pct": 0.57,
+        "cur_price": 70400,
+        "cur_raw_pct": 0.72,
+        "cur_net_pct": 0.49,
+        "max_raw_pct": 0.86,
         "trail_armed": false,
-        "updated_at": "10:41:26"
+        "updated_at": "10:42:33"
       },
       "today_closed": null,
       "stats": {
@@ -597,12 +597,12 @@
           "entry_time": "10:33",
           "entry_price": 81300,
           "entry_rate": 14.03,
-          "cur_price": 81150,
+          "cur_price": 81100,
           "peak_price": 81300,
-          "cur_raw_pct": -0.18,
-          "cur_net_pct": -0.41,
+          "cur_raw_pct": -0.25,
+          "cur_net_pct": -0.48,
           "max_raw_pct": 0.0,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         },
         {
           "status": "HOLDING",
@@ -613,12 +613,12 @@
           "entry_time": "10:30",
           "entry_price": 4070,
           "entry_rate": 11.97,
-          "cur_price": 3975,
+          "cur_price": 3930,
           "peak_price": 4150,
-          "cur_raw_pct": -2.33,
-          "cur_net_pct": -2.56,
+          "cur_raw_pct": -3.44,
+          "cur_net_pct": -3.67,
           "max_raw_pct": 1.97,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         },
         {
           "status": "HOLDING",
@@ -629,12 +629,12 @@
           "entry_time": "10:14",
           "entry_price": 58900,
           "entry_rate": 10.92,
-          "cur_price": 58500,
+          "cur_price": 58800,
           "peak_price": 59900,
-          "cur_raw_pct": -0.68,
-          "cur_net_pct": -0.91,
+          "cur_raw_pct": -0.17,
+          "cur_net_pct": -0.4,
           "max_raw_pct": 1.7,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         },
         {
           "status": "DONE",
@@ -657,7 +657,7 @@
           "exit_reason": "🛡️ -4.5% 손절"
         },
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "340450",
           "name": "지씨지놈",
           "vi_tag": "⚡ 무뉴스 정적VI (09:36)",
@@ -665,12 +665,16 @@
           "entry_time": "09:38",
           "entry_price": 11940,
           "entry_rate": 12.85,
-          "cur_price": 12550,
-          "peak_price": 12550,
-          "cur_raw_pct": 5.11,
-          "cur_net_pct": 4.88,
-          "max_raw_pct": 5.11,
-          "updated_at": "10:41:27"
+          "cur_price": 12725,
+          "peak_price": 12725,
+          "cur_raw_pct": 6.57,
+          "cur_net_pct": 6.34,
+          "max_raw_pct": 6.57,
+          "updated_at": "10:42:34",
+          "exit_time": "10:42",
+          "exit_price": 12725,
+          "net_pnl_pct": 6.34,
+          "exit_reason": "🎯 +6.0% 칼익절"
         },
         {
           "status": "HOLDING",
@@ -681,12 +685,12 @@
           "entry_time": "09:35",
           "entry_price": 27550,
           "entry_rate": 15.76,
-          "cur_price": 27050,
+          "cur_price": 27000,
           "peak_price": 28200,
-          "cur_raw_pct": -1.81,
-          "cur_net_pct": -2.04,
+          "cur_raw_pct": -2.0,
+          "cur_net_pct": -2.23,
           "max_raw_pct": 2.36,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         },
         {
           "status": "HOLDING",
@@ -697,12 +701,12 @@
           "entry_time": "09:21",
           "entry_price": 8700,
           "entry_rate": 12.4,
-          "cur_price": 8700,
+          "cur_price": 8650,
           "peak_price": 8800,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
+          "cur_raw_pct": -0.57,
+          "cur_net_pct": -0.8,
           "max_raw_pct": 1.15,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         },
         {
           "status": "HOLDING",
@@ -713,22 +717,38 @@
           "entry_time": "09:12",
           "entry_price": 6630,
           "entry_rate": 8.51,
-          "cur_price": 6615,
+          "cur_price": 6670,
           "peak_price": 6770,
-          "cur_raw_pct": -0.23,
-          "cur_net_pct": -0.46,
+          "cur_raw_pct": 0.6,
+          "cur_net_pct": 0.37,
           "max_raw_pct": 2.11,
-          "updated_at": "10:41:27"
+          "updated_at": "10:42:34"
         }
       ],
       "stats": {
-        "total_closed": 27,
-        "win_count": 10,
+        "total_closed": 28,
+        "win_count": 11,
         "loss_count": 17,
-        "win_rate_pct": 37.0,
-        "sum_return_pct": 0.1
+        "win_rate_pct": 39.3,
+        "sum_return_pct": 6.44
       },
       "history": [
+        {
+          "date": "2026-12-14",
+          "weekday": "월",
+          "code": "340450",
+          "name": "지씨지놈",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:36)",
+          "entry_time": "09:38",
+          "exit_time": "10:42",
+          "entry_price": 11940,
+          "exit_price": 12725,
+          "peak_price": 12725,
+          "max_raw_pct": 6.57,
+          "net_pnl_pct": 6.34,
+          "exit_reason": "🎯 +6.0% 칼익절",
+          "status": "WIN"
+        },
         {
           "date": "2026-12-14",
           "weekday": "월",
@@ -1165,7 +1185,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-14",
-      "updated_at": "10:41:19",
+      "updated_at": "10:42:37",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1176,21 +1196,21 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 79990,
+          "cur_price": 80025,
           "open_price": 80235,
           "prev_close": 78885,
           "high_price": 80835,
           "low_price": 79875,
-          "vwap": 80349,
-          "vwap_gap_pct": -0.45,
-          "chg_prev_pct": 1.4,
-          "money_eok": 4474,
-          "inav": 80092.32,
-          "inav_gap_pct": -0.13,
+          "vwap": 80348,
+          "vwap_gap_pct": -0.4,
+          "chg_prev_pct": 1.45,
+          "money_eok": 4490,
+          "inav": 80037.0,
+          "inav_gap_pct": -0.01,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 50.0,
-          "day_above_pct": 57.9,
+          "day_above_pct": 56.7,
           "pair_money_share_pct": 50.5,
           "flow_surge_mult": 0.91
         },
@@ -1208,13 +1228,13 @@
           "vwap": 1282,
           "vwap_gap_pct": 0.47,
           "chg_prev_pct": -1.45,
-          "money_eok": 4383,
-          "inav": 1286.42,
-          "inav_gap_pct": 0.12,
+          "money_eok": 4403,
+          "inav": 1288.21,
+          "inav_gap_pct": -0.02,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 53.8,
-          "day_above_pct": 44.8,
+          "day_above_pct": 45.4,
           "pair_money_share_pct": 49.5,
           "flow_surge_mult": 1.11
         }
@@ -1234,9 +1254,9 @@
           "vwap": 11641,
           "vwap_gap_pct": 0.21,
           "chg_prev_pct": 3.69,
-          "money_eok": 2484,
-          "inav": 11687.97,
-          "inav_gap_pct": -0.2,
+          "money_eok": 2501,
+          "inav": 11684.12,
+          "inav_gap_pct": -0.16,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
@@ -1258,15 +1278,15 @@
           "vwap": 2673,
           "vwap_gap_pct": -0.3,
           "chg_prev_pct": -3.79,
-          "money_eok": 771,
-          "inav": 2668.74,
-          "inav_gap_pct": -0.14,
+          "money_eok": 777,
+          "inav": 2671.67,
+          "inav_gap_pct": -0.25,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 42.3,
           "day_above_pct": 11.5,
           "pair_money_share_pct": 23.7,
-          "flow_surge_mult": 0.99
+          "flow_surge_mult": 1.0
         }
       },
       "macro_news": {
@@ -1329,9 +1349,9 @@
           "vwap": 11641,
           "vwap_gap_pct": 0.21,
           "chg_prev_pct": 3.69,
-          "money_eok": 2484,
-          "inav": 11687.97,
-          "inav_gap_pct": -0.2,
+          "money_eok": 2501,
+          "inav": 11684.12,
+          "inav_gap_pct": -0.16,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 57.7,
@@ -1654,7 +1674,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-14 10:41:35",
+    "updated_at": "2026-12-14 10:42:39",
     "stats": {
       "total_closed": 31,
       "win_count": 12,
@@ -2510,7 +2530,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-14 10:41:35",
+    "updated_at": "2026-12-14 10:42:39",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2528,7 +2548,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-14 10:41:35",
+    "updated_at": "2026-12-14 10:42:39",
     "deprecated": true,
     "stats": {},
     "days": []
