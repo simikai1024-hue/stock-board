@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-14",
-  "updated_at_kst": "2026-12-15 00:21:25",
-  "updated_at_et": "2026-12-14 10:21:25",
-  "updated_epoch_ms": 1797261685697,
+  "updated_at_kst": "2026-12-15 00:22:22",
+  "updated_at_et": "2026-12-14 10:22:22",
+  "updated_epoch_ms": 1797261742822,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "YAAS",
     "holding_qty": 31,
     "avg_price": 2.99,
-    "current_price": 2.9548,
-    "profit_rate": -1.18,
-    "updated_kst": "00:21:24"
+    "current_price": 2.8439,
+    "profit_rate": -4.89,
+    "updated_kst": "00:22:21"
   },
   "stats": {
     "today_total": 21,
@@ -3151,17 +3151,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:20:07",
+    "updated_at_kst": "00:21:46",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "YAAS",
+        "stage": "HOT",
+        "price": 3.1605,
+        "vwap": 3.07,
+        "gain_pct": 91.5,
+        "vs_vwap_pct": 2.9,
+        "from_high_pct": -18.1,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.6% · 전일대비 +87.0% "
+      },
+      {
         "symbol": "GNLN",
         "stage": "HOT",
-        "price": 2.14,
-        "vwap": 2.0821,
-        "gain_pct": 86.1,
-        "vs_vwap_pct": 2.8,
-        "from_high_pct": -13.0,
+        "price": 2.09,
+        "vwap": 2.0822,
+        "gain_pct": 81.7,
+        "vs_vwap_pct": 0.4,
+        "from_high_pct": -15.0,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 ·"
@@ -3169,13 +3181,13 @@
       {
         "symbol": "ESYN",
         "stage": "WATCH",
-        "price": 2.75,
-        "vwap": 1.7085,
-        "gain_pct": 198.9,
-        "vs_vwap_pct": 61.0,
+        "price": 3.13,
+        "vwap": 1.9874,
+        "gain_pct": 240.2,
+        "vs_vwap_pct": 57.5,
         "from_high_pct": 0.0,
-        "hold_15m_pct": 64,
-        "hold_30m_pct": 64,
+        "hold_15m_pct": 69,
+        "hold_30m_pct": 69,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +12.3%)"
       }
     ]
