@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15 15:34:01",
+  "updated_at": "2026-12-15 19:37:51",
   "isi_board": {
-    "updated_at": "2026-12-15 15:34:01",
+    "updated_at": "2026-12-15 19:37:51",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-15",
     "theme_updated_at": "15:34:00",
@@ -13,11 +13,29 @@
       "kospi_pct": -2.36,
       "kosdaq_pct": 0.86,
       "kospi_drop30": 0.0,
-      "kosdaq_drop30": -0.02,
-      "checked_at": "15:34:01"
+      "kosdaq_drop30": 0.0,
+      "checked_at": "19:37:51"
     },
     "overnight_holding": {
-      "active": false
+      "active": true,
+      "code": "004310",
+      "name": "현대약품",
+      "buy_date": "2026-12-15",
+      "strategy": "ISI_LEADER_OVERNIGHT",
+      "theme_name": "눌림목2파(4일조정·거래량11%·순이익3.0%)",
+      "rank_type": "방송 1위 메인 대장주",
+      "init_qty": 9,
+      "buy_price": 8196,
+      "vwap_price": 7365,
+      "target_tp_pct": 6.0,
+      "target_sell_px": 8680,
+      "stop_loss_px": 7365,
+      "ambush_sell_ord_no": "",
+      "ambush_stex": "",
+      "ambush_sell_px": 0,
+      "ambush_buy_p": 8196.0,
+      "ambush_init_qty": 9,
+      "weekday_short": "화"
     },
     "top3_themes": [
       {
@@ -268,47 +286,65 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-15 15:34:01",
+      "updated_at": "2026-12-15 19:37:51",
       "scan_date": "2026-12-15",
-      "scan_updated_at": "2026-12-15 15:02:40",
+      "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
-        "active": false
+        "active": true,
+        "code": "004310",
+        "name": "현대약품",
+        "buy_date": "2026-12-15",
+        "strategy": "ISI_LEADER_OVERNIGHT",
+        "theme_name": "눌림목2파(4일조정·거래량11%·순이익3.0%)",
+        "rank_type": "방송 1위 메인 대장주",
+        "init_qty": 9,
+        "buy_price": 8196,
+        "vwap_price": 7365,
+        "target_tp_pct": 6.0,
+        "target_sell_px": 8680,
+        "stop_loss_px": 7365,
+        "ambush_sell_ord_no": "",
+        "ambush_stex": "",
+        "ambush_sell_px": 0,
+        "ambush_buy_p": 8196.0,
+        "ambush_init_qty": 9,
+        "weekday_short": "화"
       },
       "top5_candidates": [
         {
           "code": "004310",
           "name": "현대약품",
-          "close": 8210,
+          "close": 8200,
           "vwap": 7365,
-          "mcap_uk": 2627,
+          "mcap_uk": 2624,
           "net_margin_pct": 3.04,
-          "score": 75.35,
+          "score": 73.81,
           "surge_date": "20261209",
           "surge_gain": 29.7,
           "surge_amt_uk": 1779.0,
           "days_since": 4,
-          "vol_ratio": 9.8,
-          "today_chg": -1.6,
-          "ma5_gap": -0.8,
-          "theme_name": "눌림목2파(4일조정·거래량10%·순이익3.0%)",
+          "vol_ratio": 10.8,
+          "today_chg": -1.7,
+          "ma5_gap": -0.9,
+          "theme_name": "눌림목2파(4일조정·거래량11%·순이익3.0%)",
           "rank": 1
         },
         {
           "code": "289080",
           "name": "SV인베스트먼트",
-          "close": 2930,
+          "close": 2940,
           "vwap": 2997,
-          "mcap_uk": 1765,
+          "mcap_uk": 1768,
           "net_margin_pct": 6.88,
-          "score": 62.72,
+          "score": 60.51,
           "surge_date": "20261214",
           "surge_gain": 21.7,
           "surge_amt_uk": 780.0,
           "days_since": 1,
-          "vol_ratio": 22.6,
-          "today_chg": -3.3,
-          "ma5_gap": 6.9,
-          "theme_name": "눌림목2파(1일조정·거래량23%·순이익6.9%)",
+          "vol_ratio": 24.5,
+          "today_chg": -3.0,
+          "ma5_gap": 7.2,
+          "theme_name": "눌림목2파(1일조정·거래량24%·순이익6.9%)",
           "rank": 2
         }
       ],
@@ -321,6 +357,23 @@
         "cum_return_pct": 14.22
       },
       "trades": [
+        {
+          "status": "HOLDING",
+          "buy_date": "2026-12-15",
+          "buy_weekday": "화",
+          "sell_date": "",
+          "sell_weekday": "",
+          "sell_time": "",
+          "code": "004310",
+          "name": "현대약품",
+          "theme_name": "눌림목2파(4일조정·거래량11%·순이익3.0%)",
+          "qty": 9,
+          "buy_price": 8196,
+          "sell_price": 8680,
+          "stop_loss_px": 7365,
+          "pnl_pct": 0.0,
+          "pnl_krw": 0
+        },
         {
           "status": "LOSS",
           "buy_date": "2026-12-11",
@@ -1378,7 +1431,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-15",
-      "updated_at": "15:33:58",
+      "updated_at": "15:34:48",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1590,6 +1643,23 @@
       "total_pnl_krw": -2109
     },
     "trades": [
+      {
+        "status": "HOLDING",
+        "buy_date": "2026-12-15",
+        "buy_weekday": "화",
+        "sell_date": "",
+        "sell_time": "",
+        "code": "004310",
+        "name": "현대약품",
+        "theme_name": "눌림목2파(4일조정·거래량11%·순이익3.0%)",
+        "qty": 9,
+        "buy_price": 8196,
+        "sell_price": 8680,
+        "vwap_price": 7365,
+        "stop_loss_px": 7365,
+        "pnl_pct": 0.0,
+        "pnl_krw": 0
+      },
       {
         "status": "LOSS",
         "buy_date": "2026-12-11",
@@ -1884,10 +1954,28 @@
       "pnl_pct": -1.7,
       "buy_price": 6882,
       "qty": 11
+    },
+    {
+      "id": "1797331068865_004310_BUY",
+      "type": "BUY",
+      "auto_copy": false,
+      "time": "2026-12-15 19:37:48",
+      "name": "현대약품",
+      "code": "004310",
+      "price": 8196,
+      "flu_rt": -1.33,
+      "val_uk": 0.0,
+      "target_price": 8600,
+      "stop_price": 7950,
+      "ammo_title": "👑 [ISI 종가베팅] 눌림목2파(4일조정·거래량11%·순이익3.0%) 1등 대장주 | 매수 8,196원(9주) → 익일 +6.0%(8,680원) 매복 타깃 (VWAP 7,365원)",
+      "ammo_date": "2026-12-15",
+      "note": "🌙 익일 +6.0%(8,680원) 그물망 익절 대기 | 방어선 7,365원",
+      "buy_price": 8196,
+      "qty": 9
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-15 15:34:01",
+    "updated_at": "2026-12-15 19:37:51",
     "stats": {
       "total_closed": 32,
       "win_count": 12,
@@ -1899,6 +1987,23 @@
       "total_pnl_krw": -26487
     },
     "rows": [
+      {
+        "date": "2026-12-15",
+        "weekday": "화요일",
+        "weekday_short": "화",
+        "code": "004310",
+        "name": "현대약품",
+        "buy_price": 8196,
+        "sell_price": 0,
+        "qty": 9,
+        "pnl_pct": 0.0,
+        "pnl_krw": 0,
+        "status": "OPEN",
+        "buy_time": "19:37:48",
+        "sell_time": "",
+        "reason": "👑 [ISI 종가베팅] 눌림목2파(4일조정·거래량11%·순이익3.0%) 1등 대장주 | 매수 8,196원(9주) → 익일 +6.0%(8,680원) 매복 타깃 (VWAP 7,365원)",
+        "note": "🌙 익일 +6.0%(8,680원) 그물망 익절 대기 | 방어선 7,365원"
+      },
       {
         "date": "2026-12-15",
         "weekday": "화요일",
@@ -2760,7 +2865,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-15 15:34:01",
+    "updated_at": "2026-12-15 19:37:51",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2778,7 +2883,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-15 15:34:01",
+    "updated_at": "2026-12-15 19:37:51",
     "deprecated": true,
     "stats": {},
     "days": []
