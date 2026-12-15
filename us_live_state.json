@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 04:58:16",
-  "updated_at_et": "2026-12-15 14:58:16",
-  "updated_epoch_ms": 1797364696403,
+  "updated_at_kst": "2026-12-16 04:59:20",
+  "updated_at_et": "2026-12-15 14:59:20",
+  "updated_epoch_ms": 1797364760378,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:58:15"
+    "updated_kst": "04:59:18"
   },
   "stats": {
     "today_total": 28,
@@ -3176,32 +3176,20 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:57:14",
+    "updated_at_kst": "04:58:48",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "KYNB",
         "stage": "HOT",
-        "price": 2.7,
+        "price": 2.715,
         "vwap": 2.4862,
-        "gain_pct": 66.7,
-        "vs_vwap_pct": 8.6,
-        "from_high_pct": -6.9,
+        "gain_pct": 67.6,
+        "vs_vwap_pct": 9.2,
+        "from_high_pct": -6.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)"
-      },
-      {
-        "symbol": "YAAS",
-        "stage": "HOT",
-        "price": 3.5993,
-        "vwap": 3.2874,
-        "gain_pct": 51.9,
-        "vs_vwap_pct": 9.5,
-        "from_high_pct": -27.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전"
       },
       {
         "symbol": "NWGL",
@@ -3214,6 +3202,18 @@
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가"
+      },
+      {
+        "symbol": "YAAS",
+        "stage": "WATCH",
+        "price": 3.5393,
+        "vwap": 3.2875,
+        "gain_pct": 49.3,
+        "vs_vwap_pct": 7.7,
+        "from_high_pct": -28.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전"
       }
     ]
   }
