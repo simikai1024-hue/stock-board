@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 18:01:38",
-  "updated_at_et": "2026-12-15 04:01:38",
-  "updated_epoch_ms": 1797325298098,
+  "updated_at_kst": "2026-12-15 18:01:48",
+  "updated_at_et": "2026-12-15 04:01:48",
+  "updated_epoch_ms": 1797325308771,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "18:01:36"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
-    "today_buy": 0,
+    "today_buy": 1,
     "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 4,
-    "total_false": 146,
+    "total_buy": 5,
+    "total_false": 145,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797325308439_PPCB_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "04:01:48",
+      "time_kst": "18:01:48",
+      "symbol": "PPCB",
+      "company_name": "PPCB",
+      "exchange": "ND",
+      "price": 2.4888,
+      "gain_pct": 5.91,
+      "mcap_m": 2.57,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +5.9% · 전일대비 +33.1% (VWAP $2.52↑) | 1분대금 $72K | 누적 $0.27M | 🔥 A공식 통과(100일바닥 +14.0% · 20일최고거래량 57.0x · 전일회전 70%)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: PPCB (NASDAQ) | 시총: $2.57M\n- 시가 대비: +5.91% ($2.3500 -> $2.4888)\n- 전일 종가 대비: +33.14% (전일 $1.8693)\n- 1분 거래대금: $71.8K | 누적: $0.27M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797325243884_RBNE_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZBAO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796845207246_CETY_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "14:40:07",
-      "time_kst": "04:40:07",
-      "symbol": "CETY",
-      "company_name": "CETY",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CETY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
