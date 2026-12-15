@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 18:11:31",
-  "updated_at_et": "2026-12-15 04:11:31",
-  "updated_epoch_ms": 1797325891173,
+  "updated_at_kst": "2026-12-15 18:11:51",
+  "updated_at_et": "2026-12-15 04:11:51",
+  "updated_epoch_ms": 1797325911030,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.4888,
-    "profit_rate": 0.06,
-    "updated_kst": "18:11:29"
+    "current_price": 2.52,
+    "profit_rate": 1.31,
+    "updated_kst": "18:11:47"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797325909391_GMEX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "04:11:49",
+      "time_kst": "18:11:49",
+      "symbol": "GMEX",
+      "company_name": "GMEX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GMEX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797325308439_PPCB_BUY",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BOXL (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796845356917_ZBAO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "14:42:36",
-      "time_kst": "04:42:36",
-      "symbol": "ZBAO",
-      "company_name": "ZBAO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ZBAO (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
