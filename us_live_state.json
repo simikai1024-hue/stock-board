@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 23:29:47",
-  "updated_at_et": "2026-12-15 09:29:47",
-  "updated_epoch_ms": 1797344987499,
+  "updated_at_kst": "2026-12-15 23:30:16",
+  "updated_at_et": "2026-12-15 09:30:16",
+  "updated_epoch_ms": 1797345016796,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.55,
-    "profit_rate": 2.52,
-    "updated_kst": "23:29:45"
+    "current_price": 2.54,
+    "profit_rate": 2.12,
+    "updated_kst": "23:30:04"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797345015306_BZAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "09:30:15",
+      "time_kst": "23:30:15",
+      "symbol": "BZAI",
+      "company_name": "BZAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BZAI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797344580460_NWGL_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YMAT (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796894872396_LICN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "04:27:52",
-      "time_kst": "18:27:52",
-      "symbol": "LICN",
-      "company_name": "LICN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LICN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3164,17 +3164,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:28:10",
+    "updated_at_kst": "23:29:48",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.1742,
-        "vwap": 0.1742,
-        "gain_pct": 63.6,
+        "price": 0.1785,
+        "vwap": 0.1785,
+        "gain_pct": 67.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.9,
+        "from_high_pct": -4.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($13.90M > $10.0M, 100.19M주×$0.14, 기준:F"
@@ -3182,8 +3182,8 @@
       {
         "symbol": "AUUD",
         "stage": "HOT",
-        "price": 2.8502,
-        "vwap": 2.8502,
+        "price": 2.85,
+        "vwap": 2.85,
         "gain_pct": 54.9,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -21.5,
@@ -3204,40 +3204,40 @@
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Fl"
       },
       {
-        "symbol": "PPCB",
+        "symbol": "NWGL",
         "stage": "WATCH",
-        "price": 2.57,
-        "vwap": 2.57,
-        "gain_pct": 32.5,
+        "price": 2.95,
+        "vwap": 2.95,
+        "gain_pct": 34.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.7,
+        "from_high_pct": -6.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +5.9% · 전일대비 +33.1% ("
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.6%)"
       },
       {
         "symbol": "ATPC",
         "stage": "WATCH",
-        "price": 1.6,
-        "vwap": 1.6,
-        "gain_pct": 31.1,
+        "price": 1.61,
+        "vwap": 1.61,
+        "gain_pct": 32.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.0,
+        "from_high_pct": -21.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)"
       },
       {
-        "symbol": "NWGL",
+        "symbol": "PPCB",
         "stage": "WATCH",
-        "price": 2.86,
-        "vwap": 2.86,
-        "gain_pct": 30.0,
+        "price": 2.54,
+        "vwap": 2.54,
+        "gain_pct": 30.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -4.3,
+        "from_high_pct": -19.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.6%)"
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +5.9% · 전일대비 +33.1% ("
       }
     ]
   }
