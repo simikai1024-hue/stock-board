@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 23:47:33",
-  "updated_at_et": "2026-12-15 09:47:33",
-  "updated_epoch_ms": 1797346053154,
+  "updated_at_kst": "2026-12-15 23:48:00",
+  "updated_at_et": "2026-12-15 09:48:00",
+  "updated_epoch_ms": 1797346080903,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.5282,
-    "profit_rate": 1.64,
-    "updated_kst": "23:47:32"
+    "current_price": 2.53,
+    "profit_rate": 1.72,
+    "updated_kst": "23:47:52"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797346079241_YAAS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "09:47:59",
+      "time_kst": "23:47:59",
+      "symbol": "YAAS",
+      "company_name": "YAAS",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YAAS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797345580777_ATPC_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796904091440_MOBX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "07:01:31",
-      "time_kst": "21:01:31",
-      "symbol": "MOBX",
-      "company_name": "MOBX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MOBX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3164,20 +3164,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:45:58",
+    "updated_at_kst": "23:47:34",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "AUUD",
-        "stage": "HOT",
-        "price": 3.17,
-        "vwap": 3.1056,
-        "gain_pct": 149.6,
-        "vs_vwap_pct": 2.1,
-        "from_high_pct": -12.7,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
+        "stage": "WATCH",
+        "price": 3.04,
+        "vwap": 3.1054,
+        "gain_pct": 139.4,
+        "vs_vwap_pct": -2.1,
+        "from_high_pct": -16.3,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.4% · 전일대비 +108.0%"
+      },
+      {
+        "symbol": "BZAI",
+        "stage": "WATCH",
+        "price": 0.2063,
+        "vwap": 0.1739,
+        "gain_pct": 148.9,
+        "vs_vwap_pct": 18.6,
+        "from_high_pct": -10.3,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시"
       }
     ]
   }
