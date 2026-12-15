@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 23:48:50",
-  "updated_at_et": "2026-12-15 09:48:50",
-  "updated_epoch_ms": 1797346130662,
+  "updated_at_kst": "2026-12-15 23:49:02",
+  "updated_at_et": "2026-12-15 09:49:02",
+  "updated_epoch_ms": 1797346142506,
   "analyzing": {
     "active": false
   },
@@ -22,17 +22,38 @@
     "updated_kst": "23:48:50"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
-    "today_buy": 2,
+    "today_buy": 3,
     "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 6,
-    "total_false": 144,
+    "total_buy": 7,
+    "total_false": 143,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797346142148_COOT_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "09:49:02",
+      "time_kst": "23:49:02",
+      "symbol": "COOT",
+      "company_name": "COOT",
+      "exchange": "ND",
+      "price": 0.2168,
+      "gain_pct": 51.08,
+      "mcap_m": 14.55,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +51.1% · 전일대비 +54.4% (VWAP $0.19↑) | 1분대금 $227K | 누적 $0.51M | 🔥 A공식 통과(100일바닥 +0.0% · 20일최고거래량 230.6x · 전일회전 24%)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: COOT (NASDAQ) | 시총: $14.55M\n- 시가 대비: +51.08% ($0.1435 -> $0.2168)\n- 전일 종가 대비: +54.42% (전일 $0.1404)\n- 1분 거래대금: $227.1K | 누적: $0.51M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797346079241_YAAS_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TOPP (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796904108518_CNEY_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "07:01:48",
-      "time_kst": "21:01:48",
-      "symbol": "CNEY",
-      "company_name": "CNEY",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 최근 14일 유증 차단(SEC 424B5 @ 2026-12-04)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
