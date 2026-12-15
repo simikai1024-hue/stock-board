@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 01:09:29",
-  "updated_at_et": "2026-12-15 11:09:29",
-  "updated_epoch_ms": 1797350969712,
+  "updated_at_kst": "2026-12-16 01:10:29",
+  "updated_at_et": "2026-12-15 11:10:29",
+  "updated_epoch_ms": 1797351029121,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:09:29"
+    "updated_kst": "01:10:27"
   },
   "stats": {
     "today_total": 27,
@@ -3176,29 +3176,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:07:47",
+    "updated_at_kst": "01:09:30",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.3027,
-        "vwap": 0.2304,
-        "gain_pct": 265.1,
-        "vs_vwap_pct": 31.4,
-        "from_high_pct": -7.2,
+        "price": 0.3023,
+        "vwap": 0.2309,
+        "gain_pct": 264.7,
+        "vs_vwap_pct": 30.9,
+        "from_high_pct": -7.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시"
       },
       {
+        "symbol": "ZBAO",
+        "stage": "HOT",
+        "price": 0.1846,
+        "vwap": 0.1273,
+        "gain_pct": 91.9,
+        "vs_vwap_pct": 45.0,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.1%)"
+      },
+      {
         "symbol": "KYNB",
         "stage": "HOT",
-        "price": 2.55,
-        "vwap": 2.4374,
-        "gain_pct": 57.4,
-        "vs_vwap_pct": 4.6,
-        "from_high_pct": -7.6,
+        "price": 2.52,
+        "vwap": 2.4378,
+        "gain_pct": 55.6,
+        "vs_vwap_pct": 3.4,
+        "from_high_pct": -8.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)"
@@ -3206,37 +3218,25 @@
       {
         "symbol": "NWGL",
         "stage": "WATCH",
-        "price": 3.0099,
-        "vwap": 2.6586,
-        "gain_pct": 40.6,
-        "vs_vwap_pct": 13.2,
-        "from_high_pct": -8.2,
+        "price": 2.98,
+        "vwap": 2.6593,
+        "gain_pct": 39.3,
+        "vs_vwap_pct": 12.1,
+        "from_high_pct": -9.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가"
       },
       {
-        "symbol": "AIB",
-        "stage": "WATCH",
-        "price": 0.3989,
-        "vwap": 0.3442,
-        "gain_pct": 30.2,
-        "vs_vwap_pct": 15.9,
-        "from_high_pct": -9.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.23M > $10.0M, 46.70M주×$0.39, 기준:Fl"
-      },
-      {
         "symbol": "SVRE",
         "stage": "WATCH",
-        "price": 0.995,
-        "vwap": 0.9892,
-        "gain_pct": 52.6,
-        "vs_vwap_pct": 0.6,
-        "from_high_pct": -17.1,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 40,
+        "price": 0.9766,
+        "vwap": 0.9891,
+        "gain_pct": 49.7,
+        "vs_vwap_pct": -1.3,
+        "from_high_pct": -18.6,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 37,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($96094.00M > $10.0M, 83560.00M주×$1.15,"
       }
     ]
