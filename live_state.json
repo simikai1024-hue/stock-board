@@ -1,20 +1,20 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15 15:25:15",
+  "updated_at": "2026-12-15 15:28:33",
   "isi_board": {
-    "updated_at": "2026-12-15 15:25:15",
+    "updated_at": "2026-12-15 15:28:33",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-15",
-    "theme_updated_at": "15:25:15",
+    "theme_updated_at": "15:28:32",
     "market_alert": {
       "level": "warn",
       "title": "⚠️ 국장 약세 주의",
       "detail": "코스피 -2.68%",
       "kospi_pct": -2.68,
       "kosdaq_pct": 0.88,
-      "kospi_drop30": -0.12,
+      "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:25:15"
+      "checked_at": "15:28:33"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-15 15:25:15",
+      "updated_at": "2026-12-15 15:28:33",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 15:02:40",
       "holding": {
@@ -1378,7 +1378,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-15",
-      "updated_at": "15:25:08",
+      "updated_at": "15:28:19",
       "signal_status": "NEUTRAL",
       "active_signal": null,
       "today_closed": null,
@@ -1398,8 +1398,8 @@
           "vwap_gap_pct": 0.08,
           "chg_prev_pct": 2.94,
           "money_eok": 11425,
-          "inav": 1330.04,
-          "inav_gap_pct": 0.07,
+          "inav": 1329.96,
+          "inav_gap_pct": 0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 96.2,
@@ -1448,14 +1448,14 @@
           "vwap_gap_pct": -2.02,
           "chg_prev_pct": -1.32,
           "money_eok": 2334,
-          "inav": 2627.25,
-          "inav_gap_pct": -0.47,
+          "inav": 2625.9,
+          "inav_gap_pct": -0.42,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 96.2,
           "day_above_pct": 76.8,
           "pair_money_share_pct": 34.7,
-          "flow_surge_mult": 1.45
+          "flow_surge_mult": 1.46
         },
         "other": {
           "code": "229200",
@@ -1489,9 +1489,9 @@
         "kospi_personal_eok": 17229,
         "kosdaq_foreign_eok": -1467,
         "kosdaq_inst_eok": 1198,
-        "usdkrw": 1343.0,
-        "usdkrw_chg": 17.5,
-        "usdkrw_pct": 1.32,
+        "usdkrw": 1343.2,
+        "usdkrw_chg": 17.7,
+        "usdkrw_pct": 1.34,
         "nasdaq_pct": -1.18,
         "sox_pct": -3.07,
         "macro_score": -4,
@@ -1543,8 +1543,8 @@
           "vwap_gap_pct": 0.08,
           "chg_prev_pct": 2.94,
           "money_eok": 11425,
-          "inav": 1330.04,
-          "inav_gap_pct": 0.07,
+          "inav": 1329.96,
+          "inav_gap_pct": 0.08,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 96.2,
@@ -1552,7 +1552,7 @@
           "pair_money_share_pct": 41.8,
           "flow_surge_mult": 0.94
         },
-        "line1": "외국인이 코스피 -2조 7,785억(코스닥 -1,467억) 대량 순매도 출회 중이며, 미 나스닥(-1.18%)·반도체(-3.07%) 및 원/달러 1,343.0원(+17.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -2조 7,785억(코스닥 -1,467억) 대량 순매도 출회 중이며, 미 나스닥(-1.18%)·반도체(-3.07%) 및 원/달러 1,343.2원(+17.7원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 42% 기록되며 당일 VWAP 상단 체류 94%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1887,7 +1887,7 @@
     }
   ],
   "intraday_ledger": {
-    "updated_at": "2026-12-15 15:25:15",
+    "updated_at": "2026-12-15 15:28:33",
     "stats": {
       "total_closed": 32,
       "win_count": 12,
@@ -2760,7 +2760,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-15 15:25:15",
+    "updated_at": "2026-12-15 15:28:33",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2778,7 +2778,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-15 15:25:15",
+    "updated_at": "2026-12-15 15:28:33",
     "deprecated": true,
     "stats": {},
     "days": []
