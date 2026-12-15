@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 00:02:59",
-  "updated_at_et": "2026-12-15 10:02:59",
-  "updated_epoch_ms": 1797346979612,
+  "updated_at_kst": "2026-12-16 00:03:55",
+  "updated_at_et": "2026-12-15 10:03:55",
+  "updated_epoch_ms": 1797347035897,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.5885,
-    "profit_rate": 4.07,
-    "updated_kst": "00:02:58"
+    "current_price": 2.5192,
+    "profit_rate": 1.28,
+    "updated_kst": "00:03:55"
   },
   "stats": {
     "today_total": 24,
@@ -3165,20 +3165,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:02:01",
+    "updated_at_kst": "00:03:38",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.2365,
-        "vwap": 0.1899,
-        "gain_pct": 185.3,
-        "vs_vwap_pct": 24.5,
-        "from_high_pct": -9.0,
+        "price": 0.2449,
+        "vwap": 0.215,
+        "gain_pct": 195.5,
+        "vs_vwap_pct": 13.9,
+        "from_high_pct": -5.8,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 77,
+        "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시"
+      },
+      {
+        "symbol": "CGTL",
+        "stage": "HOT",
+        "price": 4.48,
+        "vwap": 4.357,
+        "gain_pct": 110.3,
+        "vs_vwap_pct": 2.8,
+        "from_high_pct": -9.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.0% > +30% · 15/100위 · "
       }
     ]
   }
