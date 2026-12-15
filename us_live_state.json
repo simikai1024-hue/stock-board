@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 01:32:05",
-  "updated_at_et": "2026-12-15 11:32:05",
-  "updated_epoch_ms": 1797352325063,
+  "updated_at_kst": "2026-12-16 01:33:05",
+  "updated_at_et": "2026-12-15 11:33:05",
+  "updated_epoch_ms": 1797352385721,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:32:04"
+    "updated_kst": "01:32:47"
   },
   "stats": {
-    "today_total": 27,
+    "today_total": 28,
     "today_nblm_count": 0,
     "today_buy": 3,
-    "today_false": 24,
+    "today_false": 25,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797352384055_SRTM_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "11:33:04",
+      "time_kst": "01:33:04",
+      "symbol": "SRTM",
+      "company_name": "SRTM",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +12.1%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +12.1%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SRTM (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +12.1%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797350916138_ZBAO_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ICCM (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796909761531_ICCM_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "08:36:01",
-      "time_kst": "22:36:01",
-      "symbol": "ICCM",
-      "company_name": "ICCM",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ICCM (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
