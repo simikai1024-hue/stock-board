@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 22:33:31",
-  "updated_at_et": "2026-12-15 08:33:31",
-  "updated_epoch_ms": 1797341611179,
+  "updated_at_kst": "2026-12-15 22:34:04",
+  "updated_at_et": "2026-12-15 08:34:04",
+  "updated_epoch_ms": 1797341644683,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.4888,
-    "profit_rate": 0.06,
-    "updated_kst": "22:33:29"
+    "current_price": 2.51,
+    "profit_rate": 0.91,
+    "updated_kst": "22:33:49"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797341643008_CNEY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "08:34:03",
+      "time_kst": "22:34:03",
+      "symbol": "CNEY",
+      "company_name": "CNEY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797340736879_SCNX_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
       "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PLU (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PL ETF)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796849139615_CIFC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "15:45:39",
-      "time_kst": "05:45:39",
-      "symbol": "CIFC",
-      "company_name": "CIFC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CIFC (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: CORGI CIFR 2X DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
