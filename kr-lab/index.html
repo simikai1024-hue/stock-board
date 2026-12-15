@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🔬 한국장 분석 전광판 — 돈이 몰리는건가~ 실시간 레이더</title>
+<style>
+  :root {
+    --bg: #F3F6FB;
+    --card: #FFFFFF;
+    --ink: #0F172A;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --blue: #2563EB;
+    --blue-soft: #EFF6FF;
+    --red: #DC2626;
+    --red-soft: #FEF2F2;
+    --green: #059669;
+    --green-soft: #ECFDF5;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", sans-serif;
+    line-height: 1.45;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 16px 14px 48px; }
+  .hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F7FF 100%);
+    border: 1px solid #DBEAFE;
+    border-radius: 18px;
+    padding: 16px 20px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+  .hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .title { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+  .ver-pill {
+    font-size: 11px; font-weight: 800; color: #1D4ED8; background: #DBEAFE;
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .live-pill {
+    font-size: 12px; font-weight: 700; color: var(--green); background: var(--green-soft);
+    border: 1px solid #A7F3D0; padding: 4px 11px; border-radius: 999px;
+  }
+  .btn-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    border: 1px solid var(--line); background: #fff; color: var(--ink);
+    padding: 6px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+    cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .btn:hover { background: #F8FAFC; }
+  .btn-primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .btn-primary:hover { background: #1D4ED8; }
+  .strat-bar {
+    margin-top: 12px; padding: 10px 14px; border-radius: 12px;
+    background: #FFFFFF; border: 1px solid #E2E8F0;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+    font-size: 12.5px; color: #334155;
+  }
+  .meta-row {
+    margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+    font-size: 12px; color: var(--muted);
+  }
+  .sec-head {
+    margin: 18px 0 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  .sec-title { font-size: 15px; font-weight: 800; }
+  .hl-strip {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px;
+  }
+  .hl-empty {
+    grid-column: 1 / -1; background: #fff; border: 1px dashed #CBD5E1; border-radius: 14px;
+    padding: 18px; text-align: center; color: var(--muted); font-size: 13px;
+  }
+  .hl-card {
+    background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 100%);
+    border: 1.5px solid #34D399; border-radius: 14px; padding: 13px 15px;
+    box-shadow: 0 3px 10px rgba(5, 150, 105, 0.08);
+  }
+  .hl-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .hl-name { font-size: 16px; font-weight: 800; color: #065F46; }
+  .hl-price { font-size: 14px; font-weight: 800; color: var(--red); }
+  .hl-meta { margin-top: 6px; font-size: 12px; color: #334155; }
+  .date-tabs { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .tab {
+    padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line);
+    background: #fff; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer;
+  }
+  .tab.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .feed {
+    background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 78px 82px 175px 1fr 78px;
+    gap: 10px; align-items: center;
+    padding: 11px 14px; border-bottom: 1px solid #F1F5F9;
+    font-size: 13px;
+  }
+  .row:last-child { border-bottom: none; }
+  .row.pass { background: #F0FDF4; }
+  .tm { font-weight: 700; color: #475569; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+  .badge {
+    display: inline-block; text-align: center; padding: 3px 8px; border-radius: 999px;
+    font-size: 11px; font-weight: 800;
+  }
+  .badge.pass { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+  .badge.filt { background: #F1F5F9; color: #64748B; border: 1px solid #E2E8F0; }
+  .stk-name { font-weight: 800; font-size: 14px; }
+  .stk-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+  .mkt-pill {
+    font-size: 10px; font-weight: 800; padding: 1px 5px; border-radius: 5px; margin-left: 4px;
+    background: #EFF6FF; color: #1D4ED8;
+  }
+  .mkt-pill.ks { background: #FEF3C7; color: #92400E; }
+  .rsn-main { font-weight: 700; color: #1E293B; font-size: 12.5px; }
+  .rsn-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+  .up { color: var(--red); font-weight: 800; }
+  .dn { color: var(--blue); font-weight: 800; }
+  @media (max-width: 760px) {
+    .row { grid-template-columns: 64px 72px 1fr 68px; }
+    .rsn-col { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-top">
+      <div class="title-row">
+        <span class="title">🔬 한국장 분석 전광판</span>
+        <span class="ver-pill">v1 LIVE</span>
+        <span class="live-pill" id="statusPill">● 실시간 감시 대기</span>
+      </div>
+      <div class="btn-group">
+        <button class="btn" onclick="downloadCsv()">📥 영웅문 CSV 다운</button>
+        <button class="btn btn-primary" onclick="loadState(true)">🔄 새로고침</button>
+      </div>
+    </div>
+    <div class="strat-bar">
+      <span>🔥 <b>한국판 A공식 연구</b>: 돈이 몰리는건가~(시총 5,000억↓·+5%↑·1분 5억↑) → <b>100일 바닥(+15%↓)</b> · <b>전일 20일 최고거래량(5배↑)</b> · <b>양봉/도지 매집봉</b> · <b>시장경보 제외</b></span>
+      <span style="color:#1D4ED8; font-weight:700;">09:00~15:20 KST 실시간 분석 전용 (매수 OFF)</span>
+    </div>
+    <div class="meta-row">
+      <span id="statusText">상태 불러오는 중...</span>
+      <span id="updatedText">마지막 수신: -</span>
+    </div>
+  </div>
+
+  <div class="sec-head">
+    <span class="sec-title">🏆 한국판 A공식 핵심 통과 종목</span>
+    <span id="passCount" style="font-size:12.5px; color:#059669; font-weight:800;">0건</span>
+  </div>
+  <div class="hl-strip" id="hlStrip">
+    <div class="hl-empty">오늘 한국판 A공식(100일 바닥 +15%↓ · 전일 20일 최고거래량 5배↑ · 양봉/도지) 통과 종목만 여기에 표시됩니다.</div>
+  </div>
+
+  <div class="sec-head">
+    <span class="sec-title">📡 '돈이 몰리는건가~' 실시간 포착 전체 기록</span>
+    <div class="date-tabs" id="dateTabs"></div>
+  </div>
+  <div class="feed" id="feedBox">
+    <div class="hl-empty" style="border:none;">포착 기록을 불러오는 중입니다...</div>
+  </div>
+</div>
+
+<script>
+const STATE_URL = "https://raw.githubusercontent.com/simikai1024-hue/stock-board/main/kr_lab_state.json";
+let G_VERDICTS = [];
+let G_SELECTED_DATE = "";
+
+function fmtPx(n) {
+  const v = Number(n || 0);
+  return v > 0 ? v.toLocaleString("ko-KR") + "원" : "-";
+}
+function fmtChg(r) {
+  const v = Number(r || 0);
+  const cls = v >= 0 ? "up" : "dn";
+  const sign = v > 0 ? "+" : "";
+  return `<span class="${cls}">${sign}${v.toFixed(2)}%</span>`;
+}
+function fmtShortDate(d) {
+  if (!d || d.length < 10) return d || "";
+  return `${d.slice(5,7)}/${d.slice(8,10)}`;
+}
+
+function downloadCsv() {
+  const list = G_VERDICTS.filter(v => !G_SELECTED_DATE || v.trade_date === G_SELECTED_DATE);
+  const seen = new Set();
+  const codes = [];
+  [...list].reverse().forEach(v => {
+    if (v.symbol && !seen.has(v.symbol)) {
+      seen.add(v.symbol);
+      codes.push(v.symbol);
+    }
+  });
+  if (!codes.length) {
+    alert("다운로드할 포착 종목이 아직 없습니다.");
+    return;
+  }
+  const csv = "\uFEFF" + codes.join("\n") + "\n";
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `${G_SELECTED_DATE || "kr_lab"}_한국분석전광판.csv`;
+  a.click();
+}
+
+function render() {
+  const dates = [...new Set(G_VERDICTS.map(v => v.trade_date).filter(Boolean))].sort().reverse();
+  if (!G_SELECTED_DATE || (dates.length && !dates.includes(G_SELECTED_DATE))) {
+    G_SELECTED_DATE = dates[0] || "";
+  }
+  const tabsEl = document.getElementById("dateTabs");
+  tabsEl.innerHTML = dates.map(d => {
+    const cnt = G_VERDICTS.filter(v => v.trade_date === d).length;
+    return `<button class="tab ${d === G_SELECTED_DATE ? "active" : ""}" onclick="selectDate('${d}')">${fmtShortDate(d)} (${cnt})</button>`;
+  }).join("");
+
+  const dayList = G_VERDICTS.filter(v => !G_SELECTED_DATE || v.trade_date === G_SELECTED_DATE);
+  const passList = dayList.filter(v => v.verdict === "PASS");
+
+  document.getElementById("passCount").textContent = `${passList.length}건 / 전체 ${dayList.length}건`;
+
+  const hlEl = document.getElementById("hlStrip");
+  if (!passList.length) {
+    hlEl.innerHTML = `<div class="hl-empty">${G_SELECTED_DATE ? fmtShortDate(G_SELECTED_DATE) + " 기준 " : ""}한국판 A공식(100일 바닥 +15%↓ · 전일 20일 최고거래량 5배↑ · 양봉/도지) 통과 종목이 아직 없습니다. (전체 포착 ${dayList.length}건은 하단 리스트 참고)</div>`;
+  } else {
+    hlEl.innerHTML = passList.map(v => `
+      <div class="hl-card">
+        <div class="hl-top">
+          <div class="hl-name">${v.name} <span style="font-size:12px;color:#64748B;">${v.symbol}</span></div>
+          <div class="hl-price">${fmtPx(v.price)} (${fmtChg(v.flu_rt)})</div>
+        </div>
+        <div class="hl-meta">
+          ⏰ ${v.time_kst} · 바닥 +${v.abv100 ?? "-"}% · 전일거래 <b>${v.vrat ?? "-"}x</b> (${v.t1_candle || ""}) · ${v.mcap_str || ""}
+        </div>
+        <div style="margin-top:8px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11.5px; color:#047857; font-weight:700;">🔥 A공식 통과</span>
+          <a class="btn" style="padding:3px 9px; font-size:11.5px;" target="_blank" href="https://finance.naver.com/item/main.naver?code=${v.symbol}">📈 차트</a>
+        </div>
+      </div>
+    `).join("");
+  }
+
+  const feedEl = document.getElementById("feedBox");
+  if (!dayList.length) {
+    feedEl.innerHTML = `<div class="hl-empty" style="border:none;">아직 포착된 종목이 없습니다. (09:00 장 시작 후 '돈이 몰리는건가~' 실시간 수신 시작!)</div>`;
+  } else {
+    feedEl.innerHTML = dayList.map(v => {
+      const isPass = v.verdict === "PASS";
+      const mktCls = v.market === "KOSPI" ? "ks" : "";
+      const mktLbl = v.market === "KOSPI" ? "KS" : "KQ";
+      return `
+        <div class="row ${isPass ? "pass" : ""}">
+          <div class="tm">${(v.time_kst || "").slice(0, 8)}</div>
+          <div><span class="badge ${isPass ? "pass" : "filt"}">${isPass ? "🔥 통과" : "조건미달"}</span></div>
+          <div>
+            <div class="stk-name">${v.name}<span class="mkt-pill ${mktCls}">${mktLbl}</span></div>
+            <div class="stk-sub">${v.symbol} · ${fmtPx(v.price)} ${fmtChg(v.flu_rt)} ${v.mcap_str ? "· " + v.mcap_str : ""}</div>
+          </div>
+          <div class="rsn-col">
+            <div class="rsn-main">${isPass ? "🏆 " : "⛔ "}${v.reason || ""}</div>
+            <div class="rsn-sub">바닥대비: ${v.abv100 !== null && v.abv100 !== undefined ? "+" + v.abv100 + "%" : "-"} · 전일거래: ${v.vrat ?? "-"}x (${v.rk20 ?? "-"}/20위) · 전일대금: ${v.t1_amt_uk ?? "-"}억</div>
+          </div>
+          <div style="text-align:right;">
+            <a class="btn" style="padding:4px 9px; font-size:12px;" target="_blank" href="https://finance.naver.com/item/main.naver?code=${v.symbol}">📈 차트</a>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+}
+
+function selectDate(d) {
+  G_SELECTED_DATE = d;
+  render();
+}
+
+async function loadState(manual) {
+  try {
+    const r = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    G_VERDICTS = Array.isArray(d.verdicts) ? d.verdicts : [];
+    document.getElementById("statusText").textContent = `📡 ${d.status_text || "감시 중"} (조건식: ${d.condition_name || "돈이 몰리는건가~"})`;
+    document.getElementById("updatedText").textContent = `마지막 수신: ${d.updated_at_kst || "-"}`;
+    document.getElementById("statusPill").textContent = "● 실시간 연결됨";
+    render();
+  } catch (e) {
+    document.getElementById("statusPill").textContent = "● 대기 중";
+    if (manual) console.error(e);
+  }
+}
+
+loadState(false);
+setInterval(() => loadState(false), 15000);
+</script>
+</body>
+</html>
