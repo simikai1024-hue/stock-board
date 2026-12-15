@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 23:22:22",
-  "updated_at_et": "2026-12-15 09:22:22",
-  "updated_epoch_ms": 1797344542608,
+  "updated_at_kst": "2026-12-15 23:23:02",
+  "updated_at_et": "2026-12-15 09:23:02",
+  "updated_epoch_ms": 1797344582044,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 2.4873,
     "current_price": 2.58,
     "profit_rate": 3.73,
-    "updated_kst": "23:22:22"
+    "updated_kst": "23:23:00"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797344580460_NWGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "09:23:00",
+      "time_kst": "23:23:00",
+      "symbol": "NWGL",
+      "company_name": "NWGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.6%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.6%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NWGL (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.6%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797342411867_PARA_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LICN (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796894213718_MOBX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "04:16:53",
-      "time_kst": "18:16:53",
-      "symbol": "MOBX",
-      "company_name": "MOBX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MOBX (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
