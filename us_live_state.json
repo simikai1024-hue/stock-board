@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 21:00:59",
-  "updated_at_et": "2026-12-15 07:00:59",
-  "updated_epoch_ms": 1797336059127,
+  "updated_at_kst": "2026-12-15 21:01:48",
+  "updated_at_et": "2026-12-15 07:01:48",
+  "updated_epoch_ms": 1797336108796,
   "analyzing": {
     "active": false
   },
@@ -17,22 +17,43 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 2.6788,
-    "profit_rate": 7.7,
-    "updated_kst": "21:00:58"
+    "current_price": 2.66,
+    "profit_rate": 6.94,
+    "updated_kst": "21:01:48"
   },
   "stats": {
-    "today_total": 6,
+    "today_total": 7,
     "today_nblm_count": 0,
-    "today_buy": 1,
+    "today_buy": 2,
     "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 5,
-    "total_false": 145,
+    "total_buy": 6,
+    "total_false": 144,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797336108328_AUUD_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "07:01:48",
+      "time_kst": "21:01:48",
+      "symbol": "AUUD",
+      "company_name": "AUUD",
+      "exchange": "ND",
+      "price": 2.6412,
+      "gain_pct": 91.39,
+      "mcap_m": 1.32,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.4% · 전일대비 +108.0% (VWAP $2.45↑) | 1분대금 $344K | 누적 $0.40M | 🔥 A공식 통과(100일바닥 +0.0% · 20일최고거래량 3.1x · 전일회전 49%)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: AUUD (NASDAQ) | 시총: $1.32M\n- 시가 대비: +91.39% ($1.3800 -> $2.6412)\n- 전일 종가 대비: +107.97% (전일 $1.2700)\n- 1분 거래대금: $343.8K | 누적: $0.40M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797333720023_ATPC_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIND (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($27.56M > $10.0M, 8.92M주×$3.09, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796846478200_ESLA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "15:01:18",
-      "time_kst": "05:01:18",
-      "symbol": "ESLA",
-      "company_name": "ESLA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ESLA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($17.03M > $10.0M, 38.69M주×$0.44, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3163,32 +3163,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "20:59:42",
+    "updated_at_kst": "21:01:19",
     "candidates_scanned": 6,
     "items": [
       {
-        "symbol": "ATPC",
-        "stage": "WATCH",
-        "price": 1.76,
-        "vwap": 1.76,
-        "gain_pct": 44.3,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)"
-      },
-      {
         "symbol": "PPCB",
         "stage": "WATCH",
-        "price": 2.64,
-        "vwap": 2.64,
-        "gain_pct": 36.1,
+        "price": 2.67,
+        "vwap": 2.67,
+        "gain_pct": 37.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -16.5,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +5.9% · 전일대비 +33.1% ("
+      },
+      {
+        "symbol": "ATPC",
+        "stage": "WATCH",
+        "price": 1.62,
+        "vwap": 1.62,
+        "gain_pct": 32.8,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -21.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)"
       }
     ]
   }
