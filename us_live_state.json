@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 18:00:38",
-  "updated_at_et": "2026-12-15 04:00:38",
-  "updated_epoch_ms": 1797325238893,
+  "updated_at_kst": "2026-12-15 18:00:44",
+  "updated_at_et": "2026-12-15 04:00:44",
+  "updated_epoch_ms": 1797325244252,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "18:00:37"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797325243884_RBNE_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "04:00:43",
+      "time_kst": "18:00:43",
+      "symbol": "RBNE",
+      "company_name": "RBNE",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RBNE (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797276836620_MSAI_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CETY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.56M > $10.0M, 10.41M주×$1.11, 기준:Float) · 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796845186202_PUR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-09",
-      "weekday_kr": "수",
-      "time_et": "14:39:46",
-      "time_kst": "04:39:46",
-      "symbol": "PUR",
-      "company_name": "PUR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PUR (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TARGET 2X LONG PURR ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
