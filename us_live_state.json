@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-15 23:31:40",
-  "updated_at_et": "2026-12-15 09:31:40",
-  "updated_epoch_ms": 1797345100521,
+  "updated_at_kst": "2026-12-15 23:31:58",
+  "updated_at_et": "2026-12-15 09:31:58",
+  "updated_epoch_ms": 1797345118568,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:31:40"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 2,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797345117042_CABO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-15",
+      "weekday_kr": "화",
+      "time_et": "09:31:57",
+      "time_kst": "23:31:57",
+      "symbol": "CABO",
+      "company_name": "CABO",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CABO (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797345036135_NWGL_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PDC (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796900928282_APUS_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "06:08:48",
-      "time_kst": "20:08:48",
-      "symbol": "APUS",
-      "company_name": "APUS",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: APUS (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
