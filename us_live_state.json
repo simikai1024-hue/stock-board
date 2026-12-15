@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 00:42:43",
-  "updated_at_et": "2026-12-15 10:42:43",
-  "updated_epoch_ms": 1797349363500,
+  "updated_at_kst": "2026-12-16 00:43:40",
+  "updated_at_et": "2026-12-15 10:43:40",
+  "updated_epoch_ms": 1797349420453,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "PPCB",
     "holding_qty": 56,
     "avg_price": 2.4873,
-    "current_price": 3.055,
-    "profit_rate": 22.82,
-    "updated_kst": "00:42:43"
+    "current_price": 3.09,
+    "profit_rate": 24.23,
+    "updated_kst": "00:43:40"
   },
   "stats": {
     "today_total": 26,
@@ -3165,17 +3165,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:41:05",
+    "updated_at_kst": "00:42:44",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.2843,
-        "vwap": 0.2215,
-        "gain_pct": 242.9,
-        "vs_vwap_pct": 28.3,
-        "from_high_pct": -3.9,
+        "price": 0.2855,
+        "vwap": 0.2221,
+        "gain_pct": 244.4,
+        "vs_vwap_pct": 28.5,
+        "from_high_pct": -3.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시"
@@ -3183,14 +3183,26 @@
       {
         "symbol": "KYNB",
         "stage": "HOT",
-        "price": 2.5451,
-        "vwap": 2.4167,
-        "gain_pct": 57.1,
-        "vs_vwap_pct": 5.3,
-        "from_high_pct": -7.8,
+        "price": 2.54,
+        "vwap": 2.4233,
+        "gain_pct": 56.8,
+        "vs_vwap_pct": 4.8,
+        "from_high_pct": -8.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 70,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)"
+      },
+      {
+        "symbol": "YAAS",
+        "stage": "WATCH",
+        "price": 3.12,
+        "vwap": 2.8737,
+        "gain_pct": 31.6,
+        "vs_vwap_pct": 8.6,
+        "from_high_pct": -11.6,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전"
       }
     ]
   }
