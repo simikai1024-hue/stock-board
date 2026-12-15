@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-15",
-  "updated_at_kst": "2026-12-16 04:28:46",
-  "updated_at_et": "2026-12-15 14:28:46",
-  "updated_epoch_ms": 1797362926062,
+  "updated_at_kst": "2026-12-16 04:29:50",
+  "updated_at_et": "2026-12-15 14:29:50",
+  "updated_epoch_ms": 1797362990484,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:28:44"
+    "updated_kst": "04:29:50"
   },
   "stats": {
     "today_total": 28,
@@ -3176,7 +3176,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:27:00",
+    "updated_at_kst": "04:28:46",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3192,28 +3192,40 @@
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가"
       },
       {
+        "symbol": "KYNB",
+        "stage": "HOT",
+        "price": 2.69,
+        "vwap": 2.4842,
+        "gain_pct": 66.0,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -7.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)"
+      },
+      {
         "symbol": "YAAS",
         "stage": "HOT",
-        "price": 4.0,
-        "vwap": 3.2803,
-        "gain_pct": 68.8,
-        "vs_vwap_pct": 21.9,
-        "from_high_pct": -19.2,
+        "price": 3.8804,
+        "vwap": 3.2815,
+        "gain_pct": 63.7,
+        "vs_vwap_pct": 18.3,
+        "from_high_pct": -21.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전"
       },
       {
-        "symbol": "KYNB",
-        "stage": "HOT",
-        "price": 2.7,
-        "vwap": 2.4837,
-        "gain_pct": 66.7,
-        "vs_vwap_pct": 8.7,
-        "from_high_pct": -6.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)"
+        "symbol": "ATPC",
+        "stage": "WATCH",
+        "price": 1.6312,
+        "vwap": 1.6061,
+        "gain_pct": 40.6,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -20.4,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 43,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.9% ≥ +30% · 현재 $1.570 <= 시가"
       }
     ]
   }
