@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 21:13:42",
-  "updated_at_et": "2026-12-16 07:13:42",
-  "updated_epoch_ms": 1797423222893,
+  "updated_at_kst": "2026-12-16 21:14:47",
+  "updated_at_et": "2026-12-16 07:14:47",
+  "updated_epoch_ms": 1797423287405,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:13:42"
+    "updated_kst": "21:14:47"
   },
   "stats": {
     "today_total": 7,
@@ -3176,32 +3176,20 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:11:59",
+    "updated_at_kst": "21:13:43",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.2471,
-        "vwap": 0.2471,
-        "gain_pct": 198.1,
+        "price": 0.2463,
+        "vwap": 0.2463,
+        "gain_pct": 197.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.0,
+        "from_high_pct": -14.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:F"
-      },
-      {
-        "symbol": "HCAI",
-        "stage": "HOT",
-        "price": 3.9295,
-        "vwap": 3.9295,
-        "gain_pct": 55.9,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)"
       },
       {
         "symbol": "NXL",
@@ -3214,6 +3202,30 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 5,046,300 <= 전전일 9,525,600 · 100"
+      },
+      {
+        "symbol": "HCAI",
+        "stage": "HOT",
+        "price": 3.8802,
+        "vwap": 3.8802,
+        "gain_pct": 54.0,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -20.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)"
+      },
+      {
+        "symbol": "LIDR",
+        "stage": "WATCH",
+        "price": 0.87,
+        "vwap": 0.87,
+        "gain_pct": 34.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -12.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($33.27M > $10.0M, 41.58M주×$0.80, 기준:Fl"
       }
     ]
   }
