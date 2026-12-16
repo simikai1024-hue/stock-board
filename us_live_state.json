@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 23:58:51",
-  "updated_at_et": "2026-12-16 09:58:51",
-  "updated_epoch_ms": 1797433131566,
+  "updated_at_kst": "2026-12-16 23:59:52",
+  "updated_at_et": "2026-12-16 09:59:52",
+  "updated_epoch_ms": 1797433192904,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:58:51"
+    "updated_kst": "23:59:52"
   },
   "stats": {
     "today_total": 16,
@@ -3175,8 +3175,33 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:57:15",
-    "candidates_scanned": 12,
-    "items": []
+    "updated_at_kst": "23:58:52",
+    "candidates_scanned": 13,
+    "items": [
+      {
+        "symbol": "FAMI",
+        "stage": "HOT",
+        "price": 0.3431,
+        "vwap": 0.2874,
+        "gain_pct": 54.4,
+        "vs_vwap_pct": 19.4,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 ·"
+      },
+      {
+        "symbol": "SEGG",
+        "stage": "WATCH",
+        "price": 0.7759,
+        "vwap": 0.6901,
+        "gain_pct": 54.9,
+        "vs_vwap_pct": 12.4,
+        "from_high_pct": -0.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 75,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +4.4%)"
+      }
+    ]
   }
 }
