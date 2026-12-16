@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 00:24:45",
-  "updated_at_et": "2026-12-16 10:24:45",
-  "updated_epoch_ms": 1797434685627,
+  "updated_at_kst": "2026-12-17 00:25:41",
+  "updated_at_et": "2026-12-16 10:25:41",
+  "updated_epoch_ms": 1797434741600,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:24:44"
+    "updated_kst": "00:25:40"
   },
   "stats": {
     "today_total": 17,
@@ -3174,8 +3174,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:23:43",
-    "candidates_scanned": 13,
-    "items": []
+    "updated_at_kst": "00:25:23",
+    "candidates_scanned": 14,
+    "items": [
+      {
+        "symbol": "GGR",
+        "stage": "WATCH",
+        "price": 1.6516,
+        "vwap": 1.688,
+        "gain_pct": 35.4,
+        "vs_vwap_pct": -2.2,
+        "from_high_pct": -17.0,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 60,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($34.30M > $10.0M, 20.07M주×$1.71, 기준:Sh"
+      }
+    ]
   }
 }
