@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 23:33:13",
-  "updated_at_et": "2026-12-16 09:33:13",
-  "updated_epoch_ms": 1797431593966,
+  "updated_at_kst": "2026-12-16 23:34:11",
+  "updated_at_et": "2026-12-16 09:34:11",
+  "updated_epoch_ms": 1797431651608,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:33:12"
+    "updated_kst": "23:34:11"
   },
   "stats": {
     "today_total": 11,
@@ -3175,31 +3175,43 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:32:14",
+    "updated_at_kst": "23:33:32",
     "candidates_scanned": 10,
     "items": [
       {
         "symbol": "OLB",
         "stage": "HOT",
-        "price": 0.27,
-        "vwap": 0.2721,
-        "gain_pct": 115.2,
-        "vs_vwap_pct": -0.8,
-        "from_high_pct": -8.1,
+        "price": 0.2768,
+        "vwap": 0.2722,
+        "gain_pct": 120.6,
+        "vs_vwap_pct": 1.7,
+        "from_high_pct": -5.8,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.5%)"
       },
       {
+        "symbol": "NXL",
+        "stage": "WATCH",
+        "price": 2.0999,
+        "vwap": 1.9776,
+        "gain_pct": 33.8,
+        "vs_vwap_pct": 6.2,
+        "from_high_pct": -27.3,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 5,046,300 <= 전전일 9,525,600 · 100"
+      },
+      {
         "symbol": "HCAI",
         "stage": "WATCH",
-        "price": 3.85,
-        "vwap": 3.9141,
-        "gain_pct": 55.9,
-        "vs_vwap_pct": -1.6,
-        "from_high_pct": -20.9,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
+        "price": 3.86,
+        "vwap": 3.9134,
+        "gain_pct": 56.3,
+        "vs_vwap_pct": -1.4,
+        "from_high_pct": -20.7,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가"
       }
     ]
