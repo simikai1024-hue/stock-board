@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 23:55:31",
-  "updated_at_et": "2026-12-16 09:55:31",
-  "updated_epoch_ms": 1797432931075,
+  "updated_at_kst": "2026-12-16 23:56:31",
+  "updated_at_et": "2026-12-16 09:56:31",
+  "updated_epoch_ms": 1797432991687,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:55:30"
+    "updated_kst": "23:56:31"
   },
   "stats": {
     "today_total": 15,
@@ -3175,8 +3175,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:53:47",
+    "updated_at_kst": "23:55:32",
     "candidates_scanned": 12,
-    "items": []
+    "items": [
+      {
+        "symbol": "SEGG",
+        "stage": "WATCH",
+        "price": 0.6728,
+        "vwap": 0.6939,
+        "gain_pct": 34.3,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -13.7,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 76,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +4.4%)"
+      }
+    ]
   }
 }
