@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 02:38:46",
-  "updated_at_et": "2026-12-16 12:38:46",
-  "updated_epoch_ms": 1797442726411,
+  "updated_at_kst": "2026-12-17 02:39:48",
+  "updated_at_et": "2026-12-16 12:39:48",
+  "updated_epoch_ms": 1797442788894,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:38:44"
+    "updated_kst": "02:39:47"
   },
   "stats": {
     "today_total": 18,
@@ -3174,20 +3174,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:37:00",
+    "updated_at_kst": "02:38:46",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "WATCH",
-        "price": 0.2889,
+        "price": 0.2884,
         "vwap": 0.2627,
-        "gain_pct": 36.2,
-        "vs_vwap_pct": 10.0,
-        "from_high_pct": -6.8,
+        "gain_pct": 35.9,
+        "vs_vwap_pct": 9.8,
+        "from_high_pct": -7.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:F"
+      },
+      {
+        "symbol": "LIDR",
+        "stage": "WATCH",
+        "price": 1.1601,
+        "vwap": 1.1489,
+        "gain_pct": 97.9,
+        "vs_vwap_pct": 1.0,
+        "from_high_pct": -20.0,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가"
+      },
+      {
+        "symbol": "SKIL",
+        "stage": "WATCH",
+        "price": 3.0201,
+        "vwap": 2.7887,
+        "gain_pct": 69.7,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -7.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       }
     ]
   }
