@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 05:04:27",
-  "updated_at_et": "2026-12-16 15:04:27",
-  "updated_epoch_ms": 1797451467748,
+  "updated_at_kst": "2026-12-17 05:05:29",
+  "updated_at_et": "2026-12-16 15:05:29",
+  "updated_epoch_ms": 1797451530000,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:04:27"
+    "updated_kst": "05:05:29"
   },
   "stats": {
     "today_total": 19,
@@ -3174,17 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:02:54",
+    "updated_at_kst": "05:04:29",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SKIL",
         "stage": "HOT",
-        "price": 3.5901,
-        "vwap": 3.0472,
-        "gain_pct": 101.7,
-        "vs_vwap_pct": 17.8,
-        "from_high_pct": -10.9,
+        "price": 3.5099,
+        "vwap": 3.0495,
+        "gain_pct": 97.2,
+        "vs_vwap_pct": 15.1,
+        "from_high_pct": -12.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3192,11 +3192,11 @@
       {
         "symbol": "AMOD",
         "stage": "HOT",
-        "price": 0.078,
-        "vwap": 0.045,
-        "gain_pct": 71.8,
-        "vs_vwap_pct": 73.2,
-        "from_high_pct": -6.6,
+        "price": 0.0807,
+        "vwap": 0.0454,
+        "gain_pct": 77.8,
+        "vs_vwap_pct": 77.6,
+        "from_high_pct": -3.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +32.4% ≥ +30% · 현재 $0.054 <= 시가"
@@ -3204,14 +3204,26 @@
       {
         "symbol": "SEGG",
         "stage": "WATCH",
-        "price": 0.7351,
+        "price": 0.7512,
         "vwap": 0.7414,
-        "gain_pct": 46.7,
-        "vs_vwap_pct": -0.9,
-        "from_high_pct": -23.4,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 43,
+        "gain_pct": 49.9,
+        "vs_vwap_pct": 1.3,
+        "from_high_pct": -21.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 53,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +4.4%)"
+      },
+      {
+        "symbol": "CSAI",
+        "stage": "WATCH",
+        "price": 0.8572,
+        "vwap": 0.8072,
+        "gain_pct": 124.4,
+        "vs_vwap_pct": 6.2,
+        "from_high_pct": -10.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)"
       }
     ]
   }
