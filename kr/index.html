@@ -2898,10 +2898,11 @@ if ('serviceWorker' in navigator) {
       ]);
       if (rLive && rLive.ok) {
         const ld = await rLive.json();
-        const hist = Array.isArray(ld.history) ? ld.history : [];
-        const v3Trades = hist.filter(h => {
-          const txt = `${h.ammo || ""} ${h.note || ""} ${h.reason || ""}`;
-          return (h.action === "SELL" || h.type === "SELL") && (txt.includes("분석랩") || txt.includes("바닥점화"));
+        const rows = Array.isArray((ld.intraday_ledger || {}).rows) ? ld.intraday_ledger.rows : [];
+        const v3Trades = rows.filter(r => {
+          const txt = `${r.reason || ""} ${r.sell_summary || ""} ${r.note || ""}`;
+          const isV3 = txt.includes("바닥점화") || (txt.includes("분석랩") && !txt.includes("기존보유"));
+          return isV3 && (r.status === "WIN" || r.status === "LOSS" || typeof r.pnl_krw === "number");
         });
         const totPnl = v3Trades.reduce((s, x) => s + Number(x.pnl_krw || 0), 0);
         const wins = v3Trades.filter(x => Number(x.pnl_krw || 0) > 0).length;
