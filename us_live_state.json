@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 01:50:59",
-  "updated_at_et": "2026-12-16 11:50:59",
-  "updated_epoch_ms": 1797439859844,
+  "updated_at_kst": "2026-12-17 01:52:02",
+  "updated_at_et": "2026-12-16 11:52:02",
+  "updated_epoch_ms": 1797439922594,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:50:59"
+    "updated_kst": "01:52:01"
   },
   "stats": {
     "today_total": 18,
@@ -3174,32 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:49:15",
+    "updated_at_kst": "01:51:01",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "SKIL",
+        "stage": "HOT",
+        "price": 2.8301,
+        "vwap": 2.7797,
+        "gain_pct": 59.0,
+        "vs_vwap_pct": 1.8,
+        "from_high_pct": -13.2,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 40,
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
         "symbol": "BZAI",
         "stage": "WATCH",
-        "price": 0.2927,
-        "vwap": 0.2605,
-        "gain_pct": 37.9,
-        "vs_vwap_pct": 12.3,
-        "from_high_pct": -5.6,
+        "price": 0.2934,
+        "vwap": 0.2606,
+        "gain_pct": 38.3,
+        "vs_vwap_pct": 12.6,
+        "from_high_pct": -5.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:F"
-      },
-      {
-        "symbol": "SKIL",
-        "stage": "WATCH",
-        "price": 2.845,
-        "vwap": 2.7796,
-        "gain_pct": 59.8,
-        "vs_vwap_pct": 2.4,
-        "from_high_pct": -12.7,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 37,
-        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       }
     ]
   }
