@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 00:48:04",
-  "updated_at_et": "2026-12-16 10:48:04",
-  "updated_epoch_ms": 1797436084828,
+  "updated_at_kst": "2026-12-17 00:49:04",
+  "updated_at_et": "2026-12-16 10:49:04",
+  "updated_epoch_ms": 1797436144545,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:48:04"
+    "updated_kst": "00:49:04"
   },
   "stats": {
     "today_total": 17,
@@ -3174,8 +3174,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:47:06",
+    "updated_at_kst": "00:48:46",
     "candidates_scanned": 14,
-    "items": []
+    "items": [
+      {
+        "symbol": "EVRL",
+        "stage": "WATCH",
+        "price": 0.415,
+        "vwap": 0.3598,
+        "gain_pct": 31.5,
+        "vs_vwap_pct": 15.3,
+        "from_high_pct": -8.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)"
+      }
+    ]
   }
 }
