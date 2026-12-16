@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>👑 달의검 한국장 전광판 (주도테마 · 눌림목 종가베팅)</title>
+<title>👑 달의검 한국장 전광판 (주도테마 · 시체부활 v3 스나이퍼)</title>
 <meta name="theme-color" content="#BAE6FD">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1257,7 +1257,7 @@
   <!-- 상단 상태 바 -->
   <header class="top-bar">
     <div class="brand-group">
-      <span class="brand-title">👑 한국장 전광판 (주도테마 · 눌림목 종가베팅)</span>
+      <span class="brand-title">👑 한국장 전광판 (주도테마 · 시체부활 v3 스나이퍼)</span>
       <span class="live-clock" id="kstClockLbl">--:--:-- KST</span>
       <span class="phase-pill" id="phasePill">장 상태 확인 중...</span>
     </div>
@@ -1333,85 +1333,63 @@
     </div>
   </section>
 
-  <!-- 2-B. 🎯 눌림목 2파 종가베팅 실전 현황 + 당일 후보 TOP 5 + 누적 성적표 -->
-  <section aria-labelledby="pullback-heading">
+  <!-- 2-B. 🔥 한국판 시체부활 v3 실전 스나이퍼 (장중 실시간 매수 + 분석랩 연동) -->
+  <section aria-labelledby="v3-sniper-heading">
     <div class="section-head">
       <div style="display:flex; align-items:center; gap:9px; flex-wrap:wrap;">
-        <h2 class="section-title" id="pullback-heading">🎯 눌림목 2파 종가베팅 실전 현황</h2>
-        <span class="lab-safety-pill" style="background:#ECFDF5; color:#047857; border-color:#6EE7B7;">🔥 19:20 Tradable #1 실전 매수 · 익일 +6.0% / -4.5%</span>
+        <h2 class="section-title" id="v3-sniper-heading">🔥 한국판 시체부활 v3 실전 스나이퍼</h2>
+        <span class="lab-safety-pill" style="background:#ECFDF5; color:#047857; border-color:#6EE7B7;">🎯 09:00~14:55 실전 매수 · +6.0% 익절 / -4.5% 손절 · 1승 퇴근</span>
       </div>
-      <span class="section-sub" id="pbUpdateLbl">시총 5,000억↓ · 순이익률 1%↑ · 시장경보(주의·경고·과열) 제외 · 단기과열 차단(5일≤40% · 20일선≤45%)</span>
+      <span class="section-sub" id="v3UpdateLbl">돈이 몰라는건가~ 실시간 연동 · 마지막 갱신 대기 중</span>
     </div>
 
     <div class="lab-card" style="border-style:solid; border-color:#10B981;">
-      <!-- 1) 누적 KPI 요약 3칸 -->
+      <!-- 1) v3 핵심 KPI 3칸 -->
       <div class="lab-kpi-strip">
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">💰 눌림목 누적 실현손익</div>
-          <div class="lab-kpi-val" id="pbCumPnl">+0원</div>
+          <div class="lab-kpi-lbl">🔥 오늘 시체부활 v3 통과 (매수 타깃)</div>
+          <div class="lab-kpi-val" id="v3PassCount" style="color:#059669;">0건</div>
         </div>
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">🎯 눌림목 승률 · 전적</div>
-          <div class="lab-kpi-val" id="pbWinStats">0.0% (0전 0승 0패)</div>
+          <div class="lab-kpi-lbl">📡 오늘 1차 포착 / 필터 차단</div>
+          <div class="lab-kpi-val" id="v3TotalCount">0건 (차단 0건)</div>
         </div>
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">⚙️ 실전 매매 공식 (4중 방패)</div>
-          <div class="lab-kpi-rule">순이익률 1%↑ · 시장경보 제외 · 단기과열 차단(5일≤40%·20MA≤45%) → 19:20 Tradable #1 매수 · 익일 +6.0% / -4.5%</div>
+          <div class="lab-kpi-lbl">⚙️ 실전 매매 공식 (8중 방패)</div>
+          <div class="lab-kpi-rule">시총 1,500억↓ · 전일종가 100일고점 -20%↓ · 전일 5억↓ 양봉 · 시가갭 +5%↓ · 오늘 20일 최고거래량 돌파 · +18%↓</div>
         </div>
       </div>
 
-      <!-- 2) 실전 보유 현황 배너 -->
-      <div class="lab-live-box" id="pbHoldingBox" style="margin-block-end:12px;">
+      <!-- 2) 실시간 상태 배너 + 분석랩 바로가기 -->
+      <div class="lab-live-box" style="margin-block-end:12px;">
         <div>
-          <div class="lab-status-tag" id="pbHoldingTag">🕒 눌림목 실전 포지션 불러오는 중...</div>
-          <div style="font-size:16px; font-weight:900; color:var(--text-main);" id="pbHoldingMain">데이터 수신 대기 중</div>
-          <div style="font-size:12.5px; font-weight:700; color:var(--text-muted); margin-top:4px;" id="pbHoldingSub">매일 19:20 애프터마켓 Tradable #1 (거래가능 최고순위) 자동 매수</div>
+          <div class="lab-status-tag" id="v3StatusTag">🔬 시체부활 v3 실시간 감시 중</div>
+          <div style="font-size:15.5px; font-weight:900; color:var(--text-main);" id="v3StatusMain">돈이 몰라는건가~ 6중+2중 통과 종목 즉시 매수 대기 중</div>
+          <div style="font-size:12.5px; font-weight:700; color:var(--text-muted); margin-top:4px;" id="v3StatusSub">체결 즉시 KRX +6.0% 지정가 매복 익절 · -4.5% 하드 손절 · 당일 1회 익절 성공 시 즉시 퇴근</div>
         </div>
-        <div id="pbHoldingAction"></div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <a href="../kr-lab/" style="display:inline-flex; align-items:center; gap:5px; padding:8px 13px; border-radius:10px; background:#2563EB; color:#FFFFFF; font-size:12.5px; font-weight:800; text-decoration:none; white-space:nowrap;">🔬 분석랩 전체 보기 →</a>
+        </div>
       </div>
 
-      <!-- 3) 당일 눌림목 후보 TOP 5 -->
-      <div style="margin-block-end:14px;">
+      <!-- 3) 오늘 시체부활 v3 조건 통과 종목 (PASS만 표시) -->
+      <div>
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
-          <div style="font-size:14px; font-weight:900; color:#0F172A;">📋 당일 눌림목 후보 TOP 5 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(거래가능 1순위 자동 매수 · 클릭 시 코드 복사)</span></div>
-          <span style="font-size:12px; font-weight:700; color:#0369A1;" id="pbScanDateLbl">스캔 대기 중</span>
+          <div style="font-size:14px; font-weight:900; color:#0F172A;">🏆 오늘 시체부활 v3 조건 통과 종목 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(통과 즉시 자동 매수 · 클릭 시 코드 복사)</span></div>
+          <span style="font-size:12px; font-weight:700; color:#059669;" id="v3PassDateLbl">실시간 감시 중</span>
         </div>
-        <div id="pbTop5List" style="display:flex; flex-direction:column; gap:7px;">
-          <div style="padding:12px; font-size:13px; color:var(--text-muted); background:#F8FAFC; border-radius:10px; border:1px solid #E2E8F0;">당일 눌림목 후보 TOP 5를 불러오는 중입니다...</div>
+        <div id="v3PassList" style="display:flex; flex-direction:column; gap:7px;">
+          <div style="padding:12px; font-size:13px; color:var(--text-muted); background:#F8FAFC; border-radius:10px; border:1px solid #E2E8F0;">오늘 시체부활 v3 조건 통과 종목을 기다리는 중입니다...</div>
         </div>
       </div>
-
-      <!-- 4) 눌림목 종가베팅 전용 누적 성적표 (클릭 시 접기/펼치기) -->
-      <details class="lab-hist-details" id="pbLedgerDetails">
-        <summary><span id="pbLedgerSummaryLbl">🏆 눌림목 종가베팅 누적 성적표 보기 (0건)</span></summary>
-        <div tabindex="0" role="region" aria-label="눌림목 종가베팅 누적 성적표" class="table-wrapper" style="box-shadow:none; margin-top:8px;">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">종목</th>
-                <th scope="col">매수 → 청산</th>
-                <th scope="col">매수가 → 매도가(목표)</th>
-                <th scope="col">확정 손익</th>
-                <th scope="col">상태</th>
-              </tr>
-            </thead>
-            <tbody id="pbLedgerBody">
-              <tr>
-                <th scope="row">-</th>
-                <td colspan="4">눌림목 체결 기록을 불러오는 중입니다...</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </details>
     </div>
   </section>
 
-  <!-- 3. 한국장 2모작 누적 성적 & 실전 체결 내역 -->
+  <!-- 3. 한국장 실전 누적 성적 & 체결 내역 -->
   <section aria-labelledby="ledger-heading">
     <div class="section-head">
-      <h2 class="section-title" id="ledger-heading">📊 한국장 전체 종가베팅 누적 성적표</h2>
-      <span class="section-sub">실계좌 종가베팅 전체 통합 기록 · 행 클릭 시 코드 복사</span>
+      <h2 class="section-title" id="ledger-heading">📊 한국장 실전 누적 성적표</h2>
+      <span class="section-sub">실계좌 전체 통합 기록 · 행 클릭 시 코드 복사</span>
     </div>
 
     <div class="kpi-row">
@@ -2907,6 +2885,61 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
   });
 }
+</script>
+<script>
+(function(){
+  const LAB_URL = "https://raw.githubusercontent.com/simikai1024-hue/stock-board/main/kr_lab_state.json";
+  function copyCode(c, nm) {
+    if (navigator.clipboard && c) navigator.clipboard.writeText(c).catch(()=>{});
+  }
+  async function loadKrLabV3Widget() {
+    try {
+      const r = await fetch(LAB_URL + "?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      const today = d.today_kst || "";
+      const all = Array.isArray(d.verdicts) ? d.verdicts : [];
+      const todayList = today ? all.filter(v => v.trade_date === today) : all;
+      const passList = todayList.filter(v => v.verdict === "PASS");
+      const filtCnt = todayList.length - passList.length;
+
+      const elUpd = document.getElementById("v3UpdateLbl");
+      if (elUpd) elUpd.textContent = `마지막 수신: ${d.updated_at_kst || "-"} · ${d.status_text || "실시간 감시 중"}`;
+      const elPassCnt = document.getElementById("v3PassCount");
+      if (elPassCnt) elPassCnt.textContent = `${passList.length}건`;
+      const elTotCnt = document.getElementById("v3TotalCount");
+      if (elTotCnt) elTotCnt.textContent = `${todayList.length}건 (차단 ${filtCnt}건)`;
+      const elDateLbl = document.getElementById("v3PassDateLbl");
+      if (elDateLbl) elDateLbl.textContent = today ? `${today} 기준` : "실시간 감시 중";
+
+      const passBox = document.getElementById("v3PassList");
+      if (passBox) {
+        if (!passList.length) {
+          passBox.innerHTML = `<div style="padding:12px; font-size:13px; color:#64748B; background:#F8FAFC; border-radius:10px; border:1px dashed #CBD5E1;">오늘 아직 시체부활 v3 조건 통과 종목이 없습니다. (잡주 ${filtCnt}건 안전 차단 중)</div>`;
+        } else {
+          passBox.innerHTML = passList.map(v => {
+            const flu = Number(v.flu_rt || 0);
+            const sign = flu > 0 ? "+" : "";
+            return `<div onclick="navigator.clipboard && navigator.clipboard.writeText('${v.symbol}')" style="cursor:pointer; padding:11px 14px; border-radius:11px; background:#ECFDF5; border:1.5px solid #34D399; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+              <div>
+                <span style="font-size:12px; font-weight:800; color:#047857;">🔥 ${v.time_kst || ""}</span>
+                <span style="font-size:15px; font-weight:900; color:#065F46; margin-left:6px;">${v.name}</span>
+                <span style="font-size:12px; color:#475569; margin-left:4px;">(${v.symbol}${v.mcap_str ? " · " + v.mcap_str : ""})</span>
+                <div style="font-size:12px; color:#334155; margin-top:3px;">${v.reason || ""}</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:15px; font-weight:900; color:#DC2626;">${Number(v.price || 0).toLocaleString("ko-KR")}원</div>
+                <div style="font-size:12.5px; font-weight:800; color:#DC2626;">${sign}${flu.toFixed(2)}%</div>
+              </div>
+            </div>`;
+          }).join("");
+        }
+      }
+    } catch (e) {}
+  }
+  loadKrLabV3Widget();
+  setInterval(loadKrLabV3Widget, 15000);
+})();
 </script>
 </body>
 </html>
