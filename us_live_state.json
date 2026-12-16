@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 17:59:45",
-  "updated_at_et": "2026-12-16 03:59:45",
-  "updated_epoch_ms": 1797411585775,
+  "updated_at_kst": "2026-12-16 18:00:23",
+  "updated_at_et": "2026-12-16 04:00:23",
+  "updated_epoch_ms": 1797411623818,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "17:59:44"
+    "updated_kst": "18:00:06"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797411622135_BZAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-16",
+      "weekday_kr": "수",
+      "time_et": "04:00:22",
+      "time_kst": "18:00:22",
+      "symbol": "BZAI",
+      "company_name": "BZAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BZAI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797352384055_SRTM_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
       "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796910440429_ICCM_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "08:47:20",
-      "time_kst": "22:47:20",
-      "symbol": "ICCM",
-      "company_name": "ICCM",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ICCM (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.3% · 28/100위) · 🏛️ 당일 SEC 공시 확인(6-K @ 08:45 ET · 14일 유증 0건)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
