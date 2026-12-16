@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 02:16:29",
-  "updated_at_et": "2026-12-16 12:16:29",
-  "updated_epoch_ms": 1797441389286,
+  "updated_at_kst": "2026-12-17 02:17:29",
+  "updated_at_et": "2026-12-16 12:17:29",
+  "updated_epoch_ms": 1797441449002,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:16:27"
+    "updated_kst": "02:17:27"
   },
   "stats": {
     "today_total": 18,
@@ -3174,20 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:15:07",
+    "updated_at_kst": "02:16:48",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CSAI",
         "stage": "HOT",
-        "price": 0.882,
-        "vwap": 0.8125,
-        "gain_pct": 130.9,
-        "vs_vwap_pct": 8.5,
-        "from_high_pct": -8.0,
+        "price": 0.8713,
+        "vwap": 0.8128,
+        "gain_pct": 128.1,
+        "vs_vwap_pct": 7.2,
+        "from_high_pct": -9.1,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)"
+      },
+      {
+        "symbol": "BZAI",
+        "stage": "WATCH",
+        "price": 0.2784,
+        "vwap": 0.2618,
+        "gain_pct": 31.2,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -10.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:F"
       }
     ]
   }
