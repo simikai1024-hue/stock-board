@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 00:50:07",
-  "updated_at_et": "2026-12-16 10:50:07",
-  "updated_epoch_ms": 1797436207567,
+  "updated_at_kst": "2026-12-17 00:51:05",
+  "updated_at_et": "2026-12-16 10:51:05",
+  "updated_epoch_ms": 1797436265870,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:50:06"
+    "updated_kst": "00:51:04"
   },
   "stats": {
     "today_total": 17,
@@ -3174,20 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:48:46",
+    "updated_at_kst": "00:50:25",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "EVRL",
         "stage": "WATCH",
-        "price": 0.415,
-        "vwap": 0.3598,
-        "gain_pct": 31.5,
-        "vs_vwap_pct": 15.3,
-        "from_high_pct": -8.4,
+        "price": 0.4127,
+        "vwap": 0.3603,
+        "gain_pct": 30.8,
+        "vs_vwap_pct": 14.5,
+        "from_high_pct": -8.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)"
+      },
+      {
+        "symbol": "HCAI",
+        "stage": "WATCH",
+        "price": 4.0539,
+        "vwap": 3.9003,
+        "gain_pct": 64.1,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -16.8,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가"
       }
     ]
   }
