@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 21:15:50",
-  "updated_at_et": "2026-12-16 07:15:50",
-  "updated_epoch_ms": 1797423350877,
+  "updated_at_kst": "2026-12-16 21:16:17",
+  "updated_at_et": "2026-12-16 07:16:17",
+  "updated_epoch_ms": 1797423377856,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:15:50"
+    "updated_kst": "21:16:12"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797423377485_HCAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-16",
+      "weekday_kr": "수",
+      "time_et": "07:16:17",
+      "time_kst": "21:16:17",
+      "symbol": "HCAI",
+      "company_name": "HCAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797422747809_LIDR_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NCT (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796919830368_YDKG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "11:23:50",
-      "time_kst": "01:23:50",
-      "symbol": "YDKG",
-      "company_name": "YDKG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YDKG (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
