@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 05:27:22",
-  "updated_at_et": "2026-12-16 15:27:22",
-  "updated_epoch_ms": 1797452842044,
+  "updated_at_kst": "2026-12-17 05:28:25",
+  "updated_at_et": "2026-12-16 15:28:25",
+  "updated_epoch_ms": 1797452905161,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:27:21"
+    "updated_kst": "05:28:23"
   },
   "stats": {
     "today_total": 19,
@@ -3174,29 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:26:20",
+    "updated_at_kst": "05:27:54",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "CSAI",
-        "stage": "HOT",
-        "price": 0.8108,
-        "vwap": 0.8079,
-        "gain_pct": 112.2,
-        "vs_vwap_pct": 0.4,
-        "from_high_pct": -15.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)"
-      },
-      {
         "symbol": "AMOD",
         "stage": "HOT",
-        "price": 0.0913,
-        "vwap": 0.0518,
-        "gain_pct": 101.1,
-        "vs_vwap_pct": 76.2,
-        "from_high_pct": -3.5,
+        "price": 0.092,
+        "vwap": 0.052,
+        "gain_pct": 102.6,
+        "vs_vwap_pct": 76.8,
+        "from_high_pct": -2.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +32.4% ≥ +30% · 현재 $0.054 <= 시가"
@@ -3204,14 +3192,26 @@
       {
         "symbol": "SKIL",
         "stage": "HOT",
-        "price": 3.52,
-        "vwap": 3.0646,
-        "gain_pct": 97.8,
-        "vs_vwap_pct": 14.9,
-        "from_high_pct": -12.7,
+        "price": 3.53,
+        "vwap": 3.0653,
+        "gain_pct": 98.3,
+        "vs_vwap_pct": 15.2,
+        "from_high_pct": -12.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "CSAI",
+        "stage": "HOT",
+        "price": 0.806,
+        "vwap": 0.8079,
+        "gain_pct": 111.0,
+        "vs_vwap_pct": -0.2,
+        "from_high_pct": -15.9,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)"
       }
     ]
   }
