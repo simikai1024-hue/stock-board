@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 23:52:50",
-  "updated_at_et": "2026-12-16 09:52:50",
-  "updated_epoch_ms": 1797432770122,
+  "updated_at_kst": "2026-12-16 23:53:48",
+  "updated_at_et": "2026-12-16 09:53:48",
+  "updated_epoch_ms": 1797432828293,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:52:48"
+    "updated_kst": "23:53:28"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797432826516_LIDR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-16",
+      "weekday_kr": "수",
+      "time_et": "09:53:46",
+      "time_kst": "23:53:46",
+      "symbol": "LIDR",
+      "company_name": "LIDR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIDR (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797432708408_OLB_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SDA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796979848171_TRNR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "04:04:08",
-      "time_kst": "18:04:08",
-      "symbol": "TRNR",
-      "company_name": "TRNR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRNR (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3175,21 +3175,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:52:10",
+    "updated_at_kst": "23:53:47",
     "candidates_scanned": 12,
-    "items": [
-      {
-        "symbol": "SEGG",
-        "stage": "WATCH",
-        "price": 0.6887,
-        "vwap": 0.7083,
-        "gain_pct": 37.5,
-        "vs_vwap_pct": -2.8,
-        "from_high_pct": -11.7,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 89,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +4.4%)"
-      }
-    ]
+    "items": []
   }
 }
