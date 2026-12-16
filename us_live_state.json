@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 23:57:37",
-  "updated_at_et": "2026-12-16 09:57:37",
-  "updated_epoch_ms": 1797433057024,
+  "updated_at_kst": "2026-12-16 23:58:04",
+  "updated_at_et": "2026-12-16 09:58:04",
+  "updated_epoch_ms": 1797433084025,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:57:35"
+    "updated_kst": "23:57:53"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 15,
+    "today_false": 16,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797433083596_FAMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-16",
+      "weekday_kr": "수",
+      "time_et": "09:58:03",
+      "time_kst": "23:58:03",
+      "symbol": "FAMI",
+      "company_name": "FAMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797432826516_LIDR_FALSE",
       "track": "TRACK3",
@@ -2537,27 +2558,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 313주 | 매수 $0.4498 → 매도 $0.3638 (-19.12% / -26.92$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1796980253119_SDA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "04:10:53",
-      "time_kst": "18:10:53",
-      "symbol": "SDA",
-      "company_name": "SDA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SDA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($15.72M > $10.0M, 35.28M주×$0.45, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
