@@ -1348,15 +1348,15 @@
       <div class="lab-kpi-strip">
         <div class="lab-kpi-mini">
           <div class="lab-kpi-lbl">💰 바닥점화 v3 누적 실현손익</div>
-          <div class="lab-kpi-val" id="v3CumPnl">+0원</div>
+          <div class="lab-kpi-val" id="v3CumPnl">+0원 (0.00%)</div>
         </div>
         <div class="lab-kpi-mini">
           <div class="lab-kpi-lbl">🎯 바닥점화 v3 승률 · 전적</div>
           <div class="lab-kpi-val" id="v3WinStats">0.0% (0전 0승 0패)</div>
         </div>
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">⚙️ 실전 매매 공식 (8중 방패)</div>
-          <div class="lab-kpi-rule">시총 1,500억↓ · 전일종가 100일고점 -20%↓ · 전일 10억↓ 양봉 · 시가갭 +5%↓ · 오늘 20일 최고거래량 돌파 · +18%↓</div>
+          <div class="lab-kpi-lbl">🔒 실전 매매 공식</div>
+          <div class="lab-kpi-rule">🔒 바닥점화 v3 비공개 핵심 알고리즘 (09:00~11:00 실전 매수 · +6.0% 익절 / -4.5% 손절 · 1승 퇴근)</div>
         </div>
       </div>
 
@@ -2905,12 +2905,20 @@ if ('serviceWorker' in navigator) {
           return isV3 && (r.status === "WIN" || r.status === "LOSS" || typeof r.pnl_krw === "number");
         });
         const totPnl = v3Trades.reduce((s, x) => s + Number(x.pnl_krw || 0), 0);
+        let compMult = 1.0;
+        v3Trades.forEach(x => {
+          const p = Number(x.pnl_pct || 0);
+          if (isFinite(p)) compMult *= (1 + p / 100.0);
+        });
+        const compPct = v3Trades.length ? (compMult - 1.0) * 100.0 : 0.0;
         const wins = v3Trades.filter(x => Number(x.pnl_krw || 0) > 0).length;
         const losses = v3Trades.length - wins;
         const wr = v3Trades.length ? (wins / v3Trades.length) * 100 : 0;
         const elPnl = document.getElementById("v3CumPnl");
         if (elPnl) {
-          elPnl.textContent = `${totPnl >= 0 ? "+" : ""}${Math.round(totPnl).toLocaleString("ko-KR")}원`;
+          const kSign = totPnl >= 0 ? "+" : "";
+          const pSign = compPct > 0 ? "+" : "";
+          elPnl.textContent = `${kSign}${Math.round(totPnl).toLocaleString("ko-KR")}원 (${pSign}${compPct.toFixed(2)}%)`;
           elPnl.style.color = totPnl > 0 ? "#DC2626" : (totPnl < 0 ? "#2563EB" : "#0F172A");
         }
         const elWs = document.getElementById("v3WinStats");
@@ -2942,7 +2950,7 @@ if ('serviceWorker' in navigator) {
                 <span style="font-size:12px; font-weight:800; color:#047857;">🔥 ${v.time_kst || ""}</span>
                 <span style="font-size:15px; font-weight:900; color:#065F46; margin-left:6px;">${v.name}</span>
                 <span style="font-size:12px; color:#475569; margin-left:4px;">(${v.symbol}${v.mcap_str ? " · " + v.mcap_str : ""})</span>
-                <div style="font-size:12px; color:#334155; margin-top:3px;">${v.reason || ""}</div>
+                <div style="font-size:12px; color:#334155; margin-top:3px;">🔥 바닥점화 v3 핵심 조건 통과</div>
               </div>
               <div style="text-align:right;">
                 <div style="font-size:15px; font-weight:900; color:#DC2626;">${Number(v.price || 0).toLocaleString("ko-KR")}원</div>
