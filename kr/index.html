@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>👑 달의검 한국장 전광판 (주도테마 · 시체부활 v3 스나이퍼)</title>
+<title>👑 달의검 한국장 전광판 (주도테마 · 바닥점화 v3 스나이퍼)</title>
 <meta name="theme-color" content="#BAE6FD">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1257,7 +1257,7 @@
   <!-- 상단 상태 바 -->
   <header class="top-bar">
     <div class="brand-group">
-      <span class="brand-title">👑 한국장 전광판 (주도테마 · 시체부활 v3 스나이퍼)</span>
+      <span class="brand-title">👑 한국장 전광판 (주도테마 · 바닥점화 v3 스나이퍼)</span>
       <span class="live-clock" id="kstClockLbl">--:--:-- KST</span>
       <span class="phase-pill" id="phasePill">장 상태 확인 중...</span>
     </div>
@@ -1333,26 +1333,26 @@
     </div>
   </section>
 
-  <!-- 2-B. 🔥 한국판 시체부활 v3 실전 스나이퍼 (장중 실시간 매수 + 분석랩 연동) -->
+  <!-- 2-B. 🔥 한국판 바닥점화 v3 실전 스나이퍼 (장중 실시간 매수 + 분석랩 연동) -->
   <section aria-labelledby="v3-sniper-heading">
     <div class="section-head">
       <div style="display:flex; align-items:center; gap:9px; flex-wrap:wrap;">
-        <h2 class="section-title" id="v3-sniper-heading">🔥 한국판 시체부활 v3 실전 스나이퍼</h2>
+        <h2 class="section-title" id="v3-sniper-heading">🔥 한국판 바닥점화 v3 실전 스나이퍼</h2>
         <span class="lab-safety-pill" style="background:#ECFDF5; color:#047857; border-color:#6EE7B7;">🎯 09:00~14:55 실전 매수 · +6.0% 익절 / -4.5% 손절 · 1승 퇴근</span>
       </div>
       <span class="section-sub" id="v3UpdateLbl">돈이 몰라는건가~ 실시간 연동 · 마지막 갱신 대기 중</span>
     </div>
 
     <div class="lab-card" style="border-style:solid; border-color:#10B981;">
-      <!-- 1) v3 핵심 KPI 3칸 -->
+      <!-- 1) 바닥점화 v3 누적 손익 + 승률 + 오늘 통과 KPI 3칸 -->
       <div class="lab-kpi-strip">
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">🔥 오늘 시체부활 v3 통과 (매수 타깃)</div>
-          <div class="lab-kpi-val" id="v3PassCount" style="color:#059669;">0건</div>
+          <div class="lab-kpi-lbl">💰 바닥점화 v3 누적 실현손익</div>
+          <div class="lab-kpi-val" id="v3CumPnl">+0원</div>
         </div>
         <div class="lab-kpi-mini">
-          <div class="lab-kpi-lbl">📡 오늘 1차 포착 / 필터 차단</div>
-          <div class="lab-kpi-val" id="v3TotalCount">0건 (차단 0건)</div>
+          <div class="lab-kpi-lbl">🎯 바닥점화 v3 승률 · 전적</div>
+          <div class="lab-kpi-val" id="v3WinStats">0.0% (0전 0승 0패)</div>
         </div>
         <div class="lab-kpi-mini">
           <div class="lab-kpi-lbl">⚙️ 실전 매매 공식 (8중 방패)</div>
@@ -1363,8 +1363,8 @@
       <!-- 2) 실시간 상태 배너 + 분석랩 바로가기 -->
       <div class="lab-live-box" style="margin-block-end:12px;">
         <div>
-          <div class="lab-status-tag" id="v3StatusTag">🔬 시체부활 v3 실시간 감시 중</div>
-          <div style="font-size:15.5px; font-weight:900; color:var(--text-main);" id="v3StatusMain">돈이 몰라는건가~ 6중+2중 통과 종목 즉시 매수 대기 중</div>
+          <div class="lab-status-tag" id="v3StatusTag">🔥 바닥점화 v3 실시간 감시 중</div>
+          <div style="font-size:15.5px; font-weight:900; color:var(--text-main);" id="v3StatusMain">돈이 몰라는건가~ 8중 통과 종목 즉시 매수 대기 중</div>
           <div style="font-size:12.5px; font-weight:700; color:var(--text-muted); margin-top:4px;" id="v3StatusSub">체결 즉시 KRX +6.0% 지정가 매복 익절 · -4.5% 하드 손절 · 당일 1회 익절 성공 시 즉시 퇴근</div>
         </div>
         <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
@@ -1372,14 +1372,14 @@
         </div>
       </div>
 
-      <!-- 3) 오늘 시체부활 v3 조건 통과 종목 (PASS만 표시) -->
+      <!-- 3) 오늘 바닥점화 v3 조건 통과 종목 (PASS만 표시) -->
       <div>
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
-          <div style="font-size:14px; font-weight:900; color:#0F172A;">🏆 오늘 시체부활 v3 조건 통과 종목 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(통과 즉시 자동 매수 · 클릭 시 코드 복사)</span></div>
+          <div style="font-size:14px; font-weight:900; color:#0F172A;">🏆 오늘 바닥점화 v3 조건 통과 종목 <span style="font-size:12px; font-weight:700; color:var(--text-muted);">(통과 즉시 자동 매수 · 클릭 시 코드 복사)</span></div>
           <span style="font-size:12px; font-weight:700; color:#059669;" id="v3PassDateLbl">실시간 감시 중</span>
         </div>
         <div id="v3PassList" style="display:flex; flex-direction:column; gap:7px;">
-          <div style="padding:12px; font-size:13px; color:var(--text-muted); background:#F8FAFC; border-radius:10px; border:1px solid #E2E8F0;">오늘 시체부활 v3 조건 통과 종목을 기다리는 중입니다...</div>
+          <div style="padding:12px; font-size:13px; color:var(--text-muted); background:#F8FAFC; border-radius:10px; border:1px solid #E2E8F0;">오늘 바닥점화 v3 조건 통과 종목을 기다리는 중입니다...</div>
         </div>
       </div>
     </div>
@@ -2889,14 +2889,34 @@ if ('serviceWorker' in navigator) {
 <script>
 (function(){
   const LAB_URL = "https://raw.githubusercontent.com/simikai1024-hue/stock-board/main/kr_lab_state.json";
-  function copyCode(c, nm) {
-    if (navigator.clipboard && c) navigator.clipboard.writeText(c).catch(()=>{});
-  }
+  const LIVE_URL = "https://raw.githubusercontent.com/simikai1024-hue/stock-board/main/live_state.json";
   async function loadKrLabV3Widget() {
     try {
-      const r = await fetch(LAB_URL + "?t=" + Date.now(), { cache: "no-store" });
-      if (!r.ok) return;
-      const d = await r.json();
+      const [rLab, rLive] = await Promise.all([
+        fetch(LAB_URL + "?t=" + Date.now(), { cache: "no-store" }),
+        fetch(LIVE_URL + "?t=" + Date.now(), { cache: "no-store" }).catch(() => null),
+      ]);
+      if (rLive && rLive.ok) {
+        const ld = await rLive.json();
+        const hist = Array.isArray(ld.history) ? ld.history : [];
+        const v3Trades = hist.filter(h => {
+          const txt = `${h.ammo || ""} ${h.note || ""} ${h.reason || ""}`;
+          return (h.action === "SELL" || h.type === "SELL") && (txt.includes("분석랩") || txt.includes("바닥점화"));
+        });
+        const totPnl = v3Trades.reduce((s, x) => s + Number(x.pnl_krw || 0), 0);
+        const wins = v3Trades.filter(x => Number(x.pnl_krw || 0) > 0).length;
+        const losses = v3Trades.length - wins;
+        const wr = v3Trades.length ? (wins / v3Trades.length) * 100 : 0;
+        const elPnl = document.getElementById("v3CumPnl");
+        if (elPnl) {
+          elPnl.textContent = `${totPnl >= 0 ? "+" : ""}${Math.round(totPnl).toLocaleString("ko-KR")}원`;
+          elPnl.style.color = totPnl > 0 ? "#DC2626" : (totPnl < 0 ? "#2563EB" : "#0F172A");
+        }
+        const elWs = document.getElementById("v3WinStats");
+        if (elWs) elWs.textContent = `${wr.toFixed(1)}% (${v3Trades.length}전 ${wins}승 ${losses}패)`;
+      }
+      if (!rLab || !rLab.ok) return;
+      const d = await rLab.json();
       const today = d.today_kst || "";
       const all = Array.isArray(d.verdicts) ? d.verdicts : [];
       const todayList = today ? all.filter(v => v.trade_date === today) : all;
@@ -2904,18 +2924,14 @@ if ('serviceWorker' in navigator) {
       const filtCnt = todayList.length - passList.length;
 
       const elUpd = document.getElementById("v3UpdateLbl");
-      if (elUpd) elUpd.textContent = `마지막 수신: ${d.updated_at_kst || "-"} · ${d.status_text || "실시간 감시 중"}`;
-      const elPassCnt = document.getElementById("v3PassCount");
-      if (elPassCnt) elPassCnt.textContent = `${passList.length}건`;
-      const elTotCnt = document.getElementById("v3TotalCount");
-      if (elTotCnt) elTotCnt.textContent = `${todayList.length}건 (차단 ${filtCnt}건)`;
+      if (elUpd) elUpd.textContent = `마지막 수신: ${d.updated_at_kst || "-"} · 오늘 ${todayList.length}건 중 ${passList.length}건 통과`;
       const elDateLbl = document.getElementById("v3PassDateLbl");
-      if (elDateLbl) elDateLbl.textContent = today ? `${today} 기준` : "실시간 감시 중";
+      if (elDateLbl) elDateLbl.textContent = today ? `${today} 기준 (${passList.length}건)` : "실시간 감시 중";
 
       const passBox = document.getElementById("v3PassList");
       if (passBox) {
         if (!passList.length) {
-          passBox.innerHTML = `<div style="padding:12px; font-size:13px; color:#64748B; background:#F8FAFC; border-radius:10px; border:1px dashed #CBD5E1;">오늘 아직 시체부활 v3 조건 통과 종목이 없습니다. (잡주 ${filtCnt}건 안전 차단 중)</div>`;
+          passBox.innerHTML = `<div style="padding:12px; font-size:13px; color:#64748B; background:#F8FAFC; border-radius:10px; border:1px dashed #CBD5E1;">오늘 아직 바닥점화 v3 조건 통과 종목이 없습니다. (잡주 ${filtCnt}건 안전 차단 중)</div>`;
         } else {
           passBox.innerHTML = passList.map(v => {
             const flu = Number(v.flu_rt || 0);
