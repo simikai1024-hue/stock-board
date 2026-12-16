@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 03:17:40",
-  "updated_at_et": "2026-12-16 13:17:40",
-  "updated_epoch_ms": 1797445060623,
+  "updated_at_kst": "2026-12-17 03:18:46",
+  "updated_at_et": "2026-12-16 13:18:46",
+  "updated_epoch_ms": 1797445126762,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:17:40"
+    "updated_kst": "03:18:45"
   },
   "stats": {
     "today_total": 19,
@@ -3174,20 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:16:01",
+    "updated_at_kst": "03:17:41",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SKIL",
         "stage": "HOT",
-        "price": 3.305,
-        "vwap": 2.8441,
-        "gain_pct": 85.7,
-        "vs_vwap_pct": 16.2,
-        "from_high_pct": -3.9,
+        "price": 3.3778,
+        "vwap": 2.8442,
+        "gain_pct": 89.8,
+        "vs_vwap_pct": 18.8,
+        "from_high_pct": -1.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "EVRL",
+        "stage": "WATCH",
+        "price": 0.4149,
+        "vwap": 0.3649,
+        "gain_pct": 31.5,
+        "vs_vwap_pct": 13.7,
+        "from_high_pct": -8.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)"
       }
     ]
   }
