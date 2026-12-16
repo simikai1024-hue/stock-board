@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 22:30:50",
-  "updated_at_et": "2026-12-16 08:30:50",
-  "updated_epoch_ms": 1797427850519,
+  "updated_at_kst": "2026-12-16 22:31:49",
+  "updated_at_et": "2026-12-16 08:31:49",
+  "updated_epoch_ms": 1797427909375,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:30:50"
+    "updated_kst": "22:31:48"
   },
   "stats": {
-    "today_total": 10,
+    "today_total": 11,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 10,
+    "today_false": 11,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797427907481_JTAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-16",
+      "weekday_kr": "수",
+      "time_et": "08:31:47",
+      "time_kst": "22:31:47",
+      "symbol": "JTAI",
+      "company_name": "JTAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +6.7%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +6.7%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JTAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +6.7%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797427004888_OLB_FALSE",
       "track": "TRACK3",
@@ -2537,28 +2558,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JEM (NASDAQ)\n- 탈락 사유: 당일 SEC 공시 미충족 — 당일 08:00ET 이후 8-K/6-K 공시 없음",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796926252636_NXL_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-10",
-      "weekday_kr": "목",
-      "time_et": "13:10:52",
-      "time_kst": "03:10:52",
-      "symbol": "NXL",
-      "company_name": "NXL",
-      "exchange": "ND",
-      "price": 1.805,
-      "gain_pct": 37.79,
-      "mcap_m": 2.23,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 당일SEC 포착] 시가대비 +37.8% · 전일대비 +48.0% (VWAP $1.61↑) | 1분대금 $242K | 누적 $1.15M | 당일 SEC 공시 확인(8-K @ 09:35 ET · 14일 유증 0건) · 🔥 100일 바닥 확인(최저 대비 +0.0% · 1/100위)",
-      "catalyst_hint": "📰🏛️ PR+공시 | 8-K(2026-12-10) · Nexalin Advances U.S. Regulatory Strategy with FDA-Informed Protocol f",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: NXL (NASDAQ) | 시총: $2.23M\n- 시가 대비: +37.79% ($1.3100 -> $1.8050)\n- 전일 종가 대비: +47.95% (전일 $1.2200)\n- 1분 거래대금: $241.7K | 누적: $1.15M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "💰 익절 완료: 81주 | 매수 $1.7800 → 매도 $1.8600 (+4.49% / +6.48$)",
-      "catalyst_type": "PR_SEC"
     }
   ],
   "hardcuts": [
@@ -3176,68 +3175,68 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:30:11",
-    "candidates_scanned": 9,
+    "updated_at_kst": "22:31:48",
+    "candidates_scanned": 10,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.2337,
-        "vwap": 0.2337,
-        "gain_pct": 181.9,
+        "price": 0.226,
+        "vwap": 0.226,
+        "gain_pct": 172.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.7,
+        "from_high_pct": -21.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.05M > $10.0M, 100.19M주×$0.26, 기준:F"
       },
       {
-        "symbol": "OLB",
-        "stage": "HOT",
-        "price": 0.2373,
-        "vwap": 0.2373,
-        "gain_pct": 114.6,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.5%)"
-      },
-      {
         "symbol": "LIDR",
         "stage": "HOT",
-        "price": 1.21,
-        "vwap": 1.21,
-        "gain_pct": 86.6,
+        "price": 1.2598,
+        "vwap": 1.2598,
+        "gain_pct": 94.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -16.6,
+        "from_high_pct": -13.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($33.27M > $10.0M, 41.58M주×$0.80, 기준:Fl"
       },
       {
-        "symbol": "HCAI",
-        "stage": "WATCH",
-        "price": 3.44,
-        "vwap": 3.44,
-        "gain_pct": 36.5,
+        "symbol": "OLB",
+        "stage": "HOT",
+        "price": 0.2141,
+        "vwap": 0.2141,
+        "gain_pct": 93.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -29.4,
+        "from_high_pct": -17.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가"
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.5%)"
       },
       {
         "symbol": "NXL",
         "stage": "WATCH",
-        "price": 1.9,
-        "vwap": 1.9,
-        "gain_pct": 31.9,
+        "price": 1.95,
+        "vwap": 1.95,
+        "gain_pct": 35.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -34.3,
+        "from_high_pct": -32.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 5,046,300 <= 전전일 9,525,600 · 100"
+      },
+      {
+        "symbol": "HCAI",
+        "stage": "WATCH",
+        "price": 3.3898,
+        "vwap": 3.3898,
+        "gain_pct": 34.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -30.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가"
       }
     ]
   }
