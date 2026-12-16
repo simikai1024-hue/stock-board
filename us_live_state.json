@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-17 04:15:04",
-  "updated_at_et": "2026-12-16 14:15:04",
-  "updated_epoch_ms": 1797448504512,
+  "updated_at_kst": "2026-12-17 04:16:05",
+  "updated_at_et": "2026-12-16 14:16:05",
+  "updated_epoch_ms": 1797448565999,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:15:04"
+    "updated_kst": "04:16:04"
   },
   "stats": {
     "today_total": 19,
@@ -3174,20 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:13:27",
+    "updated_at_kst": "04:15:05",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SKIL",
         "stage": "HOT",
-        "price": 3.7236,
-        "vwap": 2.9874,
-        "gain_pct": 109.2,
-        "vs_vwap_pct": 24.6,
-        "from_high_pct": -7.6,
+        "price": 3.7421,
+        "vwap": 2.9881,
+        "gain_pct": 110.2,
+        "vs_vwap_pct": 25.2,
+        "from_high_pct": -7.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "AMOD",
+        "stage": "WATCH",
+        "price": 0.0598,
+        "vwap": 0.043,
+        "gain_pct": 31.7,
+        "vs_vwap_pct": 39.2,
+        "from_high_pct": -9.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +32.4% ≥ +30% · 현재 $0.054 <= 시가"
       }
     ]
   }
