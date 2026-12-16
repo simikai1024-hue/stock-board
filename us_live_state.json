@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-16",
-  "updated_at_kst": "2026-12-16 19:10:08",
-  "updated_at_et": "2026-12-16 05:10:08",
-  "updated_epoch_ms": 1797415808551,
+  "updated_at_kst": "2026-12-16 19:11:14",
+  "updated_at_et": "2026-12-16 05:11:14",
+  "updated_epoch_ms": 1797415874431,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "19:10:08"
+    "updated_kst": "19:11:14"
   },
   "stats": {
     "today_total": 6,
@@ -3176,15 +3176,15 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "19:08:50",
+    "updated_at_kst": "19:10:31",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "BZAI",
         "stage": "HOT",
-        "price": 0.2249,
-        "vwap": 0.2249,
-        "gain_pct": 171.3,
+        "price": 0.225,
+        "vwap": 0.225,
+        "gain_pct": 171.4,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -13.4,
         "hold_15m_pct": 100,
@@ -3194,14 +3194,26 @@
       {
         "symbol": "NXL",
         "stage": "HOT",
-        "price": 2.46,
-        "vwap": 2.46,
-        "gain_pct": 70.8,
+        "price": 2.4403,
+        "vwap": 2.4403,
+        "gain_pct": 69.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.9,
+        "from_high_pct": -15.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 5,046,300 <= 전전일 9,525,600 · 100"
+      },
+      {
+        "symbol": "HCAI",
+        "stage": "WATCH",
+        "price": 3.71,
+        "vwap": 3.71,
+        "gain_pct": 47.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -7.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)"
       }
     ]
   }
