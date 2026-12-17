@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-18 04:08:19",
-  "updated_at_et": "2026-12-17 14:08:19",
-  "updated_epoch_ms": 1797534499920,
+  "updated_at_kst": "2026-12-18 04:09:19",
+  "updated_at_et": "2026-12-17 14:09:19",
+  "updated_epoch_ms": 1797534559576,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:08:18"
+    "updated_kst": "04:09:18"
   },
   "stats": {
     "today_total": 29,
@@ -3174,17 +3174,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:07:03",
+    "updated_at_kst": "04:08:38",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "VBIO",
+        "stage": "HOT",
+        "price": 1.8903,
+        "vwap": 1.7994,
+        "gain_pct": 89.4,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -14.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)"
+      },
+      {
         "symbol": "IMCC",
         "stage": "HOT",
-        "price": 0.6684,
-        "vwap": 0.5687,
-        "gain_pct": 82.8,
-        "vs_vwap_pct": 17.5,
-        "from_high_pct": -17.5,
+        "price": 0.68,
+        "vwap": 0.5689,
+        "gain_pct": 86.0,
+        "vs_vwap_pct": 19.5,
+        "from_high_pct": -16.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +62.9% ≥ +30% · 현재 $0.570 <= 시가"
@@ -3192,35 +3204,23 @@
       {
         "symbol": "MLGO",
         "stage": "HOT",
-        "price": 2.37,
-        "vwap": 2.2203,
-        "gain_pct": 59.8,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -8.5,
+        "price": 2.3601,
+        "vwap": 2.2205,
+        "gain_pct": 59.1,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -8.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Flo"
       },
       {
-        "symbol": "VBIO",
-        "stage": "HOT",
-        "price": 1.885,
-        "vwap": 1.7991,
-        "gain_pct": 88.9,
-        "vs_vwap_pct": 4.8,
-        "from_high_pct": -14.3,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)"
-      },
-      {
         "symbol": "SKIL",
         "stage": "WATCH",
-        "price": 5.0757,
-        "vwap": 4.6077,
-        "gain_pct": 39.1,
-        "vs_vwap_pct": 10.2,
-        "from_high_pct": -6.9,
+        "price": 5.125,
+        "vwap": 4.6079,
+        "gain_pct": 40.4,
+        "vs_vwap_pct": 11.2,
+        "from_high_pct": -6.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
