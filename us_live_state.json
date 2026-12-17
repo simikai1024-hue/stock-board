@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 20:27:38",
-  "updated_at_et": "2026-12-17 06:27:38",
-  "updated_epoch_ms": 1797506858270,
+  "updated_at_kst": "2026-12-17 20:28:08",
+  "updated_at_et": "2026-12-17 06:28:08",
+  "updated_epoch_ms": 1797506888817,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "20:27:37"
+    "updated_kst": "20:28:00"
   },
   "stats": {
-    "today_total": 4,
+    "today_total": 5,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 4,
+    "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797506888405_WIMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-17",
+      "weekday_kr": "목",
+      "time_et": "06:28:08",
+      "time_kst": "20:28:08",
+      "symbol": "WIMI",
+      "company_name": "WIMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.6%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.6%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.6%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797498835487_LVWR_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PTIV (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +7.6% · 3/100위 · 전일거래 0.3x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796986322263_RZAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "05:52:02",
-      "time_kst": "19:52:02",
-      "symbol": "RZAI",
-      "company_name": "RZAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.09M > $10.0M, 26.69M주×$0.94, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($25.09M > $10.0M, 26.69M주×$0.94, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RZAI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($25.09M > $10.0M, 26.69M주×$0.94, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
