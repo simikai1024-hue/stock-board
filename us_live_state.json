@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 23:39:26",
-  "updated_at_et": "2026-12-17 09:39:26",
-  "updated_epoch_ms": 1797518366671,
+  "updated_at_kst": "2026-12-17 23:40:01",
+  "updated_at_et": "2026-12-17 09:40:01",
+  "updated_epoch_ms": 1797518401529,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:39:25"
+    "updated_kst": "23:39:43"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797518399700_MWYN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-17",
+      "weekday_kr": "목",
+      "time_et": "09:39:59",
+      "time_kst": "23:39:59",
+      "symbol": "MWYN",
+      "company_name": "MWYN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MWYN (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797518242683_CIFU_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796995886444_GNLN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "08:31:26",
-      "time_kst": "22:31:26",
-      "symbol": "GNLN",
-      "company_name": "GNLN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +5.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3174,41 +3174,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:37:49",
+    "updated_at_kst": "23:39:26",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "LVWR",
         "stage": "HOT",
-        "price": 0.314,
-        "vwap": 0.2848,
-        "gain_pct": 118.2,
-        "vs_vwap_pct": 10.3,
-        "from_high_pct": -62.6,
+        "price": 0.3184,
+        "vwap": 0.2854,
+        "gain_pct": 121.3,
+        "vs_vwap_pct": 11.6,
+        "from_high_pct": -62.1,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
-        "symbol": "CIFU",
-        "stage": "WATCH",
-        "price": 1.2702,
-        "vwap": 1.1284,
-        "gain_pct": 32.3,
-        "vs_vwap_pct": 12.6,
-        "from_high_pct": 0.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
-      },
-      {
         "symbol": "XPON",
         "stage": "WATCH",
-        "price": 1.34,
-        "vwap": 1.2853,
-        "gain_pct": 34.0,
-        "vs_vwap_pct": 4.3,
-        "from_high_pct": -10.7,
+        "price": 1.42,
+        "vwap": 1.2893,
+        "gain_pct": 42.0,
+        "vs_vwap_pct": 10.1,
+        "from_high_pct": -5.3,
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)"
@@ -3216,13 +3204,13 @@
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.565,
+        "price": 0.5783,
         "vwap": 0.5728,
-        "gain_pct": 54.5,
-        "vs_vwap_pct": -1.4,
-        "from_high_pct": -30.2,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
+        "gain_pct": 58.2,
+        "vs_vwap_pct": 1.0,
+        "from_high_pct": -28.6,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +62.9% ≥ +30% · 현재 $0.570 <= 시가"
       }
     ]
