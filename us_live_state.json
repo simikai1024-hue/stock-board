@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 23:47:46",
-  "updated_at_et": "2026-12-17 09:47:46",
-  "updated_epoch_ms": 1797518866284,
+  "updated_at_kst": "2026-12-17 23:48:53",
+  "updated_at_et": "2026-12-17 09:48:53",
+  "updated_epoch_ms": 1797518933136,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:47:45"
+    "updated_kst": "23:48:51"
   },
   "stats": {
     "today_total": 22,
@@ -3174,20 +3174,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:46:07",
+    "updated_at_kst": "23:47:47",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "XPON",
         "stage": "HOT",
-        "price": 1.6112,
-        "vwap": 1.3793,
-        "gain_pct": 61.1,
-        "vs_vwap_pct": 16.8,
-        "from_high_pct": -4.7,
+        "price": 1.5901,
+        "vwap": 1.3879,
+        "gain_pct": 59.0,
+        "vs_vwap_pct": 14.6,
+        "from_high_pct": -5.9,
         "hold_15m_pct": 93,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)"
+      },
+      {
+        "symbol": "CIFU",
+        "stage": "WATCH",
+        "price": 1.2814,
+        "vwap": 1.2025,
+        "gain_pct": 33.5,
+        "vs_vwap_pct": 6.6,
+        "from_high_pct": -1.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
+      },
+      {
+        "symbol": "OPTT",
+        "stage": "WATCH",
+        "price": 0.48,
+        "vwap": 0.3173,
+        "gain_pct": 123.3,
+        "vs_vwap_pct": 51.3,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100"
       }
     ]
   }
