@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-18 00:34:37",
-  "updated_at_et": "2026-12-17 10:34:37",
-  "updated_epoch_ms": 1797521677791,
+  "updated_at_kst": "2026-12-18 00:35:39",
+  "updated_at_et": "2026-12-17 10:35:39",
+  "updated_epoch_ms": 1797521739570,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:34:36"
+    "updated_kst": "00:35:39"
   },
   "stats": {
     "today_total": 28,
@@ -3174,56 +3174,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:33:00",
+    "updated_at_kst": "00:34:38",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "OPTT",
-        "stage": "HOT",
-        "price": 0.5135,
-        "vwap": 0.5082,
-        "gain_pct": 138.8,
-        "vs_vwap_pct": 1.1,
-        "from_high_pct": -19.5,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100"
-      },
-      {
-        "symbol": "PPCB",
-        "stage": "WATCH",
-        "price": 5.2499,
-        "vwap": 4.9889,
-        "gain_pct": 44.6,
-        "vs_vwap_pct": 5.2,
-        "from_high_pct": -7.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 57,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가"
-      },
-      {
         "symbol": "MLGO",
         "stage": "WATCH",
-        "price": 2.13,
-        "vwap": 2.0508,
-        "gain_pct": 43.6,
-        "vs_vwap_pct": 3.9,
-        "from_high_pct": -12.3,
+        "price": 2.1443,
+        "vwap": 2.0577,
+        "gain_pct": 44.6,
+        "vs_vwap_pct": 4.2,
+        "from_high_pct": -11.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Flo"
       },
       {
+        "symbol": "PPCB",
+        "stage": "WATCH",
+        "price": 5.24,
+        "vwap": 4.9923,
+        "gain_pct": 44.4,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -7.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 57,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가"
+      },
+      {
         "symbol": "CIFU",
         "stage": "WATCH",
-        "price": 1.2799,
-        "vwap": 1.2527,
+        "price": 1.28,
+        "vwap": 1.2526,
         "gain_pct": 33.3,
         "vs_vwap_pct": 2.2,
         "from_high_pct": -7.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
+      },
+      {
+        "symbol": "VBIO",
+        "stage": "WATCH",
+        "price": 1.5002,
+        "vwap": 1.3474,
+        "gain_pct": 50.3,
+        "vs_vwap_pct": 11.3,
+        "from_high_pct": -10.2,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 60,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)"
       }
     ]
   }
