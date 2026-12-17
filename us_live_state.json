@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 23:37:23",
-  "updated_at_et": "2026-12-17 09:37:23",
-  "updated_epoch_ms": 1797518243036,
+  "updated_at_kst": "2026-12-17 23:38:30",
+  "updated_at_et": "2026-12-17 09:38:30",
+  "updated_epoch_ms": 1797518310213,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:37:07"
+    "updated_kst": "23:38:28"
   },
   "stats": {
     "today_total": 20,
@@ -3174,29 +3174,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:36:09",
+    "updated_at_kst": "23:37:49",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "LVWR",
         "stage": "HOT",
-        "price": 0.3302,
-        "vwap": 0.2842,
-        "gain_pct": 129.5,
-        "vs_vwap_pct": 16.2,
-        "from_high_pct": -60.7,
+        "price": 0.314,
+        "vwap": 0.2848,
+        "gain_pct": 118.2,
+        "vs_vwap_pct": 10.3,
+        "from_high_pct": -62.6,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
+        "symbol": "CIFU",
+        "stage": "WATCH",
+        "price": 1.2702,
+        "vwap": 1.1284,
+        "gain_pct": 32.3,
+        "vs_vwap_pct": 12.6,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
+      },
+      {
         "symbol": "XPON",
         "stage": "WATCH",
-        "price": 1.3,
-        "vwap": 1.2839,
-        "gain_pct": 30.0,
-        "vs_vwap_pct": 1.3,
-        "from_high_pct": -13.3,
+        "price": 1.34,
+        "vwap": 1.2853,
+        "gain_pct": 34.0,
+        "vs_vwap_pct": 4.3,
+        "from_high_pct": -10.7,
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)"
@@ -3204,11 +3216,11 @@
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.5617,
+        "price": 0.565,
         "vwap": 0.5728,
-        "gain_pct": 53.6,
-        "vs_vwap_pct": -1.9,
-        "from_high_pct": -30.7,
+        "gain_pct": 54.5,
+        "vs_vwap_pct": -1.4,
+        "from_high_pct": -30.2,
         "hold_15m_pct": 80,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +62.9% ≥ +30% · 현재 $0.570 <= 시가"
