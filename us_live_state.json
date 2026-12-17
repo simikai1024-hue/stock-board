@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-18 01:36:16",
-  "updated_at_et": "2026-12-17 11:36:16",
-  "updated_epoch_ms": 1797525376352,
+  "updated_at_kst": "2026-12-18 01:37:23",
+  "updated_at_et": "2026-12-17 11:37:23",
+  "updated_epoch_ms": 1797525443616,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:36:16"
+    "updated_kst": "01:37:22"
   },
   "stats": {
     "today_total": 28,
@@ -3174,17 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:35:15",
+    "updated_at_kst": "01:37:01",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "MLGO",
         "stage": "HOT",
-        "price": 2.3859,
-        "vwap": 2.1564,
-        "gain_pct": 60.9,
-        "vs_vwap_pct": 10.6,
-        "from_high_pct": -2.6,
+        "price": 2.3102,
+        "vwap": 2.1571,
+        "gain_pct": 55.8,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -5.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Flo"
@@ -3193,13 +3193,25 @@
         "symbol": "SKIL",
         "stage": "WATCH",
         "price": 4.9,
-        "vwap": 4.414,
+        "vwap": 4.4146,
         "gain_pct": 34.2,
         "vs_vwap_pct": 11.0,
         "from_high_pct": -3.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "CIFU",
+        "stage": "WATCH",
+        "price": 1.29,
+        "vwap": 1.2765,
+        "gain_pct": 34.4,
+        "vs_vwap_pct": 1.1,
+        "from_high_pct": -6.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 73,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
       }
     ]
   }
