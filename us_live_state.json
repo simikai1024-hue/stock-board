@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 23:50:53",
-  "updated_at_et": "2026-12-17 09:50:53",
-  "updated_epoch_ms": 1797519053049,
+  "updated_at_kst": "2026-12-17 23:51:01",
+  "updated_at_et": "2026-12-17 09:51:01",
+  "updated_epoch_ms": 1797519061884,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:50:52"
   },
   "stats": {
-    "today_total": 22,
+    "today_total": 23,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 22,
+    "today_false": 23,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 6,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797519061550_BEG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-17",
+      "weekday_kr": "목",
+      "time_et": "09:51:01",
+      "time_kst": "23:51:01",
+      "symbol": "BEG",
+      "company_name": "BEG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BEG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797518802317_OPTT_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 프리마켓 거래대금 과열 이력 제외",
       "catalyst_hint": "⛔ 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 당일 프리마켓 거래대금 과열 이력 제외",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796997723666_GNLN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "09:02:03",
-      "time_kst": "23:02:03",
-      "symbol": "GNLN",
-      "company_name": "GNLN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
-      "catalyst_hint": "⛔ 탈락 사유: 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 프리마켓 분당 $20만 초과 이력 제외(PM최대1분 $2664K)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
