@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 21:12:38",
-  "updated_at_et": "2026-12-17 07:12:38",
-  "updated_epoch_ms": 1797509558801,
+  "updated_at_kst": "2026-12-17 21:12:53",
+  "updated_at_et": "2026-12-17 07:12:53",
+  "updated_epoch_ms": 1797509573426,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:12:37"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 7,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797509571907_IMCC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-17",
+      "weekday_kr": "목",
+      "time_et": "07:12:51",
+      "time_kst": "21:12:51",
+      "symbol": "IMCC",
+      "company_name": "IMCC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +18.1%)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +18.1%)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: IMCC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +18.1%)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797509195776_AGRZ_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TRNR (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +24.6% · 6/100위 · 전일거래 18.8x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1796987566158_XTLB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "06:12:46",
-      "time_kst": "20:12:46",
-      "symbol": "XTLB",
-      "company_name": "XTLB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1910.84M > $10.0M, 942.32M주×$2.03, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($1910.84M > $10.0M, 942.32M주×$2.03, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: XTLB (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($1910.84M > $10.0M, 942.32M주×$2.03, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3174,17 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:11:14",
-    "candidates_scanned": 6,
+    "updated_at_kst": "21:12:52",
+    "candidates_scanned": 7,
     "items": [
       {
         "symbol": "LVWR",
         "stage": "HOT",
-        "price": 0.2962,
-        "vwap": 0.2962,
-        "gain_pct": 53.4,
+        "price": 0.3035,
+        "vwap": 0.3035,
+        "gain_pct": 57.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -64.7,
+        "from_high_pct": -63.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3192,14 +3192,26 @@
       {
         "symbol": "WIMI",
         "stage": "WATCH",
-        "price": 0.6011,
-        "vwap": 0.6011,
-        "gain_pct": 37.5,
+        "price": 0.6064,
+        "vwap": 0.6064,
+        "gain_pct": 38.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.4,
+        "from_high_pct": -18.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.30M > $10.0M, 15.30M주×$0.67, 기준:Fl"
+      },
+      {
+        "symbol": "IMCC",
+        "stage": "WATCH",
+        "price": 0.466,
+        "vwap": 0.466,
+        "gain_pct": 31.3,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -6.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +18.1%)"
       }
     ]
   }
