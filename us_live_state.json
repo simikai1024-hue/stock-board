@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 18:18:56",
-  "updated_at_et": "2026-12-17 04:18:56",
-  "updated_epoch_ms": 1797499136366,
+  "updated_at_kst": "2026-12-17 18:19:57",
+  "updated_at_et": "2026-12-17 04:19:57",
+  "updated_epoch_ms": 1797499197832,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:18:56"
+    "updated_kst": "18:19:56"
   },
   "stats": {
     "today_total": 4,
@@ -3174,20 +3174,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:18:16",
+    "updated_at_kst": "18:19:56",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "LVWR",
-        "stage": "WATCH",
-        "price": 0.2592,
-        "vwap": 0.2592,
-        "gain_pct": 34.2,
+        "stage": "HOT",
+        "price": 0.2989,
+        "vwap": 0.2989,
+        "gain_pct": 54.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -69.1,
+        "from_high_pct": -64.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "AMIX",
+        "stage": "WATCH",
+        "price": 1.4893,
+        "vwap": 1.4893,
+        "gain_pct": 30.6,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -24.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +87.6% ≥ +30% · 현재 $1.499 <= 시가"
       }
     ]
   }
