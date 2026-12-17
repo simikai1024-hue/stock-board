@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 23:43:57",
-  "updated_at_et": "2026-12-17 09:43:57",
-  "updated_epoch_ms": 1797518637638,
+  "updated_at_kst": "2026-12-17 23:45:00",
+  "updated_at_et": "2026-12-17 09:45:00",
+  "updated_epoch_ms": 1797518700129,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:43:57"
+    "updated_kst": "23:44:59"
   },
   "stats": {
     "today_total": 21,
@@ -3174,17 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:42:43",
+    "updated_at_kst": "23:44:20",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "LVWR",
         "stage": "HOT",
-        "price": 0.31,
-        "vwap": 0.2863,
-        "gain_pct": 115.4,
-        "vs_vwap_pct": 8.3,
-        "from_high_pct": -63.1,
+        "price": 0.3133,
+        "vwap": 0.2867,
+        "gain_pct": 117.7,
+        "vs_vwap_pct": 9.3,
+        "from_high_pct": -62.7,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3192,14 +3192,26 @@
       {
         "symbol": "XPON",
         "stage": "HOT",
-        "price": 1.62,
-        "vwap": 1.3205,
-        "gain_pct": 62.0,
-        "vs_vwap_pct": 22.7,
-        "from_high_pct": 0.0,
+        "price": 1.6412,
+        "vwap": 1.3613,
+        "gain_pct": 64.1,
+        "vs_vwap_pct": 20.6,
+        "from_high_pct": -2.9,
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)"
+      },
+      {
+        "symbol": "CIFU",
+        "stage": "WATCH",
+        "price": 1.26,
+        "vwap": 1.1972,
+        "gain_pct": 31.2,
+        "vs_vwap_pct": 5.2,
+        "from_high_pct": -0.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
       }
     ]
   }
