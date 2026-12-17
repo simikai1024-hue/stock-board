@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-18 00:27:17",
-  "updated_at_et": "2026-12-17 10:27:17",
-  "updated_epoch_ms": 1797521237419,
+  "updated_at_kst": "2026-12-18 00:28:22",
+  "updated_at_et": "2026-12-17 10:28:22",
+  "updated_epoch_ms": 1797521302260,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:27:17"
+    "updated_kst": "00:28:20"
   },
   "stats": {
     "today_total": 27,
@@ -3174,44 +3174,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:26:16",
+    "updated_at_kst": "00:28:00",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "OPTT",
         "stage": "HOT",
-        "price": 0.5328,
-        "vwap": 0.5097,
-        "gain_pct": 147.8,
-        "vs_vwap_pct": 4.5,
-        "from_high_pct": -16.5,
+        "price": 0.5194,
+        "vwap": 0.5076,
+        "gain_pct": 141.6,
+        "vs_vwap_pct": 2.3,
+        "from_high_pct": -18.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100"
       },
       {
-        "symbol": "DFNS",
-        "stage": "HOT",
-        "price": 0.9998,
-        "vwap": 0.9515,
-        "gain_pct": 58.7,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -7.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +0.0%)"
-      },
-      {
         "symbol": "CIFU",
         "stage": "WATCH",
-        "price": 1.29,
-        "vwap": 1.2508,
-        "gain_pct": 34.4,
-        "vs_vwap_pct": 3.1,
-        "from_high_pct": -6.5,
+        "price": 1.295,
+        "vwap": 1.2514,
+        "gain_pct": 34.9,
+        "vs_vwap_pct": 3.5,
+        "from_high_pct": -6.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
+      },
+      {
+        "symbol": "PPCB",
+        "stage": "WATCH",
+        "price": 5.11,
+        "vwap": 4.985,
+        "gain_pct": 40.8,
+        "vs_vwap_pct": 2.5,
+        "from_high_pct": -10.0,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 57,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가"
       }
     ]
   }
