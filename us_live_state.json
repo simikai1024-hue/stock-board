@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-18 00:45:41",
-  "updated_at_et": "2026-12-17 10:45:41",
-  "updated_epoch_ms": 1797522341714,
+  "updated_at_kst": "2026-12-18 00:46:46",
+  "updated_at_et": "2026-12-17 10:46:46",
+  "updated_epoch_ms": 1797522406388,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:45:41"
+    "updated_kst": "00:46:44"
   },
   "stats": {
     "today_total": 28,
@@ -3174,44 +3174,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:44:40",
+    "updated_at_kst": "00:46:25",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "VBIO",
         "stage": "HOT",
-        "price": 1.93,
-        "vwap": 1.5358,
-        "gain_pct": 93.4,
-        "vs_vwap_pct": 25.7,
-        "from_high_pct": 0.0,
+        "price": 2.06,
+        "vwap": 1.641,
+        "gain_pct": 106.4,
+        "vs_vwap_pct": 25.5,
+        "from_high_pct": -4.6,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 60,
+        "hold_30m_pct": 67,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)"
       },
       {
         "symbol": "PPCB",
         "stage": "WATCH",
-        "price": 5.1021,
-        "vwap": 4.9988,
-        "gain_pct": 40.6,
-        "vs_vwap_pct": 2.1,
-        "from_high_pct": -10.2,
+        "price": 5.09,
+        "vwap": 4.9994,
+        "gain_pct": 40.2,
+        "vs_vwap_pct": 1.8,
+        "from_high_pct": -10.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 87,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가"
       },
       {
         "symbol": "CIFU",
         "stage": "WATCH",
         "price": 1.27,
-        "vwap": 1.256,
+        "vwap": 1.2561,
         "gain_pct": 32.3,
         "vs_vwap_pct": 1.1,
         "from_high_pct": -8.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR"
+      },
+      {
+        "symbol": "SKIL",
+        "stage": "WATCH",
+        "price": 4.7481,
+        "vwap": 4.2874,
+        "gain_pct": 30.1,
+        "vs_vwap_pct": 10.7,
+        "from_high_pct": -0.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       }
     ]
   }
