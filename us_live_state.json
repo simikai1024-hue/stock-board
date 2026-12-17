@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-17",
-  "updated_at_kst": "2026-12-17 22:44:57",
-  "updated_at_et": "2026-12-17 08:44:57",
-  "updated_epoch_ms": 1797515097210,
+  "updated_at_kst": "2026-12-17 22:45:59",
+  "updated_at_et": "2026-12-17 08:45:59",
+  "updated_epoch_ms": 1797515159138,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:44:56"
+    "updated_kst": "22:45:57"
   },
   "stats": {
     "today_total": 12,
@@ -3174,15 +3174,15 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:43:34",
+    "updated_at_kst": "22:45:19",
     "candidates_scanned": 11,
     "items": [
       {
         "symbol": "WIMI",
         "stage": "HOT",
-        "price": 1.5001,
-        "vwap": 1.5001,
-        "gain_pct": 243.1,
+        "price": 1.501,
+        "vwap": 1.501,
+        "gain_pct": 243.3,
         "vs_vwap_pct": 0.0,
         "from_high_pct": -46.4,
         "hold_15m_pct": 100,
@@ -3192,14 +3192,26 @@
       {
         "symbol": "IMCC",
         "stage": "HOT",
-        "price": 0.6321,
-        "vwap": 0.6321,
-        "gain_pct": 78.1,
+        "price": 0.6351,
+        "vwap": 0.6351,
+        "gain_pct": 78.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.0,
+        "from_high_pct": -21.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +18.1%)"
+      },
+      {
+        "symbol": "MIRA",
+        "stage": "WATCH",
+        "price": 0.1757,
+        "vwap": 0.1757,
+        "gain_pct": 33.8,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -0.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)"
       }
     ]
   }
