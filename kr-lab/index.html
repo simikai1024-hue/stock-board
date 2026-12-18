@@ -213,7 +213,7 @@ function downloadCsv() {
 
 function render() {
   const dates = [...new Set(G_VERDICTS.map(v => v.trade_date).filter(Boolean))].sort().reverse();
-  if (!G_SELECTED_DATE || (dates.length && !dates.includes(G_SELECTED_DATE))) {
+  if (!G_SELECTED_DATE || (dates.length && !dates.includes(G_SELECTED_DATE)) || (dates.length && !window._userPickedDate && G_SELECTED_DATE !== dates[0])) {
     G_SELECTED_DATE = dates[0] || "";
   }
   const tabsEl = document.getElementById("dateTabs");
@@ -229,7 +229,7 @@ function render() {
 
   const hlEl = document.getElementById("hlStrip");
   if (!passList.length) {
-    hlEl.innerHTML = `<div class="hl-empty">${G_SELECTED_DATE ? fmtShortDate(G_SELECTED_DATE) + " 기준 " : ""}한국판 v46(100일 바닥 +15%↓ · 전일 20일 최고거래량 1.5배↑ · 시총 2,000억↓) 통과 종목이 아직 없습니다. (전체 포착 ${dayList.length}건은 하단 리스트 참고)</div>`;
+    hlEl.innerHTML = `<div class="hl-empty">${G_SELECTED_DATE ? fmtShortDate(G_SELECTED_DATE) + " 기준 " : ""}한국판 바닥점화 v3 비공개 핵심 알고리즘 통과 종목이 아직 없습니다. (전체 포착 ${dayList.length}건은 하단 리스트 참고)</div>`;
   } else {
     hlEl.innerHTML = passList.map(v => `
       <div class="hl-card">
@@ -278,6 +278,7 @@ function render() {
 }
 
 function selectDate(d) {
+  window._userPickedDate = true;
   G_SELECTED_DATE = d;
   render();
 }
