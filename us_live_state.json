@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 18:45:26",
-  "updated_at_et": "2026-12-18 04:45:26",
-  "updated_epoch_ms": 1797587126898,
+  "updated_at_kst": "2026-12-18 18:46:04",
+  "updated_at_et": "2026-12-18 04:46:04",
+  "updated_epoch_ms": 1797587164020,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:45:26"
+    "updated_kst": "18:45:47"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797587162474_RDHL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "04:46:02",
+      "time_kst": "18:46:02",
+      "symbol": "RDHL",
+      "company_name": "RDHL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RDHL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797585509908_CGTL_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NXL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +42.6% > +30% · 33/100위 · 전일거래 1264.5x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797000703207_XTLB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "09:51:43",
-      "time_kst": "23:51:43",
-      "symbol": "XTLB",
-      "company_name": "XTLB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: XTLB (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($1855.24M > $10.0M, 942.32M주×$1.97, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
