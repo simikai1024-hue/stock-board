@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 23:30:15",
-  "updated_at_et": "2026-12-18 09:30:15",
-  "updated_epoch_ms": 1797604215279,
+  "updated_at_kst": "2026-12-18 23:31:19",
+  "updated_at_et": "2026-12-18 09:31:19",
+  "updated_epoch_ms": 1797604279539,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 215.79,
     "daily_done": false,
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:29:58"
+    "updated_kst": "23:31:17"
   },
   "stats": {
     "today_total": 18,
@@ -3174,80 +3174,68 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:29:39",
+    "updated_at_kst": "23:31:19",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "WFF",
         "stage": "HOT",
-        "price": 0.7256,
-        "vwap": 0.7256,
-        "gain_pct": 1292.7,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -17.5,
+        "price": 0.9,
+        "vwap": 0.8433,
+        "gain_pct": 73.1,
+        "vs_vwap_pct": 6.7,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
-        "symbol": "JUNS",
+        "symbol": "OMSW",
         "stage": "HOT",
-        "price": 3.2897,
-        "vwap": 3.2897,
-        "gain_pct": 281.7,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -21.7,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoo"
+        "price": 1.005,
+        "vwap": 0.9886,
+        "gain_pct": 92.0,
+        "vs_vwap_pct": 1.7,
+        "from_high_pct": -35.6,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
+      },
+      {
+        "symbol": "BDRX",
+        "stage": "HOT",
+        "price": 1.68,
+        "vwap": 1.6333,
+        "gain_pct": 71.1,
+        "vs_vwap_pct": 2.9,
+        "from_high_pct": -35.6,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시"
       },
       {
         "symbol": "TKLF",
         "stage": "HOT",
-        "price": 2.4398,
-        "vwap": 2.4398,
-        "gain_pct": 88.4,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -20.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "price": 2.41,
+        "vwap": 2.3917,
+        "gain_pct": 66.2,
+        "vs_vwap_pct": 0.8,
+        "from_high_pct": -21.8,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +65.5% ≥ +30% · 현재 $2.370 <= 시가"
       },
       {
-        "symbol": "OMSW",
-        "stage": "HOT",
-        "price": 1.0601,
-        "vwap": 1.0601,
-        "gain_pct": 77.6,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -32.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · YF)"
-      },
-      {
-        "symbol": "CNEY",
+        "symbol": "CGTL",
         "stage": "WATCH",
-        "price": 3.9997,
-        "vwap": 3.9997,
-        "gain_pct": 42.8,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($49.84M > $10.0M, 11.62M주×$4.29, 기준:Fl"
-      },
-      {
-        "symbol": "JEM",
-        "stage": "WATCH",
-        "price": 0.5464,
-        "vwap": 0.5464,
-        "gain_pct": 31.1,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +11.9% · KW:N"
+        "price": 1.905,
+        "vwap": 1.8817,
+        "gain_pct": 30.5,
+        "vs_vwap_pct": 1.2,
+        "from_high_pct": -33.9,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
