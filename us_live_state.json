@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 03:57:35",
-  "updated_at_et": "2026-12-18 13:57:35",
-  "updated_epoch_ms": 1797620255966,
+  "updated_at_kst": "2026-12-19 03:57:53",
+  "updated_at_et": "2026-12-18 13:57:53",
+  "updated_epoch_ms": 1797620273294,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "03:57:35"
   },
   "stats": {
-    "today_total": 27,
+    "today_total": 28,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 27,
+    "today_false": 28,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797620271743_WIMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "13:57:51",
+      "time_kst": "03:57:51",
+      "symbol": "WIMI",
+      "company_name": "WIMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797618428313_GPUS_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +9.4%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +9.4%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ICU (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +9.4%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797254681948_AKAN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "08:24:41",
-      "time_kst": "22:24:41",
-      "symbol": "AKAN",
-      "company_name": "AKAN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AKAN (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
