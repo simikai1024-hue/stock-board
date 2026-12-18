@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 23:41:01",
-  "updated_at_et": "2026-12-18 09:41:01",
-  "updated_epoch_ms": 1797604861723,
+  "updated_at_kst": "2026-12-18 23:41:14",
+  "updated_at_et": "2026-12-18 09:41:14",
+  "updated_epoch_ms": 1797604874335,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:40:44"
+    "updated_kst": "23:41:07"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797604872222_WBUY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "09:41:12",
+      "time_kst": "23:41:12",
+      "symbol": "WBUY",
+      "company_name": "WBUY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
+      "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WBUY (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797604859707_WBUY_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPRC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797250232405_STI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "07:10:32",
-      "time_kst": "21:10:32",
-      "symbol": "STI",
-      "company_name": "STI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($14.78M > $10.0M, 4.48M주×$3.30, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($14.78M > $10.0M, 4.48M주×$3.30, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: STI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($14.78M > $10.0M, 4.48M주×$3.30, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
