@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 03:26:26",
-  "updated_at_et": "2026-12-18 13:26:26",
-  "updated_epoch_ms": 1797618386749,
+  "updated_at_kst": "2026-12-19 03:27:08",
+  "updated_at_et": "2026-12-18 13:27:08",
+  "updated_epoch_ms": 1797618428712,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:26:25"
+    "updated_kst": "03:27:08"
   },
   "stats": {
-    "today_total": 26,
+    "today_total": 27,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 26,
+    "today_false": 27,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797618428313_GPUS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "13:27:08",
+      "time_kst": "03:27:08",
+      "symbol": "GPUS",
+      "company_name": "GPUS",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GPUS (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797613304797_BBUL_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AKAN (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +115.8% > +30% · 25/100위 · 전일거래 0.0x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797254435848_OLOX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "08:20:35",
-      "time_kst": "22:20:35",
-      "symbol": "OLOX",
-      "company_name": "OLOX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OLOX (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
