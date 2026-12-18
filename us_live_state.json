@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 02:01:28",
-  "updated_at_et": "2026-12-18 12:01:28",
-  "updated_epoch_ms": 1797613288852,
+  "updated_at_kst": "2026-12-19 02:01:45",
+  "updated_at_et": "2026-12-18 12:01:45",
+  "updated_epoch_ms": 1797613305263,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "02:01:27"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 25,
+    "today_false": 26,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797613304797_BBUL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "12:01:44",
+      "time_kst": "02:01:44",
+      "symbol": "BBUL",
+      "company_name": "BBUL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BBUL (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797612093366_BGLC_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OLOX (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +179.4% > +30% · 7/100위 · 전일거래 8.8x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797254031808_XPON_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "08:13:51",
-      "time_kst": "22:13:51",
-      "symbol": "XPON",
-      "company_name": "XPON",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +27.2%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +27.2%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: XPON (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +27.2%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
