@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 03:20:27",
-  "updated_at_et": "2026-12-18 13:20:27",
-  "updated_epoch_ms": 1797618027505,
+  "updated_at_kst": "2026-12-19 03:21:30",
+  "updated_at_et": "2026-12-18 13:21:30",
+  "updated_epoch_ms": 1797618090745,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:20:27"
+    "updated_kst": "03:21:29"
   },
   "stats": {
     "today_total": 26,
@@ -3173,56 +3173,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:19:26",
+    "updated_at_kst": "03:21:09",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BDRX",
         "stage": "HOT",
-        "price": 2.59,
-        "vwap": 2.0147,
-        "gain_pct": 163.8,
-        "vs_vwap_pct": 28.6,
-        "from_high_pct": -15.4,
+        "price": 2.5987,
+        "vwap": 2.0281,
+        "gain_pct": 164.7,
+        "vs_vwap_pct": 28.1,
+        "from_high_pct": -15.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
-        "symbol": "BGLC",
+        "symbol": "WFF",
         "stage": "HOT",
-        "price": 1.1207,
-        "vwap": 1.0849,
-        "gain_pct": 93.4,
-        "vs_vwap_pct": 3.3,
-        "from_high_pct": -22.7,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoo"
+        "price": 0.8983,
+        "vwap": 0.8774,
+        "gain_pct": 72.7,
+        "vs_vwap_pct": 2.4,
+        "from_high_pct": -13.6,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 47,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
         "symbol": "CABO",
-        "stage": "HOT",
-        "price": 3.8345,
-        "vwap": 3.6986,
-        "gain_pct": 52.8,
-        "vs_vwap_pct": 3.7,
-        "from_high_pct": -8.7,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "stage": "WATCH",
+        "price": 3.66,
+        "vwap": 3.699,
+        "gain_pct": 45.8,
+        "vs_vwap_pct": -1.1,
+        "from_high_pct": -12.9,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
-      },
-      {
-        "symbol": "WFF",
-        "stage": "HOT",
-        "price": 0.9159,
-        "vwap": 0.8773,
-        "gain_pct": 76.1,
-        "vs_vwap_pct": 4.4,
-        "from_high_pct": -11.9,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 40,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
