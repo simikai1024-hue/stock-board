@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 00:04:00",
-  "updated_at_et": "2026-12-18 10:04:00",
-  "updated_epoch_ms": 1797606240189,
+  "updated_at_kst": "2026-12-19 00:04:49",
+  "updated_at_et": "2026-12-18 10:04:49",
+  "updated_epoch_ms": 1797606289612,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:03:59"
+    "updated_kst": "00:04:42"
   },
   "stats": {
-    "today_total": 22,
+    "today_total": 23,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 22,
+    "today_false": 23,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797606288090_CABO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "10:04:48",
+      "time_kst": "00:04:48",
+      "symbol": "CABO",
+      "company_name": "CABO",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CABO (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797605769812_MUZ_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GNLN (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +148.9% > +30% · 23/100위 · 전일거래 53.7x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797253549836_MSAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "08:05:49",
-      "time_kst": "22:05:49",
-      "symbol": "MSAI",
-      "company_name": "MSAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MSAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3173,56 +3173,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:03:01",
+    "updated_at_kst": "00:04:43",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BDRX",
         "stage": "HOT",
-        "price": 1.8022,
-        "vwap": 1.7045,
-        "gain_pct": 83.6,
-        "vs_vwap_pct": 5.7,
-        "from_high_pct": -31.0,
+        "price": 1.7712,
+        "vwap": 1.7049,
+        "gain_pct": 80.4,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -32.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
         "symbol": "CGTL",
-        "stage": "WATCH",
-        "price": 2.0905,
-        "vwap": 1.9187,
-        "gain_pct": 43.2,
-        "vs_vwap_pct": 9.0,
-        "from_high_pct": -27.4,
+        "stage": "HOT",
+        "price": 2.275,
+        "vwap": 1.924,
+        "gain_pct": 55.8,
+        "vs_vwap_pct": 18.2,
+        "from_high_pct": -21.0,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "OMSW",
+        "stage": "HOT",
+        "price": 0.9998,
+        "vwap": 0.9982,
+        "gain_pct": 91.0,
+        "vs_vwap_pct": 0.2,
+        "from_high_pct": -35.9,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
       },
       {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 1.5051,
-        "vwap": 1.487,
-        "gain_pct": 39.4,
-        "vs_vwap_pct": 1.2,
-        "from_high_pct": -13.0,
+        "price": 1.5155,
+        "vwap": 1.4872,
+        "gain_pct": 40.3,
+        "vs_vwap_pct": 1.9,
+        "from_high_pct": -12.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
-      },
-      {
-        "symbol": "OMSW",
-        "stage": "WATCH",
-        "price": 0.9964,
-        "vwap": 0.9982,
-        "gain_pct": 90.4,
-        "vs_vwap_pct": -0.2,
-        "from_high_pct": -36.1,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 70,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
       }
     ]
   }
