@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 22:25:07",
-  "updated_at_et": "2026-12-18 08:25:07",
-  "updated_epoch_ms": 1797600307298,
+  "updated_at_kst": "2026-12-18 22:26:08",
+  "updated_at_et": "2026-12-18 08:26:08",
+  "updated_epoch_ms": 1797600368395,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:25:06"
+    "updated_kst": "22:26:06"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797600366151_BDRX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "08:26:06",
+      "time_kst": "22:26:06",
+      "symbol": "BDRX",
+      "company_name": "BDRX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BDRX (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797599106284_WFF_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMEC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +26.8%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797004679664_ELPW_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "10:57:59",
-      "time_kst": "00:57:59",
-      "symbol": "ELPW",
-      "company_name": "ELPW",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ELPW (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +24.8%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3174,17 +3174,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:24:30",
-    "candidates_scanned": 10,
+    "updated_at_kst": "22:26:07",
+    "candidates_scanned": 11,
     "items": [
       {
         "symbol": "WFF",
         "stage": "HOT",
-        "price": 0.66,
-        "vwap": 0.66,
-        "gain_pct": 1166.8,
+        "price": 0.73,
+        "vwap": 0.73,
+        "gain_pct": 1301.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -25.0,
+        "from_high_pct": -17.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3192,23 +3192,35 @@
       {
         "symbol": "TKLF",
         "stage": "HOT",
-        "price": 2.56,
-        "vwap": 2.56,
-        "gain_pct": 97.7,
+        "price": 2.51,
+        "vwap": 2.51,
+        "gain_pct": 93.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -16.9,
+        "from_high_pct": -18.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +19.8% · KW:N"
       },
       {
+        "symbol": "BDRX",
+        "stage": "HOT",
+        "price": 1.9999,
+        "vwap": 1.9999,
+        "gain_pct": 53.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -23.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시"
+      },
+      {
         "symbol": "OMSW",
         "stage": "HOT",
-        "price": 0.9385,
-        "vwap": 0.9385,
-        "gain_pct": 57.2,
+        "price": 0.899,
+        "vwap": 0.899,
+        "gain_pct": 50.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -3.6,
+        "from_high_pct": -7.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · YF)"
@@ -3216,11 +3228,11 @@
       {
         "symbol": "CNEY",
         "stage": "WATCH",
-        "price": 4.104,
-        "vwap": 4.104,
-        "gain_pct": 46.6,
+        "price": 4.1788,
+        "vwap": 4.1788,
+        "gain_pct": 49.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.7,
+        "from_high_pct": -5.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($49.84M > $10.0M, 11.62M주×$4.29, 기준:Fl"
