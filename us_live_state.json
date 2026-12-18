@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 01:20:44",
-  "updated_at_et": "2026-12-18 11:20:44",
-  "updated_epoch_ms": 1797610844512,
+  "updated_at_kst": "2026-12-19 01:21:42",
+  "updated_at_et": "2026-12-18 11:21:42",
+  "updated_epoch_ms": 1797610902227,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:20:44"
+    "updated_kst": "01:21:41"
   },
   "stats": {
     "today_total": 24,
@@ -3173,16 +3173,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:19:23",
+    "updated_at_kst": "01:21:06",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "JUNS",
         "stage": "HOT",
-        "price": 3.8198,
-        "vwap": 3.2793,
+        "price": 3.8199,
+        "vwap": 3.282,
         "gain_pct": 281.6,
-        "vs_vwap_pct": 16.5,
+        "vs_vwap_pct": 16.4,
         "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
@@ -3191,14 +3191,26 @@
       {
         "symbol": "CABO",
         "stage": "HOT",
-        "price": 3.7914,
-        "vwap": 3.4891,
-        "gain_pct": 51.1,
-        "vs_vwap_pct": 8.7,
-        "from_high_pct": -1.0,
+        "price": 3.775,
+        "vwap": 3.4939,
+        "gain_pct": 50.4,
+        "vs_vwap_pct": 8.0,
+        "from_high_pct": -1.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
+      },
+      {
+        "symbol": "BDRX",
+        "stage": "HOT",
+        "price": 1.79,
+        "vwap": 1.7064,
+        "gain_pct": 82.3,
+        "vs_vwap_pct": 4.9,
+        "from_high_pct": -31.4,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
         "symbol": "BGLC",
@@ -3215,35 +3227,23 @@
       {
         "symbol": "OMSW",
         "stage": "WATCH",
-        "price": 0.9883,
+        "price": 0.9804,
         "vwap": 0.9993,
-        "gain_pct": 88.8,
-        "vs_vwap_pct": -1.1,
-        "from_high_pct": -36.6,
-        "hold_15m_pct": 80,
+        "gain_pct": 87.3,
+        "vs_vwap_pct": -1.9,
+        "from_high_pct": -37.2,
+        "hold_15m_pct": 67,
         "hold_30m_pct": 73,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
       },
       {
-        "symbol": "BDRX",
-        "stage": "WATCH",
-        "price": 1.755,
-        "vwap": 1.706,
-        "gain_pct": 78.8,
-        "vs_vwap_pct": 2.9,
-        "from_high_pct": -32.8,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 63,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
-      },
-      {
         "symbol": "TKLF",
         "stage": "WATCH",
-        "price": 2.39,
+        "price": 2.3997,
         "vwap": 2.3891,
-        "gain_pct": 64.8,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -22.4,
+        "gain_pct": 65.5,
+        "vs_vwap_pct": 0.4,
+        "from_high_pct": -22.1,
         "hold_15m_pct": 67,
         "hold_30m_pct": 80,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +65.5% ≥ +30% · 현재 $2.370 <= 시가"
