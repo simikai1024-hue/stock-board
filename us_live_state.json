@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 23:31:19",
-  "updated_at_et": "2026-12-18 09:31:19",
-  "updated_epoch_ms": 1797604279539,
+  "updated_at_kst": "2026-12-18 23:31:51",
+  "updated_at_et": "2026-12-18 09:31:51",
+  "updated_epoch_ms": 1797604311252,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:31:17"
+    "updated_kst": "23:31:36"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797604310787_BDRX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "09:31:50",
+      "time_kst": "23:31:50",
+      "symbol": "BDRX",
+      "company_name": "BDRX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0.13M주 · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0.13M주 · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BDRX (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0.13M주 · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797604212707_JUNS_FALSE",
       "track": "TRACK3",
@@ -2536,27 +2557,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🛡️ 손절 청산: 245주 | 매수 $0.4882 → 매도 $0.3838 (-21.38% / -25.58$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1797240833381_YMAT_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "04:33:53",
-      "time_kst": "18:33:53",
-      "symbol": "YMAT",
-      "company_name": "YMAT",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YMAT (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
