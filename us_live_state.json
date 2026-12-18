@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 23:40:26",
-  "updated_at_et": "2026-12-18 09:40:26",
-  "updated_epoch_ms": 1797604826322,
+  "updated_at_kst": "2026-12-18 23:41:01",
+  "updated_at_et": "2026-12-18 09:41:01",
+  "updated_epoch_ms": 1797604861723,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:40:25"
+    "updated_kst": "23:40:44"
   },
   "stats": {
-    "today_total": 19,
+    "today_total": 20,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 19,
+    "today_false": 20,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797604859707_WBUY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "09:40:59",
+      "time_kst": "23:40:59",
+      "symbol": "WBUY",
+      "company_name": "WBUY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +7.3% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +7.3% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WBUY (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +7.3% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797604310787_BDRX_FALSE",
       "track": "TRACK3",
@@ -2535,28 +2556,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: STI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($14.78M > $10.0M, 4.48M주×$3.30, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797247032765_KAPA_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "06:17:12",
-      "time_kst": "20:17:12",
-      "symbol": "KAPA",
-      "company_name": "KAPA",
-      "exchange": "NY",
-      "price": 0.46,
-      "gain_pct": 27.6,
-      "mcap_m": 2.58,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +27.6% · 전일대비 +43.3% (VWAP $0.43↑) | 1분대금 $242K | 누적 $0.75M | 🔥 A공식 통과(100일바닥 +7.4% · 20일최고거래량 755.4x) · ✅ 상폐취소/유지호재 확인(8-K 2026-12-11)",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: KAPA (NASDAQ) | 시총: $2.58M\n- 시가 대비: +27.60% ($0.3605 -> $0.4600)\n- 전일 종가 대비: +43.30% (전일 $0.3210)\n- 1분 거래대금: $241.6K | 누적: $0.75M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🛡️ 손절 청산: 245주 | 매수 $0.4882 → 매도 $0.3838 (-21.38% / -25.58$)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3174,17 +3173,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:39:30",
-    "candidates_scanned": 13,
+    "updated_at_kst": "23:41:01",
+    "candidates_scanned": 14,
     "items": [
       {
         "symbol": "WFF",
         "stage": "HOT",
-        "price": 0.9358,
-        "vwap": 0.8772,
-        "gain_pct": 80.0,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -10.0,
+        "price": 1.005,
+        "vwap": 0.8864,
+        "gain_pct": 93.3,
+        "vs_vwap_pct": 13.4,
+        "from_high_pct": -3.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3192,26 +3191,26 @@
       {
         "symbol": "BDRX",
         "stage": "HOT",
-        "price": 1.8999,
-        "vwap": 1.6944,
-        "gain_pct": 93.5,
-        "vs_vwap_pct": 12.1,
-        "from_high_pct": -27.2,
+        "price": 1.8501,
+        "vwap": 1.6957,
+        "gain_pct": 88.5,
+        "vs_vwap_pct": 9.1,
+        "from_high_pct": -29.1,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
-        "symbol": "OMSW",
+        "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 0.9658,
-        "vwap": 0.9904,
-        "gain_pct": 84.5,
-        "vs_vwap_pct": -2.5,
-        "from_high_pct": -38.1,
+        "price": 1.415,
+        "vwap": 1.3334,
+        "gain_pct": 31.0,
+        "vs_vwap_pct": 6.1,
+        "from_high_pct": -2.4,
         "hold_15m_pct": 73,
         "hold_30m_pct": 87,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
       }
     ]
   }
