@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 22:38:33",
-  "updated_at_et": "2026-12-18 08:38:33",
-  "updated_epoch_ms": 1797601113315,
+  "updated_at_kst": "2026-12-18 22:39:04",
+  "updated_at_et": "2026-12-18 08:39:04",
+  "updated_epoch_ms": 1797601144879,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:38:32"
+    "updated_kst": "22:38:54"
   },
   "stats": {
-    "today_total": 13,
+    "today_total": 14,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797601143199_TKLF_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "08:39:03",
+      "time_kst": "22:39:03",
+      "symbol": "TKLF",
+      "company_name": "TKLF",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +65.5% ≥ +30% · 현재 $2.370 <= 시가 $2.400 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +65.5% ≥ +30% · 현재 $2.370 <= 시가 $2.400 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TKLF (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +65.5% ≥ +30% · 현재 $2.370 <= 시가 $2.400 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797600922968_JUNS_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +193.3% > +30% · 50/100위 · 전일거래 0.6x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +193.3% > +30% · 50/100위 · 전일거래 0.6x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AUID (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +193.3% > +30% · 50/100위 · 전일거래 0.6x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797014805451_RMSG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-11",
-      "weekday_kr": "금",
-      "time_et": "13:46:45",
-      "time_kst": "03:46:45",
-      "symbol": "RMSG",
-      "company_name": "RMSG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · 전일거래 0.0x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · 전일거래 0.0x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RMSG (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +38.1% > +30% · 15/100위 · 전일거래 0.0x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
