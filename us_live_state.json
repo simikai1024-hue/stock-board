@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 00:41:40",
-  "updated_at_et": "2026-12-18 10:41:40",
-  "updated_epoch_ms": 1797608500988,
+  "updated_at_kst": "2026-12-19 00:42:40",
+  "updated_at_et": "2026-12-18 10:42:40",
+  "updated_epoch_ms": 1797608560010,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:41:39"
+    "updated_kst": "00:42:38"
   },
   "stats": {
     "today_total": 24,
@@ -3173,29 +3173,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:40:59",
+    "updated_at_kst": "00:42:39",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "JUNS",
         "stage": "HOT",
-        "price": 3.9,
-        "vwap": 3.109,
-        "gain_pct": 289.6,
-        "vs_vwap_pct": 25.4,
-        "from_high_pct": -8.2,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 57,
+        "price": 4.1499,
+        "vwap": 3.1246,
+        "gain_pct": 314.6,
+        "vs_vwap_pct": 32.8,
+        "from_high_pct": -2.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 63,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +228.2% ≥ +30% · 현재 $3.270 <= 시"
+      },
+      {
+        "symbol": "BDRX",
+        "stage": "HOT",
+        "price": 1.73,
+        "vwap": 1.7055,
+        "gain_pct": 76.2,
+        "vs_vwap_pct": 1.4,
+        "from_high_pct": -33.7,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
         "symbol": "CABO",
         "stage": "WATCH",
-        "price": 3.535,
-        "vwap": 3.469,
-        "gain_pct": 40.8,
-        "vs_vwap_pct": 1.9,
-        "from_high_pct": -7.0,
+        "price": 3.555,
+        "vwap": 3.4711,
+        "gain_pct": 41.6,
+        "vs_vwap_pct": 2.4,
+        "from_high_pct": -6.4,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
@@ -3203,7 +3215,7 @@
       {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 1.5,
+        "price": 1.4997,
         "vwap": 1.494,
         "gain_pct": 38.9,
         "vs_vwap_pct": 0.4,
@@ -3211,18 +3223,6 @@
         "hold_15m_pct": 80,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
-      },
-      {
-        "symbol": "BDRX",
-        "stage": "WATCH",
-        "price": 1.709,
-        "vwap": 1.7054,
-        "gain_pct": 74.1,
-        "vs_vwap_pct": 0.2,
-        "from_high_pct": -34.5,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 70,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       }
     ]
   }
