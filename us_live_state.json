@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-18 23:56:00",
-  "updated_at_et": "2026-12-18 09:56:00",
-  "updated_epoch_ms": 1797605760448,
+  "updated_at_kst": "2026-12-18 23:56:11",
+  "updated_at_et": "2026-12-18 09:56:11",
+  "updated_epoch_ms": 1797605771765,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:55:58"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797605769812_MUZ_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-18",
+      "weekday_kr": "금",
+      "time_et": "09:56:09",
+      "time_kst": "23:56:09",
+      "symbol": "MUZ",
+      "company_name": "MUZ",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUZ (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797604872222_WBUY_FALSE",
       "track": "TRACK3",
@@ -2535,27 +2556,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MSAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +9.9%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797251593115_SPRC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "07:33:13",
-      "time_kst": "21:33:13",
-      "symbol": "SPRC",
-      "company_name": "SPRC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPRC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3173,16 +3173,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:54:18",
+    "updated_at_kst": "23:56:00",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "BDRX",
         "stage": "HOT",
-        "price": 1.78,
-        "vwap": 1.7023,
+        "price": 1.7798,
+        "vwap": 1.7024,
         "gain_pct": 81.3,
-        "vs_vwap_pct": 4.6,
+        "vs_vwap_pct": 4.5,
         "from_high_pct": -31.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
@@ -3191,11 +3191,11 @@
       {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 1.555,
-        "vwap": 1.4764,
-        "gain_pct": 44.0,
-        "vs_vwap_pct": 5.3,
-        "from_high_pct": -10.1,
+        "price": 1.5901,
+        "vwap": 1.4805,
+        "gain_pct": 47.2,
+        "vs_vwap_pct": 7.4,
+        "from_high_pct": -8.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
@@ -3203,11 +3203,11 @@
       {
         "symbol": "CGTL",
         "stage": "WATCH",
-        "price": 2.01,
-        "vwap": 1.8887,
-        "gain_pct": 37.7,
-        "vs_vwap_pct": 6.4,
-        "from_high_pct": -30.2,
+        "price": 1.9888,
+        "vwap": 1.8888,
+        "gain_pct": 36.2,
+        "vs_vwap_pct": 5.3,
+        "from_high_pct": -30.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 70,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3215,11 +3215,11 @@
       {
         "symbol": "OMSW",
         "stage": "WATCH",
-        "price": 1.171,
-        "vwap": 0.9903,
-        "gain_pct": 123.7,
-        "vs_vwap_pct": 18.3,
-        "from_high_pct": -24.9,
+        "price": 1.105,
+        "vwap": 0.9928,
+        "gain_pct": 111.1,
+        "vs_vwap_pct": 11.3,
+        "from_high_pct": -29.2,
         "hold_15m_pct": 60,
         "hold_30m_pct": 73,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
