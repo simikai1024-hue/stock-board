@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 00:24:20",
-  "updated_at_et": "2026-12-18 10:24:20",
-  "updated_epoch_ms": 1797607460728,
+  "updated_at_kst": "2026-12-19 00:25:23",
+  "updated_at_et": "2026-12-18 10:25:23",
+  "updated_epoch_ms": 1797607523053,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:24:20"
+    "updated_kst": "00:25:21"
   },
   "stats": {
     "today_total": 24,
@@ -3173,17 +3173,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:22:47",
+    "updated_at_kst": "00:24:21",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "MOBX",
+        "stage": "WATCH",
+        "price": 1.605,
+        "vwap": 1.4918,
+        "gain_pct": 48.6,
+        "vs_vwap_pct": 7.6,
+        "from_high_pct": -7.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
+      },
+      {
         "symbol": "BGLC",
         "stage": "WATCH",
-        "price": 0.866,
-        "vwap": 0.8205,
-        "gain_pct": 49.4,
-        "vs_vwap_pct": 5.5,
-        "from_high_pct": -13.0,
+        "price": 0.8527,
+        "vwap": 0.824,
+        "gain_pct": 47.1,
+        "vs_vwap_pct": 3.5,
+        "from_high_pct": -14.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.3% · KW:ND"
@@ -3191,37 +3203,25 @@
       {
         "symbol": "CABO",
         "stage": "WATCH",
-        "price": 3.7356,
-        "vwap": 3.4333,
-        "gain_pct": 48.8,
-        "vs_vwap_pct": 8.8,
-        "from_high_pct": -1.7,
+        "price": 3.6255,
+        "vwap": 3.4527,
+        "gain_pct": 44.4,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -4.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
-        "symbol": "MOBX",
-        "stage": "WATCH",
-        "price": 1.565,
-        "vwap": 1.4905,
-        "gain_pct": 44.9,
-        "vs_vwap_pct": 5.0,
-        "from_high_pct": -9.5,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
-      },
-      {
         "symbol": "BDRX",
         "stage": "WATCH",
-        "price": 1.67,
-        "vwap": 1.7055,
-        "gain_pct": 70.1,
+        "price": 1.6687,
+        "vwap": 1.7052,
+        "gain_pct": 70.0,
         "vs_vwap_pct": -2.1,
-        "from_high_pct": -36.0,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
+        "from_high_pct": -36.1,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       }
     ]
