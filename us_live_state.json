@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 00:07:47",
-  "updated_at_et": "2026-12-18 10:07:47",
-  "updated_epoch_ms": 1797606467869,
+  "updated_at_kst": "2026-12-19 00:08:44",
+  "updated_at_et": "2026-12-18 10:08:44",
+  "updated_epoch_ms": 1797606524988,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:07:46"
+    "updated_kst": "00:08:43"
   },
   "stats": {
     "today_total": 23,
@@ -3173,68 +3173,80 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:06:26",
+    "updated_at_kst": "00:08:06",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "BDRX",
         "stage": "HOT",
-        "price": 1.7598,
-        "vwap": 1.7051,
-        "gain_pct": 79.3,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -32.6,
+        "price": 1.75,
+        "vwap": 1.7052,
+        "gain_pct": 78.3,
+        "vs_vwap_pct": 2.6,
+        "from_high_pct": -33.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
       },
       {
-        "symbol": "CABO",
+        "symbol": "OMSW",
         "stage": "HOT",
-        "price": 3.7895,
-        "vwap": 3.3101,
-        "gain_pct": 51.0,
-        "vs_vwap_pct": 14.5,
-        "from_high_pct": 0.0,
+        "price": 1.0004,
+        "vwap": 0.998,
+        "gain_pct": 91.1,
+        "vs_vwap_pct": 0.2,
+        "from_high_pct": -35.9,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 67,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
+      },
+      {
+        "symbol": "CABO",
+        "stage": "WATCH",
+        "price": 3.71,
+        "vwap": 3.3661,
+        "gain_pct": 47.8,
+        "vs_vwap_pct": 10.2,
+        "from_high_pct": -2.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
-        "symbol": "CGTL",
-        "stage": "WATCH",
-        "price": 2.08,
-        "vwap": 1.931,
-        "gain_pct": 42.5,
-        "vs_vwap_pct": 7.7,
-        "from_high_pct": -27.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
-      },
-      {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 1.535,
-        "vwap": 1.4874,
-        "gain_pct": 42.1,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -11.3,
+        "price": 1.54,
+        "vwap": 1.488,
+        "gain_pct": 42.6,
+        "vs_vwap_pct": 3.5,
+        "from_high_pct": -11.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
       },
       {
-        "symbol": "OMSW",
+        "symbol": "CGTL",
         "stage": "WATCH",
-        "price": 0.993,
-        "vwap": 0.998,
-        "gain_pct": 89.7,
-        "vs_vwap_pct": -0.5,
-        "from_high_pct": -36.3,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 60,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +101.6% ≥ +30% · 현재 $1.035 <= 시"
+        "price": 2.0701,
+        "vwap": 1.9337,
+        "gain_pct": 41.8,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -28.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "BGLC",
+        "stage": "WATCH",
+        "price": 0.7681,
+        "vwap": 0.6332,
+        "gain_pct": 32.5,
+        "vs_vwap_pct": 21.3,
+        "from_high_pct": -6.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.3% · KW:ND"
       }
     ]
   }
