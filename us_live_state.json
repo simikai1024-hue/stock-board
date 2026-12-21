@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 01:11:45",
-  "updated_at_et": "2026-12-21 11:11:45",
-  "updated_epoch_ms": 1797869505902,
+  "updated_at_kst": "2026-12-22 01:12:44",
+  "updated_at_et": "2026-12-21 11:12:44",
+  "updated_epoch_ms": 1797869564390,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:11:44"
+    "updated_kst": "01:12:44"
   },
   "stats": {
     "today_total": 26,
@@ -3170,19 +3170,31 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:10:41",
+    "updated_at_kst": "01:12:27",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "CSAI",
+        "stage": "HOT",
+        "price": 1.635,
+        "vwap": 1.3579,
+        "gain_pct": 63.6,
+        "vs_vwap_pct": 20.4,
+        "from_high_pct": -0.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +166.5% > +30% · 23/99위 · "
+      },
+      {
         "symbol": "EUDA",
         "stage": "HOT",
-        "price": 6.3502,
-        "vwap": 5.9982,
-        "gain_pct": 62.4,
-        "vs_vwap_pct": 5.9,
-        "from_high_pct": -7.3,
+        "price": 6.23,
+        "vwap": 6.0008,
+        "gain_pct": 59.3,
+        "vs_vwap_pct": 3.8,
+        "from_high_pct": -9.0,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
       }
     ]
