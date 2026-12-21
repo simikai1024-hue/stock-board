@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 23:46:47",
-  "updated_at_et": "2026-12-21 09:46:47",
-  "updated_epoch_ms": 1797864407166,
+  "updated_at_kst": "2026-12-21 23:47:38",
+  "updated_at_et": "2026-12-21 09:47:38",
+  "updated_epoch_ms": 1797864458215,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:46:45"
+    "updated_kst": "23:47:26"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797864456675_EUDA_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "09:47:36",
+      "time_kst": "23:47:36",
+      "symbol": "EUDA",
+      "company_name": "EUDA",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EUDA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797864116314_BGLC_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797332642745_UCAR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "06:04:02",
-      "time_kst": "20:04:02",
-      "symbol": "UCAR",
-      "company_name": "UCAR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.4x < 1.5x · 100일저 +8.7%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.4x < 1.5x · 100일저 +8.7%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: UCAR (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.4x < 1.5x · 100일저 +8.7%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3171,17 +3171,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:46:03",
-    "candidates_scanned": 14,
+    "updated_at_kst": "23:47:38",
+    "candidates_scanned": 15,
     "items": [
+      {
+        "symbol": "EUDA",
+        "stage": "WATCH",
+        "price": 5.8418,
+        "vwap": 5.5163,
+        "gain_pct": 49.4,
+        "vs_vwap_pct": 5.9,
+        "from_high_pct": -10.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
+      },
       {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 2.09,
-        "vwap": 2.0393,
-        "gain_pct": 34.8,
-        "vs_vwap_pct": 2.5,
-        "from_high_pct": -5.9,
+        "price": 2.06,
+        "vwap": 2.0397,
+        "gain_pct": 32.9,
+        "vs_vwap_pct": 1.0,
+        "from_high_pct": -7.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 14/99위 · 전"
@@ -3189,12 +3201,12 @@
       {
         "symbol": "ATPC",
         "stage": "WATCH",
-        "price": 1.74,
-        "vwap": 1.6563,
-        "gain_pct": 43.8,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -6.5,
-        "hold_15m_pct": 67,
+        "price": 1.7646,
+        "vwap": 1.6595,
+        "gain_pct": 45.8,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -5.1,
+        "hold_15m_pct": 73,
         "hold_30m_pct": 80,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · "
       }
