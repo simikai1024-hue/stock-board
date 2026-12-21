@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 01:57:26",
-  "updated_at_et": "2026-12-21 11:57:26",
-  "updated_epoch_ms": 1797872246588,
+  "updated_at_kst": "2026-12-22 01:58:02",
+  "updated_at_et": "2026-12-21 11:58:02",
+  "updated_epoch_ms": 1797872282508,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:57:26"
+    "updated_kst": "01:57:47"
   },
   "stats": {
-    "today_total": 28,
+    "today_total": 29,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 28,
+    "today_false": 29,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797872280867_OXBR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "11:58:00",
+      "time_kst": "01:58:00",
+      "symbol": "OXBR",
+      "company_name": "OXBR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +5.2% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +5.2% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OXBR (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +5.2% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797871015001_IPDN_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($13.90M > $10.0M, 100.19M주×$0.14, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($13.90M > $10.0M, 100.19M주×$0.14, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BZAI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($13.90M > $10.0M, 100.19M주×$0.14, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797341981488_AIB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "08:39:41",
-      "time_kst": "22:39:41",
-      "symbol": "AIB",
-      "company_name": "AIB",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.23M > $10.0M, 46.70M주×$0.39, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($18.23M > $10.0M, 46.70M주×$0.39, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIB (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($18.23M > $10.0M, 46.70M주×$0.39, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
