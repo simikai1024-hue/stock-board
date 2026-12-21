@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 21:07:08",
-  "updated_at_et": "2026-12-21 07:07:08",
-  "updated_epoch_ms": 1797854828009,
+  "updated_at_kst": "2026-12-21 21:07:20",
+  "updated_at_et": "2026-12-21 07:07:20",
+  "updated_epoch_ms": 1797854840407,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:07:07"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797854840063_MYND_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "07:07:20",
+      "time_kst": "21:07:20",
+      "symbol": "MYND",
+      "company_name": "MYND",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797847305207_FLD_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MSAI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +75.3% ≥ +30% · 현재 $3.808 <= 시가 $3.980 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797272089313_PMAX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "13:14:49",
-      "time_kst": "03:14:49",
-      "symbol": "PMAX",
-      "company_name": "PMAX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +44.1% > +30% · 34/100위 · 전일거래 2.4x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.1% > +30% · 34/100위 · 전일거래 2.4x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMAX (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.1% > +30% · 34/100위 · 전일거래 2.4x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3172,17 +3172,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:05:25",
+    "updated_at_kst": "21:07:08",
     "candidates_scanned": 6,
     "items": [
       {
         "symbol": "AMOD",
         "stage": "HOT",
-        "price": 0.1219,
-        "vwap": 0.1219,
-        "gain_pct": 126.6,
+        "price": 0.1215,
+        "vwap": 0.1215,
+        "gain_pct": 125.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -12.0,
+        "from_high_pct": -12.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가"
@@ -3190,11 +3190,11 @@
       {
         "symbol": "DXLG",
         "stage": "WATCH",
-        "price": 0.5351,
-        "vwap": 0.5351,
-        "gain_pct": 33.8,
+        "price": 0.5373,
+        "vwap": 0.5373,
+        "gain_pct": 34.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -23.6,
+        "from_high_pct": -23.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
@@ -3202,11 +3202,11 @@
       {
         "symbol": "OMSW",
         "stage": "WATCH",
-        "price": 0.6853,
-        "vwap": 0.6853,
-        "gain_pct": 30.9,
+        "price": 0.6927,
+        "vwap": 0.6927,
+        "gain_pct": 32.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -21.1,
+        "from_high_pct": -20.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +50.4% ≥ +30% · 현재 $0.744 <= 시가"
