@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 00:24:55",
-  "updated_at_et": "2026-12-21 10:24:55",
-  "updated_epoch_ms": 1797866695324,
+  "updated_at_kst": "2026-12-22 00:25:24",
+  "updated_at_et": "2026-12-21 10:25:24",
+  "updated_epoch_ms": 1797866724313,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:24:55"
+    "updated_kst": "00:25:16"
   },
   "stats": {
-    "today_total": 22,
+    "today_total": 23,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 22,
+    "today_false": 23,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797866722784_JAGX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "10:25:22",
+      "time_kst": "00:25:22",
+      "symbol": "JAGX",
+      "company_name": "JAGX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.1% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.1% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JAGX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.1% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797865724542_ANTZ_FALSE",
       "track": "TRACK3",
@@ -2532,28 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PDC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +19.2%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797336108328_AUUD_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "07:01:48",
-      "time_kst": "21:01:48",
-      "symbol": "AUUD",
-      "company_name": "AUUD",
-      "exchange": "ND",
-      "price": 2.6412,
-      "gain_pct": 91.39,
-      "mcap_m": 1.32,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +91.4% · 전일대비 +108.0% (VWAP $2.45↑) | 1분대금 $344K | 누적 $0.40M | 🔥 A공식 통과(100일바닥 +0.0% · 20일최고거래량 3.1x · 전일회전 49%)",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: AUUD (NASDAQ) | 시총: $1.32M\n- 시가 대비: +91.39% ($1.3800 -> $2.6412)\n- 전일 종가 대비: +107.97% (전일 $1.2700)\n- 1분 거래대금: $343.8K | 누적: $0.40M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3171,29 +3170,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:23:16",
+    "updated_at_kst": "00:24:56",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "DOGZ",
         "stage": "HOT",
-        "price": 0.7108,
-        "vwap": 0.5731,
-        "gain_pct": 56.9,
-        "vs_vwap_pct": 24.0,
-        "from_high_pct": -44.5,
+        "price": 0.7776,
+        "vwap": 0.5862,
+        "gain_pct": 71.7,
+        "vs_vwap_pct": 32.6,
+        "from_high_pct": -39.3,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +113.6% > +30% · 15/99위 · "
       },
       {
         "symbol": "DXLG",
         "stage": "WATCH",
-        "price": 0.5261,
+        "price": 0.5249,
         "vwap": 0.5213,
-        "gain_pct": 31.2,
-        "vs_vwap_pct": 0.9,
-        "from_high_pct": -24.9,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 0.7,
+        "from_high_pct": -25.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
@@ -3201,13 +3200,13 @@
       {
         "symbol": "ATPC",
         "stage": "WATCH",
-        "price": 1.735,
-        "vwap": 1.6773,
-        "gain_pct": 43.4,
-        "vs_vwap_pct": 3.4,
-        "from_high_pct": -6.7,
+        "price": 1.72,
+        "vwap": 1.6775,
+        "gain_pct": 42.1,
+        "vs_vwap_pct": 2.5,
+        "from_high_pct": -7.5,
         "hold_15m_pct": 80,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · "
       }
     ]
