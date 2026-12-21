@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21 22:50:05",
+  "updated_at": "2026-12-22 01:48:30",
   "isi_board": {
-    "updated_at": "2026-12-21 22:50:05",
+    "updated_at": "2026-12-22 01:48:30",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-21",
-    "theme_updated_at": "22:50:05 (☁️깃허브 자동)",
+    "theme_updated_at": "01:48:30 (☁️깃허브 자동)",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -1454,7 +1454,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-21",
-      "updated_at": "22:50:05 (☁️깃허브 자동)",
+      "updated_at": "01:48:30 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1562,42 +1562,42 @@
         "kospi_inst_eok": 13015,
         "kosdaq_foreign_eok": -1104,
         "kosdaq_inst_eok": 1287,
-        "usdkrw": 1334.9,
-        "usdkrw_chg": -10.1,
-        "nasdaq_pct": 1.92,
-        "sox_pct": 0.14,
-        "macro_dir": "NEUTRAL",
-        "macro_label": "수급·매크로 중립",
+        "usdkrw": 1335.1,
+        "usdkrw_chg": -9.9,
+        "nasdaq_pct": 0.13,
+        "sox_pct": -2.24,
+        "macro_dir": "DN",
+        "macro_label": "수급·매크로 하방 압력",
         "news_dir": "UP",
         "news_label": "호재·반등 재료 우위",
         "headlines": [
           {
-            "title": "하루 만에 '15%↑' 달아오른 코스피…개미들 솔깃한데 \"추격 매수 신중\" 왜",
+            "title": "반도체만 사던 개미들 눈길 돌렸다…30만원 넘은 현대차에 무슨 일이",
             "press": "한국경제TV",
-            "time": "21:19",
+            "time": "01:05",
             "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/215/0001277019"
+            "url": "https://n.news.naver.com/mnews/article/215/0001277029"
           },
           {
-            "title": "알지노믹스, 500억 CB 발행 결정…상장 1년 만에 추가 자금조달",
+            "title": "앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도",
             "press": "이데일리",
-            "time": "18:30",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/018/0006428856"
+            "time": "00:56",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/018/0006428937"
           },
           {
-            "title": "60조 자사주 매입에도 밀린 SK하이닉스…주가 방어 '한계'",
-            "press": "시대신문",
-            "time": "18:16",
+            "title": "기술주 강세에 3대 지수 일제히 상승[뉴욕증시]",
+            "press": "아시아경제",
+            "time": "00:03",
             "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/417/0001168702"
+            "url": "https://n.news.naver.com/mnews/article/277/0005859334"
           }
         ]
       },
       "synthesis": {
-        "grade": "WATCH",
-        "badge": "⚪ 방향 탐색 구간",
-        "agree_count": 1,
+        "grade": "GOOD",
+        "badge": "🔵 수급·VWAP 동조 · 코스닥 하락 우위",
+        "agree_count": 2,
         "conflict_macro": false,
         "lead_etf": {
           "code": "251340",
@@ -1619,7 +1619,7 @@
           "pair_money_share_pct": 18.9,
           "flow_surge_mult": 0.63
         },
-        "line1": "외국인이 코스피 -4,757억(코스닥 -1,104억) 대량 순매도 출회 중이며, 미 나스닥(+1.92%)·반도체(+0.14%) 및 원/달러 1,334.9원 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -4,757억(코스닥 -1,104억) 대량 순매도 출회 중이며, 미 나스닥(+0.13%)·반도체(-2.24%) 및 원/달러 1,335.1원 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 평소 대비 0.63배 자금이 집중되며 당일 VWAP 상단 체류 92%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
