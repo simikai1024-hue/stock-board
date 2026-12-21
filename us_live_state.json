@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 21:57:43",
-  "updated_at_et": "2026-12-21 07:57:43",
-  "updated_epoch_ms": 1797857863045,
+  "updated_at_kst": "2026-12-21 21:57:45",
+  "updated_at_et": "2026-12-21 07:57:45",
+  "updated_epoch_ms": 1797857865445,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:57:38"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797857864993_INUV_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "07:57:44",
+      "time_kst": "21:57:44",
+      "symbol": "INUV",
+      "company_name": "INUV",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 2.5x · 100일저 +0.0% · KW:NA)",
+      "catalyst_hint": "⛔ 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 2.5x · 100일저 +0.0% · KW:NA)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INUV (NASDAQ)\n- 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 2.5x · 100일저 +0.0% · KW:NA)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797857181131_VBIO_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +187.5% > +30% · 97/100위 · 전일거래 0.3x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797275266423_FAMI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "14:07:46",
-      "time_kst": "04:07:46",
-      "symbol": "FAMI",
-      "company_name": "FAMI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +187.5% > +30% · 97/100위 · 전일거래 0.3x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +187.5% > +30% · 97/100위 · 전일거래 0.3x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +187.5% > +30% · 97/100위 · 전일거래 0.3x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3172,44 +3172,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:55:57",
+    "updated_at_kst": "21:57:43",
     "candidates_scanned": 8,
     "items": [
       {
-        "symbol": "AMOD",
-        "stage": "HOT",
-        "price": 0.1096,
-        "vwap": 0.1096,
-        "gain_pct": 103.7,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -20.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가"
-      },
-      {
         "symbol": "MYND",
         "stage": "HOT",
-        "price": 1.51,
-        "vwap": 1.51,
-        "gain_pct": 101.3,
+        "price": 1.679,
+        "vwap": 1.679,
+        "gain_pct": 123.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.2,
+        "from_high_pct": -4.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:Sha"
       },
       {
-        "symbol": "DXLG",
-        "stage": "WATCH",
-        "price": 0.5226,
-        "vwap": 0.5226,
-        "gain_pct": 30.6,
+        "symbol": "AMOD",
+        "stage": "HOT",
+        "price": 0.1072,
+        "vwap": 0.1072,
+        "gain_pct": 99.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -25.4,
+        "from_high_pct": -22.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가"
       }
     ]
   }
