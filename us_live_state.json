@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 00:50:03",
-  "updated_at_et": "2026-12-21 10:50:03",
-  "updated_epoch_ms": 1797868203432,
+  "updated_at_kst": "2026-12-22 00:51:03",
+  "updated_at_et": "2026-12-21 10:51:03",
+  "updated_epoch_ms": 1797868263248,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:50:03"
+    "updated_kst": "00:51:01"
   },
   "stats": {
     "today_total": 25,
@@ -3170,20 +3170,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:48:46",
+    "updated_at_kst": "00:50:26",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "DXLG",
         "stage": "WATCH",
-        "price": 0.5257,
+        "price": 0.5242,
         "vwap": 0.5215,
-        "gain_pct": 31.1,
-        "vs_vwap_pct": 0.8,
-        "from_high_pct": -24.9,
+        "gain_pct": 30.7,
+        "vs_vwap_pct": 0.5,
+        "from_high_pct": -25.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
+      },
+      {
+        "symbol": "EUDA",
+        "stage": "WATCH",
+        "price": 6.234,
+        "vwap": 5.8572,
+        "gain_pct": 59.4,
+        "vs_vwap_pct": 6.4,
+        "from_high_pct": -8.9,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
       }
     ]
   }
