@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 00:08:04",
-  "updated_at_et": "2026-12-21 10:08:04",
-  "updated_epoch_ms": 1797865684250,
+  "updated_at_kst": "2026-12-22 00:08:44",
+  "updated_at_et": "2026-12-21 10:08:44",
+  "updated_epoch_ms": 1797865724898,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:08:03"
+    "updated_kst": "00:08:25"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 5,
-    "total_false": 145,
+    "total_buy": 4,
+    "total_false": 146,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797865724542_ANTZ_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "10:08:44",
+      "time_kst": "00:08:44",
+      "symbol": "ANTZ",
+      "company_name": "ANTZ",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ANTZ (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797864456675_EUDA_FALSE",
       "track": "TRACK3",
@@ -2533,27 +2554,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1797333720023_ATPC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "06:22:00",
-      "time_kst": "20:22:00",
-      "symbol": "ATPC",
-      "company_name": "ATPC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +4.5%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3171,29 +3171,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:06:17",
+    "updated_at_kst": "00:08:06",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EUDA",
         "stage": "HOT",
-        "price": 5.89,
-        "vwap": 5.9044,
-        "gain_pct": 50.6,
-        "vs_vwap_pct": -0.2,
-        "from_high_pct": -13.9,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
+        "price": 5.9263,
+        "vwap": 5.9142,
+        "gain_pct": 51.6,
+        "vs_vwap_pct": 0.2,
+        "from_high_pct": -13.4,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
       },
       {
         "symbol": "DXLG",
         "stage": "WATCH",
-        "price": 0.532,
+        "price": 0.5416,
         "vwap": 0.5205,
-        "gain_pct": 32.7,
-        "vs_vwap_pct": 2.2,
-        "from_high_pct": -24.0,
+        "gain_pct": 35.1,
+        "vs_vwap_pct": 4.0,
+        "from_high_pct": -22.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
@@ -3201,24 +3201,24 @@
       {
         "symbol": "ATPC",
         "stage": "WATCH",
-        "price": 1.7899,
-        "vwap": 1.6708,
-        "gain_pct": 47.9,
-        "vs_vwap_pct": 7.1,
-        "from_high_pct": -3.8,
-        "hold_15m_pct": 80,
+        "price": 1.77,
+        "vwap": 1.6737,
+        "gain_pct": 46.3,
+        "vs_vwap_pct": 5.8,
+        "from_high_pct": -4.8,
+        "hold_15m_pct": 87,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · "
       },
       {
         "symbol": "MOBX",
         "stage": "WATCH",
-        "price": 2.115,
-        "vwap": 2.0539,
-        "gain_pct": 36.5,
-        "vs_vwap_pct": 3.0,
-        "from_high_pct": -4.7,
-        "hold_15m_pct": 60,
+        "price": 2.13,
+        "vwap": 2.0548,
+        "gain_pct": 37.4,
+        "vs_vwap_pct": 3.7,
+        "from_high_pct": -4.1,
+        "hold_15m_pct": 67,
         "hold_30m_pct": 73,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 14/99위 · 전"
       }
