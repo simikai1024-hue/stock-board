@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 19:01:13",
-  "updated_at_et": "2026-12-21 05:01:13",
-  "updated_epoch_ms": 1797847273132,
+  "updated_at_kst": "2026-12-21 19:01:46",
+  "updated_at_et": "2026-12-21 05:01:46",
+  "updated_epoch_ms": 1797847306733,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "19:01:11"
+    "updated_kst": "19:01:30"
   },
   "stats": {
-    "today_total": 8,
+    "today_total": 9,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 8,
+    "today_false": 9,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797847305207_FLD_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "05:01:45",
+      "time_kst": "19:01:45",
+      "symbol": "FLD",
+      "company_name": "FLD",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 2.9x · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 2.9x · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FLD (NASDAQ)\n- 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 2.9x · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797846857821_DXLG_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMAX (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.1% > +30% · 34/100위 · 전일거래 2.4x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797266378089_EPSM_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-14",
-      "weekday_kr": "월",
-      "time_et": "11:39:38",
-      "time_kst": "01:39:38",
-      "symbol": "EPSM",
-      "company_name": "EPSM",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +35.0% > +30% · 13/100위 · 전일거래 0.1x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +35.0% > +30% · 13/100위 · 전일거래 0.1x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EPSM (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +35.0% > +30% · 13/100위 · 전일거래 0.1x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3172,17 +3172,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:59:53",
+    "updated_at_kst": "19:01:30",
     "candidates_scanned": 5,
     "items": [
       {
         "symbol": "DXLG",
-        "stage": "HOT",
-        "price": 0.6215,
-        "vwap": 0.6215,
-        "gain_pct": 55.4,
+        "stage": "WATCH",
+        "price": 0.5917,
+        "vwap": 0.5917,
+        "gain_pct": 47.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.2,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Fl"
@@ -3190,11 +3190,11 @@
       {
         "symbol": "OMSW",
         "stage": "WATCH",
-        "price": 0.7321,
-        "vwap": 0.7321,
-        "gain_pct": 39.9,
+        "price": 0.7301,
+        "vwap": 0.7301,
+        "gain_pct": 39.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.8,
+        "from_high_pct": -16.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +50.4% ≥ +30% · 현재 $0.744 <= 시가"
@@ -3202,11 +3202,11 @@
       {
         "symbol": "ATPC",
         "stage": "WATCH",
-        "price": 1.71,
-        "vwap": 1.71,
-        "gain_pct": 33.6,
+        "price": 1.7001,
+        "vwap": 1.7001,
+        "gain_pct": 32.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.1,
+        "from_high_pct": -8.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · "
@@ -3214,11 +3214,11 @@
       {
         "symbol": "AMOD",
         "stage": "WATCH",
-        "price": 0.0705,
-        "vwap": 0.0705,
-        "gain_pct": 31.0,
+        "price": 0.0712,
+        "vwap": 0.0712,
+        "gain_pct": 32.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -23.9,
+        "from_high_pct": -23.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가"
