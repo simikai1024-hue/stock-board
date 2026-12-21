@@ -1,8 +1,8 @@
 {
-  "today_et": "2026-12-18",
-  "updated_at_kst": "2026-12-19 06:04:22",
-  "updated_at_et": "2026-12-18 16:04:22",
-  "updated_epoch_ms": 1797627862677,
+  "today_et": "2026-12-21",
+  "updated_at_kst": "2026-12-21 16:55:07",
+  "updated_at_et": "2026-12-21 02:55:07",
+  "updated_epoch_ms": 1797839707556,
   "analyzing": {
     "active": false
   },
@@ -12,20 +12,20 @@
   "account": {
     "session_label": "장외대기",
     "watchlist_count": 0,
-    "orderable_usd": 215.79,
+    "orderable_usd": 215.57,
     "daily_done": false,
     "holding_symbol": "",
     "holding_qty": 0,
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "06:04:22"
+    "updated_kst": "16:55:05"
   },
   "stats": {
-    "today_total": 28,
+    "today_total": 0,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 28,
+    "today_false": 0,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -3173,69 +3173,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "06:03:39",
-    "candidates_scanned": 15,
-    "items": [
-      {
-        "symbol": "BGLC",
-        "stage": "HOT",
-        "price": 1.1699,
-        "vwap": 1.0913,
-        "gain_pct": 101.9,
-        "vs_vwap_pct": 7.2,
-        "from_high_pct": -19.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoo"
-      },
-      {
-        "symbol": "MOBX",
-        "stage": "WATCH",
-        "price": 1.5201,
-        "vwap": 1.4975,
-        "gain_pct": 40.8,
-        "vs_vwap_pct": 1.5,
-        "from_high_pct": -12.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +15.5% · KW:N"
-      },
-      {
-        "symbol": "RGTX",
-        "stage": "WATCH",
-        "price": 4.55,
-        "vwap": 4.0983,
-        "gain_pct": 34.6,
-        "vs_vwap_pct": 11.0,
-        "from_high_pct": -0.6,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: DEFIANCE DAILY TAR"
-      },
-      {
-        "symbol": "BDRX",
-        "stage": "WATCH",
-        "price": 2.1216,
-        "vwap": 2.1489,
-        "gain_pct": 116.1,
-        "vs_vwap_pct": -1.3,
-        "from_high_pct": -30.7,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 8332% ≥ 500% · 10,487,167주/0."
-      },
-      {
-        "symbol": "CABO",
-        "stage": "WATCH",
-        "price": 3.74,
-        "vwap": 3.8033,
-        "gain_pct": 49.0,
-        "vs_vwap_pct": -1.7,
-        "from_high_pct": -13.4,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 83,
-        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
-      }
-    ]
+    "updated_at_kst": "",
+    "candidates_scanned": 0,
+    "items": []
   }
 }
