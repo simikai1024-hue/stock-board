@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 01:36:19",
-  "updated_at_et": "2026-12-21 11:36:19",
-  "updated_epoch_ms": 1797870979503,
+  "updated_at_kst": "2026-12-22 01:36:55",
+  "updated_at_et": "2026-12-21 11:36:55",
+  "updated_epoch_ms": 1797871015326,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:36:19"
+    "updated_kst": "01:36:40"
   },
   "stats": {
-    "today_total": 27,
+    "today_total": 28,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 27,
+    "today_false": 28,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797871015001_IPDN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "11:36:55",
+      "time_kst": "01:36:55",
+      "symbol": "IPDN",
+      "company_name": "IPDN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +55.6% > +30% · 26/99위 · 전일거래 1.1x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +55.6% > +30% · 26/99위 · 전일거래 1.1x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: IPDN (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +55.6% > +30% · 26/99위 · 전일거래 1.1x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797870174801_SDOT_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIB (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($18.23M > $10.0M, 46.70M주×$0.39, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797341643008_CNEY_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "08:34:03",
-      "time_kst": "22:34:03",
-      "symbol": "CNEY",
-      "company_name": "CNEY",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,32 +3170,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:34:38",
+    "updated_at_kst": "01:36:20",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "SDOT",
-        "stage": "HOT",
-        "price": 2.1397,
-        "vwap": 2.0188,
-        "gain_pct": 87.7,
-        "vs_vwap_pct": 6.0,
-        "from_high_pct": -10.5,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.7% · KW:ND"
-      },
-      {
         "symbol": "EUDA",
         "stage": "HOT",
-        "price": 6.2301,
-        "vwap": 6.0136,
-        "gain_pct": 59.3,
-        "vs_vwap_pct": 3.6,
-        "from_high_pct": -9.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "price": 6.07,
+        "vwap": 6.0144,
+        "gain_pct": 55.2,
+        "vs_vwap_pct": 0.9,
+        "from_high_pct": -11.4,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
+      },
+      {
+        "symbol": "SDOT",
+        "stage": "WATCH",
+        "price": 1.98,
+        "vwap": 2.0263,
+        "gain_pct": 73.7,
+        "vs_vwap_pct": -2.3,
+        "from_high_pct": -17.2,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.7% · KW:ND"
       }
     ]
   }
