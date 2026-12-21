@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 23:05:40",
-  "updated_at_et": "2026-12-21 09:05:40",
-  "updated_epoch_ms": 1797861940036,
+  "updated_at_kst": "2026-12-21 23:05:54",
+  "updated_at_et": "2026-12-21 09:05:54",
+  "updated_epoch_ms": 1797861954789,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:05:39"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797861954432_MYND_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "09:05:54",
+      "time_kst": "23:05:54",
+      "symbol": "MYND",
+      "company_name": "MYND",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797861939668_TWG_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "💰 익절 완료: 56주 | 매수 $2.4873 → 매도 $3.8368 (+54.26% / +75.57$)",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1797325243884_RBNE_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "04:00:43",
-      "time_kst": "18:00:43",
-      "symbol": "RBNE",
-      "company_name": "RBNE",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RBNE (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +35.2% ≥ +30% · 현재 $1.210 <= 시가 $1.420 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3172,17 +3172,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:04:03",
-    "candidates_scanned": 11,
+    "updated_at_kst": "23:05:41",
+    "candidates_scanned": 12,
     "items": [
       {
         "symbol": "AMOD",
         "stage": "HOT",
-        "price": 0.1154,
-        "vwap": 0.1154,
-        "gain_pct": 114.5,
+        "price": 0.1126,
+        "vwap": 0.1126,
+        "gain_pct": 109.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -16.7,
+        "from_high_pct": -18.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가"
@@ -3190,11 +3190,11 @@
       {
         "symbol": "MYND",
         "stage": "HOT",
-        "price": 1.5,
-        "vwap": 1.5,
-        "gain_pct": 100.0,
+        "price": 1.47,
+        "vwap": 1.47,
+        "gain_pct": 96.0,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -19.8,
+        "from_high_pct": -21.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:Sha"
@@ -3202,14 +3202,26 @@
       {
         "symbol": "CLDI",
         "stage": "HOT",
-        "price": 1.31,
-        "vwap": 1.31,
-        "gain_pct": 60.1,
+        "price": 1.261,
+        "vwap": 1.261,
+        "gain_pct": 54.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -17.1,
+        "from_high_pct": -20.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +99.0% > +30% · 49/99위 · 전"
+      },
+      {
+        "symbol": "TWG",
+        "stage": "WATCH",
+        "price": 2.11,
+        "vwap": 2.11,
+        "gain_pct": 38.8,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +13.6% · KW:N"
       }
     ]
   }
