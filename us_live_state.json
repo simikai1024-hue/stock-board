@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 23:29:49",
-  "updated_at_et": "2026-12-21 09:29:49",
-  "updated_epoch_ms": 1797863389486,
+  "updated_at_kst": "2026-12-21 23:30:43",
+  "updated_at_et": "2026-12-21 09:30:43",
+  "updated_epoch_ms": 1797863443512,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 215.57,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:29:49"
+    "updated_kst": "23:30:29"
   },
   "stats": {
-    "today_total": 17,
+    "today_total": 18,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797863443014_CLDI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "09:30:43",
+      "time_kst": "23:30:43",
+      "symbol": "CLDI",
+      "company_name": "CLDI",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +41.1% ≥ +30% · 현재 $1.331 <= 시가 $1.340 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +41.1% ≥ +30% · 현재 $1.331 <= 시가 $1.340 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CLDI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +41.1% ≥ +30% · 현재 $1.331 <= 시가 $1.340 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797861954432_MYND_FALSE",
       "track": "TRACK3",
@@ -2533,28 +2554,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GMEX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797325308439_PPCB_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "04:01:48",
-      "time_kst": "18:01:48",
-      "symbol": "PPCB",
-      "company_name": "PPCB",
-      "exchange": "ND",
-      "price": 2.4888,
-      "gain_pct": 5.91,
-      "mcap_m": 2.57,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +5.9% · 전일대비 +33.1% (VWAP $2.52↑) | 1분대금 $72K | 누적 $0.27M | 🔥 A공식 통과(100일바닥 +14.0% · 20일최고거래량 57.0x · 전일회전 70%)",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: PPCB (NASDAQ) | 시총: $2.57M\n- 시가 대비: +5.91% ($2.3500 -> $2.4888)\n- 전일 종가 대비: +33.14% (전일 $1.8693)\n- 1분 거래대금: $71.8K | 누적: $0.27M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "💰 익절 완료: 56주 | 매수 $2.4873 → 매도 $3.8368 (+54.26% / +75.57$)",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
