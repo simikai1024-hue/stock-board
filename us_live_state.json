@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-22 01:21:58",
-  "updated_at_et": "2026-12-21 11:21:58",
-  "updated_epoch_ms": 1797870118025,
+  "updated_at_kst": "2026-12-22 01:22:56",
+  "updated_at_et": "2026-12-21 11:22:56",
+  "updated_epoch_ms": 1797870176355,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:21:56"
+    "updated_kst": "01:22:39"
   },
   "stats": {
-    "today_total": 26,
+    "today_total": 27,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 26,
+    "today_false": 27,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797870174801_SDOT_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "11:22:54",
+      "time_kst": "01:22:54",
+      "symbol": "SDOT",
+      "company_name": "SDOT",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.7% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.7% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SDOT (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.7% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797869442159_CSAI_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($38.77M > $10.0M, 11.62M주×$3.34, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797340736879_SCNX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "08:18:56",
-      "time_kst": "22:18:56",
-      "symbol": "SCNX",
-      "company_name": "SCNX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +10.6%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +10.6%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SCNX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +10.6%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,17 +3170,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:20:56",
+    "updated_at_kst": "01:22:41",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "CSAI",
         "stage": "HOT",
-        "price": 1.75,
-        "vwap": 1.5675,
-        "gain_pct": 75.1,
-        "vs_vwap_pct": 11.6,
-        "from_high_pct": -4.9,
+        "price": 1.8686,
+        "vwap": 1.6131,
+        "gain_pct": 87.0,
+        "vs_vwap_pct": 15.8,
+        "from_high_pct": -3.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +166.5% > +30% · 23/99위 · "
@@ -3188,11 +3188,11 @@
       {
         "symbol": "EUDA",
         "stage": "HOT",
-        "price": 6.4101,
-        "vwap": 6.0071,
-        "gain_pct": 63.9,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -6.4,
+        "price": 6.3942,
+        "vwap": 6.0083,
+        "gain_pct": 63.5,
+        "vs_vwap_pct": 6.4,
+        "from_high_pct": -6.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Flo"
