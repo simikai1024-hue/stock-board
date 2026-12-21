@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-21",
-  "updated_at_kst": "2026-12-21 23:34:56",
-  "updated_at_et": "2026-12-21 09:34:56",
-  "updated_epoch_ms": 1797863696134,
+  "updated_at_kst": "2026-12-21 23:35:32",
+  "updated_at_et": "2026-12-21 09:35:32",
+  "updated_epoch_ms": 1797863732865,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:34:54"
+    "updated_kst": "23:35:16"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 5,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797863732514_MOBX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-21",
+      "weekday_kr": "월",
+      "time_et": "09:35:32",
+      "time_kst": "23:35:32",
+      "symbol": "MOBX",
+      "company_name": "MOBX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 14/99위 · 전일거래 2.6x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 14/99위 · 전일거래 2.6x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MOBX (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 14/99위 · 전일거래 2.6x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797863443014_CLDI_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +121.9% > +30% · 17/100위 · 전일거래 0.0x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +121.9% > +30% · 17/100위 · 전일거래 0.0x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: POAS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +121.9% > +30% · 17/100위 · 전일거래 0.0x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797325909391_GMEX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "04:11:49",
-      "time_kst": "18:11:49",
-      "symbol": "GMEX",
-      "company_name": "GMEX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GMEX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
