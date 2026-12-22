@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 23:43:34",
-  "updated_at_et": "2026-12-22 09:43:34",
-  "updated_epoch_ms": 1797950614913,
+  "updated_at_kst": "2026-12-22 23:44:31",
+  "updated_at_et": "2026-12-22 09:44:31",
+  "updated_epoch_ms": 1797950671682,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:43:33"
+    "updated_kst": "23:44:14"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797950670121_JUNS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "09:44:30",
+      "time_kst": "23:44:30",
+      "symbol": "JUNS",
+      "company_name": "JUNS",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · 전일거래 1.0x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · 전일거래 1.0x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JUNS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · 전일거래 1.0x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797949964883_FLD_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YFOR (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797347752048_KYNB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "10:15:52",
-      "time_kst": "00:15:52",
-      "symbol": "KYNB",
-      "company_name": "KYNB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: KYNB (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +19.4%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:42:33",
+    "updated_at_kst": "23:44:15",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 2.6401,
-        "vwap": 2.0632,
-        "gain_pct": 140.0,
-        "vs_vwap_pct": 28.0,
-        "from_high_pct": 0.0,
+        "price": 2.6901,
+        "vwap": 2.1248,
+        "gain_pct": 144.6,
+        "vs_vwap_pct": 26.6,
+        "from_high_pct": -2.2,
         "hold_15m_pct": 80,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가"
@@ -3187,14 +3187,26 @@
       {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.38,
-        "vwap": 1.2762,
-        "gain_pct": 38.0,
-        "vs_vwap_pct": 8.1,
-        "from_high_pct": -22.9,
+        "price": 1.33,
+        "vwap": 1.2776,
+        "gain_pct": 33.0,
+        "vs_vwap_pct": 4.1,
+        "from_high_pct": -25.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "NAMI",
+        "stage": "WATCH",
+        "price": 0.986,
+        "vwap": 0.9455,
+        "gain_pct": 31.6,
+        "vs_vwap_pct": 4.3,
+        "from_high_pct": -19.8,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
