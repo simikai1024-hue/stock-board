@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 20:34:50",
-  "updated_at_et": "2026-12-22 06:34:50",
-  "updated_epoch_ms": 1797939290326,
+  "updated_at_kst": "2026-12-22 20:34:58",
+  "updated_at_et": "2026-12-22 06:34:58",
+  "updated_epoch_ms": 1797939298465,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "20:34:48"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797939296820_NAMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "06:34:56",
+      "time_kst": "20:34:56",
+      "symbol": "NAMI",
+      "company_name": "NAMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NAMI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797931185483_JDZG_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
       "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CABO (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797345036135_NWGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "09:30:36",
-      "time_kst": "23:30:36",
-      "symbol": "NWGL",
-      "company_name": "NWGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가 $2.880 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가 $2.880 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NWGL (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가 $2.880 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
