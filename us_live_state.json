@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 18:18:51",
-  "updated_at_et": "2026-12-22 04:18:51",
-  "updated_epoch_ms": 1797931131283,
+  "updated_at_kst": "2026-12-22 18:19:45",
+  "updated_at_et": "2026-12-22 04:19:45",
+  "updated_epoch_ms": 1797931185848,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:18:50"
+    "updated_kst": "18:19:34"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797931185483_JDZG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "04:19:45",
+      "time_kst": "18:19:45",
+      "symbol": "JDZG",
+      "company_name": "JDZG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JDZG (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797930148945_VBIO_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NWGL (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +34.6% ≥ +30% · 현재 $2.880 <= 시가 $2.880 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797345015306_BZAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "09:30:15",
-      "time_kst": "23:30:15",
-      "symbol": "BZAI",
-      "company_name": "BZAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BZAI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +114.6% ≥ +30% · 현재 $0.178 <= 시가 $0.178 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,7 +3170,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:17:29",
+    "updated_at_kst": "18:19:12",
     "candidates_scanned": 1,
     "items": []
   }
