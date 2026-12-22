@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 23:02:54",
-  "updated_at_et": "2026-12-22 09:02:54",
-  "updated_epoch_ms": 1797948174792,
+  "updated_at_kst": "2026-12-22 23:03:38",
+  "updated_at_et": "2026-12-22 09:03:38",
+  "updated_epoch_ms": 1797948218179,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:02:54"
+    "updated_kst": "23:03:31"
   },
   "stats": {
-    "today_total": 6,
+    "today_total": 7,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 6,
+    "today_false": 7,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797948217780_HAIN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "09:03:37",
+      "time_kst": "23:03:37",
+      "symbol": "HAIN",
+      "company_name": "HAIN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HAIN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797947247427_PMAX_FALSE",
       "track": "TRACK3",
@@ -2531,28 +2552,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SVRE (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($96094.00M > $10.0M, 83560.00M주×$1.15, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797346142148_COOT_BUY",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "09:49:02",
-      "time_kst": "23:49:02",
-      "symbol": "COOT",
-      "company_name": "COOT",
-      "exchange": "ND",
-      "price": 0.2168,
-      "gain_pct": 51.08,
-      "mcap_m": 14.55,
-      "decision": "BUY",
-      "elapsed_sec": 0.2,
-      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +51.1% · 전일대비 +54.4% (VWAP $0.19↑) | 1분대금 $227K | 누적 $0.51M | 🔥 A공식 통과(100일바닥 +0.0% · 20일최고거래량 230.6x · 전일회전 24%)",
-      "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: COOT (NASDAQ) | 시총: $14.55M\n- 시가 대비: +51.08% ($0.1435 -> $0.2168)\n- 전일 종가 대비: +54.42% (전일 $0.1404)\n- 1분 거래대금: $227.1K | 누적: $0.51M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
-      "catalyst_type": "NO_NEWS"
     }
   ],
   "hardcuts": [
@@ -3170,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:01:54",
+    "updated_at_kst": "23:03:31",
     "candidates_scanned": 5,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 1.9913,
-        "vwap": 1.9913,
-        "gain_pct": 62.6,
+        "price": 1.9392,
+        "vwap": 1.9392,
+        "gain_pct": 58.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.5,
+        "from_high_pct": -11.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3188,11 +3187,11 @@
       {
         "symbol": "VBIO",
         "stage": "WATCH",
-        "price": 2.29,
-        "vwap": 2.29,
-        "gain_pct": 36.3,
+        "price": 2.2799,
+        "vwap": 2.2799,
+        "gain_pct": 35.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.8,
+        "from_high_pct": -9.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +60.0% ≥ +30% · 현재 $2.260 <= 시가"
