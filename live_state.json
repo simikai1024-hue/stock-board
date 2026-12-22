@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22 09:11:52",
+  "updated_at": "2026-12-22 09:12:37",
   "isi_board": {
-    "updated_at": "2026-12-22 09:11:52",
+    "updated_at": "2026-12-22 09:12:37",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-22",
     "theme_updated_at": "09:11:51",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.72,
       "kospi_drop30": -1.78,
       "kosdaq_drop30": -0.82,
-      "checked_at": "09:11:52"
+      "checked_at": "09:12:37"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-22 09:11:52",
+      "updated_at": "2026-12-22 09:12:37",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -513,8 +513,24 @@
       "lab_version": "NO_NEWS_VI_V2",
       "rule_summary": "09:05~13:00 무뉴스·무공시 1차 상승 VI 전수 리스트업 → 종목별 +6% 익절 · -4.5% 손절 · 15:30까지 최고가 추적",
       "today_date": "2026-12-22",
-      "today_count": 1,
+      "today_count": 2,
       "today_positions": [
+        {
+          "status": "HOLDING",
+          "code": "271160",
+          "name": "하나에어로",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:10)",
+          "money_eok": 156.8,
+          "entry_time": "09:12",
+          "entry_price": 7950,
+          "entry_rate": 12.93,
+          "cur_price": 7950,
+          "peak_price": 7950,
+          "cur_raw_pct": 0.0,
+          "cur_net_pct": -0.23,
+          "max_raw_pct": 0.0,
+          "updated_at": "09:12:26"
+        },
         {
           "status": "HOLDING",
           "code": "261780",
@@ -524,12 +540,12 @@
           "entry_time": "09:11",
           "entry_price": 5680,
           "entry_rate": 19.2,
-          "cur_price": 5680,
+          "cur_price": 5590,
           "peak_price": 5680,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
+          "cur_raw_pct": -1.58,
+          "cur_net_pct": -1.81,
           "max_raw_pct": 0.0,
-          "updated_at": "09:11:44"
+          "updated_at": "09:12:26"
         }
       ],
       "stats": {
@@ -1184,7 +1200,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-22",
-      "updated_at": "09:11:43",
+      "updated_at": "09:12:35",
       "signal_status": "WAITING",
       "active_signal": null,
       "today_closed": null,
@@ -1195,23 +1211,23 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1257,
+          "cur_price": 1256,
           "open_price": 1254,
           "prev_close": 1244,
           "high_price": 1258,
           "low_price": 1244,
           "vwap": 1250,
-          "vwap_gap_pct": 0.56,
-          "chg_prev_pct": 1.05,
-          "money_eok": 895,
-          "inav": 1256.32,
-          "inav_gap_pct": 0.05,
+          "vwap_gap_pct": 0.48,
+          "chg_prev_pct": 0.96,
+          "money_eok": 910,
+          "inav": 1256.47,
+          "inav_gap_pct": -0.04,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 56.0,
-          "flow_surge_mult": 1.27
+          "pair_money_share_pct": 55.6,
+          "flow_surge_mult": 1.26
         },
         "other": {
           "code": "069500",
@@ -1219,23 +1235,23 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 81715,
+          "cur_price": 81760,
           "open_price": 81950,
           "prev_close": 82410,
           "high_price": 82475,
           "low_price": 81610,
-          "vwap": 82058,
-          "vwap_gap_pct": -0.42,
-          "chg_prev_pct": -0.84,
-          "money_eok": 704,
-          "inav": 81789.15,
-          "inav_gap_pct": -0.09,
+          "vwap": 82047,
+          "vwap_gap_pct": -0.35,
+          "chg_prev_pct": -0.79,
+          "money_eok": 728,
+          "inav": 81808.67,
+          "inav_gap_pct": -0.06,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
           "day_above_pct": 0.0,
-          "pair_money_share_pct": 44.0,
-          "flow_surge_mult": 0.79
+          "pair_money_share_pct": 44.4,
+          "flow_surge_mult": 0.8
         }
       },
       "kosdaq_pair": {
@@ -1253,15 +1269,15 @@
           "vwap": 2560,
           "vwap_gap_pct": 0.2,
           "chg_prev_pct": 1.18,
-          "money_eok": 140,
-          "inav": 2570.46,
-          "inav_gap_pct": -0.21,
+          "money_eok": 142,
+          "inav": 2572.31,
+          "inav_gap_pct": -0.28,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 29.5,
-          "flow_surge_mult": 1.23
+          "pair_money_share_pct": 29.0,
+          "flow_surge_mult": 1.21
         },
         "other": {
           "code": "229200",
@@ -1274,17 +1290,17 @@
           "prev_close": 12225,
           "high_price": 12240,
           "low_price": 12045,
-          "vwap": 12122,
-          "vwap_gap_pct": -0.18,
+          "vwap": 12121,
+          "vwap_gap_pct": -0.17,
           "chg_prev_pct": -1.02,
-          "money_eok": 335,
-          "inav": 12111.88,
-          "inav_gap_pct": -0.1,
+          "money_eok": 347,
+          "inav": 12107.7,
+          "inav_gap_pct": -0.06,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
           "day_above_pct": 0.0,
-          "pair_money_share_pct": 70.5,
+          "pair_money_share_pct": 71.0,
           "flow_surge_mult": 0.93
         }
       },
@@ -1295,8 +1311,8 @@
         "kospi_personal_eok": 766,
         "kosdaq_foreign_eok": -606,
         "kosdaq_inst_eok": -181,
-        "usdkrw": 1333.8,
-        "usdkrw_chg": -1.7,
+        "usdkrw": 1333.7,
+        "usdkrw_chg": -1.8,
         "usdkrw_pct": -0.13,
         "nasdaq_pct": 0.52,
         "sox_pct": -0.68,
@@ -1340,26 +1356,26 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1257,
+          "cur_price": 1256,
           "open_price": 1254,
           "prev_close": 1244,
           "high_price": 1258,
           "low_price": 1244,
           "vwap": 1250,
-          "vwap_gap_pct": 0.56,
-          "chg_prev_pct": 1.05,
-          "money_eok": 895,
-          "inav": 1256.32,
-          "inav_gap_pct": 0.05,
+          "vwap_gap_pct": 0.48,
+          "chg_prev_pct": 0.96,
+          "money_eok": 910,
+          "inav": 1256.47,
+          "inav_gap_pct": -0.04,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 56.0,
-          "flow_surge_mult": 1.27
+          "pair_money_share_pct": 55.6,
+          "flow_surge_mult": 1.26
         },
-        "line1": "외국인이 코스피 -385억(코스닥 -606억) 순매도 우위 중이며, 미 나스닥(+0.52%)·반도체(-0.68%) 및 원/달러 1,333.8원(-1.7원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 평소 대비 1.27배 자금이 집중되며 당일 VWAP 상단 체류 100%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line1": "외국인이 코스피 -385억(코스닥 -606억) 순매도 우위 중이며, 미 나스닥(+0.52%)·반도체(-0.68%) 및 원/달러 1,333.7원(-1.8원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 평소 대비 1.26배 자금이 집중되며 당일 VWAP 상단 체류 100%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1720,7 +1736,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-22 09:11:52",
+    "updated_at": "2026-12-22 09:12:37",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2646,7 +2662,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-22 09:11:52",
+    "updated_at": "2026-12-22 09:12:37",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2664,7 +2680,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-22 09:11:52",
+    "updated_at": "2026-12-22 09:12:37",
     "deprecated": true,
     "stats": {},
     "days": []
