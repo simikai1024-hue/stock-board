@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 22:46:36",
-  "updated_at_et": "2026-12-22 08:46:36",
-  "updated_epoch_ms": 1797947196803,
+  "updated_at_kst": "2026-12-22 22:47:27",
+  "updated_at_et": "2026-12-22 08:47:27",
+  "updated_epoch_ms": 1797947247814,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:46:35"
+    "updated_kst": "22:47:11"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 4,
-    "total_false": 146,
+    "total_buy": 3,
+    "total_false": 147,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797947247427_PMAX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "08:47:27",
+      "time_kst": "22:47:27",
+      "symbol": "PMAX",
+      "company_name": "PMAX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMAX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797942728124_VBIO_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!",
       "catalyst_type": "NO_NEWS"
-    },
-    {
-      "id": "v_1797346079241_YAAS_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "09:47:59",
-      "time_kst": "23:47:59",
-      "symbol": "YAAS",
-      "company_name": "YAAS",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YAAS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +65.7% > +30% · 4/100위 · 전일거래 660.4x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
