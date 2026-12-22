@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 21:21:07",
-  "updated_at_et": "2026-12-22 07:21:07",
-  "updated_epoch_ms": 1797942067865,
+  "updated_at_kst": "2026-12-22 21:22:08",
+  "updated_at_et": "2026-12-22 07:22:08",
+  "updated_epoch_ms": 1797942128913,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:21:07"
+    "updated_kst": "21:22:07"
   },
   "stats": {
     "today_total": 4,
@@ -3170,20 +3170,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:20:09",
+    "updated_at_kst": "21:21:49",
     "candidates_scanned": 4,
     "items": [
       {
         "symbol": "NAMI",
         "stage": "HOT",
-        "price": 1.2098,
-        "vwap": 1.2098,
-        "gain_pct": 59.2,
+        "price": 1.2,
+        "vwap": 1.2,
+        "gain_pct": 57.9,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": 0.0,
+        "from_high_pct": -2.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "VBIO",
+        "stage": "WATCH",
+        "price": 2.1995,
+        "vwap": 2.1995,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -11.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +45.3% > +30% · 9/99위 · 전일"
       }
     ]
   }
