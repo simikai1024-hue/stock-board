@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-23 00:03:44",
-  "updated_at_et": "2026-12-22 10:03:44",
-  "updated_epoch_ms": 1797951824472,
+  "updated_at_kst": "2026-12-23 00:04:42",
+  "updated_at_et": "2026-12-22 10:04:42",
+  "updated_epoch_ms": 1797951882753,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:03:42"
+    "updated_kst": "00:04:41"
   },
   "stats": {
     "today_total": 13,
@@ -3169,56 +3169,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:03:00",
+    "updated_at_kst": "00:04:42",
     "candidates_scanned": 11,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 2.215,
-        "vwap": 2.2195,
-        "gain_pct": 101.4,
-        "vs_vwap_pct": -0.2,
-        "from_high_pct": -23.4,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 87,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가"
-      },
-      {
-        "symbol": "RUBI",
-        "stage": "HOT",
-        "price": 2.9148,
-        "vwap": 2.5091,
-        "gain_pct": 78.8,
-        "vs_vwap_pct": 16.2,
-        "from_high_pct": -0.2,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
-      },
-      {
-        "symbol": "JUNS",
-        "stage": "WATCH",
-        "price": 3.18,
-        "vwap": 3.1338,
-        "gain_pct": 47.9,
-        "vs_vwap_pct": 1.5,
-        "from_high_pct": -16.5,
+        "price": 2.3,
+        "vwap": 2.2201,
+        "gain_pct": 109.1,
+        "vs_vwap_pct": 3.6,
+        "from_high_pct": -20.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · "
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가"
       },
       {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.37,
-        "vwap": 1.2836,
+        "price": 1.3699,
+        "vwap": 1.2843,
         "gain_pct": 37.0,
         "vs_vwap_pct": 6.7,
         "from_high_pct": -23.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "RUBI",
+        "stage": "WATCH",
+        "price": 2.8099,
+        "vwap": 2.6773,
+        "gain_pct": 72.4,
+        "vs_vwap_pct": 5.0,
+        "from_high_pct": -9.4,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
