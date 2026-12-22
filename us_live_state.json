@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-23 05:59:40",
-  "updated_at_et": "2026-12-22 15:59:40",
-  "updated_epoch_ms": 1797973180122,
+  "updated_at_kst": "2026-12-23 06:00:31",
+  "updated_at_et": "2026-12-22 16:00:31",
+  "updated_epoch_ms": 1797973231600,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "정규장실전",
+    "session_label": "장외대기",
     "watchlist_count": 0,
     "orderable_usd": 216.41,
     "daily_done": false,
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:59:39"
+    "updated_kst": "06:00:31"
   },
   "stats": {
     "today_total": 15,
@@ -3169,32 +3169,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:58:40",
+    "updated_at_kst": "06:00:12",
     "candidates_scanned": 13,
     "items": [
       {
+        "symbol": "CPHI",
+        "stage": "HOT",
+        "price": 0.7158,
+        "vwap": 0.7153,
+        "gain_pct": 59.7,
+        "vs_vwap_pct": 0.1,
+        "from_high_pct": -24.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA"
+      },
+      {
         "symbol": "FLD",
         "stage": "HOT",
-        "price": 0.2821,
-        "vwap": 0.2403,
-        "gain_pct": 62.8,
-        "vs_vwap_pct": 17.4,
-        "from_high_pct": -14.2,
+        "price": 0.2651,
+        "vwap": 0.2405,
+        "gain_pct": 53.0,
+        "vs_vwap_pct": 10.2,
+        "from_high_pct": -19.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13"
       },
       {
-        "symbol": "CPHI",
-        "stage": "HOT",
-        "price": 0.727,
-        "vwap": 0.7153,
-        "gain_pct": 62.2,
-        "vs_vwap_pct": 1.6,
-        "from_high_pct": -22.8,
+        "symbol": "NAMI",
+        "stage": "WATCH",
+        "price": 0.9849,
+        "vwap": 0.9494,
+        "gain_pct": 31.4,
+        "vs_vwap_pct": 3.7,
+        "from_high_pct": -19.9,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA"
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
