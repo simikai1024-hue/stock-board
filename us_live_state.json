@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 23:50:25",
-  "updated_at_et": "2026-12-22 09:50:25",
-  "updated_epoch_ms": 1797951025341,
+  "updated_at_kst": "2026-12-22 23:51:22",
+  "updated_at_et": "2026-12-22 09:51:22",
+  "updated_epoch_ms": 1797951082341,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:50:16"
+    "updated_kst": "23:51:21"
   },
   "stats": {
     "today_total": 11,
@@ -3169,44 +3169,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:49:14",
-    "candidates_scanned": 8,
+    "updated_at_kst": "23:51:01",
+    "candidates_scanned": 9,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 2.535,
-        "vwap": 2.1823,
-        "gain_pct": 130.5,
-        "vs_vwap_pct": 16.2,
-        "from_high_pct": -12.3,
-        "hold_15m_pct": 87,
+        "price": 2.5297,
+        "vwap": 2.1944,
+        "gain_pct": 130.0,
+        "vs_vwap_pct": 15.3,
+        "from_high_pct": -12.5,
+        "hold_15m_pct": 93,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가"
       },
       {
-        "symbol": "JUNS",
-        "stage": "WATCH",
-        "price": 3.015,
-        "vwap": 2.6858,
-        "gain_pct": 40.2,
-        "vs_vwap_pct": 12.3,
-        "from_high_pct": -4.3,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · "
+        "symbol": "FRGT",
+        "stage": "HOT",
+        "price": 1.6085,
+        "vwap": 1.5118,
+        "gain_pct": 62.0,
+        "vs_vwap_pct": 6.4,
+        "from_high_pct": -12.6,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +3.0% · KW:ND"
       },
       {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.3994,
-        "vwap": 1.2803,
-        "gain_pct": 39.9,
-        "vs_vwap_pct": 9.3,
-        "from_high_pct": -21.8,
+        "price": 1.36,
+        "vwap": 1.2811,
+        "gain_pct": 36.0,
+        "vs_vwap_pct": 6.2,
+        "from_high_pct": -24.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "JUNS",
+        "stage": "WATCH",
+        "price": 2.8799,
+        "vwap": 2.7263,
+        "gain_pct": 33.9,
+        "vs_vwap_pct": 5.6,
+        "from_high_pct": -8.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · "
       }
     ]
   }
