@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 23:48:33",
-  "updated_at_et": "2026-12-22 09:48:33",
-  "updated_epoch_ms": 1797950913194,
+  "updated_at_kst": "2026-12-22 23:49:36",
+  "updated_at_et": "2026-12-22 09:49:36",
+  "updated_epoch_ms": 1797950976242,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:48:32"
+    "updated_kst": "23:49:35"
   },
   "stats": {
     "today_total": 10,
@@ -3169,29 +3169,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:47:34",
+    "updated_at_kst": "23:49:14",
     "candidates_scanned": 8,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 2.54,
-        "vwap": 2.1736,
-        "gain_pct": 130.9,
-        "vs_vwap_pct": 16.9,
-        "from_high_pct": -12.1,
-        "hold_15m_pct": 80,
+        "price": 2.535,
+        "vwap": 2.1823,
+        "gain_pct": 130.5,
+        "vs_vwap_pct": 16.2,
+        "from_high_pct": -12.3,
+        "hold_15m_pct": 87,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가"
       },
       {
+        "symbol": "JUNS",
+        "stage": "WATCH",
+        "price": 3.015,
+        "vwap": 2.6858,
+        "gain_pct": 40.2,
+        "vs_vwap_pct": 12.3,
+        "from_high_pct": -4.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · "
+      },
+      {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.38,
-        "vwap": 1.279,
-        "gain_pct": 38.0,
-        "vs_vwap_pct": 7.9,
-        "from_high_pct": -22.9,
+        "price": 1.3994,
+        "vwap": 1.2803,
+        "gain_pct": 39.9,
+        "vs_vwap_pct": 9.3,
+        "from_high_pct": -21.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
