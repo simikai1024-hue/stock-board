@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 21:17:07",
-  "updated_at_et": "2026-12-22 07:17:07",
-  "updated_epoch_ms": 1797941827867,
+  "updated_at_kst": "2026-12-22 21:18:05",
+  "updated_at_et": "2026-12-22 07:18:05",
+  "updated_epoch_ms": 1797941885100,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:17:05"
+    "updated_kst": "21:17:47"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 4,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1797941884596_DCOY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-22",
+      "weekday_kr": "화",
+      "time_et": "07:18:04",
+      "time_kst": "21:18:04",
+      "symbol": "DCOY",
+      "company_name": "DCOY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 100,588 <= 전전일 136,739 · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 100,588 <= 전전일 136,739 · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DCOY (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 100,588 <= 전전일 136,739 · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1797939296820_NAMI_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.9% ≥ +30% · 현재 $1.570 <= 시가 $1.600 음봉)",
       "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +37.9% ≥ +30% · 현재 $1.570 <= 시가 $1.600 음봉)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +37.9% ≥ +30% · 현재 $1.570 <= 시가 $1.600 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797345117042_CABO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-15",
-      "weekday_kr": "화",
-      "time_et": "09:31:57",
-      "time_kst": "23:31:57",
-      "symbol": "CABO",
-      "company_name": "CABO",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CABO (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
