@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-23 03:18:09",
-  "updated_at_et": "2026-12-22 13:18:09",
-  "updated_epoch_ms": 1797963489719,
+  "updated_at_kst": "2026-12-23 03:19:13",
+  "updated_at_et": "2026-12-22 13:19:13",
+  "updated_epoch_ms": 1797963553586,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:18:09"
+    "updated_kst": "03:19:13"
   },
   "stats": {
     "today_total": 15,
@@ -3169,26 +3169,38 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:16:52",
+    "updated_at_kst": "03:18:32",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "CPHI",
         "stage": "HOT",
-        "price": 0.7952,
-        "vwap": 0.7149,
-        "gain_pct": 77.4,
-        "vs_vwap_pct": 11.2,
-        "from_high_pct": -15.6,
+        "price": 0.7869,
+        "vwap": 0.7151,
+        "gain_pct": 75.6,
+        "vs_vwap_pct": 10.0,
+        "from_high_pct": -16.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA"
       },
       {
+        "symbol": "HAIN",
+        "stage": "WATCH",
+        "price": 0.0938,
+        "vwap": 0.0792,
+        "gain_pct": 37.5,
+        "vs_vwap_pct": 18.4,
+        "from_high_pct": -27.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 67,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND"
+      },
+      {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.3601,
-        "vwap": 1.2878,
+        "price": 1.36,
+        "vwap": 1.2879,
         "gain_pct": 36.0,
         "vs_vwap_pct": 5.6,
         "from_high_pct": -24.0,
@@ -3197,40 +3209,28 @@
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
-        "symbol": "FLD",
-        "stage": "WATCH",
-        "price": 0.235,
-        "vwap": 0.2198,
-        "gain_pct": 35.6,
-        "vs_vwap_pct": 6.9,
-        "from_high_pct": -9.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13"
-      },
-      {
         "symbol": "NAMI",
         "stage": "WATCH",
-        "price": 1.015,
+        "price": 1.005,
         "vwap": 0.9479,
-        "gain_pct": 35.4,
-        "vs_vwap_pct": 7.1,
-        "from_high_pct": -17.5,
+        "gain_pct": 34.1,
+        "vs_vwap_pct": 6.0,
+        "from_high_pct": -18.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
-        "symbol": "HAIN",
+        "symbol": "FLD",
         "stage": "WATCH",
-        "price": 0.0895,
-        "vwap": 0.079,
-        "gain_pct": 31.2,
-        "vs_vwap_pct": 13.3,
-        "from_high_pct": -31.2,
+        "price": 0.2323,
+        "vwap": 0.2198,
+        "gain_pct": 34.0,
+        "vs_vwap_pct": 5.7,
+        "from_high_pct": -10.4,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 60,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND"
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13"
       }
     ]
   }
