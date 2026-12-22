@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 18:51:14",
-  "updated_at_et": "2026-12-22 04:51:14",
-  "updated_epoch_ms": 1797933074050,
+  "updated_at_kst": "2026-12-22 18:52:10",
+  "updated_at_et": "2026-12-22 04:52:10",
+  "updated_epoch_ms": 1797933130064,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:51:12"
+    "updated_kst": "18:52:08"
   },
   "stats": {
     "today_total": 2,
@@ -3170,8 +3170,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:49:48",
+    "updated_at_kst": "18:51:31",
     "candidates_scanned": 2,
-    "items": []
+    "items": [
+      {
+        "symbol": "VBIO",
+        "stage": "WATCH",
+        "price": 2.19,
+        "vwap": 2.19,
+        "gain_pct": 30.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -6.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +45.3% > +30% · 9/99위 · 전일"
+      }
+    ]
   }
 }
