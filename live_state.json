@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22 15:21:08",
+  "updated_at": "2026-12-22 15:25:25",
   "isi_board": {
-    "updated_at": "2026-12-22 15:21:08",
+    "updated_at": "2026-12-22 15:25:25",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-22",
-    "theme_updated_at": "15:21:08",
+    "theme_updated_at": "15:25:24",
     "market_alert": {
       "level": "warn",
       "title": "⚠️ 국장 약세 주의",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -2.05,
       "kospi_drop30": -0.18,
       "kosdaq_drop30": -0.11,
-      "checked_at": "15:21:08"
+      "checked_at": "15:25:25"
     },
     "overnight_holding": {
       "active": false
@@ -104,75 +104,6 @@
       },
       {
         "rank": 2,
-        "theme_name": "블록체인",
-        "theme_money": 2848,
-        "is_surging": true,
-        "leader": {
-          "code": "054920",
-          "name": "한컴위드",
-          "close": 8030,
-          "rate": 25.1,
-          "money_eok": 2478,
-          "vwap": 7795,
-          "vol_ratio": 445,
-          "upper_wick": 12.0,
-          "prog_money": -33
-        },
-        "second": {
-          "code": "150900",
-          "name": "파수AI",
-          "close": 12490,
-          "rate": 8.4,
-          "money_eok": 370,
-          "vwap": 12828,
-          "vol_ratio": 283,
-          "upper_wick": 42.9,
-          "prog_money": 7
-        },
-        "stocks": [
-          {
-            "code": "054920",
-            "name": "한컴위드",
-            "close": 8030,
-            "rate": 25.1,
-            "money_eok": 2478,
-            "vwap": 7795,
-            "vol_ratio": 445,
-            "upper_wick": 12.0,
-            "prog_money": -33,
-            "is_our_leader": true,
-            "is_second": false
-          },
-          {
-            "code": "150900",
-            "name": "파수AI",
-            "close": 12490,
-            "rate": 8.4,
-            "money_eok": 370,
-            "vwap": 12828,
-            "vol_ratio": 283,
-            "upper_wick": 42.9,
-            "prog_money": 7,
-            "is_our_leader": false,
-            "is_second": true
-          },
-          {
-            "code": "018260",
-            "name": "삼성에스디에스",
-            "close": 292000,
-            "rate": 0.7,
-            "money_eok": 1229,
-            "vwap": 290288,
-            "vol_ratio": 66,
-            "upper_wick": 31.2,
-            "prog_money": 129,
-            "is_our_leader": false,
-            "is_second": false
-          }
-        ]
-      },
-      {
-        "rank": 3,
         "theme_name": "핀테크(FinTech)",
         "theme_money": 3245,
         "is_surging": true,
@@ -252,10 +183,79 @@
             "is_second": true
           }
         ]
+      },
+      {
+        "rank": 3,
+        "theme_name": "인터넷은행",
+        "theme_money": 3119,
+        "is_surging": true,
+        "leader": {
+          "code": "054920",
+          "name": "한컴위드",
+          "close": 8030,
+          "rate": 25.1,
+          "money_eok": 2478,
+          "vwap": 7795,
+          "vol_ratio": 445,
+          "upper_wick": 12.0,
+          "prog_money": -33
+        },
+        "second": {
+          "code": "053300",
+          "name": "한국정보인증",
+          "close": 11020,
+          "rate": 6.7,
+          "money_eok": 387,
+          "vwap": 10856,
+          "vol_ratio": 125,
+          "upper_wick": 14.0,
+          "prog_money": 43
+        },
+        "stocks": [
+          {
+            "code": "054920",
+            "name": "한컴위드",
+            "close": 8030,
+            "rate": 25.1,
+            "money_eok": 2478,
+            "vwap": 7795,
+            "vol_ratio": 445,
+            "upper_wick": 12.0,
+            "prog_money": -33,
+            "is_our_leader": true,
+            "is_second": false
+          },
+          {
+            "code": "067920",
+            "name": "이글루",
+            "close": 12130,
+            "rate": 7.5,
+            "money_eok": 77,
+            "vwap": 12011,
+            "vol_ratio": 79,
+            "upper_wick": 28.6,
+            "prog_money": 11,
+            "is_our_leader": false,
+            "is_second": false
+          },
+          {
+            "code": "053300",
+            "name": "한국정보인증",
+            "close": 11020,
+            "rate": 6.7,
+            "money_eok": 387,
+            "vwap": 10856,
+            "vol_ratio": 125,
+            "upper_wick": 14.0,
+            "prog_money": 43,
+            "is_our_leader": false,
+            "is_second": true
+          }
+        ]
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-22 15:21:08",
+      "updated_at": "2026-12-22 15:25:25",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -528,7 +528,7 @@
         "cur_net_pct": 1.42,
         "max_raw_pct": 3.9,
         "trail_armed": false,
-        "updated_at": "15:21:06"
+        "updated_at": "15:24:55"
       },
       "today_closed": null,
       "stats": {
@@ -1281,7 +1281,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-22",
-      "updated_at": "15:21:05",
+      "updated_at": "15:25:21",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1316,8 +1316,8 @@
           "vwap_gap_pct": 1.1,
           "chg_prev_pct": 3.05,
           "money_eok": 6637,
-          "inav": 1282.24,
-          "inav_gap_pct": -0.02,
+          "inav": 1279.62,
+          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1366,8 +1366,8 @@
           "vwap_gap_pct": 0.97,
           "chg_prev_pct": 3.16,
           "money_eok": 668,
-          "inav": 2624.02,
-          "inav_gap_pct": -0.34,
+          "inav": 2620.93,
+          "inav_gap_pct": -0.23,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1402,14 +1402,14 @@
       },
       "macro_news": {
         "bizdate": "20261222",
-        "kospi_foreign_eok": -12186,
-        "kospi_inst_eok": 116,
-        "kospi_personal_eok": 10858,
-        "kosdaq_foreign_eok": -1630,
-        "kosdaq_inst_eok": -1343,
-        "usdkrw": 1339.1,
-        "usdkrw_chg": 3.6,
-        "usdkrw_pct": 0.27,
+        "kospi_foreign_eok": -12185,
+        "kospi_inst_eok": 126,
+        "kospi_personal_eok": 10846,
+        "kosdaq_foreign_eok": -1646,
+        "kosdaq_inst_eok": -1346,
+        "usdkrw": 1339.9,
+        "usdkrw_chg": 4.4,
+        "usdkrw_pct": 0.33,
         "nasdaq_pct": 0.52,
         "sox_pct": -0.68,
         "macro_score": -4,
@@ -1461,8 +1461,8 @@
           "vwap_gap_pct": 1.1,
           "chg_prev_pct": 3.05,
           "money_eok": 6637,
-          "inav": 1282.24,
-          "inav_gap_pct": -0.02,
+          "inav": 1279.62,
+          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1470,7 +1470,7 @@
           "pair_money_share_pct": 35.3,
           "flow_surge_mult": 0.8
         },
-        "line1": "외국인이 코스피 -1조 2,186억(코스닥 -1,630억) 대량 순매도 출회 중이며, 미 나스닥(+0.52%)·반도체(-0.68%) 및 원/달러 1,339.1원(+3.6원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -1조 2,185억(코스닥 -1,646억) 대량 순매도 출회 중이며, 미 나스닥(+0.52%)·반도체(-0.68%) 및 원/달러 1,339.9원(+4.4원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 거래대금 점유율 35% 기록되며 당일 VWAP 상단 체류 100%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1848,7 +1848,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-22 15:21:08",
+    "updated_at": "2026-12-22 15:25:25",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2774,7 +2774,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-22 15:21:08",
+    "updated_at": "2026-12-22 15:25:25",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2792,7 +2792,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-22 15:21:08",
+    "updated_at": "2026-12-22 15:25:25",
     "deprecated": true,
     "stats": {},
     "days": []
