@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-22",
-  "updated_at_kst": "2026-12-22 23:04:32",
-  "updated_at_et": "2026-12-22 09:04:32",
-  "updated_epoch_ms": 1797948272187,
+  "updated_at_kst": "2026-12-22 23:05:27",
+  "updated_at_et": "2026-12-22 09:05:27",
+  "updated_epoch_ms": 1797948327804,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:04:30"
+    "updated_kst": "23:05:27"
   },
   "stats": {
     "today_total": 7,
@@ -3169,29 +3169,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:03:31",
-    "candidates_scanned": 5,
+    "updated_at_kst": "23:05:08",
+    "candidates_scanned": 6,
     "items": [
       {
         "symbol": "PMAX",
         "stage": "HOT",
-        "price": 1.9392,
-        "vwap": 1.9392,
-        "gain_pct": 58.3,
+        "price": 1.92,
+        "vwap": 1.92,
+        "gain_pct": 56.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.9,
+        "from_high_pct": -12.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
+        "symbol": "HAIN",
+        "stage": "WATCH",
+        "price": 0.0977,
+        "vwap": 0.0977,
+        "gain_pct": 37.4,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -24.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND"
+      },
+      {
         "symbol": "VBIO",
         "stage": "WATCH",
-        "price": 2.2799,
-        "vwap": 2.2799,
-        "gain_pct": 35.7,
+        "price": 2.2898,
+        "vwap": 2.2898,
+        "gain_pct": 36.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.2,
+        "from_high_pct": -8.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +60.0% ≥ +30% · 현재 $2.260 <= 시가"
