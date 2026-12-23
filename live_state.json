@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 09:30:02",
+  "updated_at": "2026-12-23 09:30:25",
   "isi_board": {
-    "updated_at": "2026-12-23 09:30:02",
+    "updated_at": "2026-12-23 09:30:25",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-23",
     "theme_updated_at": "09:30:02",
@@ -11,10 +11,10 @@
       "title": "",
       "detail": "",
       "kospi_pct": 2.36,
-      "kosdaq_pct": -0.06,
+      "kosdaq_pct": -0.01,
       "kospi_drop30": 0.0,
-      "kosdaq_drop30": -0.25,
-      "checked_at": "09:30:02"
+      "kosdaq_drop30": -0.2,
+      "checked_at": "09:30:25"
     },
     "overnight_holding": {
       "active": false
@@ -255,7 +255,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-23 09:30:02",
+      "updated_at": "2026-12-23 09:30:25",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -507,19 +507,8 @@
       "lab_version": "ZERO_OPEN_CLIMBER_V2",
       "rule_summary": "시초 0% 이하(보합·음봉) 출발 → 09:45~13:00 3단 계단주 포착 → 정규장+NXT 애프터마켓 +6.0% 그물망 · -4.5% 손절 · 19:52 마감",
       "today_date": "2026-12-23",
-      "today_status": "ARMED",
-      "armed_candidate": {
-        "code": "356860",
-        "name": "티엘비",
-        "theme_name": "💰 [PCB(FPCB 등)] 계단매집",
-        "open_pct": -0.33,
-        "cur_price": 46400,
-        "cur_rate": 2.32,
-        "vwap_price": 45594,
-        "vwap_stay_pct": 100.0,
-        "money_eok": 41.9,
-        "updated_at": "09:29:57"
-      },
+      "today_status": "IDLE",
+      "armed_candidate": null,
       "active_pos": null,
       "today_closed": null,
       "stats": {
@@ -1232,9 +1221,28 @@
     },
     "index_radar": {
       "today_date": "2026-12-23",
-      "updated_at": "09:29:54",
-      "signal_status": "WAITING",
-      "active_signal": null,
+      "updated_at": "09:30:20",
+      "signal_status": "ACTIVE",
+      "active_signal": {
+        "code": "069500",
+        "name": "KODEX 200",
+        "market": "KOSPI",
+        "dir": "UP",
+        "dir_label": "코스피 상승",
+        "morn_above_pct": 100.0,
+        "day_above_pct": 100.0,
+        "flow_surge_mult": 0.86,
+        "entry_time": "09:30",
+        "entry_price": 82355,
+        "vwap_at_entry": 81733,
+        "vwap": 81733,
+        "vwap_gap_pct": 0.76,
+        "stop_loss_px": 80296,
+        "cur_price": 82355,
+        "cur_net_pct": -0.04,
+        "max_raw_pct": 0.0,
+        "updated_at": "09:30:20"
+      },
       "today_closed": null,
       "kospi_pair": {
         "winner": {
@@ -1243,23 +1251,23 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 82330,
+          "cur_price": 82355,
           "open_price": 80720,
           "prev_close": 80160,
           "high_price": 82415,
           "low_price": 80600,
-          "vwap": 81720,
-          "vwap_gap_pct": 0.75,
-          "chg_prev_pct": 2.71,
-          "money_eok": 2037,
+          "vwap": 81733,
+          "vwap_gap_pct": 0.76,
+          "chg_prev_pct": 2.74,
+          "money_eok": 2080,
           "inav": 82347.13,
-          "inav_gap_pct": -0.02,
+          "inav_gap_pct": 0.01,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 47.7,
-          "flow_surge_mult": 0.85
+          "pair_money_share_pct": 48.0,
+          "flow_surge_mult": 0.86
         },
         "other": {
           "code": "114800",
@@ -1267,23 +1275,23 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1245,
+          "cur_price": 1244,
           "open_price": 1270,
           "prev_close": 1279,
           "high_price": 1273,
           "low_price": 1243,
           "vwap": 1254,
-          "vwap_gap_pct": -0.72,
-          "chg_prev_pct": -2.66,
-          "money_eok": 2230,
-          "inav": 1246.99,
-          "inav_gap_pct": -0.16,
+          "vwap_gap_pct": -0.8,
+          "chg_prev_pct": -2.74,
+          "money_eok": 2253,
+          "inav": 1245.04,
+          "inav_gap_pct": -0.08,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 0.0,
           "day_above_pct": 0.0,
-          "pair_money_share_pct": 52.3,
-          "flow_surge_mult": 1.19
+          "pair_money_share_pct": 52.0,
+          "flow_surge_mult": 1.18
         }
       },
       "kosdaq_pair": {
@@ -1301,14 +1309,14 @@
           "vwap": 11913,
           "vwap_gap_pct": 0.23,
           "chg_prev_pct": 0.63,
-          "money_eok": 654,
-          "inav": 11925.45,
-          "inav_gap_pct": 0.12,
+          "money_eok": 656,
+          "inav": 11927.85,
+          "inav_gap_pct": 0.1,
           "above_vwap": true,
           "is_bull_candle": true,
-          "morn_above_pct": 73.9,
-          "day_above_pct": 73.9,
-          "pair_money_share_pct": 76.1,
+          "morn_above_pct": 75.0,
+          "day_above_pct": 75.0,
+          "pair_money_share_pct": 76.2,
           "flow_surge_mult": 1.0
         },
         "other": {
@@ -1317,22 +1325,22 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2600,
+          "cur_price": 2605,
           "open_price": 2595,
           "prev_close": 2615,
           "high_price": 2620,
           "low_price": 2590,
           "vwap": 2606,
-          "vwap_gap_pct": -0.23,
-          "chg_prev_pct": -0.57,
+          "vwap_gap_pct": -0.04,
+          "chg_prev_pct": -0.38,
           "money_eok": 205,
-          "inav": 2606.06,
-          "inav_gap_pct": -0.23,
+          "inav": 2606.5,
+          "inav_gap_pct": -0.06,
           "above_vwap": false,
           "is_bull_candle": true,
-          "morn_above_pct": 37.5,
-          "day_above_pct": 37.5,
-          "pair_money_share_pct": 23.9,
+          "morn_above_pct": 36.0,
+          "day_above_pct": 36.0,
+          "pair_money_share_pct": 23.8,
           "flow_surge_mult": 1.0
         }
       },
@@ -1388,23 +1396,23 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 82330,
+          "cur_price": 82355,
           "open_price": 80720,
           "prev_close": 80160,
           "high_price": 82415,
           "low_price": 80600,
-          "vwap": 81720,
-          "vwap_gap_pct": 0.75,
-          "chg_prev_pct": 2.71,
-          "money_eok": 2037,
+          "vwap": 81733,
+          "vwap_gap_pct": 0.76,
+          "chg_prev_pct": 2.74,
+          "money_eok": 2080,
           "inav": 82347.13,
-          "inav_gap_pct": -0.02,
+          "inav_gap_pct": 0.01,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
           "day_above_pct": 100.0,
-          "pair_money_share_pct": 47.7,
-          "flow_surge_mult": 0.85
+          "pair_money_share_pct": 48.0,
+          "flow_surge_mult": 0.86
         },
         "line1": "외국인이 코스피 +1,474억(코스닥 -931억) 순매수 유입 중이며, 미 나스닥(-1.08%)·반도체(-4.57%) 및 원/달러 1,339.7원(+1.2원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 200] 쪽으로 거래대금 점유율 48% 기록되며 당일 VWAP 상단 체류 100%를 기록해 해당 방향이 우위를 점하고 있습니다."
@@ -1784,7 +1792,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-23 09:30:02",
+    "updated_at": "2026-12-23 09:30:25",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2710,7 +2718,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-23 09:30:02",
+    "updated_at": "2026-12-23 09:30:25",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2728,7 +2736,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-23 09:30:02",
+    "updated_at": "2026-12-23 09:30:25",
     "deprecated": true,
     "stats": {},
     "days": []
