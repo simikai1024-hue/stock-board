@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 03:33:04",
-  "updated_at_et": "2026-12-23 13:33:04",
-  "updated_epoch_ms": 1798050784309,
+  "updated_at_kst": "2026-12-24 03:34:09",
+  "updated_at_et": "2026-12-23 13:34:09",
+  "updated_epoch_ms": 1798050849485,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:33:03"
+    "updated_kst": "03:34:09"
   },
   "stats": {
     "today_total": 23,
@@ -3169,44 +3169,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:31:39",
+    "updated_at_kst": "03:33:27",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 3.505,
-        "vwap": 3.0183,
-        "gain_pct": 143.4,
-        "vs_vwap_pct": 16.1,
-        "from_high_pct": -14.9,
+        "price": 3.4999,
+        "vwap": 3.0191,
+        "gain_pct": 143.0,
+        "vs_vwap_pct": 15.9,
+        "from_high_pct": -15.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       },
       {
+        "symbol": "CRMX",
+        "stage": "HOT",
+        "price": 2.63,
+        "vwap": 2.3784,
+        "gain_pct": 73.0,
+        "vs_vwap_pct": 10.6,
+        "from_high_pct": -4.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
+      },
+      {
         "symbol": "NCPL",
         "stage": "HOT",
-        "price": 0.5271,
-        "vwap": 0.4698,
-        "gain_pct": 76.8,
-        "vs_vwap_pct": 12.2,
-        "from_high_pct": -5.7,
+        "price": 0.4966,
+        "vwap": 0.4701,
+        "gain_pct": 66.6,
+        "vs_vwap_pct": 5.6,
+        "from_high_pct": -11.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일"
       },
       {
-        "symbol": "CRMX",
-        "stage": "HOT",
-        "price": 2.6,
-        "vwap": 2.3786,
-        "gain_pct": 71.1,
-        "vs_vwap_pct": 9.3,
-        "from_high_pct": -5.8,
+        "symbol": "TOPP",
+        "stage": "WATCH",
+        "price": 0.4799,
+        "vwap": 0.4379,
+        "gain_pct": 34.6,
+        "vs_vwap_pct": 9.6,
+        "from_high_pct": -10.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +16.9% · KW:N"
       }
     ]
   }
