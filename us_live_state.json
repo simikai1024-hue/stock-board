@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 06:00:17",
-  "updated_at_et": "2026-12-23 16:00:17",
-  "updated_epoch_ms": 1798059617153,
+  "updated_at_kst": "2026-12-24 06:01:22",
+  "updated_at_et": "2026-12-23 16:01:22",
+  "updated_epoch_ms": 1798059682486,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "06:00:16"
+    "updated_kst": "06:01:22"
   },
   "stats": {
     "today_total": 23,
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:59:26",
+    "updated_at_kst": "06:01:02",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "HTCR",
         "stage": "HOT",
-        "price": 2.6688,
-        "vwap": 2.4597,
-        "gain_pct": 142.2,
-        "vs_vwap_pct": 8.5,
-        "from_high_pct": -15.3,
+        "price": 2.63,
+        "vwap": 2.4602,
+        "gain_pct": 138.7,
+        "vs_vwap_pct": 6.9,
+        "from_high_pct": -16.5,
         "hold_15m_pct": 93,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +122.4% ≥ +30% · 현재 $2.395 <= 시"
@@ -3187,26 +3187,38 @@
       {
         "symbol": "NCPL",
         "stage": "HOT",
-        "price": 0.4733,
+        "price": 0.4783,
         "vwap": 0.4739,
-        "gain_pct": 58.8,
-        "vs_vwap_pct": -0.1,
-        "from_high_pct": -15.3,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 90,
+        "gain_pct": 60.4,
+        "vs_vwap_pct": 0.9,
+        "from_high_pct": -14.4,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일"
       },
       {
         "symbol": "TOPP",
         "stage": "WATCH",
-        "price": 0.4687,
+        "price": 0.4722,
         "vwap": 0.4539,
-        "gain_pct": 31.4,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -21.6,
+        "gain_pct": 32.4,
+        "vs_vwap_pct": 4.0,
+        "from_high_pct": -21.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 70,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +16.9% · KW:N"
+      },
+      {
+        "symbol": "CLRB",
+        "stage": "WATCH",
+        "price": 0.5847,
+        "vwap": 0.4578,
+        "gain_pct": 30.2,
+        "vs_vwap_pct": 27.7,
+        "from_high_pct": -2.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 184,132 <= 전전일 443,311 · 100일저 +"
       }
     ]
   }
