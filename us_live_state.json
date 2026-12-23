@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 01:12:34",
-  "updated_at_et": "2026-12-23 11:12:34",
-  "updated_epoch_ms": 1798042354987,
+  "updated_at_kst": "2026-12-24 01:13:30",
+  "updated_at_et": "2026-12-23 11:13:30",
+  "updated_epoch_ms": 1798042410524,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:12:34"
+    "updated_kst": "01:13:29"
   },
   "stats": {
     "today_total": 20,
@@ -3169,32 +3169,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:10:54",
+    "updated_at_kst": "01:12:37",
     "candidates_scanned": 15,
     "items": [
+      {
+        "symbol": "EHGO",
+        "stage": "HOT",
+        "price": 2.7398,
+        "vwap": 2.5013,
+        "gain_pct": 90.3,
+        "vs_vwap_pct": 9.5,
+        "from_high_pct": -9.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 50,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
+      },
       {
         "symbol": "CRMX",
         "stage": "HOT",
         "price": 2.465,
-        "vwap": 2.2148,
+        "vwap": 2.2154,
         "gain_pct": 62.2,
         "vs_vwap_pct": 11.3,
         "from_high_pct": -0.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
-      },
-      {
-        "symbol": "EHGO",
-        "stage": "HOT",
-        "price": 2.72,
-        "vwap": 2.4821,
-        "gain_pct": 88.9,
-        "vs_vwap_pct": 9.6,
-        "from_high_pct": -9.0,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 43,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       }
     ]
   }
