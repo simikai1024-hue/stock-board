@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 00:42:57",
-  "updated_at_et": "2026-12-23 10:42:57",
-  "updated_epoch_ms": 1798040577119,
+  "updated_at_kst": "2026-12-24 00:43:58",
+  "updated_at_et": "2026-12-23 10:43:58",
+  "updated_epoch_ms": 1798040638207,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:42:56"
+    "updated_kst": "00:43:57"
   },
   "stats": {
     "today_total": 20,
@@ -3169,20 +3169,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:41:55",
+    "updated_at_kst": "00:43:37",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "VRAX",
         "stage": "HOT",
-        "price": 0.6112,
-        "vwap": 0.5314,
-        "gain_pct": 65.4,
-        "vs_vwap_pct": 15.0,
-        "from_high_pct": -7.4,
+        "price": 0.6051,
+        "vwap": 0.5348,
+        "gain_pct": 63.7,
+        "vs_vwap_pct": 13.1,
+        "from_high_pct": -8.3,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
+        "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +17.3% · KW:N"
+      },
+      {
+        "symbol": "CLRO",
+        "stage": "WATCH",
+        "price": 6.228,
+        "vwap": 5.6768,
+        "gain_pct": 57.7,
+        "vs_vwap_pct": 9.7,
+        "from_high_pct": -1.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 47,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
       }
     ]
   }
