@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 02:40:39",
-  "updated_at_et": "2026-12-23 12:40:39",
-  "updated_epoch_ms": 1798047639460,
+  "updated_at_kst": "2026-12-24 02:41:45",
+  "updated_at_et": "2026-12-23 12:41:45",
+  "updated_epoch_ms": 1798047705260,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:40:39"
+    "updated_kst": "02:41:44"
   },
   "stats": {
     "today_total": 23,
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:39:16",
+    "updated_at_kst": "02:41:01",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 4.01,
-        "vwap": 2.884,
-        "gain_pct": 178.5,
-        "vs_vwap_pct": 39.0,
-        "from_high_pct": 0.0,
+        "price": 3.965,
+        "vwap": 2.9023,
+        "gain_pct": 175.3,
+        "vs_vwap_pct": 36.6,
+        "from_high_pct": -2.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
@@ -3187,11 +3187,11 @@
       {
         "symbol": "CRMX",
         "stage": "HOT",
-        "price": 2.54,
-        "vwap": 2.3714,
-        "gain_pct": 67.1,
-        "vs_vwap_pct": 7.1,
-        "from_high_pct": -6.4,
+        "price": 2.64,
+        "vwap": 2.3721,
+        "gain_pct": 73.7,
+        "vs_vwap_pct": 11.3,
+        "from_high_pct": -2.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3199,14 +3199,26 @@
       {
         "symbol": "CJMB",
         "stage": "WATCH",
-        "price": 0.306,
+        "price": 0.3063,
         "vwap": 0.2979,
-        "gain_pct": 31.2,
-        "vs_vwap_pct": 2.7,
-        "from_high_pct": -13.6,
+        "gain_pct": 31.3,
+        "vs_vwap_pct": 2.8,
+        "from_high_pct": -13.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.9% · KW:ND"
+      },
+      {
+        "symbol": "NCPL",
+        "stage": "WATCH",
+        "price": 0.4462,
+        "vwap": 0.4457,
+        "gain_pct": 49.7,
+        "vs_vwap_pct": 0.1,
+        "from_high_pct": -13.7,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일"
       }
     ]
   }
