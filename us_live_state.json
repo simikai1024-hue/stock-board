@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 00:31:33",
-  "updated_at_et": "2026-12-23 10:31:33",
-  "updated_epoch_ms": 1798039893832,
+  "updated_at_kst": "2026-12-24 00:32:34",
+  "updated_at_et": "2026-12-23 10:32:34",
+  "updated_epoch_ms": 1798039954643,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:31:33"
+    "updated_kst": "00:32:34"
   },
   "stats": {
     "today_total": 20,
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:30:00",
+    "updated_at_kst": "00:31:35",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "VRAX",
-        "stage": "WATCH",
-        "price": 0.5234,
-        "vwap": 0.4715,
-        "gain_pct": 41.6,
-        "vs_vwap_pct": 11.0,
-        "from_high_pct": -9.9,
+        "stage": "HOT",
+        "price": 0.5674,
+        "vwap": 0.4771,
+        "gain_pct": 53.5,
+        "vs_vwap_pct": 18.9,
+        "from_high_pct": -2.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +17.3% · KW:N"
@@ -3187,14 +3187,26 @@
       {
         "symbol": "CJMB",
         "stage": "WATCH",
-        "price": 0.3085,
-        "vwap": 0.2975,
-        "gain_pct": 32.2,
-        "vs_vwap_pct": 3.7,
-        "from_high_pct": -12.9,
+        "price": 0.3055,
+        "vwap": 0.2976,
+        "gain_pct": 30.9,
+        "vs_vwap_pct": 2.7,
+        "from_high_pct": -13.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.9% · KW:ND"
+      },
+      {
+        "symbol": "RETO",
+        "stage": "WATCH",
+        "price": 8.41,
+        "vwap": 8.624,
+        "gain_pct": 77.4,
+        "vs_vwap_pct": -2.5,
+        "from_high_pct": -17.5,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
