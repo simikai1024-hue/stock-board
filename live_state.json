@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 21:53:02",
+  "updated_at": "2026-12-23 23:49:53",
   "isi_board": {
-    "updated_at": "2026-12-23 21:53:02",
+    "updated_at": "2026-12-23 23:49:53",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-23",
-    "theme_updated_at": "21:53:02 (☁️깃허브 자동)",
+    "theme_updated_at": "23:49:53 (☁️깃허브 자동)",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -1248,7 +1248,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-23",
-      "updated_at": "21:53:02 (☁️깃허브 자동)",
+      "updated_at": "23:49:53 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1356,42 +1356,42 @@
         "kospi_inst_eok": 9548,
         "kosdaq_foreign_eok": -796,
         "kosdaq_inst_eok": -461,
-        "usdkrw": 1338.9,
-        "usdkrw_chg": 0.4,
-        "nasdaq_pct": -1.08,
-        "sox_pct": -4.57,
-        "macro_dir": "DN",
-        "macro_label": "수급·매크로 하방 압력",
+        "usdkrw": 1339.8,
+        "usdkrw_chg": 1.3,
+        "nasdaq_pct": 0.51,
+        "sox_pct": 0.21,
+        "macro_dir": "NEUTRAL",
+        "macro_label": "수급·매크로 중립",
         "news_dir": "NEUTRAL",
         "news_label": "호악재 혼조",
         "headlines": [
           {
-            "title": "‘난 겨우 0.7% 올랐는데?’ 똑같은 삼전 주식인 줄 알았더니…무려 10% 급등, 왜? [투자360]",
-            "press": "헤럴드경제",
-            "time": "21:40",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/016/0002741138"
-          },
-          {
-            "title": "엔비디아 등급 강등됐는데…골드만도 눈높이 올린 삼성 HBM [딥시그널]",
-            "press": "한국경제TV",
-            "time": "21:00",
+            "title": "태어났을 뿐인데 ‘떼부자’ 됐다…주식재산 3세에 145억, 13세에 308억 누구?",
+            "press": "서울경제",
+            "time": "23:13",
             "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/215/0001277313"
+            "url": "https://n.news.naver.com/mnews/article/011/0004696111"
           },
           {
-            "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래일’ 연속 순매도 ‘충격’ [투자360]",
-            "press": "헤럴드경제",
-            "time": "20:41",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/016/0002741126"
+            "title": "\"내년 '만스피' 간다\" 반전 전망에…\"숫자 장사\" 개미들 분통 [분석+]",
+            "press": "한국경제",
+            "time": "22:01",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369218"
+          },
+          {
+            "title": "\"피부 고민에 화장품 개발\"…이정재가 택한 '이 회사', 160% 뛰었다",
+            "press": "이데일리",
+            "time": "21:53",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/018/0006430290"
           }
         ]
       },
       "synthesis": {
-        "grade": "GOOD",
-        "badge": "🔵 수급·VWAP 동조 · 코스피 하락 우위",
-        "agree_count": 2,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간",
+        "agree_count": 1,
         "conflict_macro": false,
         "lead_etf": {
           "code": "114800",
@@ -1413,7 +1413,7 @@
           "pair_money_share_pct": 35.7,
           "flow_surge_mult": 0.79
         },
-        "line1": "외국인이 코스피 +206억(코스닥 -796억) 중립 탐색 중이며, 미 나스닥(-1.08%)·반도체(-4.57%) 및 원/달러 1,338.9원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 +206억(코스닥 -796억) 중립 탐색 중이며, 미 나스닥(+0.51%)·반도체(+0.21%) 및 원/달러 1,339.8원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 인버스] 쪽으로 평소 대비 0.79배 자금이 집중되며 당일 VWAP 상단 체류 85%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
