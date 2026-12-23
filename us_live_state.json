@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 00:20:49",
-  "updated_at_et": "2026-12-23 10:20:49",
-  "updated_epoch_ms": 1798039249243,
+  "updated_at_kst": "2026-12-24 00:21:48",
+  "updated_at_et": "2026-12-23 10:21:48",
+  "updated_epoch_ms": 1798039308589,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:20:48"
+    "updated_kst": "00:21:47"
   },
   "stats": {
     "today_total": 19,
@@ -3169,32 +3169,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:19:53",
+    "updated_at_kst": "00:21:30",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "FFR",
+        "stage": "WATCH",
+        "price": 0.7701,
+        "vwap": 0.7439,
+        "gain_pct": 36.8,
+        "vs_vwap_pct": 3.5,
+        "from_high_pct": -3.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +57.7% > +30% · 17/59위 · 전"
+      },
+      {
         "symbol": "CJMB",
         "stage": "WATCH",
-        "price": 0.3236,
-        "vwap": 0.2969,
-        "gain_pct": 38.7,
-        "vs_vwap_pct": 9.0,
-        "from_high_pct": -8.7,
+        "price": 0.3183,
+        "vwap": 0.2971,
+        "gain_pct": 36.4,
+        "vs_vwap_pct": 7.2,
+        "from_high_pct": -10.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.9% · KW:ND"
-      },
-      {
-        "symbol": "EHGO",
-        "stage": "WATCH",
-        "price": 2.5488,
-        "vwap": 2.5233,
-        "gain_pct": 77.0,
-        "vs_vwap_pct": 1.0,
-        "from_high_pct": -10.9,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 87,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       }
     ]
   }
