@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 00:44:54",
-  "updated_at_et": "2026-12-23 10:44:54",
-  "updated_epoch_ms": 1798040694016,
+  "updated_at_kst": "2026-12-24 00:45:51",
+  "updated_at_et": "2026-12-23 10:45:51",
+  "updated_epoch_ms": 1798040751617,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:44:52"
+    "updated_kst": "00:45:51"
   },
   "stats": {
     "today_total": 20,
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:43:37",
+    "updated_at_kst": "00:45:12",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "VRAX",
         "stage": "HOT",
-        "price": 0.6051,
-        "vwap": 0.5348,
-        "gain_pct": 63.7,
-        "vs_vwap_pct": 13.1,
-        "from_high_pct": -8.3,
+        "price": 0.595,
+        "vwap": 0.5376,
+        "gain_pct": 61.0,
+        "vs_vwap_pct": 10.7,
+        "from_high_pct": -9.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +17.3% · KW:N"
@@ -3187,14 +3187,26 @@
       {
         "symbol": "CLRO",
         "stage": "WATCH",
-        "price": 6.228,
-        "vwap": 5.6768,
-        "gain_pct": 57.7,
-        "vs_vwap_pct": 9.7,
-        "from_high_pct": -1.5,
-        "hold_15m_pct": 60,
-        "hold_30m_pct": 47,
+        "price": 6.24,
+        "vwap": 5.707,
+        "gain_pct": 58.0,
+        "vs_vwap_pct": 9.3,
+        "from_high_pct": -2.5,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 53,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
+      },
+      {
+        "symbol": "CRMX",
+        "stage": "WATCH",
+        "price": 2.2714,
+        "vwap": 2.1978,
+        "gain_pct": 49.4,
+        "vs_vwap_pct": 3.3,
+        "from_high_pct": -4.6,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 37,
+        "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
       }
     ]
   }
