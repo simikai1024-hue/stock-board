@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 23:58:57",
-  "updated_at_et": "2026-12-23 09:58:57",
-  "updated_epoch_ms": 1798037937279,
+  "updated_at_kst": "2026-12-23 23:59:56",
+  "updated_at_et": "2026-12-23 09:59:56",
+  "updated_epoch_ms": 1798037996653,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:58:56"
+    "updated_kst": "23:59:55"
   },
   "stats": {
     "today_total": 17,
@@ -3169,32 +3169,56 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:57:18",
+    "updated_at_kst": "23:58:58",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "RETO",
         "stage": "HOT",
-        "price": 9.15,
+        "price": 9.64,
         "vwap": 7.5476,
-        "gain_pct": 93.0,
-        "vs_vwap_pct": 21.2,
-        "from_high_pct": -2.7,
+        "gain_pct": 103.4,
+        "vs_vwap_pct": 27.7,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
+        "symbol": "WSHP",
+        "stage": "HOT",
+        "price": 1.3299,
+        "vwap": 1.2384,
+        "gain_pct": 66.9,
+        "vs_vwap_pct": 7.4,
+        "from_high_pct": -18.9,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 89,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +12.2% · KW:N"
+      },
+      {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 2.25,
-        "vwap": 2.1609,
-        "gain_pct": 48.0,
-        "vs_vwap_pct": 4.1,
-        "from_high_pct": -5.5,
+        "price": 2.2174,
+        "vwap": 2.1624,
+        "gain_pct": 45.9,
+        "vs_vwap_pct": 2.5,
+        "from_high_pct": -6.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
+      },
+      {
+        "symbol": "CSAI",
+        "stage": "WATCH",
+        "price": 2.2682,
+        "vwap": 2.0184,
+        "gain_pct": 34.2,
+        "vs_vwap_pct": 12.4,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 60,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +350.8% > +30% · 31/99위 · "
       }
     ]
   }
