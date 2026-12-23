@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 23:54:28",
-  "updated_at_et": "2026-12-23 09:54:28",
-  "updated_epoch_ms": 1798037668849,
+  "updated_at_kst": "2026-12-23 23:55:01",
+  "updated_at_et": "2026-12-23 09:55:01",
+  "updated_epoch_ms": 1798037701038,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:54:28"
+    "updated_kst": "23:54:50"
   },
   "stats": {
-    "today_total": 16,
+    "today_total": 17,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 16,
+    "today_false": 17,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798037700745_CSAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "09:55:00",
+      "time_kst": "23:55:00",
+      "symbol": "CSAI",
+      "company_name": "CSAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +350.8% > +30% · 31/99위 · 전일거래 0.3x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +350.8% > +30% · 31/99위 · 전일거래 0.3x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CSAI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +350.8% > +30% · 31/99위 · 전일거래 0.3x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798037483823_WSHP_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +6.3%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +6.3%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AIDX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +6.3%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797443177267_NWGL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "12:46:17",
-      "time_kst": "02:46:17",
-      "symbol": "NWGL",
-      "company_name": "NWGL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +189.4% > +30% · 31/100위 · 전일거래 500.7x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +189.4% > +30% · 31/100위 · 전일거래 500.7x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NWGL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +189.4% > +30% · 31/100위 · 전일거래 500.7x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
