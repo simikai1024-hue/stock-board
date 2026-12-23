@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 23:30:17",
-  "updated_at_et": "2026-12-23 09:30:17",
-  "updated_epoch_ms": 1798036217300,
+  "updated_at_kst": "2026-12-23 23:30:22",
+  "updated_at_et": "2026-12-23 09:30:22",
+  "updated_epoch_ms": 1798036222861,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 216.15,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:30:00"
+    "updated_kst": "23:30:20"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798036222567_HIHO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "09:30:22",
+      "time_kst": "23:30:22",
+      "symbol": "HIHO",
+      "company_name": "Highway Holdings Limited",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 3.63,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HIHO (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798036216066_DDC_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FAMI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +175.0% > +30% · 95/100위 · 전일거래 0.1x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797432826516_LIDR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "09:53:46",
-      "time_kst": "23:53:46",
-      "symbol": "LIDR",
-      "company_name": "LIDR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIDR (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +99.6% ≥ +30% · 현재 $1.035 <= 시가 $1.170 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
