@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 18:00:42",
-  "updated_at_et": "2026-12-23 04:00:42",
-  "updated_epoch_ms": 1798016442838,
+  "updated_at_kst": "2026-12-23 18:00:51",
+  "updated_at_et": "2026-12-23 04:00:51",
+  "updated_epoch_ms": 1798016451594,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:00:27"
+    "updated_kst": "18:00:49"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 3,
-    "total_false": 147,
+    "total_buy": 2,
+    "total_false": 148,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798016450306_LGHL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "04:00:50",
+      "time_kst": "18:00:50",
+      "symbol": "LGHL",
+      "company_name": "LGHL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +34.4% ≥ +30% · 현재 $0.732 <= 시가 $0.836 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +34.4% ≥ +30% · 현재 $0.732 <= 시가 $0.836 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LGHL (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +34.4% ≥ +30% · 현재 $0.732 <= 시가 $0.836 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798016442543_JDZG_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 4582% ≥ 500% · 6,827,500주/0.15M주)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 과회전 잔반 차단(전일회전율 4582% ≥ 500% · 6,827,500주/0.15M주)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YMAT (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 4582% ≥ 500% · 6,827,500주/0.15M주)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797412377349_GDHG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "04:12:57",
-      "time_kst": "18:12:57",
-      "symbol": "GDHG",
-      "company_name": "GDHG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GDHG (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
