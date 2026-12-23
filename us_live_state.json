@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 21:03:55",
-  "updated_at_et": "2026-12-23 07:03:55",
-  "updated_epoch_ms": 1798027435479,
+  "updated_at_kst": "2026-12-23 21:04:03",
+  "updated_at_et": "2026-12-23 07:04:03",
+  "updated_epoch_ms": 1798027443143,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:03:55"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 2,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798027441885_JUNS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "07:04:01",
+      "time_kst": "21:04:01",
+      "symbol": "JUNS",
+      "company_name": "JUNS",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +396.5% > +30% · 51/99위 · 전일거래 4.9x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +396.5% > +30% · 51/99위 · 전일거래 4.9x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JUNS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +396.5% > +30% · 51/99위 · 전일거래 4.9x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798024433125_HTCR_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EVRL (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797423377485_HCAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "07:16:17",
-      "time_kst": "21:16:17",
-      "symbol": "HCAI",
-      "company_name": "HCAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +49.8% ≥ +30% · 현재 $3.679 <= 시가 $3.700 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
