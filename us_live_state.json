@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 18:12:18",
-  "updated_at_et": "2026-12-23 04:12:18",
-  "updated_epoch_ms": 1798017138485,
+  "updated_at_kst": "2026-12-23 18:13:04",
+  "updated_at_et": "2026-12-23 04:13:04",
+  "updated_epoch_ms": 1798017184607,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:12:17"
+    "updated_kst": "18:13:01"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 2,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798017184314_AMOD_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "04:13:04",
+      "time_kst": "18:13:04",
+      "symbol": "AMOD",
+      "company_name": "AMOD",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798016821553_RETO_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($33.27M > $10.0M, 41.58M주×$0.80, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($33.27M > $10.0M, 41.58M주×$0.80, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIDR (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($33.27M > $10.0M, 41.58M주×$0.80, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797415687154_HCAI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "05:08:07",
-      "time_kst": "19:08:07",
-      "symbol": "HCAI",
-      "company_name": "HCAI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HCAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +7.7%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
