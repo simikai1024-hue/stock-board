@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 00:49:58",
-  "updated_at_et": "2026-12-23 10:49:58",
-  "updated_epoch_ms": 1798040998835,
+  "updated_at_kst": "2026-12-24 00:50:59",
+  "updated_at_et": "2026-12-23 10:50:59",
+  "updated_epoch_ms": 1798041059751,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:49:58"
+    "updated_kst": "00:50:58"
   },
   "stats": {
     "today_total": 20,
@@ -3169,17 +3169,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:48:38",
+    "updated_at_kst": "00:50:21",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "VRAX",
         "stage": "HOT",
-        "price": 0.6499,
-        "vwap": 0.5443,
-        "gain_pct": 75.8,
-        "vs_vwap_pct": 19.4,
-        "from_high_pct": -1.5,
+        "price": 0.66,
+        "vwap": 0.5558,
+        "gain_pct": 78.6,
+        "vs_vwap_pct": 18.8,
+        "from_high_pct": -5.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +17.3% · KW:N"
@@ -3187,14 +3187,26 @@
       {
         "symbol": "CRMX",
         "stage": "HOT",
-        "price": 2.3899,
-        "vwap": 2.1994,
-        "gain_pct": 57.2,
-        "vs_vwap_pct": 8.7,
-        "from_high_pct": 0.0,
+        "price": 2.35,
+        "vwap": 2.2009,
+        "gain_pct": 54.6,
+        "vs_vwap_pct": 6.8,
+        "from_high_pct": -1.7,
         "hold_15m_pct": 80,
         "hold_30m_pct": 47,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
+      },
+      {
+        "symbol": "CLRO",
+        "stage": "WATCH",
+        "price": 5.6,
+        "vwap": 5.7163,
+        "gain_pct": 41.8,
+        "vs_vwap_pct": -2.0,
+        "from_high_pct": -12.5,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 57,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
       }
     ]
   }
