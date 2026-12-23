@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 23:36:36",
-  "updated_at_et": "2026-12-23 09:36:36",
-  "updated_epoch_ms": 1798036596071,
+  "updated_at_kst": "2026-12-23 23:37:36",
+  "updated_at_et": "2026-12-23 09:37:36",
+  "updated_epoch_ms": 1798036656964,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:36:35"
+    "updated_kst": "23:37:36"
   },
   "stats": {
     "today_total": 14,
@@ -3169,21 +3169,9 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:35:07",
+    "updated_at_kst": "23:36:54",
     "candidates_scanned": 11,
     "items": [
-      {
-        "symbol": "CLRO",
-        "stage": "HOT",
-        "price": 5.98,
-        "vwap": 5.4935,
-        "gain_pct": 51.4,
-        "vs_vwap_pct": 8.9,
-        "from_high_pct": -0.8,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 93,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
-      },
       {
         "symbol": "RETO",
         "stage": "WATCH",
@@ -3195,6 +3183,18 @@
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "CLRO",
+        "stage": "WATCH",
+        "price": 5.6647,
+        "vwap": 5.5485,
+        "gain_pct": 43.4,
+        "vs_vwap_pct": 2.1,
+        "from_high_pct": -6.8,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
       }
     ]
   }
