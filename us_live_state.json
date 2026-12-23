@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-23 23:46:48",
-  "updated_at_et": "2026-12-23 09:46:48",
-  "updated_epoch_ms": 1798037208826,
+  "updated_at_kst": "2026-12-23 23:47:08",
+  "updated_at_et": "2026-12-23 09:47:08",
+  "updated_epoch_ms": 1798037228133,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:46:48"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798037227836_CRMX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "09:47:07",
+      "time_kst": "23:47:07",
+      "symbol": "CRMX",
+      "company_name": "CRMX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML DAILY ETF)",
+      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML DAILY ETF)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CRMX (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML DAILY ETF)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798036237568_CLRO_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CSAI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +1.9%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797434636968_GGR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-16",
-      "weekday_kr": "수",
-      "time_et": "10:23:56",
-      "time_kst": "00:23:56",
-      "symbol": "GGR",
-      "company_name": "GGR",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($34.30M > $10.0M, 20.07M주×$1.71, 기준:SharesOut)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($34.30M > $10.0M, 20.07M주×$1.71, 기준:SharesOut)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GGR (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($34.30M > $10.0M, 20.07M주×$1.71, 기준:SharesOut)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
