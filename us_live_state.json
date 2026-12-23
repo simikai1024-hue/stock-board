@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 02:20:24",
-  "updated_at_et": "2026-12-23 12:20:24",
-  "updated_epoch_ms": 1798046424588,
+  "updated_at_kst": "2026-12-24 02:21:27",
+  "updated_at_et": "2026-12-23 12:21:27",
+  "updated_epoch_ms": 1798046487674,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:20:24"
+    "updated_kst": "02:21:27"
   },
   "stats": {
     "today_total": 23,
@@ -3169,14 +3169,26 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:19:05",
+    "updated_at_kst": "02:20:47",
     "candidates_scanned": 15,
     "items": [
+      {
+        "symbol": "EHGO",
+        "stage": "HOT",
+        "price": 3.46,
+        "vwap": 2.7744,
+        "gain_pct": 140.3,
+        "vs_vwap_pct": 24.7,
+        "from_high_pct": -4.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
+      },
       {
         "symbol": "CRMX",
         "stage": "HOT",
         "price": 2.56,
-        "vwap": 2.3701,
+        "vwap": 2.3702,
         "gain_pct": 68.4,
         "vs_vwap_pct": 8.0,
         "from_high_pct": -5.7,
@@ -3185,25 +3197,13 @@
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
       },
       {
-        "symbol": "EHGO",
-        "stage": "HOT",
-        "price": 3.365,
-        "vwap": 2.7727,
-        "gain_pct": 133.7,
-        "vs_vwap_pct": 21.4,
-        "from_high_pct": -6.8,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
-      },
-      {
         "symbol": "CJMB",
         "stage": "WATCH",
-        "price": 0.3065,
+        "price": 0.306,
         "vwap": 0.2978,
-        "gain_pct": 31.4,
-        "vs_vwap_pct": 2.9,
-        "from_high_pct": -13.5,
+        "gain_pct": 31.1,
+        "vs_vwap_pct": 2.7,
+        "from_high_pct": -13.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.9% · KW:ND"
