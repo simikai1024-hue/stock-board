@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 05:43:50",
-  "updated_at_et": "2026-12-23 15:43:50",
-  "updated_epoch_ms": 1798058630006,
+  "updated_at_kst": "2026-12-24 05:44:51",
+  "updated_at_et": "2026-12-23 15:44:51",
+  "updated_epoch_ms": 1798058691928,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "05:43:48"
+    "updated_kst": "05:44:51"
   },
   "stats": {
     "today_total": 23,
@@ -3169,41 +3169,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "05:42:19",
+    "updated_at_kst": "05:43:50",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "HTCR",
         "stage": "HOT",
-        "price": 2.5354,
+        "price": 2.47,
         "vwap": 2.4573,
-        "gain_pct": 130.1,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -19.5,
+        "gain_pct": 124.2,
+        "vs_vwap_pct": 0.5,
+        "from_high_pct": -21.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +122.4% ≥ +30% · 현재 $2.395 <= 시"
       },
       {
-        "symbol": "EHGO",
-        "stage": "HOT",
-        "price": 3.18,
-        "vwap": 3.0526,
-        "gain_pct": 120.8,
-        "vs_vwap_pct": 4.2,
-        "from_high_pct": -22.8,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
-      },
-      {
         "symbol": "CRMX",
         "stage": "HOT",
-        "price": 2.6074,
-        "vwap": 2.5122,
-        "gain_pct": 71.5,
-        "vs_vwap_pct": 3.8,
-        "from_high_pct": -7.0,
+        "price": 2.6151,
+        "vwap": 2.5123,
+        "gain_pct": 72.0,
+        "vs_vwap_pct": 4.1,
+        "from_high_pct": -6.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3211,11 +3199,11 @@
       {
         "symbol": "VRAX",
         "stage": "HOT",
-        "price": 0.5856,
+        "price": 0.5925,
         "vwap": 0.5677,
-        "gain_pct": 58.4,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -15.7,
+        "gain_pct": 60.3,
+        "vs_vwap_pct": 4.4,
+        "from_high_pct": -14.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +17.3% · KW:N"
@@ -3223,14 +3211,26 @@
       {
         "symbol": "NCPL",
         "stage": "HOT",
-        "price": 0.4827,
+        "price": 0.4888,
         "vwap": 0.4737,
-        "gain_pct": 61.9,
-        "vs_vwap_pct": 1.9,
-        "from_high_pct": -13.6,
+        "gain_pct": 64.0,
+        "vs_vwap_pct": 3.2,
+        "from_high_pct": -12.6,
         "hold_15m_pct": 93,
-        "hold_30m_pct": 73,
+        "hold_30m_pct": 77,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일"
+      },
+      {
+        "symbol": "EHGO",
+        "stage": "WATCH",
+        "price": 2.9801,
+        "vwap": 3.0526,
+        "gain_pct": 107.0,
+        "vs_vwap_pct": -2.4,
+        "from_high_pct": -27.7,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       }
     ]
   }
