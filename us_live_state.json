@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 01:22:18",
-  "updated_at_et": "2026-12-23 11:22:18",
-  "updated_epoch_ms": 1798042938279,
+  "updated_at_kst": "2026-12-24 01:22:43",
+  "updated_at_et": "2026-12-23 11:22:43",
+  "updated_epoch_ms": 1798042963358,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:22:17"
+    "updated_kst": "01:22:39"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798042962424_GRSD_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-23",
+      "weekday_kr": "수",
+      "time_et": "11:22:42",
+      "time_kst": "01:22:42",
+      "symbol": "GRSD",
+      "company_name": "GRSD",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GRSD (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798039528100_VRAX_FALSE",
       "track": "TRACK3",
@@ -2531,27 +2552,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +2.6%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797498835487_LVWR_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "04:13:55",
-      "time_kst": "18:13:55",
-      "symbol": "LVWR",
-      "company_name": "LVWR",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LVWR (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3169,29 +3169,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:20:44",
+    "updated_at_kst": "01:22:20",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 2.8608,
-        "vwap": 2.5449,
-        "gain_pct": 98.7,
-        "vs_vwap_pct": 12.4,
-        "from_high_pct": -7.7,
+        "price": 2.69,
+        "vwap": 2.5533,
+        "gain_pct": 86.8,
+        "vs_vwap_pct": 5.4,
+        "from_high_pct": -13.2,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 77,
+        "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       },
       {
         "symbol": "CRMX",
         "stage": "HOT",
-        "price": 2.618,
-        "vwap": 2.2188,
-        "gain_pct": 72.2,
-        "vs_vwap_pct": 18.0,
-        "from_high_pct": 0.0,
+        "price": 2.65,
+        "vwap": 2.2289,
+        "gain_pct": 74.3,
+        "vs_vwap_pct": 18.9,
+        "from_high_pct": -0.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3199,13 +3199,13 @@
       {
         "symbol": "CLRO",
         "stage": "WATCH",
-        "price": 5.78,
-        "vwap": 5.711,
-        "gain_pct": 46.3,
-        "vs_vwap_pct": 1.2,
-        "from_high_pct": -9.7,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 33,
+        "price": 5.8001,
+        "vwap": 5.7111,
+        "gain_pct": 46.8,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -9.4,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 40,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
       }
     ]
