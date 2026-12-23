@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 01:20:21",
-  "updated_at_et": "2026-12-23 11:20:21",
-  "updated_epoch_ms": 1798042821679,
+  "updated_at_kst": "2026-12-24 01:21:24",
+  "updated_at_et": "2026-12-23 11:21:24",
+  "updated_epoch_ms": 1798042884376,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:20:21"
+    "updated_kst": "01:21:23"
   },
   "stats": {
     "today_total": 20,
@@ -3169,32 +3169,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:19:06",
+    "updated_at_kst": "01:20:44",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 2.68,
-        "vwap": 2.5437,
-        "gain_pct": 86.1,
-        "vs_vwap_pct": 5.4,
-        "from_high_pct": -13.5,
+        "price": 2.8608,
+        "vwap": 2.5449,
+        "gain_pct": 98.7,
+        "vs_vwap_pct": 12.4,
+        "from_high_pct": -7.7,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 73,
+        "hold_30m_pct": 77,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +19.0% · KW:N"
       },
       {
         "symbol": "CRMX",
         "stage": "HOT",
-        "price": 2.57,
-        "vwap": 2.218,
-        "gain_pct": 69.1,
-        "vs_vwap_pct": 15.9,
-        "from_high_pct": -0.8,
+        "price": 2.618,
+        "vwap": 2.2188,
+        "gain_pct": 72.2,
+        "vs_vwap_pct": 18.0,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
+      },
+      {
+        "symbol": "CLRO",
+        "stage": "WATCH",
+        "price": 5.78,
+        "vwap": 5.711,
+        "gain_pct": 46.3,
+        "vs_vwap_pct": 1.2,
+        "from_high_pct": -9.7,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · "
       }
     ]
   }
