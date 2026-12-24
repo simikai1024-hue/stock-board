@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 02:49:14",
-  "updated_at_et": "2026-12-24 12:49:14",
-  "updated_epoch_ms": 1798134554443,
+  "updated_at_kst": "2026-12-25 02:50:11",
+  "updated_at_et": "2026-12-24 12:50:11",
+  "updated_epoch_ms": 1798134611343,
   "analyzing": {
     "active": false
   },
@@ -12,14 +12,14 @@
   "account": {
     "session_label": "정규장실전",
     "watchlist_count": 0,
-    "orderable_usd": 322.42,
+    "orderable_usd": 345.97,
     "daily_done": false,
-    "holding_symbol": "TEAD",
-    "holding_qty": 1786,
-    "avg_price": 0.1738,
-    "current_price": 0.1914,
-    "profit_rate": 10.13,
-    "updated_kst": "02:49:14"
+    "holding_symbol": "",
+    "holding_qty": 0,
+    "avg_price": 0.0,
+    "current_price": 0.0,
+    "profit_rate": 0.0,
+    "updated_kst": "02:50:11"
   },
   "stats": {
     "today_total": 23,
@@ -200,7 +200,7 @@
       "catalyst_hint": "⚡ 무뉴스 · 무공시 (순수 수급)",
       "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: TEAD (NASDAQ) | 시총: $14.62M\n- 시가 대비: +16.90% ($0.1266 -> $0.1480)\n- 전일 종가 대비: +37.67% (전일 $0.1075)\n- 1분 거래대금: $205.4K | 누적: $0.72M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
       "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 실전매수 체결 완료 (1786주 @ 평단 $0.1738)",
+      "trade_action": "💰 익절 완료: 1786주 | 매수 $0.1738 → 매도 $0.1890 (+8.75% / +27.15$)",
       "catalyst_type": "NO_NEWS"
     },
     {
@@ -3061,6 +3061,17 @@
   ],
   "trades": [
     {
+      "symbol": "TEAD",
+      "sell_date": "2026-12-24",
+      "sell_time_et": "12:50:10",
+      "qty": 1786,
+      "buy_price": 0.1738,
+      "sell_price": 0.189,
+      "pnl_pct": 8.75,
+      "pnl_usd": 27.15,
+      "status": "WIN"
+    },
+    {
       "symbol": "CLRB",
       "sell_date": "2026-12-24",
       "sell_time_et": "11:53:27",
@@ -3183,41 +3194,41 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:47:36",
+    "updated_at_kst": "02:49:15",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "WNW",
+        "stage": "HOT",
+        "price": 1.1701,
+        "vwap": 1.1367,
+        "gain_pct": 103.3,
+        "vs_vwap_pct": 2.9,
+        "from_high_pct": -23.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Fl"
+      },
+      {
         "symbol": "TEAD",
         "stage": "HOT",
-        "price": 0.195,
-        "vwap": 0.1535,
-        "gain_pct": 81.4,
-        "vs_vwap_pct": 27.0,
-        "from_high_pct": -6.2,
+        "price": 0.1914,
+        "vwap": 0.1536,
+        "gain_pct": 78.0,
+        "vs_vwap_pct": 24.6,
+        "from_high_pct": -7.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +16.9% · 전일대비 +37.7% "
       },
       {
-        "symbol": "WNW",
-        "stage": "HOT",
-        "price": 1.135,
-        "vwap": 1.1366,
-        "gain_pct": 97.2,
-        "vs_vwap_pct": -0.1,
-        "from_high_pct": -25.3,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Fl"
-      },
-      {
         "symbol": "BQ",
         "stage": "WATCH",
-        "price": 0.7158,
-        "vwap": 0.6554,
-        "gain_pct": 37.7,
-        "vs_vwap_pct": 9.2,
-        "from_high_pct": -16.3,
+        "price": 0.7531,
+        "vwap": 0.652,
+        "gain_pct": 44.8,
+        "vs_vwap_pct": 15.5,
+        "from_high_pct": -11.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 67,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +30.0% · KW:N"
@@ -3225,9 +3236,9 @@
       {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.94,
-        "vwap": 1.8888,
-        "gain_pct": 31.1,
+        "price": 1.939,
+        "vwap": 1.8889,
+        "gain_pct": 31.0,
         "vs_vwap_pct": 2.7,
         "from_high_pct": -15.7,
         "hold_15m_pct": 100,
