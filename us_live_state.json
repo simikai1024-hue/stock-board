@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 00:19:16",
-  "updated_at_et": "2026-12-24 10:19:16",
-  "updated_epoch_ms": 1798125556683,
+  "updated_at_kst": "2026-12-25 00:20:14",
+  "updated_at_et": "2026-12-24 10:20:14",
+  "updated_epoch_ms": 1798125614514,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.9685,
-    "profit_rate": 11.33,
-    "updated_kst": "00:19:15"
+    "current_price": 0.9873,
+    "profit_rate": 13.5,
+    "updated_kst": "00:20:13"
   },
   "stats": {
     "today_total": 20,
@@ -3172,17 +3172,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:18:19",
+    "updated_at_kst": "00:19:55",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "FOFO",
+        "stage": "HOT",
+        "price": 0.5045,
+        "vwap": 0.483,
+        "gain_pct": 230.4,
+        "vs_vwap_pct": 4.5,
+        "from_high_pct": -23.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가"
+      },
+      {
         "symbol": "SGLY",
         "stage": "HOT",
-        "price": 4.1799,
-        "vwap": 3.773,
-        "gain_pct": 123.5,
-        "vs_vwap_pct": 10.8,
-        "from_high_pct": -4.2,
+        "price": 3.9759,
+        "vwap": 3.8916,
+        "gain_pct": 112.6,
+        "vs_vwap_pct": 2.2,
+        "from_high_pct": -11.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +16.9% · KW:N"
