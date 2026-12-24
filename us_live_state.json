@@ -1,8 +1,8 @@
 {
-  "today_et": "2026-12-23",
-  "updated_at_kst": "2026-12-24 06:04:38",
-  "updated_at_et": "2026-12-23 16:04:38",
-  "updated_epoch_ms": 1798059878968,
+  "today_et": "2026-12-24",
+  "updated_at_kst": "2026-12-24 16:56:15",
+  "updated_at_et": "2026-12-24 02:56:15",
+  "updated_epoch_ms": 1798098975353,
   "analyzing": {
     "active": false
   },
@@ -12,20 +12,20 @@
   "account": {
     "session_label": "장외대기",
     "watchlist_count": 0,
-    "orderable_usd": 216.15,
+    "orderable_usd": 216.16,
     "daily_done": false,
     "holding_symbol": "",
     "holding_qty": 0,
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "06:04:37"
+    "updated_kst": "16:55:05"
   },
   "stats": {
-    "today_total": 23,
+    "today_total": 0,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 23,
+    "today_false": 0,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 0,
@@ -3169,45 +3169,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "06:02:50",
-    "candidates_scanned": 15,
-    "items": [
-      {
-        "symbol": "HTCR",
-        "stage": "HOT",
-        "price": 2.57,
-        "vwap": 2.4602,
-        "gain_pct": 133.3,
-        "vs_vwap_pct": 4.5,
-        "from_high_pct": -18.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +122.4% ≥ +30% · 현재 $2.395 <= 시"
-      },
-      {
-        "symbol": "NCPL",
-        "stage": "HOT",
-        "price": 0.4763,
-        "vwap": 0.4739,
-        "gain_pct": 59.8,
-        "vs_vwap_pct": 0.5,
-        "from_high_pct": -14.8,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 93,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일"
-      },
-      {
-        "symbol": "CLRB",
-        "stage": "WATCH",
-        "price": 0.585,
-        "vwap": 0.4578,
-        "gain_pct": 30.3,
-        "vs_vwap_pct": 27.8,
-        "from_high_pct": -2.5,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 184,132 <= 전전일 443,311 · 100일저 +"
-      }
-    ]
+    "updated_at_kst": "",
+    "candidates_scanned": 0,
+    "items": []
   }
 }
