@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 22:25:34",
-  "updated_at_et": "2026-12-24 08:25:34",
-  "updated_epoch_ms": 1798118734779,
+  "updated_at_kst": "2026-12-24 22:26:31",
+  "updated_at_et": "2026-12-24 08:26:31",
+  "updated_epoch_ms": 1798118791048,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 1.0297,
-    "profit_rate": 18.37,
-    "updated_kst": "22:25:34"
+    "current_price": 1.03,
+    "profit_rate": 18.4,
+    "updated_kst": "22:26:13"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 10,
+    "today_false": 11,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798118790648_JDZG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "08:26:30",
+      "time_kst": "22:26:30",
+      "symbol": "JDZG",
+      "company_name": "JDZG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +48.0% > +30% · 9/99위 · 전일거래 11.0x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.0% > +30% · 9/99위 · 전일거래 11.0x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JDZG (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +48.0% > +30% · 9/99위 · 전일거래 11.0x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798116882240_JUNS_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
       "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SKIL (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797517963566_XPON_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "09:32:43",
-      "time_kst": "23:32:43",
-      "symbol": "XPON",
-      "company_name": "XPON",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: XPON (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
