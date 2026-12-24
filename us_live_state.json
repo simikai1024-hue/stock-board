@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 23:40:35",
-  "updated_at_et": "2026-12-24 09:40:35",
-  "updated_epoch_ms": 1798123235670,
+  "updated_at_kst": "2026-12-24 23:40:56",
+  "updated_at_et": "2026-12-24 09:40:56",
+  "updated_epoch_ms": 1798123256001,
   "analyzing": {
     "active": false
   },
@@ -17,22 +17,43 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 1.0301,
-    "profit_rate": 18.42,
-    "updated_kst": "23:40:35"
+    "current_price": 1.03,
+    "profit_rate": 18.4,
+    "updated_kst": "23:40:54"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
-    "today_buy": 1,
+    "today_buy": 2,
     "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 1,
-    "total_false": 149,
+    "total_buy": 2,
+    "total_false": 148,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798123254534_TEAD_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "09:40:54",
+      "time_kst": "23:40:54",
+      "symbol": "TEAD",
+      "company_name": "TEAD",
+      "exchange": "ND",
+      "price": 0.148,
+      "gain_pct": 16.9,
+      "mcap_m": 14.62,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +16.9% · 전일대비 +37.7% (VWAP $0.14↑) | 1분대금 $205K | 누적 $0.72M | 🔥 A공식 통과(100일바닥 +0.0% · 20일최고거래량 3.9x · 전일회전 5% · KW:ND)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: TEAD (NASDAQ) | 시총: $14.62M\n- 시가 대비: +16.90% ($0.1266 -> $0.1480)\n- 전일 종가 대비: +37.67% (전일 $0.1075)\n- 1분 거래대금: $205.4K | 누적: $0.72M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798122944879_FBLG_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
       "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BEG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG BE DAILY ETF)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797518802317_OPTT_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "09:46:42",
-      "time_kst": "23:46:42",
-      "symbol": "OPTT",
-      "company_name": "OPTT",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OPTT (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
