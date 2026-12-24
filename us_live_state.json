@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 21:01:14",
-  "updated_at_et": "2026-12-24 07:01:14",
-  "updated_epoch_ms": 1798113674189,
+  "updated_at_kst": "2026-12-24 21:02:05",
+  "updated_at_et": "2026-12-24 07:02:05",
+  "updated_epoch_ms": 1798113725487,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.919,
-    "profit_rate": 5.64,
-    "updated_kst": "21:01:13"
+    "current_price": 0.91,
+    "profit_rate": 4.61,
+    "updated_kst": "21:01:51"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 4,
+    "today_false": 5,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798113724173_NTZ_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "07:02:04",
+      "time_kst": "21:02:04",
+      "symbol": "NTZ",
+      "company_name": "NTZ",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NTZ (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798112403902_GPUS_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BNKK (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +70.4% > +30% · 16/100위 · 전일거래 0.7x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797514322663_MIRA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "08:32:02",
-      "time_kst": "22:32:02",
-      "symbol": "MIRA",
-      "company_name": "MIRA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,7 +3170,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:00:14",
+    "updated_at_kst": "21:01:52",
     "candidates_scanned": 5,
     "items": [
       {
