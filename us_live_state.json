@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 23:35:10",
-  "updated_at_et": "2026-12-24 09:35:10",
-  "updated_epoch_ms": 1798122910367,
+  "updated_at_kst": "2026-12-24 23:35:46",
+  "updated_at_et": "2026-12-24 09:35:46",
+  "updated_epoch_ms": 1798122946101,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 1.03,
-    "profit_rate": 18.4,
-    "updated_kst": "23:35:09"
+    "current_price": 1.0213,
+    "profit_rate": 17.4,
+    "updated_kst": "23:35:29"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 13,
+    "today_false": 14,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798122944879_FBLG_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "09:35:44",
+      "time_kst": "23:35:44",
+      "symbol": "FBLG",
+      "company_name": "FBLG",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +108.0% ≥ +30% · 현재 $0.038 <= 시가 $0.042 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +108.0% ≥ +30% · 현재 $0.038 <= 시가 $0.042 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FBLG (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +108.0% ≥ +30% · 현재 $0.038 <= 시가 $0.042 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798122618597_FOFO_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OPTT (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 1,495,600 <= 전전일 3,447,900 · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797518399700_MWYN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "09:39:59",
-      "time_kst": "23:39:59",
-      "symbol": "MWYN",
-      "company_name": "MWYN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MWYN (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
