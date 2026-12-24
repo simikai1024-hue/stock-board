@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 23:29:36",
-  "updated_at_et": "2026-12-24 09:29:36",
-  "updated_epoch_ms": 1798122576861,
+  "updated_at_kst": "2026-12-24 23:30:19",
+  "updated_at_et": "2026-12-24 09:30:19",
+  "updated_epoch_ms": 1798122619815,
   "analyzing": {
     "active": false
   },
@@ -10,22 +10,22 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 216.16,
     "daily_done": false,
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 1.065,
-    "profit_rate": 22.43,
-    "updated_kst": "23:29:36"
+    "current_price": 1.055,
+    "profit_rate": 21.28,
+    "updated_kst": "23:30:16"
   },
   "stats": {
-    "today_total": 13,
+    "today_total": 14,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798122618597_FOFO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "09:30:18",
+      "time_kst": "23:30:18",
+      "symbol": "FOFO",
+      "company_name": "FOFO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가 $0.271 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가 $0.271 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FOFO (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가 $0.271 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798122282639_FOFO_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MWYN (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($25.04M > $10.0M, 12.94M주×$1.94, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797518242683_CIFU_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "09:37:22",
-      "time_kst": "23:37:22",
-      "symbol": "CIFU",
-      "company_name": "CIFU",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CIFU (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: T-REX 2X LONG CIFR DAILY TARGET ETF)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,7 +3170,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:28:02",
+    "updated_at_kst": "23:29:37",
     "candidates_scanned": 12,
     "items": [
       {
