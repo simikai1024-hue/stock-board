@@ -560,10 +560,19 @@ function fmtShortDate(d) {
   return p.length === 3 ? `${Number(p[1])}/${Number(p[2])}` : d;
 }
 
-function chartUrl(sym, ex) {
-  const s = encodeURIComponent(String(sym || "").trim().toUpperCase());
-  const pref = String(ex || "").toUpperCase().includes("AM") ? "AMEX" : "NASDAQ";
-  return `https://www.tradingview.com/chart/?symbol=${pref}%3A${s}`;
+function chartUrl(sym, ex, reason) {
+  const s = encodeURIComponent(String(sym || "").trim().toLowerCase());
+  const exU = String(ex || "").trim().toUpperCase();
+  const rU = String(reason || "").toUpperCase();
+  let pref = "nasdaq";
+  if (rU.includes("KW:NA") || exU === "NA" || exU.includes("AM")) {
+    pref = "amex";
+  } else if (rU.includes("KW:NY") || (exU.includes("NY") && rU.includes("1분봉 미생성"))) {
+    pref = "nyse";
+  } else if (exU.includes("NY")) {
+    pref = "amex";
+  }
+  return `https://www.webull.com/quote/${pref}-${s}`;
 }
 
 function setFilter(m) {
@@ -661,7 +670,7 @@ function renderBoard(state) {
         ${catBadgeHtml(ct)}
         <span class="hl-sym">${v.symbol}</span>
         ${px > 0 ? `<span class="hl-gain ${gn < 0 ? 'neg' : ''}">$${px.toFixed(2)} (${gn>=0?'+':''}${gn.toFixed(1)}%)</span>` : ""}
-        <a class="chart-btn" href="${chartUrl(v.symbol, v.exchange)}" target="_blank" onclick="event.stopPropagation()">📈 차트</a>
+        <a class="chart-btn" href="${chartUrl(v.symbol, v.exchange, v.reason)}" target="_blank" onclick="event.stopPropagation()">📈 차트</a>
       `;
       div.onclick = () => openModal(v);
       strip.appendChild(div);
@@ -887,7 +896,7 @@ function renderVwapRadar(state) {
         <span class="vwap-gain">+${gn.toFixed(1)}%</span>
         <span class="vwap-pill">${vsTxt}</span>
         <span class="vwap-hold">체류 15m ${it.hold_15m_pct}% · 30m ${it.hold_30m_pct}%</span>
-        <a class="chart-btn" href="${chartUrl(it.symbol, "")}" target="_blank">📈 차트</a>
+        <a class="chart-btn" href="${chartUrl(it.symbol, it.exchange, it.note)}" target="_blank">📈 차트</a>
         ${note ? `<span class="vwap-note" title="${note}">${note}</span>` : ""}
       </div>
     `;
@@ -956,7 +965,7 @@ function renderTimeline(state) {
           ${v.nblm_summary ? `<div class="nblm-line">${v.nblm_summary}</div>` : `<div class="sig-sub">${v.reason || ''}</div>`}
         </div>
         <div class="col-act">
-          <a class="chart-btn" href="${chartUrl(v.symbol, v.exchange)}" target="_blank" onclick="event.stopPropagation()">📈 차트</a>
+          <a class="chart-btn" href="${chartUrl(v.symbol, v.exchange, v.reason)}" target="_blank" onclick="event.stopPropagation()">📈 차트</a>
         </div>
       `;
       row.onclick = () => openModal(v);
