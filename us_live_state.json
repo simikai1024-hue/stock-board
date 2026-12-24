@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 20:39:55",
-  "updated_at_et": "2026-12-24 06:39:55",
-  "updated_epoch_ms": 1798112395708,
+  "updated_at_kst": "2026-12-24 20:40:04",
+  "updated_at_et": "2026-12-24 06:40:04",
+  "updated_epoch_ms": 1798112404204,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "20:39:54"
   },
   "stats": {
-    "today_total": 4,
+    "today_total": 5,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798112403902_GPUS_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "06:40:03",
+      "time_kst": "20:40:03",
+      "symbol": "GPUS",
+      "company_name": "GPUS",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($30.74M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($30.74M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GPUS (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($30.74M > $10.0M, 210.28M주×$0.15, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798105556092_CLRB_BUY",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MIRA (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797513115453_HOLO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "08:11:55",
-      "time_kst": "22:11:55",
-      "symbol": "HOLO",
-      "company_name": "HOLO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HOLO (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
