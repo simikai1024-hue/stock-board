@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 21:03:11",
-  "updated_at_et": "2026-12-24 07:03:11",
-  "updated_epoch_ms": 1798113791811,
+  "updated_at_kst": "2026-12-24 21:03:52",
+  "updated_at_et": "2026-12-24 07:03:52",
+  "updated_epoch_ms": 1798113832068,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.9314,
-    "profit_rate": 7.07,
-    "updated_kst": "21:03:10"
+    "current_price": 0.9388,
+    "profit_rate": 7.92,
+    "updated_kst": "21:03:49"
   },
   "stats": {
-    "today_total": 6,
+    "today_total": 7,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798113831778_EHGO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "07:03:51",
+      "time_kst": "21:03:51",
+      "symbol": "EHGO",
+      "company_name": "EHGO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +45.2% ≥ +30% · 현재 $4.058 <= 시가 $4.080 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +45.2% ≥ +30% · 현재 $4.058 <= 시가 $4.080 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EHGO (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +45.2% ≥ +30% · 현재 $4.058 <= 시가 $4.080 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798113724173_NTZ_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +498.7% ≥ +30% · 현재 $1.588 <= 시가 $2.389 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797515405098_BNKK_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "08:50:05",
-      "time_kst": "22:50:05",
-      "symbol": "BNKK",
-      "company_name": "BNKK",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +70.4% > +30% · 16/100위 · 전일거래 0.7x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +70.4% > +30% · 16/100위 · 전일거래 0.7x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BNKK (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +70.4% > +30% · 16/100위 · 전일거래 0.7x)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3170,8 +3170,8 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:01:52",
-    "candidates_scanned": 5,
+    "updated_at_kst": "21:03:31",
+    "candidates_scanned": 6,
     "items": [
       {
         "symbol": "EHGO",
