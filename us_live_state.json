@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 21:05:49",
-  "updated_at_et": "2026-12-24 07:05:49",
-  "updated_epoch_ms": 1798113949907,
+  "updated_at_kst": "2026-12-24 21:05:55",
+  "updated_at_et": "2026-12-24 07:05:55",
+  "updated_epoch_ms": 1798113955859,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:05:48"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 1,
-    "today_false": 6,
+    "today_false": 7,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 1,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798113954637_RIME_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "07:05:54",
+      "time_kst": "21:05:54",
+      "symbol": "RIME",
+      "company_name": "RIME",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +2.5% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +2.5% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RIME (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +2.5% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798113831778_EHGO_FALSE",
       "track": "TRACK3",
@@ -2530,27 +2551,6 @@
       "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가 $5.515 음봉)",
       "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가 $5.515 음봉)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PPCB (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $5.440 <= 시가 $5.515 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797517429351_WIMI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "09:23:49",
-      "time_kst": "23:23:49",
-      "symbol": "WIMI",
-      "company_name": "WIMI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +498.7% ≥ +30% · 현재 $1.588 <= 시가 $2.389 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +498.7% ≥ +30% · 현재 $1.588 <= 시가 $2.389 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +498.7% ≥ +30% · 현재 $1.588 <= 시가 $2.389 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
