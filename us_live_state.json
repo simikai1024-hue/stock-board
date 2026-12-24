@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 23:57:14",
-  "updated_at_et": "2026-12-24 09:57:14",
-  "updated_epoch_ms": 1798124234650,
+  "updated_at_kst": "2026-12-24 23:58:12",
+  "updated_at_et": "2026-12-24 09:58:12",
+  "updated_epoch_ms": 1798124292758,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.9727,
-    "profit_rate": 11.82,
-    "updated_kst": "23:57:14"
+    "current_price": 0.9565,
+    "profit_rate": 9.96,
+    "updated_kst": "23:58:12"
   },
   "stats": {
     "today_total": 18,
@@ -3172,31 +3172,43 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:55:38",
+    "updated_at_kst": "23:57:15",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "FOFO",
         "stage": "HOT",
-        "price": 0.5369,
-        "vwap": 0.4471,
-        "gain_pct": 251.6,
-        "vs_vwap_pct": 20.1,
-        "from_high_pct": -18.3,
+        "price": 0.4851,
+        "vwap": 0.4506,
+        "gain_pct": 217.7,
+        "vs_vwap_pct": 7.7,
+        "from_high_pct": -26.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가"
       },
       {
+        "symbol": "JDZG",
+        "stage": "WATCH",
+        "price": 1.93,
+        "vwap": 1.8908,
+        "gain_pct": 30.4,
+        "vs_vwap_pct": 2.1,
+        "from_high_pct": -16.1,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 53,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +48.0% > +30% · 9/99위 · 전일"
+      },
+      {
         "symbol": "AXNX",
         "stage": "WATCH",
-        "price": 2.0942,
-        "vwap": 1.6991,
-        "gain_pct": 140.7,
-        "vs_vwap_pct": 23.3,
-        "from_high_pct": -5.7,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 72,
+        "price": 2.29,
+        "vwap": 1.842,
+        "gain_pct": 163.2,
+        "vs_vwap_pct": 24.3,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 75,
         "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +60.2% · 전일대비 +83.2% "
       }
     ]
