@@ -1,4 +1,4 @@
-const CACHE = 'us-only-v38';
+const CACHE = 'us-only-v39';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {

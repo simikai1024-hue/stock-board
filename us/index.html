@@ -561,18 +561,18 @@ function fmtShortDate(d) {
 }
 
 function chartUrl(sym, ex, reason) {
-  const s = encodeURIComponent(String(sym || "").trim().toLowerCase());
+  const s = encodeURIComponent(String(sym || "").trim().toUpperCase());
   const exU = String(ex || "").trim().toUpperCase();
   const rU = String(reason || "").toUpperCase();
-  let pref = "nasdaq";
+  let pref = "NASDAQ";
   if (rU.includes("KW:NA") || exU === "NA" || exU.includes("AM")) {
-    pref = "amex";
+    pref = "NYSEAMERICAN";
   } else if (rU.includes("KW:NY") || (exU.includes("NY") && rU.includes("1분봉 미생성"))) {
-    pref = "nyse";
+    pref = "NYSE";
   } else if (exU.includes("NY")) {
-    pref = "amex";
+    pref = "NYSEAMERICAN";
   }
-  return `https://www.webull.com/quote/${pref}-${s}`;
+  return `https://www.google.com/finance/quote/${s}:${pref}`;
 }
 
 function setFilter(m) {
