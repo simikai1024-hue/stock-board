@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 03:19:15",
-  "updated_at_et": "2026-12-24 13:19:15",
-  "updated_epoch_ms": 1798136355700,
+  "updated_at_kst": "2026-12-25 03:20:19",
+  "updated_at_et": "2026-12-24 13:20:19",
+  "updated_epoch_ms": 1798136419928,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:19:14"
+    "updated_kst": "03:20:18"
   },
   "stats": {
     "today_total": 23,
@@ -3194,7 +3194,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:17:50",
+    "updated_at_kst": "03:19:38",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3212,14 +3212,26 @@
       {
         "symbol": "BQ",
         "stage": "WATCH",
-        "price": 0.7234,
+        "price": 0.71,
         "vwap": 0.6518,
-        "gain_pct": 39.1,
-        "vs_vwap_pct": 11.0,
-        "from_high_pct": -15.4,
+        "gain_pct": 36.5,
+        "vs_vwap_pct": 8.9,
+        "from_high_pct": -16.9,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
+        "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.1x < 1.5x · 100일저 +30.0% · KW:N"
+      },
+      {
+        "symbol": "EHGO",
+        "stage": "WATCH",
+        "price": 3.84,
+        "vwap": 3.7461,
+        "gain_pct": 36.7,
+        "vs_vwap_pct": 2.5,
+        "from_high_pct": -17.2,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +45.2% ≥ +30% · 현재 $4.058 <= 시가"
       }
     ]
   }
