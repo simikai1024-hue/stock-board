@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 00:11:46",
-  "updated_at_et": "2026-12-24 10:11:46",
-  "updated_epoch_ms": 1798125106843,
+  "updated_at_kst": "2026-12-25 00:12:33",
+  "updated_at_et": "2026-12-24 10:12:33",
+  "updated_epoch_ms": 1798125153933,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.966,
-    "profit_rate": 11.05,
-    "updated_kst": "00:11:46"
+    "current_price": 0.958,
+    "profit_rate": 10.13,
+    "updated_kst": "00:12:24"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 3,
-    "today_false": 15,
+    "today_false": 16,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798125153568_LIMN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "10:12:33",
+      "time_kst": "00:12:33",
+      "symbol": "LIMN",
+      "company_name": "LIMN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +80.3% > +30% · 78/99위 · 전일거래 0.2x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +80.3% > +30% · 78/99위 · 전일거래 0.2x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: LIMN (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +80.3% > +30% · 78/99위 · 전일거래 0.2x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798123472748_AXNX_BUY",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797519907113_EUDA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "10:05:07",
-      "time_kst": "00:05:07",
-      "symbol": "EUDA",
-      "company_name": "EUDA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EUDA (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0%)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3172,17 +3172,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:10:12",
+    "updated_at_kst": "00:11:48",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "FOFO",
         "stage": "HOT",
-        "price": 0.5539,
-        "vwap": 0.4768,
-        "gain_pct": 262.7,
-        "vs_vwap_pct": 16.2,
-        "from_high_pct": -15.7,
+        "price": 0.528,
+        "vwap": 0.4781,
+        "gain_pct": 245.8,
+        "vs_vwap_pct": 10.4,
+        "from_high_pct": -19.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +77.1% ≥ +30% · 현재 $0.251 <= 시가"
@@ -3190,14 +3190,26 @@
       {
         "symbol": "JDZG",
         "stage": "WATCH",
-        "price": 1.97,
-        "vwap": 1.8952,
-        "gain_pct": 33.1,
-        "vs_vwap_pct": 3.9,
-        "from_high_pct": -14.3,
+        "price": 1.9887,
+        "vwap": 1.8953,
+        "gain_pct": 34.4,
+        "vs_vwap_pct": 4.9,
+        "from_high_pct": -13.5,
         "hold_15m_pct": 100,
-        "hold_30m_pct": 83,
+        "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +48.0% > +30% · 9/99위 · 전일"
+      },
+      {
+        "symbol": "AXNX",
+        "stage": "WATCH",
+        "price": 2.1101,
+        "vwap": 2.0396,
+        "gain_pct": 142.5,
+        "vs_vwap_pct": 3.5,
+        "from_high_pct": -18.8,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 73,
+        "note": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +60.2% · 전일대비 +83.2% "
       }
     ]
   }
