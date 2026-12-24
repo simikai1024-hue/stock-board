@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24 20:57:04",
+  "updated_at": "2026-12-24 21:57:40",
   "isi_board": {
-    "updated_at": "2026-12-24 20:57:04",
+    "updated_at": "2026-12-24 21:57:40",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "20:57:04 (☁️깃허브 자동)",
+    "theme_updated_at": "21:57:40 (☁️깃허브 자동)",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -1248,7 +1248,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-24",
-      "updated_at": "20:57:04 (☁️깃허브 자동)",
+      "updated_at": "21:57:40 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1356,15 +1356,22 @@
         "kospi_inst_eok": 15421,
         "kosdaq_foreign_eok": 388,
         "kosdaq_inst_eok": -494,
-        "usdkrw": 1334.4,
-        "usdkrw_chg": -4.1,
+        "usdkrw": 1335.3,
+        "usdkrw_chg": -3.2,
         "nasdaq_pct": 1.14,
         "sox_pct": 1.75,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "'가만히 있을걸'…1년에 8번 주식 갈아치운 개미들, 수익률 보니",
+            "press": "한국경제TV",
+            "time": "20:46",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/215/0001277457"
+          },
           {
             "title": "지수 올라도 상장사 46%, 장부가치 절반도 인정 못 받아",
             "press": "파이낸셜뉴스",
@@ -1378,13 +1385,6 @@
             "time": "17:49",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/011/0004696435"
-          },
-          {
-            "title": "고금리에 스팩도 못 버텼다…올해 상장 17곳 모두 공모가 하회 [코주부]",
-            "press": "서울경제",
-            "time": "17:48",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/011/0004696431"
           }
         ]
       },
@@ -1413,7 +1413,7 @@
           "pair_money_share_pct": 21.8,
           "flow_surge_mult": 0.73
         },
-        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+1.14%)·반도체(+1.75%) 및 원/달러 1,334.4원 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+1.14%)·반도체(+1.75%) 및 원/달러 1,335.3원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 평소 대비 0.73배 자금이 집중되며 당일 VWAP 상단 체류 100%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
