@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 02:20:01",
-  "updated_at_et": "2026-12-24 12:20:01",
-  "updated_epoch_ms": 1798132801430,
+  "updated_at_kst": "2026-12-25 02:21:01",
+  "updated_at_et": "2026-12-24 12:21:01",
+  "updated_epoch_ms": 1798132861112,
   "analyzing": {
     "active": false
   },
@@ -17,9 +17,9 @@
     "holding_symbol": "TEAD",
     "holding_qty": 1786,
     "avg_price": 0.1738,
-    "current_price": 0.1768,
-    "profit_rate": 1.73,
-    "updated_kst": "02:20:00"
+    "current_price": 0.1719,
+    "profit_rate": -1.09,
+    "updated_kst": "02:21:00"
   },
   "stats": {
     "today_total": 23,
@@ -3183,17 +3183,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:18:24",
+    "updated_at_kst": "02:20:01",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "WNW",
         "stage": "HOT",
-        "price": 1.2801,
-        "vwap": 1.0932,
-        "gain_pct": 122.4,
-        "vs_vwap_pct": 17.1,
-        "from_high_pct": -15.8,
+        "price": 1.315,
+        "vwap": 1.0958,
+        "gain_pct": 128.5,
+        "vs_vwap_pct": 20.0,
+        "from_high_pct": -13.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Fl"
@@ -3201,10 +3201,10 @@
       {
         "symbol": "TEAD",
         "stage": "HOT",
-        "price": 0.1766,
-        "vwap": 0.1481,
-        "gain_pct": 64.3,
-        "vs_vwap_pct": 19.2,
+        "price": 0.1768,
+        "vwap": 0.1484,
+        "gain_pct": 64.4,
+        "vs_vwap_pct": 19.1,
         "from_high_pct": -14.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
@@ -3213,14 +3213,26 @@
       {
         "symbol": "JUNS",
         "stage": "WATCH",
-        "price": 4.18,
+        "price": 4.16,
         "vwap": 4.1098,
-        "gain_pct": 42.2,
-        "vs_vwap_pct": 1.7,
-        "from_high_pct": -6.9,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 47,
+        "gain_pct": 41.5,
+        "vs_vwap_pct": 1.2,
+        "from_high_pct": -7.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 50,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +36.2% ≥ +30% · 현재 $3.870 <= 시가"
+      },
+      {
+        "symbol": "WTF",
+        "stage": "WATCH",
+        "price": 0.8238,
+        "vwap": 0.7811,
+        "gain_pct": 56.1,
+        "vs_vwap_pct": 5.5,
+        "from_high_pct": -5.7,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.3% > +30% · 4/99위 · 전일"
       }
     ]
   }
