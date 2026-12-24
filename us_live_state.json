@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-24 18:45:38",
-  "updated_at_et": "2026-12-24 04:45:38",
-  "updated_epoch_ms": 1798105538952,
+  "updated_at_kst": "2026-12-24 18:45:57",
+  "updated_at_et": "2026-12-24 04:45:57",
+  "updated_epoch_ms": 1798105557330,
   "analyzing": {
     "active": false
   },
@@ -19,20 +19,41 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:45:37"
+    "updated_kst": "18:45:56"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
-    "today_buy": 0,
+    "today_buy": 1,
     "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
-    "total_buy": 0,
-    "total_false": 150,
+    "total_buy": 1,
+    "total_false": 149,
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798105556092_CLRB_BUY",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "04:45:56",
+      "time_kst": "18:45:56",
+      "symbol": "CLRB",
+      "company_name": "CLRB",
+      "exchange": "ND",
+      "price": 0.8669,
+      "gain_pct": 8.51,
+      "mcap_m": 8.7,
+      "decision": "BUY",
+      "elapsed_sec": 0.2,
+      "reason": "🚀 [Track 3 키움2029 '흥 칫 뿡' 무뉴스 포착] 시가대비 +8.5% · 전일대비 +48.6% (VWAP $0.79↑) | 1분대금 $208K | 누적 $1.79M | 🔥 A공식 통과(100일바닥 +30.0% · 20일최고거래량 357.3x · 전일회전 448% · KW:ND)",
+      "catalyst_hint": "🔍 PR·공시·무뉴스 분류 및 연구소장 검수 중...",
+      "full_report": "[키움 2029 '흥 칫 뿡' 실시간 포착]\n- 종목: CLRB (NASDAQ) | 시총: $8.70M\n- 시가 대비: +8.51% ($0.7989 -> $0.8669)\n- 전일 종가 대비: +48.57% (전일 $0.5835)\n- 1분 거래대금: $208.2K | 누적: $1.79M\n- 전략 집행: 즉시 매수 및 +51% 그물망 익절 / -20% 손절",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798103681442_EHGO_FALSE",
       "track": "TRACK3",
@@ -2529,27 +2550,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HOLO (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($26.13M > $10.0M, 22.30M주×$1.17, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797512540671_PPCB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "08:02:20",
-      "time_kst": "22:02:20",
-      "symbol": "PPCB",
-      "company_name": "PPCB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +121.3% > +30% · 43/100위 · 전일거래 0.3x)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +121.3% > +30% · 43/100위 · 전일거래 0.3x)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PPCB (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +121.3% > +30% · 43/100위 · 전일거래 0.3x)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
