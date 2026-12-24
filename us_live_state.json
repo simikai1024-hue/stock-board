@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-24",
-  "updated_at_kst": "2026-12-25 00:31:57",
-  "updated_at_et": "2026-12-24 10:31:57",
-  "updated_epoch_ms": 1798126317199,
+  "updated_at_kst": "2026-12-25 00:32:40",
+  "updated_at_et": "2026-12-24 10:32:40",
+  "updated_epoch_ms": 1798126360747,
   "analyzing": {
     "active": false
   },
@@ -17,15 +17,15 @@
     "holding_symbol": "CLRB",
     "holding_qty": 239,
     "avg_price": 0.8699,
-    "current_price": 0.9823,
-    "profit_rate": 12.92,
-    "updated_kst": "00:31:56"
+    "current_price": 0.981,
+    "profit_rate": 12.77,
+    "updated_kst": "00:32:16"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 3,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798126360459_WNW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-24",
+      "weekday_kr": "목",
+      "time_et": "10:32:40",
+      "time_kst": "00:32:40",
+      "symbol": "WNW",
+      "company_name": "WNW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WNW (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($21.76M > $10.0M, 26.06M주×$0.83, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798125320713_SGLY_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MLGO (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($12.53M > $10.0M, 5.81M주×$2.16, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797520673262_DFNS_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-17",
-      "weekday_kr": "목",
-      "time_et": "10:17:53",
-      "time_kst": "00:17:53",
-      "symbol": "DFNS",
-      "company_name": "DFNS",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +0.0%)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +0.0%)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DFNS (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +0.0%)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
