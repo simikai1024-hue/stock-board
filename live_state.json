@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 14:51:26",
+  "updated_at": "2026-12-25 14:55:18",
   "isi_board": {
-    "updated_at": "2026-12-25 14:51:26",
+    "updated_at": "2026-12-25 14:55:18",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "14:51:25",
+    "theme_updated_at": "14:54:12",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.45,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "14:51:26"
+      "checked_at": "14:55:18"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-25 14:51:26",
+      "updated_at": "2026-12-25 14:55:18",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -516,7 +516,7 @@
       "today_count": 1,
       "today_positions": [
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "212560",
           "name": "네오오토",
           "vi_tag": "⚡ 무뉴스 정적VI (11:19)",
@@ -529,17 +529,37 @@
           "cur_raw_pct": 0.0,
           "cur_net_pct": -0.23,
           "max_raw_pct": 0.0,
-          "updated_at": "14:51:25"
+          "updated_at": "14:55:04",
+          "exit_time": "14:55",
+          "exit_price": 16500,
+          "net_pnl_pct": -0.23,
+          "exit_reason": "⏰ 14:55 마감"
         }
       ],
       "stats": {
-        "total_closed": 96,
+        "total_closed": 97,
         "win_count": 34,
-        "loss_count": 62,
-        "win_rate_pct": 35.4,
-        "sum_return_pct": -65.98
+        "loss_count": 63,
+        "win_rate_pct": 35.1,
+        "sum_return_pct": -66.21
       },
       "history": [
+        {
+          "date": "2026-12-25",
+          "weekday": "금",
+          "code": "212560",
+          "name": "네오오토",
+          "vi_tag": "⚡ 무뉴스 정적VI (11:19)",
+          "entry_time": "11:20",
+          "exit_time": "14:55",
+          "entry_price": 16500,
+          "exit_price": 16500,
+          "peak_price": 16500,
+          "max_raw_pct": 0.0,
+          "net_pnl_pct": -0.23,
+          "exit_reason": "⏰ 14:55 마감",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-24",
           "weekday": "목",
@@ -1163,28 +1183,12 @@
           "net_pnl_pct": -3.38,
           "exit_reason": "⏰ 14:55 마감",
           "status": "LOSS"
-        },
-        {
-          "date": "2026-12-16",
-          "weekday": "수",
-          "code": "092870",
-          "name": "엑시콘",
-          "vi_tag": "⚡ 무뉴스 정적VI (10:55)",
-          "entry_time": "11:04",
-          "exit_time": "14:55",
-          "entry_price": 62400,
-          "exit_price": 63200,
-          "peak_price": 65200,
-          "max_raw_pct": 4.49,
-          "net_pnl_pct": 1.05,
-          "exit_reason": "⏰ 14:55 마감",
-          "status": "WIN"
         }
       ]
     },
     "index_radar": {
       "today_date": "2026-12-25",
-      "updated_at": "14:51:16",
+      "updated_at": "14:55:05",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "251340",
@@ -1204,7 +1208,7 @@
         "cur_price": 2650,
         "cur_net_pct": -0.04,
         "max_raw_pct": 0.0,
-        "updated_at": "14:51:16"
+        "updated_at": "14:55:05"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1787,7 +1791,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-25 14:51:26",
+    "updated_at": "2026-12-25 14:55:18",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2713,7 +2717,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-25 14:51:26",
+    "updated_at": "2026-12-25 14:55:18",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2731,7 +2735,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-25 14:51:26",
+    "updated_at": "2026-12-25 14:55:18",
     "deprecated": true,
     "stats": {},
     "days": []
