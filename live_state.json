@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 12:29:28",
+  "updated_at": "2026-12-25 12:37:20",
   "isi_board": {
-    "updated_at": "2026-12-25 12:29:28",
+    "updated_at": "2026-12-25 12:37:20",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "12:29:28",
+    "theme_updated_at": "12:37:19",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.45,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "12:29:28"
+      "checked_at": "12:37:20"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-25 12:29:28",
+      "updated_at": "2026-12-25 12:37:20",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -529,7 +529,7 @@
           "cur_raw_pct": 0.0,
           "cur_net_pct": -0.23,
           "max_raw_pct": 0.0,
-          "updated_at": "12:29:26"
+          "updated_at": "12:37:17"
         }
       ],
       "stats": {
@@ -1184,7 +1184,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-25",
-      "updated_at": "12:29:09",
+      "updated_at": "12:36:58",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "251340",
@@ -1204,7 +1204,7 @@
         "cur_price": 2650,
         "cur_net_pct": -0.04,
         "max_raw_pct": 0.0,
-        "updated_at": "12:29:09"
+        "updated_at": "12:36:58"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1322,29 +1322,29 @@
         "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "[속보] \"투자 급제동\" vs \"시장 과소평가\"…월가 의견도 갈렸다",
+            "press": "한국경제TV",
+            "time": "12:25",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/215/0001277498"
+          },
+          {
+            "title": "국민연금 김성주 \"땅덩어리 작아 2시간이면 어디든 간다\" 지방이전 지지",
+            "press": "아시아경제",
+            "time": "12:21",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/277/0005861019"
+          },
           {
             "title": "머스크 턱밑까지 쫓아왔다…시총 2800조원 찍은 앤트로픽",
             "press": "이코노미스트",
             "time": "11:55",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/243/0000107595"
-          },
-          {
-            "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾일 수도\"",
-            "press": "이데일리",
-            "time": "11:53",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/018/0006430895"
-          },
-          {
-            "title": "삼전닉스 주춤할 때 날았다…'한 달 새 79%' 질주한 종목",
-            "press": "한국경제TV",
-            "time": "11:20",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/215/0001277495"
           }
         ]
       },
@@ -1377,7 +1377,7 @@
           "pair_money_share_pct": 21.8,
           "flow_surge_mult": 0.93
         },
-        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+0.63%)·반도체(-0.90%) 및 원/달러 1,334.5원(-4.0원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+0.63%)·반도체(-0.90%) 및 원/달러 1,334.5원(-4.0원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 거래대금 점유율 22% 기록되며 당일 VWAP 상단 체류 100%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1787,7 +1787,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-25 12:29:28",
+    "updated_at": "2026-12-25 12:37:20",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2713,7 +2713,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-25 12:29:28",
+    "updated_at": "2026-12-25 12:37:20",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2731,7 +2731,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-25 12:29:28",
+    "updated_at": "2026-12-25 12:37:20",
     "deprecated": true,
     "stats": {},
     "days": []
