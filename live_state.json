@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 15:10:32",
+  "updated_at": "2026-12-25 15:15:24",
   "isi_board": {
-    "updated_at": "2026-12-25 15:10:32",
+    "updated_at": "2026-12-25 15:15:24",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "15:10:32",
+    "theme_updated_at": "15:15:23",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.45,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:10:32"
+      "checked_at": "15:15:24"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-25 15:10:32",
+      "updated_at": "2026-12-25 15:15:24",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1188,29 +1188,25 @@
     },
     "index_radar": {
       "today_date": "2026-12-25",
-      "updated_at": "15:10:15",
-      "signal_status": "ACTIVE",
-      "active_signal": {
+      "updated_at": "15:15:09",
+      "signal_status": "CLOSED",
+      "active_signal": null,
+      "today_closed": {
+        "date": "2026-12-25",
+        "weekday": "금",
         "code": "251340",
         "name": "KODEX 코스닥150선물인버스",
-        "market": "KOSDAQ",
-        "dir": "DN",
         "dir_label": "코스닥 하락",
         "morn_above_pct": 96.2,
-        "day_above_pct": 99.7,
-        "flow_surge_mult": 0.93,
         "entry_time": "09:30",
+        "exit_time": "15:15",
         "entry_price": 2650,
-        "vwap_at_entry": 2639,
-        "vwap": 2639,
-        "vwap_gap_pct": 0.42,
-        "stop_loss_px": 2584,
-        "cur_price": 2650,
-        "cur_net_pct": -0.04,
+        "exit_price": 2650,
         "max_raw_pct": 0.0,
-        "updated_at": "15:10:15"
+        "net_pnl_pct": -0.04,
+        "exit_reason": "⏰ 15:15 종가정산",
+        "status": "LOSS"
       },
-      "today_closed": null,
       "kospi_pair": {
         "winner": {
           "code": "114800",
@@ -1386,13 +1382,29 @@
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
-        "total_closed": 7,
+        "total_closed": 8,
         "win_count": 2,
-        "loss_count": 5,
-        "win_rate_pct": 28.6,
-        "sum_return_pct": -6.65
+        "loss_count": 6,
+        "win_rate_pct": 25.0,
+        "sum_return_pct": -6.69
       },
       "history": [
+        {
+          "date": "2026-12-25",
+          "weekday": "금",
+          "code": "251340",
+          "name": "KODEX 코스닥150선물인버스",
+          "dir_label": "코스닥 하락",
+          "morn_above_pct": 96.2,
+          "entry_time": "09:30",
+          "exit_time": "15:15",
+          "entry_price": 2650,
+          "exit_price": 2650,
+          "max_raw_pct": 0.0,
+          "net_pnl_pct": -0.04,
+          "exit_reason": "⏰ 15:15 종가정산",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-24",
           "weekday": "목",
@@ -1791,7 +1803,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-25 15:10:32",
+    "updated_at": "2026-12-25 15:15:24",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2717,7 +2729,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-25 15:10:32",
+    "updated_at": "2026-12-25 15:15:24",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2735,7 +2747,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-25 15:10:32",
+    "updated_at": "2026-12-25 15:15:24",
     "deprecated": true,
     "stats": {},
     "days": []
