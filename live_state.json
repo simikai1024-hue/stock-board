@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 11:08:44",
+  "updated_at": "2026-12-25 11:15:43",
   "isi_board": {
-    "updated_at": "2026-12-25 11:08:44",
+    "updated_at": "2026-12-25 11:15:43",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "11:08:44",
+    "theme_updated_at": "11:15:42",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.45,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "11:08:44"
+      "checked_at": "11:15:43"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-25 11:08:44",
+      "updated_at": "2026-12-25 11:15:43",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1167,7 +1167,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-25",
-      "updated_at": "11:08:24",
+      "updated_at": "11:15:05",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "251340",
@@ -1187,7 +1187,7 @@
         "cur_price": 2650,
         "cur_net_pct": -0.04,
         "max_raw_pct": 0.0,
-        "updated_at": "11:08:24"
+        "updated_at": "11:15:05"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1305,9 +1305,16 @@
         "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "DN",
-        "news_label": "경계·하방 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+            "press": "조선일보",
+            "time": "10:56",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/023/0004017502"
+          },
           {
             "title": "'5천피'로 내려앉은 증시…국민연금, 국내주식 '한시 확대' 끝낸다",
             "press": "아시아경제",
@@ -1321,20 +1328,13 @@
             "time": "10:16",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/082/0001413470"
-          },
-          {
-            "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
-            "press": "매일경제",
-            "time": "09:47",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/009/0005782634"
           }
         ]
       },
       "synthesis": {
-        "grade": "GOOD",
-        "badge": "🔵 수급·VWAP 동조 · 코스닥 하락 우위",
-        "agree_count": 2,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간 (신중 관찰)",
+        "agree_count": 1,
         "conflict_macro": false,
         "lead_etf": {
           "code": "251340",
@@ -1360,8 +1360,8 @@
           "pair_money_share_pct": 21.8,
           "flow_surge_mult": 0.93
         },
-        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+0.63%)·반도체(-0.90%) 및 원/달러 1,334.1원(-4.4원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 거래대금 점유율 22% 기록되며 당일 VWAP 상단 체류 100%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line1": "외국인이 코스피 -3,987억(코스닥 +388억) 대량 순매도 출회 중이며, 미 나스닥(+0.63%)·반도체(-0.90%) 및 원/달러 1,334.1원(-4.4원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150선물인버스] 쪽으로 거래대금 점유율 22% 기록되며 당일 VWAP 상단 체류 100%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1770,7 +1770,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-25 11:08:44",
+    "updated_at": "2026-12-25 11:15:44",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2696,7 +2696,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-25 11:08:44",
+    "updated_at": "2026-12-25 11:15:44",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2714,7 +2714,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-25 11:08:44",
+    "updated_at": "2026-12-25 11:15:44",
     "deprecated": true,
     "stats": {},
     "days": []
