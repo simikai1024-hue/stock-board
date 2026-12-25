@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 09:23:27",
+  "updated_at": "2026-12-25 09:30:20",
   "isi_board": {
-    "updated_at": "2026-12-25 09:23:27",
+    "updated_at": "2026-12-25 09:30:20",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-24",
-    "theme_updated_at": "09:23:26",
+    "theme_updated_at": "09:29:24",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": -0.45,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "09:23:27"
+      "checked_at": "09:30:20"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-25 09:23:27",
+      "updated_at": "2026-12-25 09:30:20",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1167,9 +1167,28 @@
     },
     "index_radar": {
       "today_date": "2026-12-25",
-      "updated_at": "09:22:55",
-      "signal_status": "WAITING",
-      "active_signal": null,
+      "updated_at": "09:30:19",
+      "signal_status": "ACTIVE",
+      "active_signal": {
+        "code": "251340",
+        "name": "KODEX 코스닥150선물인버스",
+        "market": "KOSDAQ",
+        "dir": "DN",
+        "dir_label": "코스닥 하락",
+        "morn_above_pct": 96.2,
+        "day_above_pct": 99.7,
+        "flow_surge_mult": 0.93,
+        "entry_time": "09:30",
+        "entry_price": 2650,
+        "vwap_at_entry": 2639,
+        "vwap": 2639,
+        "vwap_gap_pct": 0.42,
+        "stop_loss_px": 2584,
+        "cur_price": 2650,
+        "cur_net_pct": -0.04,
+        "max_raw_pct": 0.0,
+        "updated_at": "09:30:19"
+      },
       "today_closed": null,
       "kospi_pair": {
         "winner": {
@@ -1751,7 +1770,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-25 09:23:27",
+    "updated_at": "2026-12-25 09:30:20",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2677,7 +2696,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-25 09:23:27",
+    "updated_at": "2026-12-25 09:30:20",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2695,7 +2714,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-25 09:23:27",
+    "updated_at": "2026-12-25 09:30:20",
     "deprecated": true,
     "stats": {},
     "days": []
