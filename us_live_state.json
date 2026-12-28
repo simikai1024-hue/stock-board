@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 00:52:20",
-  "updated_at_et": "2026-12-28 10:52:20",
-  "updated_epoch_ms": 1798473140024,
+  "updated_at_kst": "2026-12-29 00:52:31",
+  "updated_at_et": "2026-12-28 10:52:31",
+  "updated_epoch_ms": 1798473151079,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "00:52:18"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798473149861_SXTC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "10:52:29",
+      "time_kst": "00:52:29",
+      "symbol": "SXTC",
+      "company_name": "SXTC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SXTC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798472888075_BODI_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
       "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CABO (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797605769812_MUZ_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "09:56:09",
-      "time_kst": "23:56:09",
-      "symbol": "MUZ",
-      "company_name": "MUZ",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
-      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUZ (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
