@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 02:08:47",
-  "updated_at_et": "2026-12-28 12:08:47",
-  "updated_epoch_ms": 1798477727451,
+  "updated_at_kst": "2026-12-29 02:09:03",
+  "updated_at_et": "2026-12-28 12:09:03",
+  "updated_epoch_ms": 1798477743108,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "02:08:46"
   },
   "stats": {
-    "today_total": 24,
+    "today_total": 25,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 24,
+    "today_false": 25,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798477741907_VEEE_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "12:09:01",
+      "time_kst": "02:09:01",
+      "symbol": "VEEE",
+      "company_name": "VEEE",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +7.1% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +7.1% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VEEE (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +7.1% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798477604208_UCAR_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BBUL (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797612093366_BGLC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "11:41:33",
-      "time_kst": "01:41:33",
-      "symbol": "BGLC",
-      "company_name": "BGLC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=3.5))",
-      "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=3.5))",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BGLC (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=3.5))",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,29 +3194,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:07:05",
+    "updated_at_kst": "02:08:48",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SXTC",
         "stage": "HOT",
-        "price": 0.8174,
+        "price": 0.8079,
         "vwap": 0.8002,
-        "gain_pct": 98.9,
-        "vs_vwap_pct": 2.2,
-        "from_high_pct": -14.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
+        "gain_pct": 96.6,
+        "vs_vwap_pct": 1.0,
+        "from_high_pct": -15.0,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 2.95,
-        "vwap": 2.6134,
-        "gain_pct": 47.5,
-        "vs_vwap_pct": 12.9,
-        "from_high_pct": -5.7,
+        "price": 2.9299,
+        "vwap": 2.6221,
+        "gain_pct": 46.5,
+        "vs_vwap_pct": 11.7,
+        "from_high_pct": -6.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3224,11 +3224,11 @@
       {
         "symbol": "TMDE",
         "stage": "WATCH",
-        "price": 0.6379,
-        "vwap": 0.5785,
-        "gain_pct": 32.9,
-        "vs_vwap_pct": 10.3,
-        "from_high_pct": -20.3,
+        "price": 0.6339,
+        "vwap": 0.5786,
+        "gain_pct": 32.0,
+        "vs_vwap_pct": 9.6,
+        "from_high_pct": -20.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
@@ -3236,14 +3236,26 @@
       {
         "symbol": "UCAR",
         "stage": "WATCH",
-        "price": 6.45,
-        "vwap": 5.6968,
-        "gain_pct": 59.3,
-        "vs_vwap_pct": 13.2,
-        "from_high_pct": -3.4,
+        "price": 6.25,
+        "vwap": 5.7707,
+        "gain_pct": 54.3,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -7.4,
         "hold_15m_pct": 73,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.89M > $10.0M, 1.68M주×$6.48, 기준:Flo"
+      },
+      {
+        "symbol": "BODI",
+        "stage": "WATCH",
+        "price": 2.7014,
+        "vwap": 2.5653,
+        "gain_pct": 37.5,
+        "vs_vwap_pct": 5.3,
+        "from_high_pct": -6.4,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:N"
       }
     ]
   }
