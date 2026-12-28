@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 03:02:31",
-  "updated_at_et": "2026-12-28 13:02:31",
-  "updated_epoch_ms": 1798480951274,
+  "updated_at_kst": "2026-12-29 03:03:30",
+  "updated_at_et": "2026-12-28 13:03:30",
+  "updated_epoch_ms": 1798481010113,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:02:29"
+    "updated_kst": "03:03:29"
   },
   "stats": {
     "today_total": 26,
@@ -3194,41 +3194,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:00:52",
+    "updated_at_kst": "03:02:31",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "MRNO",
         "stage": "HOT",
-        "price": 0.2335,
-        "vwap": 0.2015,
-        "gain_pct": 55.7,
-        "vs_vwap_pct": 15.9,
-        "from_high_pct": -17.5,
+        "price": 0.2322,
+        "vwap": 0.2016,
+        "gain_pct": 54.8,
+        "vs_vwap_pct": 15.2,
+        "from_high_pct": -18.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND"
       },
       {
-        "symbol": "UCAR",
-        "stage": "HOT",
-        "price": 6.28,
-        "vwap": 5.8279,
-        "gain_pct": 55.1,
-        "vs_vwap_pct": 7.8,
-        "from_high_pct": -7.0,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 53,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.89M > $10.0M, 1.68M주×$6.48, 기준:Flo"
-      },
-      {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 2.971,
-        "vwap": 2.6903,
-        "gain_pct": 48.5,
-        "vs_vwap_pct": 10.4,
-        "from_high_pct": -8.6,
+        "price": 2.9202,
+        "vwap": 2.6921,
+        "gain_pct": 46.0,
+        "vs_vwap_pct": 8.5,
+        "from_high_pct": -10.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3236,10 +3224,10 @@
       {
         "symbol": "BODI",
         "stage": "WATCH",
-        "price": 2.7949,
-        "vwap": 2.607,
+        "price": 2.795,
+        "vwap": 2.6135,
         "gain_pct": 42.2,
-        "vs_vwap_pct": 7.2,
+        "vs_vwap_pct": 6.9,
         "from_high_pct": -5.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
@@ -3248,14 +3236,26 @@
       {
         "symbol": "TMDE",
         "stage": "WATCH",
-        "price": 0.6665,
+        "price": 0.668,
         "vwap": 0.5825,
-        "gain_pct": 38.8,
-        "vs_vwap_pct": 14.4,
-        "from_high_pct": -16.7,
+        "gain_pct": 39.1,
+        "vs_vwap_pct": 14.7,
+        "from_high_pct": -16.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
+      },
+      {
+        "symbol": "UCAR",
+        "stage": "WATCH",
+        "price": 6.01,
+        "vwap": 5.8336,
+        "gain_pct": 48.4,
+        "vs_vwap_pct": 3.0,
+        "from_high_pct": -11.0,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 57,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.89M > $10.0M, 1.68M주×$6.48, 기준:Flo"
       }
     ]
   }
