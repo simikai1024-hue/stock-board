@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 00:48:07",
-  "updated_at_et": "2026-12-28 10:48:07",
-  "updated_epoch_ms": 1798472887086,
+  "updated_at_kst": "2026-12-29 00:49:09",
+  "updated_at_et": "2026-12-28 10:49:09",
+  "updated_epoch_ms": 1798472949747,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:48:06"
+    "updated_kst": "00:49:08"
   },
   "stats": {
-    "today_total": 20,
+    "today_total": 21,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 20,
+    "today_false": 21,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798472888075_BODI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "10:48:08",
+      "time_kst": "00:48:08",
+      "symbol": "BODI",
+      "company_name": "BODI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BODI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798471373378_SDOT_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MUZ (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797604872222_WBUY_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "09:41:12",
-      "time_kst": "23:41:12",
-      "symbol": "WBUY",
-      "company_name": "WBUY",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
-      "catalyst_hint": "⛔ 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WBUY (NASDAQ)\n- 탈락 사유: 키움 1분봉 조회 실패(HTTPSConnectionPool(host='api.kiwoom.com', port=443): Read timed out. (read timeout=2.5))",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,42 +3194,30 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:46:24",
+    "updated_at_kst": "00:48:09",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 2.9968,
-        "vwap": 2.9206,
-        "gain_pct": 40.7,
-        "vs_vwap_pct": 2.6,
-        "from_high_pct": -13.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
-      },
-      {
-        "symbol": "TMDE",
-        "stage": "WATCH",
-        "price": 0.6283,
-        "vwap": 0.5752,
-        "gain_pct": 30.9,
-        "vs_vwap_pct": 9.2,
-        "from_high_pct": -21.5,
+        "price": 2.9889,
+        "vwap": 2.9207,
+        "gain_pct": 40.3,
+        "vs_vwap_pct": 2.3,
+        "from_high_pct": -13.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
       },
       {
         "symbol": "SDOT",
         "stage": "WATCH",
-        "price": 1.425,
-        "vwap": 1.3209,
-        "gain_pct": 33.2,
-        "vs_vwap_pct": 7.9,
-        "from_high_pct": -1.7,
-        "hold_15m_pct": 87,
+        "price": 1.4579,
+        "vwap": 1.345,
+        "gain_pct": 36.3,
+        "vs_vwap_pct": 8.4,
+        "from_high_pct": -1.5,
+        "hold_15m_pct": 100,
         "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +2.9% · KW:ND"
       }
