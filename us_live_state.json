@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 00:44:08",
-  "updated_at_et": "2026-12-28 10:44:08",
-  "updated_epoch_ms": 1798472648893,
+  "updated_at_kst": "2026-12-29 00:45:07",
+  "updated_at_et": "2026-12-28 10:45:07",
+  "updated_epoch_ms": 1798472707444,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:44:08"
+    "updated_kst": "00:45:06"
   },
   "stats": {
     "today_total": 20,
@@ -3194,31 +3194,43 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:43:05",
+    "updated_at_kst": "00:44:49",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 2.9901,
+        "price": 2.975,
         "vwap": 2.9205,
-        "gain_pct": 40.4,
-        "vs_vwap_pct": 2.4,
-        "from_high_pct": -13.3,
+        "gain_pct": 39.7,
+        "vs_vwap_pct": 1.9,
+        "from_high_pct": -13.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
       },
       {
+        "symbol": "TMDE",
+        "stage": "WATCH",
+        "price": 0.6279,
+        "vwap": 0.5752,
+        "gain_pct": 30.8,
+        "vs_vwap_pct": 9.2,
+        "from_high_pct": -21.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
+      },
+      {
         "symbol": "BGL",
         "stage": "WATCH",
-        "price": 0.3707,
-        "vwap": 0.3577,
-        "gain_pct": 48.3,
-        "vs_vwap_pct": 3.6,
-        "from_high_pct": -21.3,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 97,
+        "price": 0.3484,
+        "vwap": 0.3575,
+        "gain_pct": 39.4,
+        "vs_vwap_pct": -2.6,
+        "from_high_pct": -26.0,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
