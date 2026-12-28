@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-28 17:59:55",
-  "updated_at_et": "2026-12-28 03:59:55",
-  "updated_epoch_ms": 1798448395114,
+  "updated_at_kst": "2026-12-28 18:00:40",
+  "updated_at_et": "2026-12-28 04:00:40",
+  "updated_epoch_ms": 1798448440596,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "장외대기",
+    "session_label": "프리장실전",
     "watchlist_count": 0,
     "orderable_usd": 346.36,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "17:59:54"
+    "updated_kst": "18:00:34"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798448440305_COOT_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "04:00:40",
+      "time_kst": "18:00:40",
+      "symbol": "COOT",
+      "company_name": "COOT",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $1.266 <= 시가 $1.580 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $1.266 <= 시가 $1.580 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: COOT (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +51.9% ≥ +30% · 현재 $1.266 <= 시가 $1.580 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798132617969_WTF_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +57.2% ≥ +30% · 현재 $4.120 <= 시가 $4.370 음봉)",
       "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +57.2% ≥ +30% · 현재 $4.120 <= 시가 $4.370 음봉)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CNEY (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +57.2% ≥ +30% · 현재 $4.120 <= 시가 $4.370 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797584430449_CDT_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "04:00:30",
-      "time_kst": "18:00:30",
-      "symbol": "CDT",
-      "company_name": "CDT",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 4.9x · 100일저 +0.0% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 4.9x · 100일저 +0.0% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CDT (NASDAQ)\n- 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 4.9x · 100일저 +0.0% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
