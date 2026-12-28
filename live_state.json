@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28 10:16:44",
+  "updated_at": "2026-12-28 10:17:13",
   "isi_board": {
-    "updated_at": "2026-12-28 10:16:44",
+    "updated_at": "2026-12-28 10:17:13",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-28",
     "theme_updated_at": "10:16:44",
@@ -10,11 +10,11 @@
       "level": "none",
       "title": "",
       "detail": "",
-      "kospi_pct": -0.81,
-      "kosdaq_pct": 0.57,
-      "kospi_drop30": -0.56,
-      "kosdaq_drop30": -0.25,
-      "checked_at": "10:16:44"
+      "kospi_pct": -0.96,
+      "kosdaq_pct": 0.6,
+      "kospi_drop30": -0.71,
+      "kosdaq_drop30": -0.22,
+      "checked_at": "10:17:13"
     },
     "overnight_holding": {
       "active": false
@@ -242,7 +242,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-28 10:16:44",
+      "updated_at": "2026-12-28 10:17:13",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -510,12 +510,12 @@
         "vwap_price": 83386,
         "peak_price": 86000,
         "stop_loss_px": 81300,
-        "cur_price": 83900,
-        "cur_raw_pct": -1.53,
-        "cur_net_pct": -1.76,
+        "cur_price": 84000,
+        "cur_raw_pct": -1.41,
+        "cur_net_pct": -1.64,
         "max_raw_pct": 0.94,
         "trail_armed": false,
-        "updated_at": "10:16:34"
+        "updated_at": "10:16:59"
       },
       "today_closed": null,
       "stats": {
@@ -536,7 +536,7 @@
       "today_count": 10,
       "today_positions": [
         {
-          "status": "HOLDING",
+          "status": "DONE",
           "code": "038290",
           "name": "마크로젠",
           "vi_tag": "⚡ 무뉴스 정적VI (09:56)",
@@ -544,12 +544,16 @@
           "entry_time": "09:59",
           "entry_price": 22900,
           "entry_rate": 17.68,
-          "cur_price": 24050,
-          "peak_price": 24050,
-          "cur_raw_pct": 5.02,
-          "cur_net_pct": 4.79,
-          "max_raw_pct": 5.02,
-          "updated_at": "10:16:35"
+          "cur_price": 24300,
+          "peak_price": 24300,
+          "cur_raw_pct": 6.11,
+          "cur_net_pct": 5.88,
+          "max_raw_pct": 6.11,
+          "updated_at": "10:17:00",
+          "exit_time": "10:17",
+          "exit_price": 24300,
+          "net_pnl_pct": 5.88,
+          "exit_reason": "🎯 +6.0% 칼익절"
         },
         {
           "status": "HOLDING",
@@ -565,7 +569,7 @@
           "cur_raw_pct": -0.62,
           "cur_net_pct": -0.85,
           "max_raw_pct": 0.93,
-          "updated_at": "10:16:35"
+          "updated_at": "10:17:00"
         },
         {
           "status": "HOLDING",
@@ -576,12 +580,12 @@
           "entry_time": "09:36",
           "entry_price": 56300,
           "entry_rate": 11.05,
-          "cur_price": 56300,
+          "cur_price": 56400,
           "peak_price": 59200,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
+          "cur_raw_pct": 0.18,
+          "cur_net_pct": -0.05,
           "max_raw_pct": 5.15,
-          "updated_at": "10:16:35"
+          "updated_at": "10:17:00"
         },
         {
           "status": "DONE",
@@ -637,7 +641,7 @@
           "cur_raw_pct": -1.26,
           "cur_net_pct": -1.49,
           "max_raw_pct": 2.78,
-          "updated_at": "10:16:35"
+          "updated_at": "10:17:00"
         },
         {
           "status": "DONE",
@@ -722,12 +726,28 @@
       ],
       "stats": {
         "total_closed": 100,
-        "win_count": 35,
-        "loss_count": 65,
-        "win_rate_pct": 35.0,
-        "sum_return_pct": -69.88
+        "win_count": 36,
+        "loss_count": 64,
+        "win_rate_pct": 36.0,
+        "sum_return_pct": -59.22
       },
       "history": [
+        {
+          "date": "2026-12-28",
+          "weekday": "월",
+          "code": "038290",
+          "name": "마크로젠",
+          "vi_tag": "⚡ 무뉴스 정적VI (09:56)",
+          "entry_time": "09:59",
+          "exit_time": "10:17",
+          "entry_price": 22900,
+          "exit_price": 24300,
+          "peak_price": 24300,
+          "max_raw_pct": 6.11,
+          "net_pnl_pct": 5.88,
+          "exit_reason": "🎯 +6.0% 칼익절",
+          "status": "WIN"
+        },
         {
           "date": "2026-12-28",
           "weekday": "월",
@@ -1351,28 +1371,12 @@
           "net_pnl_pct": -0.23,
           "exit_reason": "⏰ 14:55 마감",
           "status": "LOSS"
-        },
-        {
-          "date": "2026-12-17",
-          "weekday": "목",
-          "code": "079370",
-          "name": "제우스",
-          "vi_tag": "⚡ 무뉴스 정적VI (11:01)",
-          "entry_time": "11:04",
-          "exit_time": "14:55",
-          "entry_price": 12320,
-          "exit_price": 11850,
-          "peak_price": 12360,
-          "max_raw_pct": 0.32,
-          "net_pnl_pct": -4.04,
-          "exit_reason": "⏰ 14:55 마감",
-          "status": "LOSS"
         }
       ]
     },
     "index_radar": {
       "today_date": "2026-12-28",
-      "updated_at": "10:16:31",
+      "updated_at": "10:17:10",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "229200",
@@ -1392,7 +1396,7 @@
         "cur_price": 11805,
         "cur_net_pct": 0.51,
         "max_raw_pct": 0.81,
-        "updated_at": "10:16:31"
+        "updated_at": "10:17:10"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1402,21 +1406,21 @@
           "market": "KOSPI",
           "dir": "UP",
           "dir_label": "코스피 상승",
-          "cur_price": 80620,
+          "cur_price": 80535,
           "open_price": 80000,
           "prev_close": 81495,
           "high_price": 81240,
           "low_price": 79980,
           "vwap": 80575,
-          "vwap_gap_pct": 0.06,
-          "chg_prev_pct": -1.07,
-          "money_eok": 3216,
-          "inav": 80715.32,
-          "inav_gap_pct": -0.12,
-          "above_vwap": true,
+          "vwap_gap_pct": -0.05,
+          "chg_prev_pct": -1.18,
+          "money_eok": 3257,
+          "inav": 80734.45,
+          "inav_gap_pct": -0.25,
+          "above_vwap": false,
           "is_bull_candle": true,
           "morn_above_pct": 84.6,
-          "day_above_pct": 92.8,
+          "day_above_pct": 93.1,
           "pair_money_share_pct": 60.2,
           "flow_surge_mult": 1.07
         },
@@ -1426,17 +1430,17 @@
           "market": "KOSPI",
           "dir": "DN",
           "dir_label": "코스피 하락",
-          "cur_price": 1274,
+          "cur_price": 1275,
           "open_price": 1285,
           "prev_close": 1258,
           "high_price": 1285,
           "low_price": 1264,
           "vwap": 1275,
-          "vwap_gap_pct": -0.08,
-          "chg_prev_pct": 1.27,
-          "money_eok": 2126,
-          "inav": 1272.82,
-          "inav_gap_pct": 0.09,
+          "vwap_gap_pct": 0.0,
+          "chg_prev_pct": 1.35,
+          "money_eok": 2152,
+          "inav": 1273.14,
+          "inav_gap_pct": 0.15,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 7.7,
@@ -1460,9 +1464,9 @@
           "vwap": 11692,
           "vwap_gap_pct": 0.97,
           "chg_prev_pct": 0.98,
-          "money_eok": 1420,
-          "inav": 11799.24,
-          "inav_gap_pct": 0.05,
+          "money_eok": 1423,
+          "inav": 11809.39,
+          "inav_gap_pct": -0.04,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1476,17 +1480,17 @@
           "market": "KOSDAQ",
           "dir": "DN",
           "dir_label": "코스닥 하락",
-          "cur_price": 2625,
+          "cur_price": 2635,
           "open_price": 2685,
           "prev_close": 2650,
           "high_price": 2720,
           "low_price": 2620,
           "vwap": 2662,
-          "vwap_gap_pct": -1.39,
-          "chg_prev_pct": -0.94,
-          "money_eok": 516,
-          "inav": 2633.72,
-          "inav_gap_pct": -0.33,
+          "vwap_gap_pct": -1.01,
+          "chg_prev_pct": -0.57,
+          "money_eok": 519,
+          "inav": 2631.03,
+          "inav_gap_pct": 0.15,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 3.8,
@@ -1555,9 +1559,9 @@
           "vwap": 11692,
           "vwap_gap_pct": 0.97,
           "chg_prev_pct": 0.98,
-          "money_eok": 1420,
-          "inav": 11799.24,
-          "inav_gap_pct": 0.05,
+          "money_eok": 1423,
+          "inav": 11809.39,
+          "inav_gap_pct": -0.04,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 100.0,
@@ -1991,7 +1995,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-28 10:16:44",
+    "updated_at": "2026-12-28 10:17:13",
     "stats": {
       "total_closed": 34,
       "win_count": 12,
@@ -2917,7 +2921,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-28 10:16:44",
+    "updated_at": "2026-12-28 10:17:13",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2935,7 +2939,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-28 10:16:44",
+    "updated_at": "2026-12-28 10:17:13",
     "deprecated": true,
     "stats": {},
     "days": []
