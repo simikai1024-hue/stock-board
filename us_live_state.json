@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-28 21:06:40",
-  "updated_at_et": "2026-12-28 07:06:40",
-  "updated_epoch_ms": 1798459600814,
+  "updated_at_kst": "2026-12-28 21:06:48",
+  "updated_at_et": "2026-12-28 07:06:48",
+  "updated_epoch_ms": 1798459608995,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:06:40"
   },
   "stats": {
-    "today_total": 3,
+    "today_total": 4,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 3,
+    "today_false": 4,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798459608710_COOT_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "07:06:48",
+      "time_kst": "21:06:48",
+      "symbol": "COOT",
+      "company_name": "COOT",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: COOT (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798457864496_SPPL_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.85M > $10.0M, 9.41M주×$1.26, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.85M > $10.0M, 9.41M주×$1.26, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YSXT (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.85M > $10.0M, 9.41M주×$1.26, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797587162474_RDHL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "04:46:02",
-      "time_kst": "18:46:02",
-      "symbol": "RDHL",
-      "company_name": "RDHL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RDHL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +44.0% > +30% · 15/99위 · 전일거래 0.6x · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
