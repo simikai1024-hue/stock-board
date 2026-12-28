@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28 22:32:57",
+  "updated_at": "2026-12-29 00:07:36",
   "isi_board": {
-    "updated_at": "2026-12-28 22:32:57",
+    "updated_at": "2026-12-29 00:07:36",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-28",
-    "theme_updated_at": "22:32:57 (☁️깃허브 자동)",
+    "theme_updated_at": "00:07:36 (☁️깃허브 자동)",
     "market_alert": {
       "level": "warn",
       "title": "⚠️ 국장 약세 주의",
@@ -1474,7 +1474,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-28",
-      "updated_at": "22:32:57 (☁️깃허브 자동)",
+      "updated_at": "00:07:36 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1582,15 +1582,22 @@
         "kospi_inst_eok": 17233,
         "kosdaq_foreign_eok": 1908,
         "kosdaq_inst_eok": 1818,
-        "usdkrw": 1340.0,
-        "usdkrw_chg": 0.0,
-        "nasdaq_pct": 0.63,
-        "sox_pct": -0.9,
+        "usdkrw": 1339.4,
+        "usdkrw_chg": -0.6,
+        "nasdaq_pct": -0.87,
+        "sox_pct": -0.66,
         "macro_dir": "UP",
         "macro_label": "수급·매크로 상승 우호",
-        "news_dir": "DN",
-        "news_label": "경계·하방 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "“국장은 안 되겠다” 미장 향한 개미들…전문가가 짚은 함정은",
+            "press": "이데일리",
+            "time": "22:37",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/018/0006431921"
+          },
           {
             "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
             "press": "매일경제",
@@ -1599,18 +1606,11 @@
             "url": "https://n.news.naver.com/mnews/article/009/0005783867"
           },
           {
-            "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
+            "title": "연말 증시가 발목 잡았다…개미들, 새해엔 어디에 베팅할까",
             "press": "한국경제TV",
-            "time": "20:45",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/215/0001277776"
-          },
-          {
-            "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
-            "press": "한국경제",
-            "time": "20:01",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/015/0005370667"
+            "time": "21:36",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/215/0001277781"
           }
         ]
       },
@@ -1639,7 +1639,7 @@
           "pair_money_share_pct": 78.7,
           "flow_surge_mult": 1.12
         },
-        "line1": "외국인이 코스피 +5,294억(코스닥 +1,908억) 순매수 유입 중이며, 미 나스닥(+0.63%)·반도체(-0.90%) 및 원/달러 1,340.0원 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 +5,294억(코스닥 +1,908억) 순매수 유입 중이며, 미 나스닥(-0.87%)·반도체(-0.66%) 및 원/달러 1,339.4원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.12배 자금이 집중되며 당일 VWAP 상단 체류 71%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
