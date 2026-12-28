@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 04:59:53",
-  "updated_at_et": "2026-12-28 14:59:53",
-  "updated_epoch_ms": 1798487993600,
+  "updated_at_kst": "2026-12-29 05:00:56",
+  "updated_at_et": "2026-12-28 15:00:56",
+  "updated_epoch_ms": 1798488056154,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:59:53"
+    "updated_kst": "05:00:55"
   },
   "stats": {
     "today_total": 26,
@@ -3194,20 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:58:51",
+    "updated_at_kst": "05:00:26",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "UCAR",
         "stage": "HOT",
-        "price": 6.9,
-        "vwap": 6.2459,
-        "gain_pct": 70.4,
-        "vs_vwap_pct": 10.5,
-        "from_high_pct": -4.8,
+        "price": 6.94,
+        "vwap": 6.2492,
+        "gain_pct": 71.4,
+        "vs_vwap_pct": 11.1,
+        "from_high_pct": -4.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.89M > $10.0M, 1.68M주×$6.48, 기준:Flo"
+      },
+      {
+        "symbol": "MRNO",
+        "stage": "WATCH",
+        "price": 0.2209,
+        "vwap": 0.204,
+        "gain_pct": 47.2,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -22.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND"
       },
       {
         "symbol": "CRMX",
@@ -3224,35 +3236,23 @@
       {
         "symbol": "BODI",
         "stage": "WATCH",
-        "price": 2.85,
-        "vwap": 2.6797,
-        "gain_pct": 45.0,
-        "vs_vwap_pct": 6.4,
-        "from_high_pct": -7.4,
+        "price": 2.89,
+        "vwap": 2.6803,
+        "gain_pct": 47.1,
+        "vs_vwap_pct": 7.8,
+        "from_high_pct": -6.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:N"
       },
       {
-        "symbol": "MRNO",
-        "stage": "WATCH",
-        "price": 0.2168,
-        "vwap": 0.204,
-        "gain_pct": 44.5,
-        "vs_vwap_pct": 6.3,
-        "from_high_pct": -23.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND"
-      },
-      {
         "symbol": "TMDE",
         "stage": "WATCH",
-        "price": 0.6672,
+        "price": 0.6687,
         "vwap": 0.5852,
-        "gain_pct": 39.0,
-        "vs_vwap_pct": 14.0,
-        "from_high_pct": -16.6,
+        "gain_pct": 39.3,
+        "vs_vwap_pct": 14.3,
+        "from_high_pct": -16.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
@@ -3260,12 +3260,12 @@
       {
         "symbol": "SXTC",
         "stage": "WATCH",
-        "price": 0.7791,
+        "price": 0.7859,
         "vwap": 0.7972,
-        "gain_pct": 89.6,
-        "vs_vwap_pct": -2.3,
-        "from_high_pct": -18.0,
-        "hold_15m_pct": 73,
+        "gain_pct": 91.2,
+        "vs_vwap_pct": -1.4,
+        "from_high_pct": -17.3,
+        "hold_15m_pct": 67,
         "hold_30m_pct": 47,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.0% · KW:ND"
       }
