@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 00:20:47",
-  "updated_at_et": "2026-12-28 10:20:47",
-  "updated_epoch_ms": 1798471247739,
+  "updated_at_kst": "2026-12-29 00:21:52",
+  "updated_at_et": "2026-12-28 10:21:52",
+  "updated_epoch_ms": 1798471312102,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:20:46"
+    "updated_kst": "00:21:51"
   },
   "stats": {
     "today_total": 19,
@@ -3194,20 +3194,44 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:18:59",
+    "updated_at_kst": "00:20:48",
     "candidates_scanned": 15,
     "items": [
       {
+        "symbol": "BGL",
+        "stage": "WATCH",
+        "price": 0.352,
+        "vwap": 0.2543,
+        "gain_pct": 40.8,
+        "vs_vwap_pct": 38.4,
+        "from_high_pct": -2.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 87,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 2.98,
-        "vwap": 2.9188,
+        "price": 2.9801,
+        "vwap": 2.919,
         "gain_pct": 39.9,
         "vs_vwap_pct": 2.1,
         "from_high_pct": -13.6,
         "hold_15m_pct": 93,
         "hold_30m_pct": 87,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
+      },
+      {
+        "symbol": "BDAI",
+        "stage": "WATCH",
+        "price": 3.1599,
+        "vwap": 2.9418,
+        "gain_pct": 139.4,
+        "vs_vwap_pct": 7.4,
+        "from_high_pct": -9.5,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 77,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +4.8% · KW:ND"
       }
     ]
   }
