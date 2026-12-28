@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 01:17:25",
-  "updated_at_et": "2026-12-28 11:17:25",
-  "updated_epoch_ms": 1798474645779,
+  "updated_at_kst": "2026-12-29 01:18:29",
+  "updated_at_et": "2026-12-28 11:18:29",
+  "updated_epoch_ms": 1798474709223,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:17:24"
+    "updated_kst": "01:18:28"
   },
   "stats": {
     "today_total": 22,
@@ -3194,20 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:15:59",
+    "updated_at_kst": "01:17:48",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 3.055,
-        "vwap": 2.9229,
-        "gain_pct": 43.4,
-        "vs_vwap_pct": 4.5,
-        "from_high_pct": -11.4,
+        "price": 3.045,
+        "vwap": 2.9233,
+        "gain_pct": 43.0,
+        "vs_vwap_pct": 4.2,
+        "from_high_pct": -11.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 97,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
+      },
+      {
+        "symbol": "TMDE",
+        "stage": "WATCH",
+        "price": 0.6255,
+        "vwap": 0.5762,
+        "gain_pct": 30.3,
+        "vs_vwap_pct": 8.5,
+        "from_high_pct": -21.8,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.2x < 1.5x · 100일저 +17.2% · KW:N"
       }
     ]
   }
