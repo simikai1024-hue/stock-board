@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-28 23:31:21",
-  "updated_at_et": "2026-12-28 09:31:21",
-  "updated_epoch_ms": 1798468281554,
+  "updated_at_kst": "2026-12-28 23:32:24",
+  "updated_at_et": "2026-12-28 09:32:24",
+  "updated_epoch_ms": 1798468344481,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:31:20"
+    "updated_kst": "23:32:23"
   },
   "stats": {
     "today_total": 14,
@@ -3194,8 +3194,45 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:30:01",
+    "updated_at_kst": "23:31:44",
     "candidates_scanned": 11,
-    "items": []
+    "items": [
+      {
+        "symbol": "COOT",
+        "stage": "HOT",
+        "price": 1.625,
+        "vwap": 1.6033,
+        "gain_pct": 56.2,
+        "vs_vwap_pct": 1.4,
+        "from_high_pct": -12.2,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:N"
+      },
+      {
+        "symbol": "SPPL",
+        "stage": "WATCH",
+        "price": 2.9499,
+        "vwap": 2.9084,
+        "gain_pct": 38.5,
+        "vs_vwap_pct": 1.4,
+        "from_high_pct": -14.5,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 97,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
+      },
+      {
+        "symbol": "EVRL",
+        "stage": "WATCH",
+        "price": 0.4869,
+        "vwap": 0.5021,
+        "gain_pct": 41.5,
+        "vs_vwap_pct": -3.0,
+        "from_high_pct": -37.4,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +50.6% ≥ +30% · 현재 $0.487 <= 시가"
+      }
+    ]
   }
 }
