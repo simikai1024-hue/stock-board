@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 01:27:41",
-  "updated_at_et": "2026-12-28 11:27:41",
-  "updated_epoch_ms": 1798475261331,
+  "updated_at_kst": "2026-12-29 01:28:44",
+  "updated_at_et": "2026-12-28 11:28:44",
+  "updated_epoch_ms": 1798475324329,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:27:41"
+    "updated_kst": "01:28:43"
   },
   "stats": {
     "today_total": 22,
@@ -3194,20 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:26:22",
+    "updated_at_kst": "01:28:05",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 3.05,
-        "vwap": 2.9244,
-        "gain_pct": 43.2,
-        "vs_vwap_pct": 4.3,
-        "from_high_pct": -11.6,
+        "price": 3.045,
+        "vwap": 2.9245,
+        "gain_pct": 43.0,
+        "vs_vwap_pct": 4.1,
+        "from_high_pct": -11.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
+      },
+      {
+        "symbol": "BODI",
+        "stage": "WATCH",
+        "price": 2.6153,
+        "vwap": 2.568,
+        "gain_pct": 33.1,
+        "vs_vwap_pct": 1.8,
+        "from_high_pct": -9.4,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 53,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.8x < 1.5x · 100일저 +11.3% · KW:N"
       }
     ]
   }
