@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-28 23:54:10",
-  "updated_at_et": "2026-12-28 09:54:10",
-  "updated_epoch_ms": 1798469650802,
+  "updated_at_kst": "2026-12-28 23:55:15",
+  "updated_at_et": "2026-12-28 09:55:15",
+  "updated_epoch_ms": 1798469715639,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:54:10"
+    "updated_kst": "23:55:15"
   },
   "stats": {
     "today_total": 18,
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:52:49",
+    "updated_at_kst": "23:54:33",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "WATCH",
-        "price": 4.92,
-        "vwap": 4.8051,
-        "gain_pct": 43.0,
-        "vs_vwap_pct": 2.4,
-        "from_high_pct": -8.9,
+        "price": 4.89,
+        "vwap": 4.8111,
+        "gain_pct": 42.2,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -9.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +184.3% > +30% · 58/99위 · "
@@ -3212,14 +3212,26 @@
       {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 2.92,
-        "vwap": 2.9126,
-        "gain_pct": 37.1,
-        "vs_vwap_pct": 0.3,
-        "from_high_pct": -15.4,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 70,
+        "price": 2.9499,
+        "vwap": 2.9127,
+        "gain_pct": 38.5,
+        "vs_vwap_pct": 1.3,
+        "from_high_pct": -14.5,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 67,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가"
+      },
+      {
+        "symbol": "COOT",
+        "stage": "WATCH",
+        "price": 1.7703,
+        "vwap": 1.636,
+        "gain_pct": 70.2,
+        "vs_vwap_pct": 8.2,
+        "from_high_pct": -10.1,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 50,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:N"
       }
     ]
   }
