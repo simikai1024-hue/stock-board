@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-28 23:06:32",
-  "updated_at_et": "2026-12-28 09:06:32",
-  "updated_epoch_ms": 1798466792853,
+  "updated_at_kst": "2026-12-28 23:07:06",
+  "updated_at_et": "2026-12-28 09:07:06",
+  "updated_epoch_ms": 1798466826909,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:06:32"
+    "updated_kst": "23:06:54"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798466825653_SPPL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "09:07:05",
+      "time_kst": "23:07:05",
+      "symbol": "SPPL",
+      "company_name": "SPPL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가 $3.330 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가 $3.330 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPPL (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +56.3% ≥ +30% · 현재 $3.140 <= 시가 $3.330 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798464697478_DUO_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JUNS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +75.0% > +30% · 7/99위 · 전일거래 0.0x · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797600366151_BDRX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "08:26:06",
-      "time_kst": "22:26:06",
-      "symbol": "BDRX",
-      "company_name": "BDRX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BDRX (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +113.9% ≥ +30% · 현재 $1.990 <= 시가 $2.100 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,29 +3194,29 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:04:54",
+    "updated_at_kst": "23:06:33",
     "candidates_scanned": 10,
     "items": [
       {
         "symbol": "EHGO",
         "stage": "HOT",
-        "price": 4.31,
-        "vwap": 4.31,
-        "gain_pct": 53.4,
+        "price": 4.33,
+        "vwap": 4.33,
+        "gain_pct": 54.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -5.7,
+        "from_high_pct": -5.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +184.3% > +30% · 58/99위 · "
       },
       {
         "symbol": "EVRL",
-        "stage": "HOT",
-        "price": 0.5279,
-        "vwap": 0.5279,
-        "gain_pct": 50.9,
+        "stage": "WATCH",
+        "price": 0.52,
+        "vwap": 0.52,
+        "gain_pct": 48.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -32.1,
+        "from_high_pct": -33.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +9.1% · KW:ND"
@@ -3224,38 +3224,38 @@
       {
         "symbol": "COOT",
         "stage": "WATCH",
-        "price": 1.51,
-        "vwap": 1.51,
-        "gain_pct": 45.2,
+        "price": 1.54,
+        "vwap": 1.54,
+        "gain_pct": 48.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -18.4,
+        "from_high_pct": -16.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +15.0% · KW:N"
       },
       {
-        "symbol": "NSPR",
-        "stage": "WATCH",
-        "price": 0.5227,
-        "vwap": 0.5227,
-        "gain_pct": 35.2,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($28.55M > $10.0M, 49.66M주×$0.57, 기준:Fl"
-      },
-      {
         "symbol": "SPPL",
         "stage": "WATCH",
-        "price": 2.9402,
-        "vwap": 2.9402,
-        "gain_pct": 34.3,
+        "price": 3.07,
+        "vwap": 3.07,
+        "gain_pct": 40.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -14.8,
+        "from_high_pct": -11.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.79M > $10.0M, 9.79M주×$2.63, 기준:Flo"
+      },
+      {
+        "symbol": "NSPR",
+        "stage": "WATCH",
+        "price": 0.5207,
+        "vwap": 0.5207,
+        "gain_pct": 34.7,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -14.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($28.55M > $10.0M, 49.66M주×$0.57, 기준:Fl"
       }
     ]
   }
