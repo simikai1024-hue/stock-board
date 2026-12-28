@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-28",
-  "updated_at_kst": "2026-12-29 02:19:01",
-  "updated_at_et": "2026-12-28 12:19:01",
-  "updated_epoch_ms": 1798478341892,
+  "updated_at_kst": "2026-12-29 02:19:29",
+  "updated_at_et": "2026-12-28 12:19:29",
+  "updated_epoch_ms": 1798478369842,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:19:00"
+    "updated_kst": "02:19:22"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 25,
+    "today_false": 26,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798478368611_MRNO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-28",
+      "weekday_kr": "월",
+      "time_et": "12:19:28",
+      "time_kst": "02:19:28",
+      "symbol": "MRNO",
+      "company_name": "MRNO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MRNO (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +1.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798477741907_VEEE_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GPUS (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($30.53M > $10.0M, 210.28M주×$0.15, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797613304797_BBUL_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "12:01:44",
-      "time_kst": "02:01:44",
-      "symbol": "BBUL",
-      "company_name": "BBUL",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BBUL (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: GRANITESHARES 2X LONG BB DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
