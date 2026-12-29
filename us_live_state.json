@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 23:29:27",
-  "updated_at_et": "2026-12-29 09:29:27",
-  "updated_epoch_ms": 1798554567658,
+  "updated_at_kst": "2026-12-29 23:30:20",
+  "updated_at_et": "2026-12-29 09:30:20",
+  "updated_epoch_ms": 1798554620356,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:29:26"
+    "updated_kst": "23:30:04"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798554620009_SEED_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "09:30:20",
+      "time_kst": "23:30:20",
+      "symbol": "SEED",
+      "company_name": "SEED",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시가 $0.935 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시가 $0.935 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SEED (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시가 $0.935 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798554133080_NCPL_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797854840063_MYND_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "07:07:20",
-      "time_kst": "21:07:20",
-      "symbol": "MYND",
-      "company_name": "MYND",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +2.7% · KW:NA)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
