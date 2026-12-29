@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 21:01:03",
-  "updated_at_et": "2026-12-29 07:01:03",
-  "updated_epoch_ms": 1798545663073,
+  "updated_at_kst": "2026-12-29 21:01:11",
+  "updated_at_et": "2026-12-29 07:01:11",
+  "updated_epoch_ms": 1798545671329,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:00:25"
+    "updated_kst": "21:01:07"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798545669883_TAOP_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "07:01:09",
+      "time_kst": "21:01:09",
+      "symbol": "TAOP",
+      "company_name": "TAOP",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TAOP (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798534900305_SNTI_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +33.1% ≥ +30% · 현재 $1.490 <= 시가 $1.610 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797620271743_WIMI_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-18",
-      "weekday_kr": "금",
-      "time_et": "13:57:51",
-      "time_kst": "03:57:51",
-      "symbol": "WIMI",
-      "company_name": "WIMI",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WIMI (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($41.16M > $10.0M, 15.30M주×$2.69, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "20:59:09",
+    "updated_at_kst": "21:01:03",
     "candidates_scanned": 1,
     "items": [
       {
         "symbol": "SNTI",
         "stage": "WATCH",
-        "price": 1.69,
-        "vwap": 1.69,
-        "gain_pct": 43.2,
+        "price": 1.68,
+        "vwap": 1.68,
+        "gain_pct": 42.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -7.7,
+        "from_high_pct": -8.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
