@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 21:24:10",
-  "updated_at_et": "2026-12-29 07:24:10",
-  "updated_epoch_ms": 1798547050129,
+  "updated_at_kst": "2026-12-29 21:24:26",
+  "updated_at_et": "2026-12-29 07:24:26",
+  "updated_epoch_ms": 1798547066132,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:24:09"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798547064915_SGLY_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "07:24:24",
+      "time_kst": "21:24:24",
+      "symbol": "SGLY",
+      "company_name": "SGLY",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · 전일거래 1.3x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · 전일거래 1.3x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SGLY (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · 전일거래 1.3x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798546674901_RMSG_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가 $0.079 음봉)",
       "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가 $0.079 음봉)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +37.3% ≥ +30% · 현재 $0.075 <= 시가 $0.079 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797844024769_AMOD_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "04:07:04",
-      "time_kst": "18:07:04",
-      "symbol": "AMOD",
-      "company_name": "AMOD",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +27.1% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +27.1% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +27.1% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
