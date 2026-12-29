@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-30 00:22:37",
-  "updated_at_et": "2026-12-29 10:22:37",
-  "updated_epoch_ms": 1798557757608,
+  "updated_at_kst": "2026-12-30 00:23:38",
+  "updated_at_et": "2026-12-29 10:23:38",
+  "updated_epoch_ms": 1798557818920,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:22:36"
+    "updated_kst": "00:23:38"
   },
   "stats": {
     "today_total": 18,
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:21:39",
+    "updated_at_kst": "00:23:18",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "RMSG",
         "stage": "HOT",
-        "price": 0.1954,
-        "vwap": 0.1618,
-        "gain_pct": 117.1,
-        "vs_vwap_pct": 20.7,
-        "from_high_pct": -13.0,
+        "price": 0.1917,
+        "vwap": 0.1621,
+        "gain_pct": 113.0,
+        "vs_vwap_pct": 18.3,
+        "from_high_pct": -14.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 4.19,
-        "vwap": 3.8484,
-        "gain_pct": 49.1,
-        "vs_vwap_pct": 8.9,
-        "from_high_pct": -4.3,
+        "price": 4.1,
+        "vwap": 3.8561,
+        "gain_pct": 45.9,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -6.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3224,26 +3224,38 @@
       {
         "symbol": "SGLY",
         "stage": "WATCH",
-        "price": 6.93,
-        "vwap": 6.9555,
-        "gain_pct": 36.1,
-        "vs_vwap_pct": -0.4,
-        "from_high_pct": -11.9,
-        "hold_15m_pct": 93,
-        "hold_30m_pct": 63,
+        "price": 6.965,
+        "vwap": 6.9559,
+        "gain_pct": 36.8,
+        "vs_vwap_pct": 0.1,
+        "from_high_pct": -11.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 73,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +33.2% ≥ +30% · 현재 $6.753 <= 시가"
       },
       {
         "symbol": "TAOP",
         "stage": "WATCH",
-        "price": 0.2615,
+        "price": 0.2614,
         "vwap": 0.2599,
         "gain_pct": 30.2,
         "vs_vwap_pct": 0.6,
         "from_high_pct": -15.4,
-        "hold_15m_pct": 87,
-        "hold_30m_pct": 43,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 50,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:N"
+      },
+      {
+        "symbol": "SNTI",
+        "stage": "WATCH",
+        "price": 1.7899,
+        "vwap": 1.7672,
+        "gain_pct": 51.7,
+        "vs_vwap_pct": 1.3,
+        "from_high_pct": -9.6,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 50,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +43.2% ≥ +30% · 현재 $1.675 <= 시가"
       }
     ]
   }
