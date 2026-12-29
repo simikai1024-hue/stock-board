@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-30 03:05:59",
-  "updated_at_et": "2026-12-29 13:05:59",
-  "updated_epoch_ms": 1798567559442,
+  "updated_at_kst": "2026-12-30 03:07:03",
+  "updated_at_et": "2026-12-29 13:07:03",
+  "updated_epoch_ms": 1798567623563,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "03:05:58"
+    "updated_kst": "03:07:03"
   },
   "stats": {
     "today_total": 20,
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:04:42",
+    "updated_at_kst": "03:06:22",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "SEED",
         "stage": "HOT",
-        "price": 1.1,
+        "price": 1.095,
         "vwap": 0.9747,
-        "gain_pct": 171.1,
-        "vs_vwap_pct": 12.9,
-        "from_high_pct": -12.0,
+        "gain_pct": 169.8,
+        "vs_vwap_pct": 12.3,
+        "from_high_pct": -12.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "RMSG",
         "stage": "HOT",
-        "price": 0.182,
+        "price": 0.1823,
         "vwap": 0.1688,
-        "gain_pct": 102.2,
-        "vs_vwap_pct": 7.8,
-        "from_high_pct": -18.9,
+        "gain_pct": 102.6,
+        "vs_vwap_pct": 8.0,
+        "from_high_pct": -18.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3224,11 +3224,11 @@
       {
         "symbol": "WTF",
         "stage": "HOT",
-        "price": 1.1202,
-        "vwap": 1.0498,
-        "gain_pct": 54.1,
-        "vs_vwap_pct": 6.7,
-        "from_high_pct": -8.2,
+        "price": 1.2412,
+        "vwap": 1.0582,
+        "gain_pct": 70.7,
+        "vs_vwap_pct": 17.3,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +79.6% > +30% · 9/99위 · 전일"
@@ -3237,25 +3237,13 @@
         "symbol": "CSAI",
         "stage": "WATCH",
         "price": 3.62,
-        "vwap": 3.2745,
+        "vwap": 3.277,
         "gain_pct": 40.3,
-        "vs_vwap_pct": 10.6,
+        "vs_vwap_pct": 10.5,
         "from_high_pct": -2.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +588.2% > +30% · 55/99위 · "
-      },
-      {
-        "symbol": "YRD",
-        "stage": "WATCH",
-        "price": 0.4452,
-        "vwap": 0.4475,
-        "gain_pct": 48.0,
-        "vs_vwap_pct": -0.5,
-        "from_high_pct": -11.0,
-        "hold_15m_pct": 73,
-        "hold_30m_pct": 87,
-        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       },
       {
         "symbol": "SGLY",
@@ -3268,6 +3256,18 @@
         "hold_15m_pct": 73,
         "hold_30m_pct": 37,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +33.2% ≥ +30% · 현재 $6.753 <= 시가"
+      },
+      {
+        "symbol": "YRD",
+        "stage": "WATCH",
+        "price": 0.4356,
+        "vwap": 0.4475,
+        "gain_pct": 44.8,
+        "vs_vwap_pct": -2.7,
+        "from_high_pct": -12.9,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 80,
+        "note": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성"
       }
     ]
   }
