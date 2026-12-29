@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 22:06:03",
-  "updated_at_et": "2026-12-29 08:06:03",
-  "updated_epoch_ms": 1798549563013,
+  "updated_at_kst": "2026-12-29 22:07:05",
+  "updated_at_et": "2026-12-29 08:07:05",
+  "updated_epoch_ms": 1798549625267,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:06:02"
+    "updated_kst": "22:06:45"
   },
   "stats": {
-    "today_total": 7,
+    "today_total": 8,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 7,
+    "today_false": 8,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798549624911_FOFO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "08:07:04",
+      "time_kst": "22:07:04",
+      "symbol": "FOFO",
+      "company_name": "FOFO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 222,069,443 <= 전전일 331,846,937 · 100일저 +0.0% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 222,069,443 <= 전전일 331,846,937 · 100일저 +0.0% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FOFO (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 222,069,443 <= 전전일 331,846,937 · 100일저 +0.0% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798547641297_NEXR_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DXLG (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +70.3% ≥ +30% · 현재 $0.566 <= 시가 $0.683 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797844235151_ATPC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "04:10:35",
-      "time_kst": "18:10:35",
-      "symbol": "ATPC",
-      "company_name": "ATPC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 5.1x · 100일저 +9.0% · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:04:36",
+    "updated_at_kst": "22:06:24",
     "candidates_scanned": 7,
     "items": [
       {
         "symbol": "BDAI",
         "stage": "HOT",
-        "price": 2.77,
-        "vwap": 2.77,
-        "gain_pct": 109.8,
+        "price": 2.8214,
+        "vwap": 2.8214,
+        "gain_pct": 113.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -10.6,
+        "from_high_pct": -9.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "SGLY",
         "stage": "WATCH",
-        "price": 6.23,
-        "vwap": 6.23,
-        "gain_pct": 46.9,
+        "price": 6.1794,
+        "vwap": 6.1794,
+        "gain_pct": 45.7,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.3,
+        "from_high_pct": -7.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · "
@@ -3224,11 +3224,11 @@
       {
         "symbol": "SNTI",
         "stage": "WATCH",
-        "price": 1.68,
-        "vwap": 1.68,
-        "gain_pct": 42.4,
+        "price": 1.662,
+        "vwap": 1.662,
+        "gain_pct": 40.8,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.2,
+        "from_high_pct": -9.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
@@ -3236,11 +3236,11 @@
       {
         "symbol": "RMSG",
         "stage": "WATCH",
-        "price": 0.1636,
-        "vwap": 0.1636,
-        "gain_pct": 38.2,
+        "price": 0.1589,
+        "vwap": 0.1589,
+        "gain_pct": 34.2,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -7.8,
+        "from_high_pct": -10.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
