@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 21:04:07",
-  "updated_at_et": "2026-12-29 07:04:07",
-  "updated_epoch_ms": 1798545847433,
+  "updated_at_kst": "2026-12-29 21:04:31",
+  "updated_at_et": "2026-12-29 07:04:31",
+  "updated_epoch_ms": 1798545871359,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "21:04:06"
+    "updated_kst": "21:04:24"
   },
   "stats": {
-    "today_total": 2,
+    "today_total": 3,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 2,
+    "today_false": 3,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798545871045_BDAI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "07:04:31",
+      "time_kst": "21:04:31",
+      "symbol": "BDAI",
+      "company_name": "BDAI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전일거래 4374.5x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전일거래 4374.5x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: BDAI (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전일거래 4374.5x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798545669883_TAOP_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OMSW (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +50.4% ≥ +30% · 현재 $0.744 <= 시가 $0.869 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797843657923_ATPC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "04:00:57",
-      "time_kst": "18:00:57",
-      "symbol": "ATPC",
-      "company_name": "ATPC",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +33.1% ≥ +30% · 현재 $1.490 <= 시가 $1.610 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +33.1% ≥ +30% · 현재 $1.490 <= 시가 $1.610 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ATPC (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +33.1% ≥ +30% · 현재 $1.490 <= 시가 $1.610 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "21:02:42",
+    "updated_at_kst": "21:04:24",
     "candidates_scanned": 2,
     "items": [
       {
         "symbol": "SNTI",
         "stage": "WATCH",
-        "price": 1.6705,
-        "vwap": 1.6705,
-        "gain_pct": 41.6,
+        "price": 1.6798,
+        "vwap": 1.6798,
+        "gain_pct": 42.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.7,
+        "from_high_pct": -8.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
