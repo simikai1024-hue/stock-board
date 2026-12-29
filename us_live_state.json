@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-30 00:26:32",
-  "updated_at_et": "2026-12-29 10:26:32",
-  "updated_epoch_ms": 1798557992940,
+  "updated_at_kst": "2026-12-30 00:27:30",
+  "updated_at_et": "2026-12-29 10:27:30",
+  "updated_epoch_ms": 1798558050787,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:26:32"
+    "updated_kst": "00:27:30"
   },
   "stats": {
     "today_total": 18,
@@ -3194,68 +3194,104 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:25:02",
+    "updated_at_kst": "00:26:34",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "RMSG",
         "stage": "HOT",
-        "price": 0.1944,
-        "vwap": 0.1623,
-        "gain_pct": 116.0,
-        "vs_vwap_pct": 19.8,
-        "from_high_pct": -13.4,
+        "price": 0.1936,
+        "vwap": 0.1624,
+        "gain_pct": 115.1,
+        "vs_vwap_pct": 19.2,
+        "from_high_pct": -13.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
+        "symbol": "SNTI",
+        "stage": "HOT",
+        "price": 1.77,
+        "vwap": 1.7672,
+        "gain_pct": 50.0,
+        "vs_vwap_pct": 0.2,
+        "from_high_pct": -10.6,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 50,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +43.2% ≥ +30% · 현재 $1.675 <= 시가"
+      },
+      {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 4.1245,
-        "vwap": 3.8544,
-        "gain_pct": 46.8,
-        "vs_vwap_pct": 7.0,
-        "from_high_pct": -5.8,
+        "price": 4.06,
+        "vwap": 3.8605,
+        "gain_pct": 44.5,
+        "vs_vwap_pct": 5.2,
+        "from_high_pct": -7.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
       },
       {
-        "symbol": "SGLY",
+        "symbol": "NCPL",
         "stage": "WATCH",
-        "price": 6.95,
-        "vwap": 6.9561,
-        "gain_pct": 36.5,
-        "vs_vwap_pct": -0.1,
-        "from_high_pct": -11.7,
-        "hold_15m_pct": 93,
+        "price": 0.5929,
+        "vwap": 0.5536,
+        "gain_pct": 33.9,
+        "vs_vwap_pct": 7.1,
+        "from_high_pct": -0.4,
+        "hold_15m_pct": 100,
         "hold_30m_pct": 73,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +33.2% ≥ +30% · 현재 $6.753 <= 시가"
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +94.2% > +30% · 20/99위 · 전"
+      },
+      {
+        "symbol": "CSAI",
+        "stage": "WATCH",
+        "price": 3.3539,
+        "vwap": 3.1636,
+        "gain_pct": 30.0,
+        "vs_vwap_pct": 6.0,
+        "from_high_pct": -4.2,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +588.2% > +30% · 55/99위 · "
       },
       {
         "symbol": "TAOP",
         "stage": "WATCH",
-        "price": 0.2635,
+        "price": 0.2643,
         "vwap": 0.2599,
-        "gain_pct": 31.2,
-        "vs_vwap_pct": 1.4,
-        "from_high_pct": -14.7,
+        "gain_pct": 31.6,
+        "vs_vwap_pct": 1.7,
+        "from_high_pct": -14.5,
         "hold_15m_pct": 93,
-        "hold_30m_pct": 53,
+        "hold_30m_pct": 60,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:N"
       },
       {
-        "symbol": "SNTI",
+        "symbol": "SGLY",
         "stage": "WATCH",
-        "price": 1.7797,
-        "vwap": 1.7672,
-        "gain_pct": 50.8,
-        "vs_vwap_pct": 0.7,
-        "from_high_pct": -10.1,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 50,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +43.2% ≥ +30% · 현재 $1.675 <= 시가"
+        "price": 6.945,
+        "vwap": 6.9561,
+        "gain_pct": 36.4,
+        "vs_vwap_pct": -0.2,
+        "from_high_pct": -11.8,
+        "hold_15m_pct": 80,
+        "hold_30m_pct": 73,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +33.2% ≥ +30% · 현재 $6.753 <= 시가"
+      },
+      {
+        "symbol": "SEED",
+        "stage": "WATCH",
+        "price": 0.9233,
+        "vwap": 0.9086,
+        "gain_pct": 127.5,
+        "vs_vwap_pct": 1.6,
+        "from_high_pct": -6.9,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 30,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시"
       }
     ]
   }
