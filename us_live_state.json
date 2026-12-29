@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 23:30:20",
-  "updated_at_et": "2026-12-29 09:30:20",
-  "updated_epoch_ms": 1798554620356,
+  "updated_at_kst": "2026-12-29 23:30:31",
+  "updated_at_et": "2026-12-29 09:30:31",
+  "updated_epoch_ms": 1798554631727,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 345.78,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:30:04"
+    "updated_kst": "23:30:23"
   },
   "stats": {
-    "today_total": 12,
+    "today_total": 13,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 12,
+    "today_false": 13,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798554630512_CLRO_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "09:30:30",
+      "time_kst": "23:30:30",
+      "symbol": "CLRO",
+      "company_name": "CLRO",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +125.0% > +30% · 21/99위 · 전일거래 0.1x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +125.0% > +30% · 21/99위 · 전일거래 0.1x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CLRO (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +125.0% > +30% · 21/99위 · 전일거래 0.1x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798554620009_SEED_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VBIO (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +68.4% > +30% · 10/99위 · 전일거래 0.2x · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797856239515_MYND_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "07:30:39",
-      "time_kst": "21:30:39",
-      "symbol": "MYND",
-      "company_name": "MYND",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($10.14M > $10.0M, 6.29M주×$1.61, 기준:SharesOut)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,56 +3194,80 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:28:50",
+    "updated_at_kst": "23:30:21",
     "candidates_scanned": 11,
     "items": [
       {
-        "symbol": "BDAI",
-        "stage": "HOT",
-        "price": 2.81,
-        "vwap": 2.81,
-        "gain_pct": 112.9,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.4,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전"
-      },
-      {
         "symbol": "SEED",
         "stage": "HOT",
-        "price": 0.9199,
-        "vwap": 0.9199,
-        "gain_pct": 97.6,
+        "price": 0.9351,
+        "vwap": 0.9351,
+        "gain_pct": 130.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -7.2,
+        "from_high_pct": -5.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 6/20위 · 1.7x · 100일저 +0.0% · "
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +130.4% ≥ +30% · 현재 $0.915 <= 시"
+      },
+      {
+        "symbol": "RMSG",
+        "stage": "HOT",
+        "price": 0.1361,
+        "vwap": 0.1361,
+        "gain_pct": 51.2,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -23.3,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
+      },
+      {
+        "symbol": "SNTI",
+        "stage": "WATCH",
+        "price": 1.67,
+        "vwap": 1.67,
+        "gain_pct": 41.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -8.7,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
       },
       {
         "symbol": "SGLY",
-        "stage": "HOT",
-        "price": 6.7,
-        "vwap": 6.7,
-        "gain_pct": 58.0,
+        "stage": "WATCH",
+        "price": 6.8408,
+        "vwap": 6.8408,
+        "gain_pct": 34.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.2,
+        "from_high_pct": -4.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · "
       },
       {
-        "symbol": "SNTI",
+        "symbol": "FOFO",
         "stage": "WATCH",
-        "price": 1.7,
-        "vwap": 1.7,
-        "gain_pct": 44.1,
+        "price": 0.1349,
+        "vwap": 0.1349,
+        "gain_pct": 33.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -7.1,
+        "from_high_pct": -15.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
+        "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 222,069,443 <= 전전일 331,846,937 ·"
+      },
+      {
+        "symbol": "TAOP",
+        "stage": "WATCH",
+        "price": 0.264,
+        "vwap": 0.264,
+        "gain_pct": 31.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -14.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +19.2% · KW:N"
       }
     ]
   }
