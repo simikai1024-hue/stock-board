@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-29 22:47:35",
-  "updated_at_et": "2026-12-29 08:47:35",
-  "updated_epoch_ms": 1798552055907,
+  "updated_at_kst": "2026-12-29 22:48:41",
+  "updated_at_et": "2026-12-29 08:48:41",
+  "updated_epoch_ms": 1798552121923,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:47:35"
+    "updated_kst": "22:48:41"
   },
   "stats": {
-    "today_total": 9,
+    "today_total": 10,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 9,
+    "today_false": 10,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798552120710_SPRC_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "08:48:40",
+      "time_kst": "22:48:40",
+      "symbol": "SPRC",
+      "company_name": "SPRC",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +8.5% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +8.5% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SPRC (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.7x < 1.5x · 100일저 +8.5% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798551104745_SEED_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FLD (NASDAQ)\n- 탈락 사유: 20일 최고 거래량 미달(전일거래 2/20위 · 2.9x · 100일저 +0.0% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797846857821_DXLG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "04:54:17",
-      "time_kst": "18:54:17",
-      "symbol": "DXLG",
-      "company_name": "DXLG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DXLG (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($18.82M > $10.0M, 27.46M주×$0.69, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:46:37",
+    "updated_at_kst": "22:48:20",
     "candidates_scanned": 9,
     "items": [
       {
         "symbol": "BDAI",
         "stage": "HOT",
-        "price": 2.76,
-        "vwap": 2.76,
-        "gain_pct": 109.1,
+        "price": 2.74,
+        "vwap": 2.74,
+        "gain_pct": 107.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.0,
+        "from_high_pct": -11.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +91.3% > +30% · 48/55위 · 전"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "SEED",
         "stage": "HOT",
-        "price": 0.8702,
-        "vwap": 0.8702,
-        "gain_pct": 86.9,
+        "price": 0.8449,
+        "vwap": 0.8449,
+        "gain_pct": 81.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -6.9,
+        "from_high_pct": -9.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 6/20위 · 1.7x · 100일저 +0.0% · "
@@ -3224,11 +3224,11 @@
       {
         "symbol": "SGLY",
         "stage": "HOT",
-        "price": 6.43,
-        "vwap": 6.43,
-        "gain_pct": 51.7,
+        "price": 6.5506,
+        "vwap": 6.5506,
+        "gain_pct": 54.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -3.3,
+        "from_high_pct": -1.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +218.1% > +30% · 42/99위 · "
@@ -3236,11 +3236,11 @@
       {
         "symbol": "SNTI",
         "stage": "WATCH",
-        "price": 1.629,
-        "vwap": 1.629,
-        "gain_pct": 38.1,
+        "price": 1.62,
+        "vwap": 1.62,
+        "gain_pct": 37.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -11.0,
+        "from_high_pct": -11.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +43.9% > +30% · 9/99위 · 전일"
