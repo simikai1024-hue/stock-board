@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-29",
-  "updated_at_kst": "2026-12-30 00:44:04",
-  "updated_at_et": "2026-12-29 10:44:04",
-  "updated_epoch_ms": 1798559044053,
+  "updated_at_kst": "2026-12-30 00:44:51",
+  "updated_at_et": "2026-12-29 10:44:51",
+  "updated_epoch_ms": 1798559091374,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:43:58"
+    "updated_kst": "00:44:38"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798559090718_YRD_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-29",
+      "weekday_kr": "화",
+      "time_et": "10:44:50",
+      "time_kst": "00:44:50",
+      "symbol": "YRD",
+      "company_name": "YRD",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 당일 1분봉 미생성",
+      "catalyst_hint": "⛔ 탈락 사유: 당일 1분봉 미생성",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YRD (NASDAQ)\n- 탈락 사유: 당일 1분봉 미생성",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798555379110_CSAI_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CLDI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +41.1% ≥ +30% · 현재 $1.331 <= 시가 $1.340 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797861954432_MYND_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "09:05:54",
-      "time_kst": "23:05:54",
-      "symbol": "MYND",
-      "company_name": "MYND",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MYND (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +89.6% ≥ +30% · 현재 $1.450 <= 시가 $1.460 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:42:13",
+    "updated_at_kst": "00:44:04",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "RMSG",
         "stage": "HOT",
-        "price": 0.1785,
-        "vwap": 0.1634,
-        "gain_pct": 98.3,
-        "vs_vwap_pct": 9.2,
-        "from_high_pct": -20.5,
+        "price": 0.1834,
+        "vwap": 0.1636,
+        "gain_pct": 103.8,
+        "vs_vwap_pct": 12.1,
+        "from_high_pct": -18.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "CRMX",
         "stage": "WATCH",
-        "price": 4.1999,
-        "vwap": 3.996,
-        "gain_pct": 49.5,
-        "vs_vwap_pct": 5.1,
-        "from_high_pct": -4.5,
+        "price": 4.1195,
+        "vwap": 3.9962,
+        "gain_pct": 46.6,
+        "vs_vwap_pct": 3.1,
+        "from_high_pct": -6.4,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X LONG CRML"
@@ -3224,8 +3224,8 @@
       {
         "symbol": "NCPL",
         "stage": "WATCH",
-        "price": 0.6042,
-        "vwap": 0.5652,
+        "price": 0.6043,
+        "vwap": 0.5654,
         "gain_pct": 36.5,
         "vs_vwap_pct": 6.9,
         "from_high_pct": -3.8,
