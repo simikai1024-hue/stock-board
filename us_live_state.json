@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 01:35:51",
-  "updated_at_et": "2026-12-30 11:35:51",
-  "updated_epoch_ms": 1798648551102,
+  "updated_at_kst": "2026-12-31 01:36:54",
+  "updated_at_et": "2026-12-30 11:36:54",
+  "updated_epoch_ms": 1798648614635,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:35:50"
+    "updated_kst": "01:36:54"
   },
   "stats": {
-    "today_total": 18,
+    "today_total": 19,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 18,
+    "today_false": 19,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798648551709_NWGL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-30",
+      "weekday_kr": "수",
+      "time_et": "11:35:51",
+      "time_kst": "01:35:51",
+      "symbol": "NWGL",
+      "company_name": "NWGL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NWGL (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798647578447_SMX_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FLD (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13.67M주 · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797949825662_PMAX_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-22",
-      "weekday_kr": "화",
-      "time_et": "09:30:25",
-      "time_kst": "23:30:25",
-      "symbol": "PMAX",
-      "company_name": "PMAX",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가 $2.040 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가 $2.040 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMAX (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가 $2.040 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:34:46",
+    "updated_at_kst": "01:36:34",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "DFLI",
         "stage": "HOT",
-        "price": 4.54,
-        "vwap": 3.8264,
-        "gain_pct": 211.0,
-        "vs_vwap_pct": 18.7,
-        "from_high_pct": -23.1,
+        "price": 4.515,
+        "vwap": 3.8281,
+        "gain_pct": 209.2,
+        "vs_vwap_pct": 17.9,
+        "from_high_pct": -23.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.05M > $10.0M, 1.91M주×$5.26, 기준:Flo"
@@ -3212,38 +3212,50 @@
       {
         "symbol": "CYCU",
         "stage": "HOT",
-        "price": 1.715,
-        "vwap": 1.4291,
-        "gain_pct": 89.5,
-        "vs_vwap_pct": 20.0,
-        "from_high_pct": -12.9,
+        "price": 1.7288,
+        "vwap": 1.4323,
+        "gain_pct": 91.0,
+        "vs_vwap_pct": 20.7,
+        "from_high_pct": -12.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +5.2% · KW:ND"
       },
       {
+        "symbol": "SMX",
+        "stage": "HOT",
+        "price": 12.7525,
+        "vwap": 11.2245,
+        "gain_pct": 54.2,
+        "vs_vwap_pct": 13.6,
+        "from_high_pct": -0.5,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:N"
+      },
+      {
         "symbol": "OLOX",
         "stage": "WATCH",
-        "price": 0.183,
+        "price": 0.1833,
         "vwap": 0.1768,
-        "gain_pct": 41.3,
-        "vs_vwap_pct": 3.5,
-        "from_high_pct": -16.4,
+        "gain_pct": 41.5,
+        "vs_vwap_pct": 3.7,
+        "from_high_pct": -16.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +26.7% · KW:N"
       },
       {
-        "symbol": "SMX",
+        "symbol": "NWGL",
         "stage": "WATCH",
-        "price": 11.535,
-        "vwap": 11.0942,
-        "gain_pct": 39.5,
-        "vs_vwap_pct": 4.0,
-        "from_high_pct": -10.0,
+        "price": 2.299,
+        "vwap": 2.198,
+        "gain_pct": 33.7,
+        "vs_vwap_pct": 4.6,
+        "from_high_pct": -9.8,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:N"
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND"
       }
     ]
   }
