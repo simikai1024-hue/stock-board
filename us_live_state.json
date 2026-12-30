@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 04:01:41",
-  "updated_at_et": "2026-12-30 14:01:41",
-  "updated_epoch_ms": 1798657301209,
+  "updated_at_kst": "2026-12-31 04:02:39",
+  "updated_at_et": "2026-12-30 14:02:39",
+  "updated_epoch_ms": 1798657359387,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:01:40"
+    "updated_kst": "04:02:38"
   },
   "stats": {
     "today_total": 23,
@@ -3194,41 +3194,53 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "04:00:06",
+    "updated_at_kst": "04:01:41",
     "candidates_scanned": 15,
     "items": [
       {
-        "symbol": "INTZ",
-        "stage": "HOT",
-        "price": 0.2816,
-        "vwap": 0.2526,
-        "gain_pct": 87.6,
-        "vs_vwap_pct": 11.5,
-        "from_high_pct": -9.2,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +5.8% · KW:ND"
-      },
-      {
         "symbol": "CYCU",
         "stage": "HOT",
-        "price": 1.63,
-        "vwap": 1.4904,
-        "gain_pct": 80.1,
-        "vs_vwap_pct": 9.4,
-        "from_high_pct": -17.3,
+        "price": 1.66,
+        "vwap": 1.4906,
+        "gain_pct": 83.4,
+        "vs_vwap_pct": 11.4,
+        "from_high_pct": -15.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +5.2% · KW:ND"
       },
       {
+        "symbol": "INTZ",
+        "stage": "HOT",
+        "price": 0.2694,
+        "vwap": 0.2529,
+        "gain_pct": 79.5,
+        "vs_vwap_pct": 6.5,
+        "from_high_pct": -13.1,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +5.8% · KW:ND"
+      },
+      {
+        "symbol": "DFLI",
+        "stage": "HOT",
+        "price": 3.9222,
+        "vwap": 3.8894,
+        "gain_pct": 168.6,
+        "vs_vwap_pct": 0.8,
+        "from_high_pct": -33.5,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.05M > $10.0M, 1.91M주×$5.26, 기준:Flo"
+      },
+      {
         "symbol": "OLOX",
         "stage": "WATCH",
-        "price": 0.1888,
+        "price": 0.188,
         "vwap": 0.1768,
-        "gain_pct": 45.8,
-        "vs_vwap_pct": 6.8,
-        "from_high_pct": -13.7,
+        "gain_pct": 45.2,
+        "vs_vwap_pct": 6.3,
+        "from_high_pct": -14.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +26.7% · KW:N"
@@ -3236,36 +3248,24 @@
       {
         "symbol": "FLL",
         "stage": "WATCH",
-        "price": 0.328,
+        "price": 0.3351,
         "vwap": 0.3179,
-        "gain_pct": 34.9,
-        "vs_vwap_pct": 3.2,
-        "from_high_pct": -12.6,
+        "gain_pct": 37.8,
+        "vs_vwap_pct": 5.4,
+        "from_high_pct": -10.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.4x < 1.5x · 100일저 +1.3% · KW:ND"
       },
       {
-        "symbol": "DFLI",
-        "stage": "WATCH",
-        "price": 3.84,
-        "vwap": 3.8894,
-        "gain_pct": 163.0,
-        "vs_vwap_pct": -1.3,
-        "from_high_pct": -34.9,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.05M > $10.0M, 1.91M주×$5.26, 기준:Flo"
-      },
-      {
         "symbol": "SMX",
         "stage": "WATCH",
-        "price": 11.453,
-        "vwap": 11.3308,
-        "gain_pct": 38.5,
-        "vs_vwap_pct": 1.1,
-        "from_high_pct": -12.6,
-        "hold_15m_pct": 80,
+        "price": 11.2,
+        "vwap": 11.3307,
+        "gain_pct": 35.4,
+        "vs_vwap_pct": -1.2,
+        "from_high_pct": -14.5,
+        "hold_15m_pct": 67,
         "hold_30m_pct": 60,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:N"
       }
