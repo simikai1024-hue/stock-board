@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 01:43:16",
-  "updated_at_et": "2026-12-30 11:43:16",
-  "updated_epoch_ms": 1798648996113,
+  "updated_at_kst": "2026-12-31 01:43:56",
+  "updated_at_et": "2026-12-30 11:43:56",
+  "updated_epoch_ms": 1798649036413,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:43:15"
+    "updated_kst": "01:43:55"
   },
   "stats": {
-    "today_total": 19,
+    "today_total": 20,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 19,
+    "today_false": 20,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798649036109_FLL_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-30",
+      "weekday_kr": "수",
+      "time_et": "11:43:56",
+      "time_kst": "01:43:56",
+      "symbol": "FLL",
+      "company_name": "FLL",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($11.94M > $10.0M, 32.47M주×$0.37, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($11.94M > $10.0M, 32.47M주×$0.37, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FLL (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($11.94M > $10.0M, 32.47M주×$0.37, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798648551709_NWGL_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: JUNS (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +275.9% > +30% · 29/99위 · 전일거래 1.0x · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797949964883_FLD_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-22",
-      "weekday_kr": "화",
-      "time_et": "09:32:44",
-      "time_kst": "23:32:44",
-      "symbol": "FLD",
-      "company_name": "FLD",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13.67M주 · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13.67M주 · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FLD (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 846% ≥ 500% · 115,682,920주/13.67M주 · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:42:11",
+    "updated_at_kst": "01:43:35",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "DFLI",
         "stage": "HOT",
-        "price": 4.4304,
-        "vwap": 3.8327,
-        "gain_pct": 203.5,
-        "vs_vwap_pct": 15.6,
-        "from_high_pct": -24.9,
+        "price": 4.3309,
+        "vwap": 3.8341,
+        "gain_pct": 196.6,
+        "vs_vwap_pct": 13.0,
+        "from_high_pct": -26.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.05M > $10.0M, 1.91M주×$5.26, 기준:Flo"
@@ -3212,49 +3212,49 @@
       {
         "symbol": "CYCU",
         "stage": "HOT",
-        "price": 1.6797,
-        "vwap": 1.4425,
-        "gain_pct": 85.6,
-        "vs_vwap_pct": 16.4,
-        "from_high_pct": -14.7,
+        "price": 1.66,
+        "vwap": 1.4439,
+        "gain_pct": 83.4,
+        "vs_vwap_pct": 15.0,
+        "from_high_pct": -15.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +5.2% · KW:ND"
       },
       {
-        "symbol": "NWGL",
-        "stage": "HOT",
-        "price": 2.6699,
-        "vwap": 2.5227,
-        "gain_pct": 55.2,
-        "vs_vwap_pct": 5.8,
-        "from_high_pct": -6.7,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND"
-      },
-      {
         "symbol": "SMX",
         "stage": "WATCH",
-        "price": 11.65,
-        "vwap": 11.4743,
-        "gain_pct": 40.9,
-        "vs_vwap_pct": 1.5,
-        "from_high_pct": -11.1,
+        "price": 11.8388,
+        "vwap": 11.4814,
+        "gain_pct": 43.2,
+        "vs_vwap_pct": 3.1,
+        "from_high_pct": -9.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:N"
       },
       {
+        "symbol": "NWGL",
+        "stage": "WATCH",
+        "price": 2.46,
+        "vwap": 2.5335,
+        "gain_pct": 43.0,
+        "vs_vwap_pct": -2.9,
+        "from_high_pct": -14.0,
+        "hold_15m_pct": 87,
+        "hold_30m_pct": 93,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +6.8% · KW:ND"
+      },
+      {
         "symbol": "OLOX",
         "stage": "WATCH",
-        "price": 0.1742,
-        "vwap": 0.1769,
-        "gain_pct": 34.5,
-        "vs_vwap_pct": -1.5,
-        "from_high_pct": -20.4,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 90,
+        "price": 0.1751,
+        "vwap": 0.1768,
+        "gain_pct": 35.2,
+        "vs_vwap_pct": -1.0,
+        "from_high_pct": -20.0,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +26.7% · KW:N"
       }
     ]
