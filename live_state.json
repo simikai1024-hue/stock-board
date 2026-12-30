@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30 22:24:56",
+  "updated_at": "2026-12-31 00:01:10",
   "isi_board": {
-    "updated_at": "2026-12-30 22:24:56",
+    "updated_at": "2026-12-31 00:01:10",
     "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "22:24:56 (☁️깃허브 자동)",
+    "theme_updated_at": "00:01:10 (☁️깃허브 자동)",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -1367,7 +1367,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-30",
-      "updated_at": "22:24:56 (☁️깃허브 자동)",
+      "updated_at": "00:01:10 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1475,43 +1475,43 @@
         "kospi_inst_eok": -9307,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1333.5,
-        "usdkrw_chg": 0.5,
-        "nasdaq_pct": -0.62,
-        "sox_pct": -1.94,
-        "macro_dir": "DN",
-        "macro_label": "수급·매크로 하방 압력",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "usdkrw": 1334.0,
+        "usdkrw_chg": 1.0,
+        "nasdaq_pct": 0.15,
+        "sox_pct": 0.2,
+        "macro_dir": "NEUTRAL",
+        "macro_label": "수급·매크로 중립",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "코스피 22.9% 올라 'G20 1위'…고점 대비론 43% 급락 '체감은 폭락장'",
+            "press": "파이낸셜뉴스",
+            "time": "23:18",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/014/0005626963"
+          },
+          {
+            "title": "‘9천피’ 짧은 환희, 유례없는 널뛰기…천당과 지옥 오간 한해",
+            "press": "헤럴드경제",
+            "time": "22:40",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/016/0002743654"
+          },
           {
             "title": "'9,114→5,177' 천국과 지옥 오간 코스피…개미들 울고 웃었다",
             "press": "한국경제TV",
             "time": "22:07",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/215/0001278061"
-          },
-          {
-            "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-            "press": "한국경제",
-            "time": "22:01",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/015/0005371670"
-          },
-          {
-            "title": "개미들 “오늘만 같아라” 30% 훅 빠지더니 ‘불기둥’…증권가도 다시 찍은 ‘이 주식’",
-            "press": "서울경제",
-            "time": "21:44",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/011/0004698210"
           }
         ]
       },
       "synthesis": {
-        "grade": "CONFLICT",
-        "badge": "🟡 차트·수급 엇갈림 (가짜 움직임 주의)",
-        "agree_count": 2,
-        "conflict_macro": true,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간",
+        "agree_count": 1,
+        "conflict_macro": false,
         "lead_etf": {
           "code": "229200",
           "name": "KODEX 코스닥150",
@@ -1532,7 +1532,7 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.23
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.62%)·반도체(-1.94%) 및 원/달러 1,333.5원 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(+0.15%)·반도체(+0.20%) 및 원/달러 1,334.0원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.23배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
