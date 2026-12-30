@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 02:53:03",
-  "updated_at_et": "2026-12-30 12:53:03",
-  "updated_epoch_ms": 1798653183441,
+  "updated_at_kst": "2026-12-31 02:54:01",
+  "updated_at_et": "2026-12-30 12:54:01",
+  "updated_epoch_ms": 1798653241527,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:53:02"
+    "updated_kst": "02:54:01"
   },
   "stats": {
-    "today_total": 21,
+    "today_total": 22,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 21,
+    "today_false": 22,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798653184349_INTZ_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-30",
+      "weekday_kr": "수",
+      "time_et": "12:53:04",
+      "time_kst": "02:53:04",
+      "symbol": "INTZ",
+      "company_name": "INTZ",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +5.8% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +5.8% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: INTZ (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +5.8% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798649206719_FLL_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA)",
       "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CPHI (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +2.2% · KW:NA)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797951023813_FRGT_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-22",
-      "weekday_kr": "화",
-      "time_et": "09:50:23",
-      "time_kst": "23:50:23",
-      "symbol": "FRGT",
-      "company_name": "FRGT",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +3.0% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +3.0% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FRGT (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.5x < 1.5x · 100일저 +3.0% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
