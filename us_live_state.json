@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 00:33:52",
-  "updated_at_et": "2026-12-30 10:33:52",
-  "updated_epoch_ms": 1798644832524,
+  "updated_at_kst": "2026-12-31 00:34:56",
+  "updated_at_et": "2026-12-30 10:34:56",
+  "updated_epoch_ms": 1798644896172,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:33:52"
+    "updated_kst": "00:34:54"
   },
   "stats": {
     "today_total": 16,
@@ -3194,20 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:32:29",
-    "candidates_scanned": 13,
+    "updated_at_kst": "00:34:16",
+    "candidates_scanned": 14,
     "items": [
       {
         "symbol": "DFLI",
         "stage": "HOT",
-        "price": 4.2001,
-        "vwap": 3.54,
-        "gain_pct": 187.7,
-        "vs_vwap_pct": 18.6,
-        "from_high_pct": -3.0,
+        "price": 4.23,
+        "vwap": 3.5561,
+        "gain_pct": 189.7,
+        "vs_vwap_pct": 19.0,
+        "from_high_pct": -5.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +7.4% · KW:ND"
+      },
+      {
+        "symbol": "OLOX",
+        "stage": "WATCH",
+        "price": 0.1799,
+        "vwap": 0.16,
+        "gain_pct": 38.9,
+        "vs_vwap_pct": 12.4,
+        "from_high_pct": -4.4,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +26.7% · KW:N"
       }
     ]
   }
