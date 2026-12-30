@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-30 17:59:44",
-  "updated_at_et": "2026-12-30 03:59:44",
-  "updated_epoch_ms": 1798621184665,
+  "updated_at_kst": "2026-12-30 18:00:26",
+  "updated_at_et": "2026-12-30 04:00:26",
+  "updated_epoch_ms": 1798621226551,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "장외대기",
+    "session_label": "프리장실전",
     "watchlist_count": 0,
     "orderable_usd": 346.64,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "17:59:38"
+    "updated_kst": "18:00:20"
   },
   "stats": {
-    "today_total": 0,
+    "today_total": 1,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 0,
+    "today_false": 1,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798621226236_GMEX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-30",
+      "weekday_kr": "수",
+      "time_et": "04:00:26",
+      "time_kst": "18:00:26",
+      "symbol": "GMEX",
+      "company_name": "GMEX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +68.5% ≥ +30% · 현재 $0.510 <= 시가 $0.699 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +68.5% ≥ +30% · 현재 $0.510 <= 시가 $0.699 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GMEX (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +68.5% ≥ +30% · 현재 $0.510 <= 시가 $0.699 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798573125329_NCT_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
       "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: ANTZ (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: TRADR 2X SHORT ANTHROPIC DAILY ETF)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797864456675_EUDA_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-21",
-      "weekday_kr": "월",
-      "time_et": "09:47:36",
-      "time_kst": "23:47:36",
-      "symbol": "EUDA",
-      "company_name": "EUDA",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EUDA (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($10.35M > $10.0M, 1.76M주×$5.88, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
