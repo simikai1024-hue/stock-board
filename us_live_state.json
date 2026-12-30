@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-30",
-  "updated_at_kst": "2026-12-31 01:18:40",
-  "updated_at_et": "2026-12-30 11:18:40",
-  "updated_epoch_ms": 1798647520529,
+  "updated_at_kst": "2026-12-31 01:19:39",
+  "updated_at_et": "2026-12-30 11:19:39",
+  "updated_epoch_ms": 1798647579707,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:18:40"
+    "updated_kst": "01:19:39"
   },
   "stats": {
-    "today_total": 17,
+    "today_total": 18,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 17,
+    "today_false": 18,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798647578447_SMX_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-30",
+      "weekday_kr": "수",
+      "time_et": "11:19:38",
+      "time_kst": "01:19:38",
+      "symbol": "SMX",
+      "company_name": "SMX",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: SMX (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +11.2% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798645211832_DFLI_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: PMAX (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +85.5% ≥ +30% · 현재 $1.980 <= 시가 $2.040 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797948217780_HAIN_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-22",
-      "weekday_kr": "화",
-      "time_et": "09:03:37",
-      "time_kst": "23:03:37",
-      "symbol": "HAIN",
-      "company_name": "HAIN",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HAIN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.3x < 1.5x · 100일저 +6.7% · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:17:38",
+    "updated_at_kst": "01:19:22",
     "candidates_scanned": 14,
     "items": [
       {
         "symbol": "DFLI",
         "stage": "HOT",
-        "price": 4.4999,
-        "vwap": 3.8068,
-        "gain_pct": 208.2,
-        "vs_vwap_pct": 18.2,
-        "from_high_pct": -23.7,
+        "price": 4.62,
+        "vwap": 3.8097,
+        "gain_pct": 216.4,
+        "vs_vwap_pct": 21.3,
+        "from_high_pct": -21.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.05M > $10.0M, 1.91M주×$5.26, 기준:Flo"
@@ -3212,23 +3212,23 @@
       {
         "symbol": "CYCU",
         "stage": "HOT",
-        "price": 1.64,
-        "vwap": 1.314,
-        "gain_pct": 81.2,
-        "vs_vwap_pct": 24.8,
-        "from_high_pct": -13.2,
+        "price": 1.595,
+        "vwap": 1.3204,
+        "gain_pct": 76.2,
+        "vs_vwap_pct": 20.8,
+        "from_high_pct": -15.6,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +5.2% · KW:ND"
       },
       {
         "symbol": "OLOX",
-        "stage": "WATCH",
-        "price": 0.1908,
-        "vwap": 0.1762,
-        "gain_pct": 47.3,
-        "vs_vwap_pct": 8.3,
-        "from_high_pct": -12.8,
+        "stage": "HOT",
+        "price": 0.1945,
+        "vwap": 0.1764,
+        "gain_pct": 50.2,
+        "vs_vwap_pct": 10.2,
+        "from_high_pct": -11.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +26.7% · KW:N"
