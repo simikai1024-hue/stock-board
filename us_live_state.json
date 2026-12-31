@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 21:03:32",
-  "updated_at_et": "2026-12-31 07:03:32",
-  "updated_epoch_ms": 1798718612429,
+  "updated_at_kst": "2026-12-31 21:03:38",
+  "updated_at_et": "2026-12-31 07:03:38",
+  "updated_epoch_ms": 1798718618375,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "21:03:31"
   },
   "stats": {
-    "today_total": 5,
+    "today_total": 6,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 5,
+    "today_false": 6,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798718618061_VIVK_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "07:03:38",
+      "time_kst": "21:03:38",
+      "symbol": "VIVK",
+      "company_name": "VIVK",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0.67M주 · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0.67M주 · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: VIVK (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0.67M주 · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798718560170_VIVK_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: AMOD (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +61.0% > +30% · 9/99위 · 전일거래 0.7x · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798016821553_RETO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "04:07:01",
-      "time_kst": "18:07:01",
-      "symbol": "RETO",
-      "company_name": "RETO",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: RETO (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.4x < 1.5x · 100일저 +0.0% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
