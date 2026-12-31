@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 15:32:15",
+  "updated_at": "2026-12-31 21:51:08",
   "isi_board": {
-    "updated_at": "2026-12-31 15:32:15",
-    "updater_source": "CLOUD_GCP",
+    "updated_at": "2026-12-31 21:51:08",
+    "updater_source": "GITHUB_CLOUD",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "15:32:15",
+    "theme_updated_at": "21:51:08 (☁️깃허브 자동)",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -1287,7 +1287,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "15:32:05",
+      "updated_at": "21:51:08 (☁️깃허브 자동)",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1316,20 +1316,16 @@
           "cur_price": 1253,
           "open_price": 1252,
           "prev_close": 1230,
-          "high_price": 1264,
-          "low_price": 1250,
           "vwap": 1256,
+          "money_eok": 4411,
           "vwap_gap_pct": -0.24,
           "chg_prev_pct": 1.87,
-          "money_eok": 4411,
-          "inav": 1255.97,
-          "inav_gap_pct": -0.24,
           "above_vwap": false,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 67.2,
           "pair_money_share_pct": 26.7,
-          "flow_surge_mult": 0.63
+          "flow_surge_mult": 0.59
         },
         "other": {
           "code": "069500",
@@ -1340,20 +1336,16 @@
           "cur_price": 79720,
           "open_price": 79695,
           "prev_close": 81115,
-          "high_price": 79885,
-          "low_price": 78990,
           "vwap": 79376,
+          "money_eok": 12118,
           "vwap_gap_pct": 0.43,
           "chg_prev_pct": -1.72,
-          "money_eok": 12118,
-          "inav": 79766.2,
-          "inav_gap_pct": -0.06,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 15.4,
           "day_above_pct": 39.5,
           "pair_money_share_pct": 73.3,
-          "flow_surge_mult": 1.27
+          "flow_surge_mult": 1.33
         }
       },
       "kosdaq_pair": {
@@ -1366,20 +1358,16 @@
           "cur_price": 12595,
           "open_price": 12200,
           "prev_close": 12270,
-          "high_price": 12595,
-          "low_price": 12135,
           "vwap": 12416,
+          "money_eok": 7206,
           "vwap_gap_pct": 1.44,
           "chg_prev_pct": 2.65,
-          "money_eok": 7206,
-          "inav": 12570.66,
-          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 96.0,
           "pair_money_share_pct": 85.9,
-          "flow_surge_mult": 1.14
+          "flow_surge_mult": 1.23
         },
         "other": {
           "code": "251340",
@@ -1390,67 +1378,59 @@
           "cur_price": 2425,
           "open_price": 2500,
           "prev_close": 2490,
-          "high_price": 2520,
-          "low_price": 2425,
           "vwap": 2470,
+          "money_eok": 1180,
           "vwap_gap_pct": -1.82,
           "chg_prev_pct": -2.61,
-          "money_eok": 1180,
-          "inav": 2432.32,
-          "inav_gap_pct": -0.3,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 7.7,
           "day_above_pct": 2.9,
           "pair_money_share_pct": 14.1,
-          "flow_surge_mult": 0.57
+          "flow_surge_mult": 0.47
         }
       },
       "macro_news": {
-        "bizdate": "20261230",
         "kospi_foreign_eok": -2408,
         "kospi_inst_eok": -9307,
-        "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1328.7,
-        "usdkrw_chg": -7.8,
-        "usdkrw_pct": -0.58,
+        "usdkrw": 1329.9,
+        "usdkrw_chg": -6.6,
         "nasdaq_pct": -0.83,
         "sox_pct": -1.49,
-        "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
           {
-            "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
-            "press": "이데일리",
-            "time": "14:44",
+            "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
+            "press": "헤럴드경제",
+            "time": "19:40",
             "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/018/0006433375"
+            "url": "https://n.news.naver.com/mnews/article/016/0002744084"
           },
           {
-            "title": "코인 시총 상위 10종 1조1000억달러 증발…감소분 87%가 4분기 [크립토브리핑]",
+            "title": "비트코인, 올해 마지막 날 5% 상승…5만달러선 탈환 [크립토360]",
+            "press": "헤럴드경제",
+            "time": "18:50",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/016/0002744079"
+          },
+          {
+            "title": "코인 혹한기… 반등 열쇠는 '금리·기관·반감기'",
             "press": "파이낸셜뉴스",
-            "time": "14:41",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/014/0005627263"
-          },
-          {
-            "title": "주식은 21% 뛰고 엔화·국채는 뚝…2027년 일본 경제의 두 얼굴",
-            "press": "이데일리",
-            "time": "14:12",
+            "time": "17:32",
             "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/018/0006433351"
+            "url": "https://n.news.naver.com/mnews/article/014/0005627391"
           }
         ]
       },
       "synthesis": {
-        "grade": "GOOD",
-        "badge": "🔵 수급·VWAP 동조 · 코스닥 상승 우위",
-        "agree_count": 2,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간",
+        "agree_count": 1,
         "conflict_macro": false,
         "lead_etf": {
           "code": "229200",
@@ -1461,23 +1441,19 @@
           "cur_price": 12595,
           "open_price": 12200,
           "prev_close": 12270,
-          "high_price": 12595,
-          "low_price": 12135,
           "vwap": 12416,
+          "money_eok": 7206,
           "vwap_gap_pct": 1.44,
           "chg_prev_pct": 2.65,
-          "money_eok": 7206,
-          "inav": 12570.66,
-          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 96.0,
           "pair_money_share_pct": 85.9,
-          "flow_surge_mult": 1.14
+          "flow_surge_mult": 1.23
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,328.7원(-7.8원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 수급·시황·차트 방향이 일치합니다."
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,329.9원 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.23배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록 중입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
