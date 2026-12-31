@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 01:02:41",
-  "updated_at_et": "2026-12-31 11:02:41",
-  "updated_epoch_ms": 1798732961098,
+  "updated_at_kst": "2027-01-01 01:03:35",
+  "updated_at_et": "2026-12-31 11:03:35",
+  "updated_epoch_ms": 1798733015569,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:02:39"
+    "updated_kst": "01:03:35"
   },
   "stats": {
     "today_total": 25,
@@ -3194,7 +3194,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:01:15",
+    "updated_at_kst": "01:03:00",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3212,23 +3212,35 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.545,
-        "vwap": 1.055,
-        "gain_pct": 152.5,
-        "vs_vwap_pct": 46.4,
-        "from_high_pct": -9.1,
+        "price": 1.43,
+        "vwap": 1.0574,
+        "gain_pct": 133.7,
+        "vs_vwap_pct": 35.2,
+        "from_high_pct": -15.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
       },
       {
-        "symbol": "OXBR",
+        "symbol": "CPOP",
         "stage": "HOT",
-        "price": 0.8668,
-        "vwap": 0.7279,
-        "gain_pct": 61.4,
-        "vs_vwap_pct": 19.1,
-        "from_high_pct": -3.7,
+        "price": 3.545,
+        "vwap": 2.8077,
+        "gain_pct": 106.1,
+        "vs_vwap_pct": 26.3,
+        "from_high_pct": -9.1,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 3/20위 · 3.2x · 100일저 +0.0% · "
+      },
+      {
+        "symbol": "OXBR",
+        "stage": "WATCH",
+        "price": 0.7907,
+        "vwap": 0.7303,
+        "gain_pct": 47.2,
+        "vs_vwap_pct": 8.3,
+        "from_high_pct": -12.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +40.2% > +30% · 12/99위 · 전"
@@ -3236,26 +3248,14 @@
       {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.2847,
-        "vwap": 0.273,
-        "gain_pct": 33.3,
-        "vs_vwap_pct": 4.3,
-        "from_high_pct": -9.5,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 97,
-        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +8.8% · KW:ND"
-      },
-      {
-        "symbol": "YMT",
-        "stage": "WATCH",
-        "price": 0.9539,
-        "vwap": 0.8372,
-        "gain_pct": 30.7,
-        "vs_vwap_pct": 13.9,
-        "from_high_pct": -16.3,
+        "price": 0.2905,
+        "vwap": 0.2731,
+        "gain_pct": 36.1,
+        "vs_vwap_pct": 6.4,
+        "from_high_pct": -7.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.46M > $10.0M, 29.60M주×$0.86, 기준:Sh"
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +8.8% · KW:ND"
       }
     ]
   }
