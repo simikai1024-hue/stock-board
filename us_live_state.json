@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 18:00:46",
-  "updated_at_et": "2026-12-31 04:00:46",
-  "updated_epoch_ms": 1798707646884,
+  "updated_at_kst": "2026-12-31 18:01:48",
+  "updated_at_et": "2026-12-31 04:01:48",
+  "updated_epoch_ms": 1798707708193,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:00:39"
+    "updated_kst": "18:01:47"
   },
   "stats": {
-    "today_total": 1,
+    "today_total": 2,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 1,
+    "today_false": 2,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798707646880_YMT_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "04:00:46",
+      "time_kst": "18:00:46",
+      "symbol": "YMT",
+      "company_name": "YMT",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.46M > $10.0M, 29.60M주×$0.86, 기준:SharesOut)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($25.46M > $10.0M, 29.60M주×$0.86, 기준:SharesOut)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: YMT (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($25.46M > $10.0M, 29.60M주×$0.86, 기준:SharesOut)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798707646547_ORKT_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($32.67M > $10.0M, 4.27M주×$7.65, 기준:Float)",
       "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($32.67M > $10.0M, 4.27M주×$7.65, 기준:Float)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: EZGO (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($32.67M > $10.0M, 4.27M주×$7.65, 기준:Float)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1797953907984_MPG_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-22",
-      "weekday_kr": "화",
-      "time_et": "10:38:27",
-      "time_kst": "00:38:27",
-      "symbol": "MPG",
-      "company_name": "MPG",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MP DAILY ETF)",
-      "catalyst_hint": "⛔ 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MP DAILY ETF)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: MPG (NASDAQ)\n- 탈락 사유: ETF·ETP·레버리지 상품 차단(일반 주식만 매수: LEVERAGE SHARES 2X LONG MP DAILY ETF)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
