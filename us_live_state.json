@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 23:55:05",
-  "updated_at_et": "2026-12-31 09:55:05",
-  "updated_epoch_ms": 1798728905504,
+  "updated_at_kst": "2026-12-31 23:56:08",
+  "updated_at_et": "2026-12-31 09:56:08",
+  "updated_epoch_ms": 1798728968850,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:55:04"
+    "updated_kst": "23:56:08"
   },
   "stats": {
     "today_total": 20,
@@ -3194,44 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:54:01",
+    "updated_at_kst": "23:55:48",
     "candidates_scanned": 13,
     "items": [
       {
         "symbol": "APVO",
         "stage": "HOT",
-        "price": 4.2753,
-        "vwap": 3.5147,
-        "gain_pct": 206.5,
-        "vs_vwap_pct": 21.6,
-        "from_high_pct": -2.8,
+        "price": 3.7181,
+        "vwap": 3.5776,
+        "gain_pct": 166.5,
+        "vs_vwap_pct": 3.9,
+        "from_high_pct": -15.5,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 229,894 <= 전전일 394,888 · 100일저 +"
       },
       {
         "symbol": "NAMI",
-        "stage": "HOT",
-        "price": 0.8183,
-        "vwap": 0.8008,
-        "gain_pct": 82.3,
-        "vs_vwap_pct": 2.2,
-        "from_high_pct": -13.8,
-        "hold_15m_pct": 80,
-        "hold_30m_pct": 83,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가"
-      },
-      {
-        "symbol": "VIVK",
         "stage": "WATCH",
-        "price": 0.9907,
-        "vwap": 1.0173,
-        "gain_pct": 77.2,
-        "vs_vwap_pct": -2.6,
-        "from_high_pct": -22.0,
+        "price": 0.8106,
+        "vwap": 0.8009,
+        "gain_pct": 80.6,
+        "vs_vwap_pct": 1.2,
+        "from_high_pct": -14.6,
         "hold_15m_pct": 73,
-        "hold_30m_pct": 83,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
+        "hold_30m_pct": 80,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가"
       },
       {
         "symbol": "WNW",
@@ -3244,6 +3232,18 @@
         "hold_15m_pct": 67,
         "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +76.0% ≥ +30% · 현재 $1.025 <= 시가"
+      },
+      {
+        "symbol": "VIVK",
+        "stage": "WATCH",
+        "price": 1.0602,
+        "vwap": 1.0172,
+        "gain_pct": 89.7,
+        "vs_vwap_pct": 4.2,
+        "from_high_pct": -16.5,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 80,
+        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
       }
     ]
   }
