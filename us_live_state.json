@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 00:43:31",
-  "updated_at_et": "2026-12-31 10:43:31",
-  "updated_epoch_ms": 1798731811828,
+  "updated_at_kst": "2027-01-01 00:43:45",
+  "updated_at_et": "2026-12-31 10:43:45",
+  "updated_epoch_ms": 1798731825142,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "00:43:31"
   },
   "stats": {
-    "today_total": 23,
+    "today_total": 24,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 23,
+    "today_false": 24,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798731823921_OXBR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "10:43:43",
+      "time_kst": "00:43:43",
+      "symbol": "OXBR",
+      "company_name": "OXBR",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +40.2% > +30% · 12/99위 · 전일거래 8.7x · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +40.2% > +30% · 12/99위 · 전일거래 8.7x · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: OXBR (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +40.2% > +30% · 12/99위 · 전일거래 8.7x · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798731699259_COPR_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일거래 1.4x · KW:ND)",
       "catalyst_hint": "⛔ 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일거래 1.4x · KW:ND)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NCPL (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +30.7% > +30% · 6/99위 · 전일거래 1.4x · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798042962424_GRSD_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "11:22:42",
-      "time_kst": "01:22:42",
-      "symbol": "GRSD",
-      "company_name": "GRSD",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
-      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: GRSD (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($16.29M > $10.0M, 19.57M주×$0.83, 기준:Float)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
