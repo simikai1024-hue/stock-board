@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 00:37:03",
-  "updated_at_et": "2026-12-31 10:37:03",
-  "updated_epoch_ms": 1798731423210,
+  "updated_at_kst": "2027-01-01 00:38:00",
+  "updated_at_et": "2026-12-31 10:38:00",
+  "updated_epoch_ms": 1798731480983,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:37:02"
+    "updated_kst": "00:38:00"
   },
   "stats": {
     "today_total": 22,
@@ -3194,16 +3194,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:35:24",
+    "updated_at_kst": "00:37:03",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "WNW",
         "stage": "HOT",
-        "price": 2.9,
-        "vwap": 1.2991,
-        "gain_pct": 376.9,
-        "vs_vwap_pct": 123.2,
+        "price": 3.1,
+        "vwap": 1.3689,
+        "gain_pct": 409.8,
+        "vs_vwap_pct": 126.5,
         "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 83,
@@ -3212,26 +3212,14 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.19,
-        "vwap": 0.8546,
-        "gain_pct": 94.4,
-        "vs_vwap_pct": 39.2,
-        "from_high_pct": 0.0,
+        "price": 1.1719,
+        "vwap": 0.9407,
+        "gain_pct": 91.5,
+        "vs_vwap_pct": 24.6,
+        "from_high_pct": -3.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가"
-      },
-      {
-        "symbol": "INAB",
-        "stage": "WATCH",
-        "price": 0.2209,
-        "vwap": 0.2059,
-        "gain_pct": 30.0,
-        "vs_vwap_pct": 7.3,
-        "from_high_pct": -13.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 5/20위 · 2.3x · 100일저 +0.0% · "
       }
     ]
   }
