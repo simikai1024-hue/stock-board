@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 09:08:41",
+  "updated_at": "2026-12-31 09:15:38",
   "isi_board": {
-    "updated_at": "2026-12-31 09:08:41",
+    "updated_at": "2026-12-31 09:15:38",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "09:08:40",
+    "theme_updated_at": "09:15:37",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "09:08:41"
+      "checked_at": "09:15:38"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-31 09:08:41",
+      "updated_at": "2026-12-31 09:15:38",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1226,7 +1226,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "09:08:30",
+      "updated_at": "09:15:05",
       "signal_status": "WAITING",
       "active_signal": null,
       "today_closed": null,
@@ -1337,9 +1337,9 @@
         "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1332.8,
-        "usdkrw_chg": -3.7,
-        "usdkrw_pct": -0.28,
+        "usdkrw": 1332.5,
+        "usdkrw_chg": -4.0,
+        "usdkrw_pct": -0.3,
         "nasdaq_pct": -0.83,
         "sox_pct": -1.49,
         "macro_score": -1,
@@ -1348,6 +1348,13 @@
         "news_dir": "UP",
         "news_label": "호재·반등 재료 우위",
         "headlines": [
+          {
+            "title": "비트코인 5만 달러 눈앞…긴축 부담[코인뉴스]",
+            "press": "데일리안",
+            "time": "09:03",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/119/0003172671"
+          },
           {
             "title": "\"연초 코스피 반등, '여기' 달렸다\"...증권가 지목한 시험대",
             "press": "한국경제TV",
@@ -1361,13 +1368,6 @@
             "time": "08:47",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/003/0014416443"
-          },
-          {
-            "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-            "press": "매일경제",
-            "time": "08:15",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/009/0005785095"
           }
         ]
       },
@@ -1400,7 +1400,7 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,332.8원(-3.7원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,332.5원(-4.0원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1858,7 +1858,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-31 09:08:42",
+    "updated_at": "2026-12-31 09:15:38",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2822,7 +2822,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-31 09:08:42",
+    "updated_at": "2026-12-31 09:15:38",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2840,7 +2840,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-31 09:08:42",
+    "updated_at": "2026-12-31 09:15:38",
     "deprecated": true,
     "stats": {},
     "days": []
