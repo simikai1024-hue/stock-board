@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 04:01:23",
-  "updated_at_et": "2026-12-31 14:01:23",
-  "updated_epoch_ms": 1798743683573,
+  "updated_at_kst": "2027-01-01 04:02:26",
+  "updated_at_et": "2026-12-31 14:02:26",
+  "updated_epoch_ms": 1798743746410,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "04:01:23"
+    "updated_kst": "04:02:25"
   },
   "stats": {
     "today_total": 27,
@@ -3194,7 +3194,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "03:59:39",
+    "updated_at_kst": "04:01:24",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3212,14 +3212,26 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.49,
-        "vwap": 1.2003,
-        "gain_pct": 143.5,
-        "vs_vwap_pct": 24.1,
-        "from_high_pct": -15.3,
+        "price": 1.48,
+        "vwap": 1.2016,
+        "gain_pct": 141.8,
+        "vs_vwap_pct": 23.2,
+        "from_high_pct": -15.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
+      },
+      {
+        "symbol": "CDTG",
+        "stage": "WATCH",
+        "price": 1.0288,
+        "vwap": 0.9723,
+        "gain_pct": 56.7,
+        "vs_vwap_pct": 5.8,
+        "from_high_pct": -5.6,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 70,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 1.0x < 1.5x · 100일저 +0.0% · KW:ND"
       }
     ]
   }
