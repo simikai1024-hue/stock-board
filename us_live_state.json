@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 23:08:33",
-  "updated_at_et": "2026-12-31 09:08:33",
-  "updated_epoch_ms": 1798726113815,
+  "updated_at_kst": "2026-12-31 23:08:40",
+  "updated_at_et": "2026-12-31 09:08:40",
+  "updated_epoch_ms": 1798726120360,
   "analyzing": {
     "active": false
   },
@@ -22,10 +22,10 @@
     "updated_kst": "23:08:33"
   },
   "stats": {
-    "today_total": 14,
+    "today_total": 15,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 14,
+    "today_false": 15,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798726119129_WNW_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "09:08:39",
+      "time_kst": "23:08:39",
+      "symbol": "WNW",
+      "company_name": "WNW",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.11M > $10.0M, 26.06M주×$0.81, 기준:Float)",
+      "catalyst_hint": "⛔ 탈락 사유: 유통주식총액 초과($21.11M > $10.0M, 26.06M주×$0.81, 기준:Float)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: WNW (NASDAQ)\n- 탈락 사유: 유통주식총액 초과($21.11M > $10.0M, 26.06M주×$0.81, 기준:Float)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798725200311_DFLI_FALSE",
       "track": "TRACK3",
@@ -2532,27 +2553,6 @@
       "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
       "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HIHO (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798036216066_DDC_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "09:30:16",
-      "time_kst": "23:30:16",
-      "symbol": "DDC",
-      "company_name": "DDC",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +63.9% ≥ +30% · 현재 $1.065 <= 시가 $1.070 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +63.9% ≥ +30% · 현재 $1.065 <= 시가 $1.070 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: DDC (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +63.9% ≥ +30% · 현재 $1.065 <= 시가 $1.070 음봉)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
