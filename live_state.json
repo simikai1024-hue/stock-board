@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01 08:39:39",
+  "updated_at": "2027-01-01 08:45:24",
   "isi_board": {
-    "updated_at": "2027-01-01 08:39:39",
+    "updated_at": "2027-01-01 08:45:24",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "08:39:38",
+    "theme_updated_at": "08:45:22",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "08:39:39"
+      "checked_at": "08:45:24"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2027-01-01 08:39:39",
+      "updated_at": "2027-01-01 08:45:24",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1226,7 +1226,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "08:39:35",
+      "updated_at": "08:45:03",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1360,9 +1360,16 @@
         "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "DN",
-        "news_label": "경계·하방 재료 우위",
+        "news_dir": "NEUTRAL",
+        "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "'이 주식, 지금 들어갈까'...트럼프 돌발 관세에 '폭등'",
+            "press": "한국경제TV",
+            "time": "08:33",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/215/0001278156"
+          },
           {
             "title": "펀드는 옛말, ETF가 대세…개미가 바꾼 투자 방정식",
             "press": "데일리안",
@@ -1376,13 +1383,6 @@
             "time": "08:02",
             "tone": "DN",
             "url": "https://n.news.naver.com/mnews/article/366/0001215224"
-          },
-          {
-            "title": "“내 주식은 2부 리그?” 코스닥 승강제에 낙인 우려도",
-            "press": "이코노미스트",
-            "time": "08:01",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/243/0000107805"
           }
         ]
       },
@@ -1415,7 +1415,7 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.96%)·반도체(-1.60%) 및 원/달러 1,333.0원(-3.5원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.96%)·반도체(-1.60%) 및 원/달러 1,333.0원(-3.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1889,7 +1889,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2027-01-01 08:39:39",
+    "updated_at": "2027-01-01 08:45:24",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2853,7 +2853,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2027-01-01 08:39:39",
+    "updated_at": "2027-01-01 08:45:24",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2871,7 +2871,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2027-01-01 08:39:39",
+    "updated_at": "2027-01-01 08:45:24",
     "deprecated": true,
     "stats": {},
     "days": []
