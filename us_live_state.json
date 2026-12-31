@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 00:41:40",
-  "updated_at_et": "2026-12-31 10:41:40",
-  "updated_epoch_ms": 1798731700502,
+  "updated_at_kst": "2027-01-01 00:42:30",
+  "updated_at_et": "2026-12-31 10:42:30",
+  "updated_epoch_ms": 1798731750128,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:41:24"
+    "updated_kst": "00:42:29"
   },
   "stats": {
     "today_total": 23,
@@ -3194,16 +3194,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:40:21",
+    "updated_at_kst": "00:42:09",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "WNW",
         "stage": "HOT",
-        "price": 3.1,
-        "vwap": 1.3689,
-        "gain_pct": 409.8,
-        "vs_vwap_pct": 126.5,
+        "price": 3.1661,
+        "vwap": 1.3691,
+        "gain_pct": 420.7,
+        "vs_vwap_pct": 131.3,
         "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 83,
@@ -3212,14 +3212,26 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.185,
-        "vwap": 0.9481,
-        "gain_pct": 93.6,
-        "vs_vwap_pct": 25.0,
-        "from_high_pct": -3.7,
+        "price": 1.165,
+        "vwap": 0.9523,
+        "gain_pct": 90.4,
+        "vs_vwap_pct": 22.3,
+        "from_high_pct": -5.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가"
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
+      },
+      {
+        "symbol": "IMCC",
+        "stage": "WATCH",
+        "price": 0.2844,
+        "vwap": 0.272,
+        "gain_pct": 33.2,
+        "vs_vwap_pct": 4.5,
+        "from_high_pct": -9.6,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +8.8% · KW:ND"
       }
     ]
   }
