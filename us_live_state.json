@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 01:35:15",
-  "updated_at_et": "2026-12-31 11:35:15",
-  "updated_epoch_ms": 1798734915667,
+  "updated_at_kst": "2027-01-01 01:35:52",
+  "updated_at_et": "2026-12-31 11:35:52",
+  "updated_epoch_ms": 1798734952074,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "01:35:15"
+    "updated_kst": "01:35:36"
   },
   "stats": {
-    "today_total": 25,
+    "today_total": 26,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 25,
+    "today_false": 26,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798734951775_CYN_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "11:35:51",
+      "time_kst": "01:35:51",
+      "symbol": "CYN",
+      "company_name": "CYN",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +19.7% · KW:ND)",
+      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +19.7% · KW:ND)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CYN (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.9x < 1.5x · 100일저 +19.7% · KW:ND)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798732892744_CPOP_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: FBLG (NASDAQ)\n- 탈락 사유: 전일 과회전 잔반 차단(전일회전율 5117% ≥ 500% · 299,342,876주/5.85M주 · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798045566416_TOPP_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "12:06:06",
-      "time_kst": "02:06:06",
-      "symbol": "TOPP",
-      "company_name": "TOPP",
-      "exchange": "NY",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +16.9% · KW:NA)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +16.9% · KW:NA)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: TOPP (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +16.9% · KW:NA)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,7 +3194,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "01:33:54",
+    "updated_at_kst": "01:35:38",
     "candidates_scanned": 15,
     "items": [
       {
@@ -3212,11 +3212,11 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.3601,
-        "vwap": 1.1052,
-        "gain_pct": 122.2,
-        "vs_vwap_pct": 23.1,
-        "from_high_pct": -20.0,
+        "price": 1.3417,
+        "vwap": 1.1069,
+        "gain_pct": 119.2,
+        "vs_vwap_pct": 21.2,
+        "from_high_pct": -21.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
@@ -3224,11 +3224,11 @@
       {
         "symbol": "CPOP",
         "stage": "HOT",
-        "price": 3.62,
-        "vwap": 3.3831,
-        "gain_pct": 110.5,
-        "vs_vwap_pct": 7.0,
-        "from_high_pct": -13.6,
+        "price": 3.3993,
+        "vwap": 3.3879,
+        "gain_pct": 97.6,
+        "vs_vwap_pct": 0.3,
+        "from_high_pct": -18.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 90,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 3/20위 · 3.2x · 100일저 +0.0% · "
