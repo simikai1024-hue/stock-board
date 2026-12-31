@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 00:43:45",
-  "updated_at_et": "2026-12-31 10:43:45",
-  "updated_epoch_ms": 1798731825142,
+  "updated_at_kst": "2027-01-01 00:44:49",
+  "updated_at_et": "2026-12-31 10:44:49",
+  "updated_epoch_ms": 1798731889381,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:43:31"
+    "updated_kst": "00:44:48"
   },
   "stats": {
     "today_total": 24,
@@ -3194,16 +3194,16 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:42:09",
+    "updated_at_kst": "00:43:45",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "WNW",
         "stage": "HOT",
-        "price": 3.1661,
+        "price": 3.26,
         "vwap": 1.3691,
-        "gain_pct": 420.7,
-        "vs_vwap_pct": 131.3,
+        "gain_pct": 436.1,
+        "vs_vwap_pct": 138.1,
         "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 83,
@@ -3212,25 +3212,37 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.165,
-        "vwap": 0.9523,
-        "gain_pct": 90.4,
-        "vs_vwap_pct": 22.3,
-        "from_high_pct": -5.3,
+        "price": 1.29,
+        "vwap": 0.954,
+        "gain_pct": 110.8,
+        "vs_vwap_pct": 35.2,
+        "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
       },
       {
+        "symbol": "OXBR",
+        "stage": "WATCH",
+        "price": 0.7929,
+        "vwap": 0.6556,
+        "gain_pct": 47.7,
+        "vs_vwap_pct": 20.9,
+        "from_high_pct": 0.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +40.2% > +30% · 12/99위 · 전"
+      },
+      {
         "symbol": "IMCC",
         "stage": "WATCH",
-        "price": 0.2844,
-        "vwap": 0.272,
-        "gain_pct": 33.2,
-        "vs_vwap_pct": 4.5,
-        "from_high_pct": -9.6,
-        "hold_15m_pct": 67,
-        "hold_30m_pct": 33,
+        "price": 0.2811,
+        "vwap": 0.2721,
+        "gain_pct": 31.7,
+        "vs_vwap_pct": 3.3,
+        "from_high_pct": -10.7,
+        "hold_15m_pct": 73,
+        "hold_30m_pct": 37,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +8.8% · KW:ND"
       }
     ]
