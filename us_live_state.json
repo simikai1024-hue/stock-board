@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 00:19:04",
-  "updated_at_et": "2026-12-31 10:19:04",
-  "updated_epoch_ms": 1798730344785,
+  "updated_at_kst": "2027-01-01 00:20:08",
+  "updated_at_et": "2026-12-31 10:20:08",
+  "updated_epoch_ms": 1798730408033,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "00:19:03"
+    "updated_kst": "00:20:07"
   },
   "stats": {
     "today_total": 21,
@@ -3194,32 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "00:18:00",
+    "updated_at_kst": "00:19:48",
     "candidates_scanned": 14,
     "items": [
       {
-        "symbol": "VIVK",
-        "stage": "HOT",
-        "price": 1.065,
-        "vwap": 1.0263,
-        "gain_pct": 90.5,
-        "vs_vwap_pct": 3.8,
-        "from_high_pct": -16.1,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 83,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
-      },
-      {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 0.9921,
-        "vwap": 0.7637,
-        "gain_pct": 62.1,
-        "vs_vwap_pct": 29.9,
+        "price": 1.055,
+        "vwap": 0.7845,
+        "gain_pct": 72.4,
+        "vs_vwap_pct": 34.5,
         "from_high_pct": 0.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 77,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가"
+      },
+      {
+        "symbol": "VIVK",
+        "stage": "HOT",
+        "price": 1.0388,
+        "vwap": 1.0264,
+        "gain_pct": 85.8,
+        "vs_vwap_pct": 1.2,
+        "from_high_pct": -18.2,
+        "hold_15m_pct": 93,
+        "hold_30m_pct": 80,
+        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
       },
       {
         "symbol": "WNW",
@@ -3232,6 +3232,18 @@
         "hold_15m_pct": 87,
         "hold_30m_pct": 83,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +76.0% ≥ +30% · 현재 $1.025 <= 시가"
+      },
+      {
+        "symbol": "YMT",
+        "stage": "WATCH",
+        "price": 0.9622,
+        "vwap": 0.8084,
+        "gain_pct": 31.8,
+        "vs_vwap_pct": 19.0,
+        "from_high_pct": -15.6,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 90,
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($25.46M > $10.0M, 29.60M주×$0.86, 기준:Sh"
       }
     ]
   }
