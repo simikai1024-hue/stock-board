@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 22:34:09",
-  "updated_at_et": "2026-12-31 08:34:09",
-  "updated_epoch_ms": 1798724049631,
+  "updated_at_kst": "2026-12-31 22:34:33",
+  "updated_at_et": "2026-12-31 08:34:33",
+  "updated_epoch_ms": 1798724073901,
   "analyzing": {
     "active": false
   },
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "22:34:08"
+    "updated_kst": "22:34:31"
   },
   "stats": {
-    "today_total": 11,
+    "today_total": 12,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 11,
+    "today_false": 12,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798724072634_COPR_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "08:34:32",
+      "time_kst": "22:34:32",
+      "symbol": "COPR",
+      "company_name": "COPR",
+      "exchange": "NY",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가 $0.800 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가 $0.800 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: COPR (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +30.7% ≥ +30% · 현재 $0.780 <= 시가 $0.800 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798723873353_OMSW_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CJMB (NASDAQ)\n- 탈락 사유: 전일 매집거래량 미달(전일 0.6x < 1.5x · 100일저 +0.9% · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798031923527_CLRB_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "08:18:43",
-      "time_kst": "22:18:43",
-      "symbol": "CLRB",
-      "company_name": "CLRB",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 0.0,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 전일 거래량 감소 차단(전일 184,132 <= 전전일 443,311 · 100일저 +0.0% · KW:ND)",
-      "catalyst_hint": "⛔ 탈락 사유: 전일 거래량 감소 차단(전일 184,132 <= 전전일 443,311 · 100일저 +0.0% · KW:ND)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CLRB (NASDAQ)\n- 탈락 사유: 전일 거래량 감소 차단(전일 184,132 <= 전전일 443,311 · 100일저 +0.0% · KW:ND)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "22:32:48",
+    "updated_at_kst": "22:34:32",
     "candidates_scanned": 9,
     "items": [
       {
         "symbol": "OMSW",
         "stage": "HOT",
-        "price": 2.0497,
-        "vwap": 2.0497,
-        "gain_pct": 6092.4,
+        "price": 2.0,
+        "vwap": 2.0,
+        "gain_pct": 5942.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -8.5,
+        "from_high_pct": -10.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 728% ≥ 500% · 13,905,347주/1.9"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "DFLI",
         "stage": "HOT",
-        "price": 4.484,
-        "vwap": 4.484,
-        "gain_pct": 207.1,
+        "price": 4.49,
+        "vwap": 4.49,
+        "gain_pct": 207.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -10.1,
+        "from_high_pct": -10.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +194.1% > +30% · 58/99위 · "
@@ -3224,11 +3224,11 @@
       {
         "symbol": "VIVK",
         "stage": "HOT",
-        "price": 0.9966,
-        "vwap": 0.9966,
-        "gain_pct": 95.1,
+        "price": 0.9781,
+        "vwap": 0.9781,
+        "gain_pct": 91.5,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -9.4,
+        "from_high_pct": -11.1,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
@@ -3236,23 +3236,23 @@
       {
         "symbol": "NAMI",
         "stage": "HOT",
-        "price": 0.8015,
-        "vwap": 0.8015,
-        "gain_pct": 53.7,
+        "price": 0.8,
+        "vwap": 0.8,
+        "gain_pct": 53.4,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.5,
+        "from_high_pct": -15.7,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
         "symbol": "SLXN",
-        "stage": "HOT",
-        "price": 1.89,
-        "vwap": 1.89,
-        "gain_pct": 51.2,
+        "stage": "WATCH",
+        "price": 1.87,
+        "vwap": 1.87,
+        "gain_pct": 49.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -17.1,
+        "from_high_pct": -18.0,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.1x < 1.5x · 100일저 +0.0% · KW:ND"
@@ -3260,11 +3260,11 @@
       {
         "symbol": "VEEA",
         "stage": "WATCH",
-        "price": 2.8502,
-        "vwap": 2.8502,
-        "gain_pct": 34.4,
+        "price": 2.89,
+        "vwap": 2.89,
+        "gain_pct": 36.3,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.4,
+        "from_high_pct": -14.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.4% ≥ +30% · 현재 $3.110 <= 시가"
