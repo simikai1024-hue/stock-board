@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 08:56:37",
+  "updated_at": "2026-12-31 09:02:00",
   "isi_board": {
-    "updated_at": "2026-12-31 08:56:37",
+    "updated_at": "2026-12-31 09:02:00",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "08:56:35",
+    "theme_updated_at": "09:01:59",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "08:56:37"
+      "checked_at": "09:02:00"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-31 08:56:37",
+      "updated_at": "2026-12-31 09:02:00",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1225,26 +1225,11 @@
       ]
     },
     "index_radar": {
-      "today_date": "2026-12-30",
-      "updated_at": "08:56:22",
-      "signal_status": "CLOSED",
+      "today_date": "2026-12-31",
+      "updated_at": "09:01:50",
+      "signal_status": "WAITING",
       "active_signal": null,
-      "today_closed": {
-        "date": "2026-12-30",
-        "weekday": "수",
-        "code": "114800",
-        "name": "KODEX 인버스",
-        "dir_label": "코스피 하락",
-        "morn_above_pct": 92.0,
-        "entry_time": "09:31",
-        "exit_time": "15:15",
-        "entry_price": 1257,
-        "exit_price": 1253,
-        "max_raw_pct": 0.56,
-        "net_pnl_pct": -0.36,
-        "exit_reason": "⏰ 15:15 종가정산",
-        "status": "LOSS"
-      },
+      "today_closed": null,
       "kospi_pair": {
         "winner": {
           "code": "114800",
@@ -1352,9 +1337,9 @@
         "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1334.0,
-        "usdkrw_chg": -2.5,
-        "usdkrw_pct": -0.19,
+        "usdkrw": 1334.4,
+        "usdkrw_chg": -2.1,
+        "usdkrw_pct": -0.16,
         "nasdaq_pct": -0.83,
         "sox_pct": -1.49,
         "macro_score": -2,
@@ -1363,6 +1348,13 @@
         "news_dir": "NEUTRAL",
         "news_label": "호악재 혼조",
         "headlines": [
+          {
+            "title": "비트코인, 6700만원선 회복…\"폭발적 성장 시대 저무나\"",
+            "press": "뉴시스",
+            "time": "08:47",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/003/0014416443"
+          },
           {
             "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
             "press": "매일경제",
@@ -1376,13 +1368,6 @@
             "time": "08:03",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/277/0005862868"
-          },
-          {
-            "title": "삼전닉스, 마지막 날까지…개미 어쩌나 [B급기자의 B급리포트]",
-            "press": "한국경제TV",
-            "time": "08:00",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/215/0001278078"
           }
         ]
       },
@@ -1415,7 +1400,7 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,334.0원(-2.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,334.4원(-2.1원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
         "line2": "차트상 KODEX 코스닥150 쪽이 VWAP 상단 96% 체류 중이나, 외국인 수급·매크로 방향과 정면 충돌하고 있어 장중 되돌림(휩소) 가능성에 유의해야 하는 구간입니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1873,7 +1858,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-31 08:56:37",
+    "updated_at": "2026-12-31 09:02:00",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2837,7 +2822,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-31 08:56:37",
+    "updated_at": "2026-12-31 09:02:00",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2855,7 +2840,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-31 08:56:37",
+    "updated_at": "2026-12-31 09:02:00",
     "deprecated": true,
     "stats": {},
     "days": []
