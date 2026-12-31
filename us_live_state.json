@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 23:30:07",
-  "updated_at_et": "2026-12-31 09:30:07",
-  "updated_epoch_ms": 1798727407510,
+  "updated_at_kst": "2026-12-31 23:31:05",
+  "updated_at_et": "2026-12-31 09:31:05",
+  "updated_epoch_ms": 1798727465219,
   "analyzing": {
     "active": false
   },
@@ -10,7 +10,7 @@
     "active": false
   },
   "account": {
-    "session_label": "개장동시호가",
+    "session_label": "정규장실전",
     "watchlist_count": 0,
     "orderable_usd": 346.26,
     "daily_done": false,
@@ -19,13 +19,13 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:30:06"
+    "updated_kst": "23:30:49"
   },
   "stats": {
-    "today_total": 15,
+    "today_total": 16,
     "today_nblm_count": 0,
     "today_buy": 0,
-    "today_false": 15,
+    "today_false": 16,
     "today_hardcut": 0,
     "total_verdicts": 150,
     "total_buy": 3,
@@ -33,6 +33,27 @@
     "avg_nblm_sec": 0.2
   },
   "verdicts": [
+    {
+      "id": "v_1798727464000_NAMI_FALSE",
+      "track": "TRACK3",
+      "date_et": "2026-12-31",
+      "weekday_kr": "목",
+      "time_et": "09:31:03",
+      "time_kst": "23:31:03",
+      "symbol": "NAMI",
+      "company_name": "NAMI",
+      "exchange": "ND",
+      "price": 0.0,
+      "gain_pct": 0.0,
+      "mcap_m": 0.0,
+      "decision": "FALSE",
+      "elapsed_sec": 0.2,
+      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가 $0.800 음봉)",
+      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가 $0.800 음봉)",
+      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: NAMI (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가 $0.800 음봉)",
+      "engine": "트랙3 흥칫뿡",
+      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
+    },
     {
       "id": "v_1798726119129_WNW_FALSE",
       "track": "TRACK3",
@@ -2534,27 +2555,6 @@
       "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: CLRO (NASDAQ)\n- 탈락 사유: 100일 바닥 미달(전일종가 최저 대비 +130.8% > +30% · 29/99위 · 전일거래 0.3x · KW:ND)",
       "engine": "트랙3 흥칫뿡",
       "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
-    },
-    {
-      "id": "v_1798036222567_HIHO_FALSE",
-      "track": "TRACK3",
-      "date_et": "2026-12-23",
-      "weekday_kr": "수",
-      "time_et": "09:30:22",
-      "time_kst": "23:30:22",
-      "symbol": "HIHO",
-      "company_name": "Highway Holdings Limited",
-      "exchange": "ND",
-      "price": 0.0,
-      "gain_pct": 0.0,
-      "mcap_m": 3.63,
-      "decision": "FALSE",
-      "elapsed_sec": 0.2,
-      "reason": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
-      "catalyst_hint": "⛔ 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
-      "full_report": "[키움 2029 '흥 칫 뿡' 포착 → 내부 필터 탈락]\n- 종목: HIHO (NASDAQ)\n- 탈락 사유: 주간거래 갭설거지 차단(시가갭 +78.1% ≥ +30% · 현재 $1.105 <= 시가 $1.110 음봉)",
-      "engine": "트랙3 흥칫뿡",
-      "trade_action": "🚀 트랙3 흥칫뿡 즉시 포착!"
     }
   ],
   "hardcuts": [
@@ -3194,68 +3194,32 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:28:33",
+    "updated_at_kst": "23:30:07",
     "candidates_scanned": 11,
     "items": [
       {
-        "symbol": "OMSW",
-        "stage": "HOT",
-        "price": 1.86,
-        "vwap": 1.86,
-        "gain_pct": 5519.3,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -17.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 728% ≥ 500% · 13,905,347주/1.9"
-      },
-      {
-        "symbol": "DFLI",
-        "stage": "HOT",
-        "price": 5.2,
-        "vwap": 5.2,
-        "gain_pct": 256.2,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -4.9,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.10M > $10.0M, 1.91M주×$5.29, 기준:Flo"
-      },
-      {
-        "symbol": "VIVK",
-        "stage": "HOT",
-        "price": 0.9683,
-        "vwap": 0.9683,
-        "gain_pct": 89.6,
-        "vs_vwap_pct": 0.0,
-        "from_high_pct": -12.0,
-        "hold_15m_pct": 100,
-        "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 전일 과회전 잔반 차단(전일회전율 1922% ≥ 500% · 12,847,935주/0."
-      },
-      {
         "symbol": "NAMI",
         "stage": "HOT",
-        "price": 0.802,
-        "vwap": 0.802,
-        "gain_pct": 53.8,
+        "price": 0.7882,
+        "vwap": 0.7882,
+        "gain_pct": 75.6,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -15.5,
+        "from_high_pct": -16.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 전일 매집거래량 미달(전일 0.0x < 1.5x · 100일저 +0.0% · KW:ND"
       },
       {
-        "symbol": "VEEA",
-        "stage": "WATCH",
-        "price": 2.9203,
-        "vwap": 2.9203,
-        "gain_pct": 37.7,
+        "symbol": "WNW",
+        "stage": "HOT",
+        "price": 1.059,
+        "vwap": 1.059,
+        "gain_pct": 74.1,
         "vs_vwap_pct": 0.0,
-        "from_high_pct": -13.3,
+        "from_high_pct": -6.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
-        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +37.4% ≥ +30% · 현재 $3.110 <= 시가"
+        "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($21.11M > $10.0M, 26.06M주×$0.81, 기준:Fl"
       }
     ]
   }
