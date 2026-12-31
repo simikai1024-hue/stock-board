@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 12:53:10",
+  "updated_at": "2026-12-31 12:59:35",
   "isi_board": {
-    "updated_at": "2026-12-31 12:53:10",
+    "updated_at": "2026-12-31 12:59:35",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "12:53:09",
+    "theme_updated_at": "12:59:35",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "12:53:10"
+      "checked_at": "12:59:35"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-31 12:53:10",
+      "updated_at": "2026-12-31 12:59:35",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -572,8 +572,24 @@
       "lab_version": "NO_NEWS_VI_V2",
       "rule_summary": "09:05~13:00 무뉴스·무공시 1차 상승 VI 전수 리스트업 → 종목별 +6% 익절 · -4.5% 손절 · 15:30까지 최고가 추적",
       "today_date": "2026-12-31",
-      "today_count": 2,
+      "today_count": 3,
       "today_positions": [
+        {
+          "status": "HOLDING",
+          "code": "003780",
+          "name": "진양산업",
+          "vi_tag": "⚡ 무뉴스 정적VI (12:59)",
+          "money_eok": 60.0,
+          "entry_time": "12:59",
+          "entry_price": 9480,
+          "entry_rate": 8.47,
+          "cur_price": 9480,
+          "peak_price": 9480,
+          "cur_raw_pct": 0.0,
+          "cur_net_pct": -0.23,
+          "max_raw_pct": 0.0,
+          "updated_at": "12:59:29"
+        },
         {
           "status": "HOLDING",
           "code": "052400",
@@ -588,7 +604,7 @@
           "cur_raw_pct": 0.0,
           "cur_net_pct": -0.23,
           "max_raw_pct": 0.0,
-          "updated_at": "12:53:07"
+          "updated_at": "12:59:29"
         },
         {
           "status": "HOLDING",
@@ -604,7 +620,7 @@
           "cur_raw_pct": 0.0,
           "cur_net_pct": -0.23,
           "max_raw_pct": 0.0,
-          "updated_at": "12:53:07"
+          "updated_at": "12:59:29"
         }
       ],
       "stats": {
@@ -1259,7 +1275,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "12:52:43",
+      "updated_at": "12:59:07",
       "signal_status": "ACTIVE",
       "active_signal": {
         "code": "229200",
@@ -1279,7 +1295,7 @@
         "cur_price": 12595,
         "cur_net_pct": -0.04,
         "max_raw_pct": 0.0,
-        "updated_at": "12:52:43"
+        "updated_at": "12:59:07"
       },
       "today_closed": null,
       "kospi_pair": {
@@ -1389,9 +1405,9 @@
         "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1329.2,
-        "usdkrw_chg": -7.3,
-        "usdkrw_pct": -0.55,
+        "usdkrw": 1329.4,
+        "usdkrw_chg": -7.1,
+        "usdkrw_pct": -0.53,
         "nasdaq_pct": -0.83,
         "sox_pct": -1.49,
         "macro_score": -1,
@@ -1452,7 +1468,7 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,329.2원(-7.3원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,329.4원(-7.1원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
@@ -1910,7 +1926,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-31 12:53:10",
+    "updated_at": "2026-12-31 12:59:35",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2874,7 +2890,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-31 12:53:10",
+    "updated_at": "2026-12-31 12:59:35",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2892,7 +2908,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-31 12:53:10",
+    "updated_at": "2026-12-31 12:59:35",
     "deprecated": true,
     "stats": {},
     "days": []
