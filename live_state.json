@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2027-01-01 00:14:03",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 08:30:28",
   "isi_board": {
-    "updated_at": "2027-01-01 00:14:03",
-    "updater_source": "GITHUB_CLOUD",
+    "updated_at": "2027-01-01 08:30:28",
+    "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "00:14:03 (☁️깃허브 자동)",
+    "theme_updated_at": "08:30:27",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:32:15"
+      "checked_at": "08:30:28"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-31 15:32:15",
+      "updated_at": "2027-01-01 08:30:28",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -535,7 +535,7 @@
       "mode": "PAPER_ONLY",
       "lab_version": "ZERO_OPEN_CLIMBER_V2",
       "rule_summary": "시초 0% 이하(보합·음봉) 출발 → 09:45~13:00 3단 계단주 포착 → 정규장+NXT 애프터마켓 +6.0% 그물망 · -4.5% 손절 · 19:52 마감",
-      "today_date": "2026-12-31",
+      "today_date": "2027-01-01",
       "today_status": "IDLE",
       "armed_candidate": null,
       "active_pos": null,
@@ -571,70 +571,9 @@
       "mode": "PAPER_ONLY",
       "lab_version": "NO_NEWS_VI_V2",
       "rule_summary": "09:05~13:00 무뉴스·무공시 1차 상승 VI 전수 리스트업 → 종목별 +6% 익절 · -4.5% 손절 · 15:30까지 최고가 추적",
-      "today_date": "2026-12-31",
-      "today_count": 3,
-      "today_positions": [
-        {
-          "status": "DONE",
-          "code": "003780",
-          "name": "진양산업",
-          "vi_tag": "⚡ 무뉴스 정적VI (12:59)",
-          "money_eok": 60.0,
-          "entry_time": "12:59",
-          "entry_price": 9480,
-          "entry_rate": 8.47,
-          "cur_price": 9480,
-          "peak_price": 9480,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
-          "max_raw_pct": 0.0,
-          "updated_at": "14:56:13",
-          "exit_time": "14:56",
-          "exit_price": 9480,
-          "net_pnl_pct": -0.23,
-          "exit_reason": "⏰ 14:55 마감"
-        },
-        {
-          "status": "DONE",
-          "code": "052400",
-          "name": "코나아이",
-          "vi_tag": "⚡ 무뉴스 정적VI (10:49)",
-          "money_eok": 319.3,
-          "entry_time": "10:49",
-          "entry_price": 35050,
-          "entry_rate": 11.98,
-          "cur_price": 35050,
-          "peak_price": 35050,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
-          "max_raw_pct": 0.0,
-          "updated_at": "14:56:13",
-          "exit_time": "14:56",
-          "exit_price": 35050,
-          "net_pnl_pct": -0.23,
-          "exit_reason": "⏰ 14:55 마감"
-        },
-        {
-          "status": "DONE",
-          "code": "001080",
-          "name": "MH머트리얼즈",
-          "vi_tag": "⚡ 무뉴스 정적VI (10:38)",
-          "money_eok": 50.0,
-          "entry_time": "10:38",
-          "entry_price": 6930,
-          "entry_rate": 10.35,
-          "cur_price": 6930,
-          "peak_price": 6930,
-          "cur_raw_pct": 0.0,
-          "cur_net_pct": -0.23,
-          "max_raw_pct": 0.0,
-          "updated_at": "14:56:13",
-          "exit_time": "14:56",
-          "exit_price": 6930,
-          "net_pnl_pct": -0.23,
-          "exit_reason": "⏰ 14:55 마감"
-        }
-      ],
+      "today_date": "2027-01-01",
+      "today_count": 0,
+      "today_positions": [],
       "stats": {
         "total_closed": 100,
         "win_count": 37,
@@ -1287,7 +1226,7 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "00:14:03 (☁️깃허브 자동)",
+      "updated_at": "08:30:22",
       "signal_status": "CLOSED",
       "active_signal": null,
       "today_closed": {
@@ -1316,16 +1255,20 @@
           "cur_price": 1253,
           "open_price": 1252,
           "prev_close": 1230,
+          "high_price": 1264,
+          "low_price": 1250,
           "vwap": 1256,
-          "money_eok": 4411,
           "vwap_gap_pct": -0.24,
           "chg_prev_pct": 1.87,
+          "money_eok": 4411,
+          "inav": 1255.97,
+          "inav_gap_pct": -0.24,
           "above_vwap": false,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 67.2,
           "pair_money_share_pct": 26.7,
-          "flow_surge_mult": 0.59
+          "flow_surge_mult": 0.63
         },
         "other": {
           "code": "069500",
@@ -1336,16 +1279,20 @@
           "cur_price": 79720,
           "open_price": 79695,
           "prev_close": 81115,
+          "high_price": 79885,
+          "low_price": 78990,
           "vwap": 79376,
-          "money_eok": 12118,
           "vwap_gap_pct": 0.43,
           "chg_prev_pct": -1.72,
+          "money_eok": 12118,
+          "inav": 79766.2,
+          "inav_gap_pct": -0.06,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 15.4,
           "day_above_pct": 39.5,
           "pair_money_share_pct": 73.3,
-          "flow_surge_mult": 1.33
+          "flow_surge_mult": 1.27
         }
       },
       "kosdaq_pair": {
@@ -1358,16 +1305,20 @@
           "cur_price": 12595,
           "open_price": 12200,
           "prev_close": 12270,
+          "high_price": 12595,
+          "low_price": 12135,
           "vwap": 12416,
-          "money_eok": 7206,
           "vwap_gap_pct": 1.44,
           "chg_prev_pct": 2.65,
+          "money_eok": 7206,
+          "inav": 12570.66,
+          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 96.0,
           "pair_money_share_pct": 85.9,
-          "flow_surge_mult": 1.23
+          "flow_surge_mult": 1.14
         },
         "other": {
           "code": "251340",
@@ -1378,59 +1329,67 @@
           "cur_price": 2425,
           "open_price": 2500,
           "prev_close": 2490,
+          "high_price": 2520,
+          "low_price": 2425,
           "vwap": 2470,
-          "money_eok": 1180,
           "vwap_gap_pct": -1.82,
           "chg_prev_pct": -2.61,
+          "money_eok": 1180,
+          "inav": 2432.32,
+          "inav_gap_pct": -0.3,
           "above_vwap": false,
           "is_bull_candle": false,
           "morn_above_pct": 7.7,
           "day_above_pct": 2.9,
           "pair_money_share_pct": 14.1,
-          "flow_surge_mult": 0.47
+          "flow_surge_mult": 0.57
         }
       },
       "macro_news": {
+        "bizdate": "20261230",
         "kospi_foreign_eok": -2408,
         "kospi_inst_eok": -9307,
+        "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1327.6,
-        "usdkrw_chg": -8.9,
-        "nasdaq_pct": -0.59,
-        "sox_pct": -0.62,
+        "usdkrw": 1333.0,
+        "usdkrw_chg": -3.5,
+        "usdkrw_pct": -0.26,
+        "nasdaq_pct": -0.96,
+        "sox_pct": -1.6,
+        "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "UP",
-        "news_label": "호재·반등 재료 우위",
+        "news_dir": "DN",
+        "news_label": "경계·하방 재료 우위",
         "headlines": [
           {
-            "title": "삼전·닉스, 내년 '돈벼락' 맞는다는데…주가 전망은 '안갯속'",
-            "press": "한국경제TV",
-            "time": "22:15",
-            "tone": "UP",
-            "url": "https://n.news.naver.com/mnews/article/215/0001278142"
+            "title": "펀드는 옛말, ETF가 대세…개미가 바꾼 투자 방정식",
+            "press": "데일리안",
+            "time": "08:03",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/119/0003173110"
           },
           {
-            "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
-            "press": "헤럴드경제",
-            "time": "19:40",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/016/0002744084"
+            "title": "뉴욕증시, 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
+            "press": "조선비즈",
+            "time": "08:02",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/366/0001215224"
           },
           {
-            "title": "비트코인, 올해 마지막 날 5% 상승…5만달러선 탈환 [크립토360]",
-            "press": "헤럴드경제",
-            "time": "18:50",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/016/0002744079"
+            "title": "“내 주식은 2부 리그?” 코스닥 승강제에 낙인 우려도",
+            "press": "이코노미스트",
+            "time": "08:01",
+            "tone": "DN",
+            "url": "https://n.news.naver.com/mnews/article/243/0000107805"
           }
         ]
       },
       "synthesis": {
-        "grade": "GOOD",
-        "badge": "🔵 수급·VWAP 동조 · 코스닥 상승 우위",
-        "agree_count": 2,
+        "grade": "WATCH",
+        "badge": "⚪ 방향 탐색 구간 (신중 관찰)",
+        "agree_count": 1,
         "conflict_macro": false,
         "lead_etf": {
           "code": "229200",
@@ -1441,19 +1400,23 @@
           "cur_price": 12595,
           "open_price": 12200,
           "prev_close": 12270,
+          "high_price": 12595,
+          "low_price": 12135,
           "vwap": 12416,
-          "money_eok": 7206,
           "vwap_gap_pct": 1.44,
           "chg_prev_pct": 2.65,
+          "money_eok": 7206,
+          "inav": 12570.66,
+          "inav_gap_pct": 0.19,
           "above_vwap": true,
           "is_bull_candle": true,
           "morn_above_pct": 92.3,
           "day_above_pct": 96.0,
           "pair_money_share_pct": 85.9,
-          "flow_surge_mult": 1.23
+          "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.59%)·반도체(-0.62%) 및 원/달러 1,327.6원 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.23배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록 중입니다."
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.96%)·반도체(-1.60%) 및 원/달러 1,333.0원(-3.5원) 흐름 속에 시황 뉴스는 '경계·하방 재료 우위' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 해당 방향이 우위를 점하고 있습니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1926,7 +1889,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-31 15:32:15",
+    "updated_at": "2027-01-01 08:30:28",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2890,7 +2853,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-31 15:32:15",
+    "updated_at": "2027-01-01 08:30:28",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2908,7 +2871,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-31 15:32:15",
+    "updated_at": "2027-01-01 08:30:28",
     "deprecated": true,
     "stats": {},
     "days": []
