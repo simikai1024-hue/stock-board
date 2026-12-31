@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 23:38:27",
-  "updated_at_et": "2026-12-31 09:38:27",
-  "updated_epoch_ms": 1798727907927,
+  "updated_at_kst": "2026-12-31 23:39:26",
+  "updated_at_et": "2026-12-31 09:39:26",
+  "updated_epoch_ms": 1798727966731,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "23:38:27"
+    "updated_kst": "23:39:26"
   },
   "stats": {
     "today_total": 19,
@@ -3194,7 +3194,7 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "23:36:50",
+    "updated_at_kst": "23:38:28",
     "candidates_scanned": 12,
     "items": [
       {
@@ -3212,14 +3212,26 @@
       {
         "symbol": "NAMI",
         "stage": "HOT",
-        "price": 0.8499,
-        "vwap": 0.7938,
-        "gain_pct": 89.3,
-        "vs_vwap_pct": 7.1,
-        "from_high_pct": -10.4,
+        "price": 0.838,
+        "vwap": 0.7954,
+        "gain_pct": 86.7,
+        "vs_vwap_pct": 5.4,
+        "from_high_pct": -11.7,
         "hold_15m_pct": 87,
         "hold_30m_pct": 93,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가"
+      },
+      {
+        "symbol": "WNW",
+        "stage": "WATCH",
+        "price": 1.06,
+        "vwap": 1.0758,
+        "gain_pct": 74.3,
+        "vs_vwap_pct": -1.5,
+        "from_high_pct": -11.7,
+        "hold_15m_pct": 67,
+        "hold_30m_pct": 83,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +76.0% ≥ +30% · 현재 $1.025 <= 시가"
       }
     ]
   }
