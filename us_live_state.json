@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2026-12-31 18:09:42",
-  "updated_at_et": "2026-12-31 04:09:42",
-  "updated_epoch_ms": 1798708182476,
+  "updated_at_kst": "2026-12-31 18:10:40",
+  "updated_at_et": "2026-12-31 04:10:40",
+  "updated_epoch_ms": 1798708240465,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "18:09:41"
+    "updated_kst": "18:10:40"
   },
   "stats": {
     "today_total": 3,
@@ -3194,8 +3194,21 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "18:09:01",
+    "updated_at_kst": "18:10:40",
     "candidates_scanned": 3,
-    "items": []
+    "items": [
+      {
+        "symbol": "VEEA",
+        "stage": "WATCH",
+        "price": 3.0005,
+        "vwap": 3.0005,
+        "gain_pct": 41.5,
+        "vs_vwap_pct": 0.0,
+        "from_high_pct": -5.0,
+        "hold_15m_pct": 100,
+        "hold_30m_pct": 100,
+        "note": "흥칫뿡 포착·탈락 | 100일 바닥 미달(전일종가 최저 대비 +45.5% > +30% · 16/99위 · 전"
+      }
+    ]
   }
 }
