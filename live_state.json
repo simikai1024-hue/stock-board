@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 15:13:34",
+  "updated_at": "2026-12-31 15:16:21",
   "isi_board": {
-    "updated_at": "2026-12-31 15:13:34",
+    "updated_at": "2026-12-31 15:16:21",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "15:13:33",
+    "theme_updated_at": "15:16:20",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:13:34"
+      "checked_at": "15:16:21"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2026-12-31 15:13:34",
+      "updated_at": "2026-12-31 15:16:21",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1287,29 +1287,25 @@
     },
     "index_radar": {
       "today_date": "2026-12-31",
-      "updated_at": "15:13:21",
-      "signal_status": "ACTIVE",
-      "active_signal": {
+      "updated_at": "15:16:03",
+      "signal_status": "CLOSED",
+      "active_signal": null,
+      "today_closed": {
+        "date": "2026-12-31",
+        "weekday": "목",
         "code": "229200",
         "name": "KODEX 코스닥150",
-        "market": "KOSDAQ",
-        "dir": "UP",
         "dir_label": "코스닥 상승",
         "morn_above_pct": 92.3,
-        "day_above_pct": 96.0,
-        "flow_surge_mult": 1.14,
         "entry_time": "09:30",
+        "exit_time": "15:16",
         "entry_price": 12595,
-        "vwap_at_entry": 12416,
-        "vwap": 12416,
-        "vwap_gap_pct": 1.44,
-        "stop_loss_px": 12280,
-        "cur_price": 12595,
-        "cur_net_pct": -0.04,
+        "exit_price": 12595,
         "max_raw_pct": 0.0,
-        "updated_at": "15:13:21"
+        "net_pnl_pct": -0.04,
+        "exit_reason": "⏰ 15:15 종가정산",
+        "status": "LOSS"
       },
-      "today_closed": null,
       "kospi_pair": {
         "winner": {
           "code": "114800",
@@ -1417,9 +1413,9 @@
         "kospi_personal_eok": 11490,
         "kosdaq_foreign_eok": 695,
         "kosdaq_inst_eok": 2137,
-        "usdkrw": 1326.1,
-        "usdkrw_chg": -10.4,
-        "usdkrw_pct": -0.78,
+        "usdkrw": 1325.9,
+        "usdkrw_chg": -10.6,
+        "usdkrw_pct": -0.79,
         "nasdaq_pct": -0.83,
         "sox_pct": -1.49,
         "macro_score": -1,
@@ -1480,18 +1476,34 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,326.1원(-10.4원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.83%)·반도체(-1.49%) 및 원/달러 1,325.9원(-10.6원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
         "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
-        "total_closed": 10,
+        "total_closed": 11,
         "win_count": 2,
-        "loss_count": 8,
-        "win_rate_pct": 20.0,
-        "sum_return_pct": -7.3
+        "loss_count": 9,
+        "win_rate_pct": 18.2,
+        "sum_return_pct": -7.34
       },
       "history": [
+        {
+          "date": "2026-12-31",
+          "weekday": "목",
+          "code": "229200",
+          "name": "KODEX 코스닥150",
+          "dir_label": "코스닥 상승",
+          "morn_above_pct": 92.3,
+          "entry_time": "09:30",
+          "exit_time": "15:16",
+          "entry_price": 12595,
+          "exit_price": 12595,
+          "max_raw_pct": 0.0,
+          "net_pnl_pct": -0.04,
+          "exit_reason": "⏰ 15:15 종가정산",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-30",
           "weekday": "수",
@@ -1938,7 +1950,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2026-12-31 15:13:34",
+    "updated_at": "2026-12-31 15:16:21",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2902,7 +2914,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2026-12-31 15:13:34",
+    "updated_at": "2026-12-31 15:16:21",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2920,7 +2932,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2026-12-31 15:13:34",
+    "updated_at": "2026-12-31 15:16:21",
     "deprecated": true,
     "stats": {},
     "days": []
