@@ -1,8 +1,8 @@
 {
   "today_et": "2026-12-31",
-  "updated_at_kst": "2027-01-01 02:28:20",
-  "updated_at_et": "2026-12-31 12:28:20",
-  "updated_epoch_ms": 1798738100235,
+  "updated_at_kst": "2027-01-01 02:29:21",
+  "updated_at_et": "2026-12-31 12:29:21",
+  "updated_epoch_ms": 1798738161885,
   "analyzing": {
     "active": false
   },
@@ -19,7 +19,7 @@
     "avg_price": 0.0,
     "current_price": 0.0,
     "profit_rate": 0.0,
-    "updated_kst": "02:28:19"
+    "updated_kst": "02:29:20"
   },
   "stats": {
     "today_total": 26,
@@ -3194,17 +3194,17 @@
     }
   ],
   "vwap_radar": {
-    "updated_at_kst": "02:26:33",
+    "updated_at_kst": "02:28:21",
     "candidates_scanned": 15,
     "items": [
       {
         "symbol": "WNW",
         "stage": "HOT",
-        "price": 5.2378,
+        "price": 5.05,
         "vwap": 1.7812,
-        "gain_pct": 761.3,
-        "vs_vwap_pct": 194.1,
-        "from_high_pct": 0.0,
+        "gain_pct": 730.5,
+        "vs_vwap_pct": 183.5,
+        "from_high_pct": -1.9,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +76.0% ≥ +30% · 현재 $1.025 <= 시가"
@@ -3212,11 +3212,11 @@
       {
         "symbol": "CPOP",
         "stage": "HOT",
-        "price": 4.43,
-        "vwap": 3.7475,
-        "gain_pct": 157.5,
-        "vs_vwap_pct": 18.2,
-        "from_high_pct": -5.7,
+        "price": 4.55,
+        "vwap": 3.7636,
+        "gain_pct": 164.5,
+        "vs_vwap_pct": 20.9,
+        "from_high_pct": -3.2,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 20일 최고 거래량 미달(전일거래 3/20위 · 3.2x · 100일저 +0.0% · "
@@ -3224,14 +3224,26 @@
       {
         "symbol": "COPR",
         "stage": "HOT",
-        "price": 1.38,
+        "price": 1.3727,
         "vwap": 1.1318,
-        "gain_pct": 125.5,
-        "vs_vwap_pct": 21.9,
-        "from_high_pct": -18.8,
+        "gain_pct": 124.3,
+        "vs_vwap_pct": 21.3,
+        "from_high_pct": -19.3,
         "hold_15m_pct": 100,
         "hold_30m_pct": 100,
         "note": "흥칫뿡 포착·탈락 | 유통주식총액 초과($10.26M > $10.0M, 8.34M주×$1.23, 기준:Flo"
+      },
+      {
+        "symbol": "NAMI",
+        "stage": "WATCH",
+        "price": 0.8252,
+        "vwap": 0.7977,
+        "gain_pct": 83.8,
+        "vs_vwap_pct": 3.4,
+        "from_high_pct": -13.0,
+        "hold_15m_pct": 60,
+        "hold_30m_pct": 33,
+        "note": "흥칫뿡 포착·탈락 | 주간거래 갭설거지 차단(시가갭 +72.5% ≥ +30% · 현재 $0.772 <= 시가"
       }
     ]
   }
