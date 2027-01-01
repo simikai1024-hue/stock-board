@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01 09:03:17",
+  "updated_at": "2027-01-01 09:10:12",
   "isi_board": {
-    "updated_at": "2027-01-01 09:03:17",
+    "updated_at": "2027-01-01 09:10:12",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "09:03:16",
+    "theme_updated_at": "09:10:11",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "09:03:17"
+      "checked_at": "09:10:12"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2027-01-01 09:03:17",
+      "updated_at": "2027-01-01 09:10:12",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1226,7 +1226,7 @@
     },
     "index_radar": {
       "today_date": "2027-01-01",
-      "updated_at": "09:03:05",
+      "updated_at": "09:09:52",
       "signal_status": "WAITING",
       "active_signal": null,
       "today_closed": null,
@@ -1345,36 +1345,36 @@
         "macro_score": -1,
         "macro_dir": "NEUTRAL",
         "macro_label": "수급·매크로 중립",
-        "news_dir": "NEUTRAL",
-        "news_label": "호악재 혼조",
+        "news_dir": "UP",
+        "news_label": "호재·반등 재료 우위",
         "headlines": [
+          {
+            "title": "'전자주총 시대' 열린다…한진칼·고려아연·카카오 주목",
+            "press": "비즈워치",
+            "time": "09:00",
+            "tone": "NEUTRAL",
+            "url": "https://n.news.naver.com/mnews/article/648/0000053941"
+          },
+          {
+            "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+            "press": "매일경제",
+            "time": "09:00",
+            "tone": "UP",
+            "url": "https://n.news.naver.com/mnews/article/009/0005785659"
+          },
           {
             "title": "'이 주식, 지금 들어갈까'...트럼프 돌발 관세에 '폭등'",
             "press": "한국경제TV",
             "time": "08:33",
             "tone": "NEUTRAL",
             "url": "https://n.news.naver.com/mnews/article/215/0001278156"
-          },
-          {
-            "title": "펀드는 옛말, ETF가 대세…개미가 바꾼 투자 방정식",
-            "press": "데일리안",
-            "time": "08:03",
-            "tone": "NEUTRAL",
-            "url": "https://n.news.naver.com/mnews/article/119/0003173110"
-          },
-          {
-            "title": "뉴욕증시, 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
-            "press": "조선비즈",
-            "time": "08:02",
-            "tone": "DN",
-            "url": "https://n.news.naver.com/mnews/article/366/0001215224"
           }
         ]
       },
       "synthesis": {
-        "grade": "WATCH",
-        "badge": "⚪ 방향 탐색 구간 (신중 관찰)",
-        "agree_count": 1,
+        "grade": "GOOD",
+        "badge": "🔵 수급·VWAP 동조 · 코스닥 상승 우위",
+        "agree_count": 2,
         "conflict_macro": false,
         "lead_etf": {
           "code": "229200",
@@ -1400,8 +1400,8 @@
           "pair_money_share_pct": 85.9,
           "flow_surge_mult": 1.14
         },
-        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.96%)·반도체(-1.60%) 및 원/달러 1,333.0원(-3.5원) 흐름 속에 시황 뉴스는 '호악재 혼조' 분위기입니다.",
-        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 해당 방향이 우위를 점하고 있습니다."
+        "line1": "외국인이 코스피 -2,408억(코스닥 +695억) 대량 순매도 출회 중이며, 미 나스닥(-0.96%)·반도체(-1.60%) 및 원/달러 1,333.0원(-3.5원) 흐름 속에 시황 뉴스는 '호재·반등 재료 우위' 분위기입니다.",
+        "line2": "정방향·인버스 대결에서도 [KODEX 코스닥150] 쪽으로 평소 대비 1.14배 자금이 집중되며 당일 VWAP 상단 체류 96%를 기록해 수급·시황·차트 방향이 일치합니다."
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
@@ -1874,7 +1874,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2027-01-01 09:03:17",
+    "updated_at": "2027-01-01 09:10:12",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2838,7 +2838,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2027-01-01 09:03:17",
+    "updated_at": "2027-01-01 09:10:12",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2856,7 +2856,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2027-01-01 09:03:17",
+    "updated_at": "2027-01-01 09:10:12",
     "deprecated": true,
     "stats": {},
     "days": []
