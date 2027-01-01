@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01 09:29:34",
+  "updated_at": "2027-01-01 09:30:31",
   "isi_board": {
-    "updated_at": "2027-01-01 09:29:34",
+    "updated_at": "2027-01-01 09:30:31",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
     "theme_updated_at": "09:29:33",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "09:29:34"
+      "checked_at": "09:30:31"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2027-01-01 09:29:34",
+      "updated_at": "2027-01-01 09:30:31",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1226,9 +1226,28 @@
     },
     "index_radar": {
       "today_date": "2027-01-01",
-      "updated_at": "09:29:05",
-      "signal_status": "WAITING",
-      "active_signal": null,
+      "updated_at": "09:30:19",
+      "signal_status": "ACTIVE",
+      "active_signal": {
+        "code": "229200",
+        "name": "KODEX 코스닥150",
+        "market": "KOSDAQ",
+        "dir": "UP",
+        "dir_label": "코스닥 상승",
+        "morn_above_pct": 92.3,
+        "day_above_pct": 96.0,
+        "flow_surge_mult": 1.14,
+        "entry_time": "09:30",
+        "entry_price": 12595,
+        "vwap_at_entry": 12416,
+        "vwap": 12416,
+        "vwap_gap_pct": 1.44,
+        "stop_loss_px": 12280,
+        "cur_price": 12595,
+        "cur_net_pct": -0.04,
+        "max_raw_pct": 0.0,
+        "updated_at": "09:30:19"
+      },
       "today_closed": null,
       "kospi_pair": {
         "winner": {
@@ -1874,7 +1893,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2027-01-01 09:29:34",
+    "updated_at": "2027-01-01 09:30:32",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2838,7 +2857,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2027-01-01 09:29:34",
+    "updated_at": "2027-01-01 09:30:32",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2856,7 +2875,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2027-01-01 09:29:34",
+    "updated_at": "2027-01-01 09:30:32",
     "deprecated": true,
     "stats": {},
     "days": []
