@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01 15:11:12",
+  "updated_at": "2027-01-01 15:16:46",
   "isi_board": {
-    "updated_at": "2027-01-01 15:11:12",
+    "updated_at": "2027-01-01 15:16:46",
     "updater_source": "CLOUD_GCP",
     "theme_date": "2026-12-30",
-    "theme_updated_at": "15:11:12",
+    "theme_updated_at": "15:16:44",
     "market_alert": {
       "level": "none",
       "title": "",
@@ -14,7 +14,7 @@
       "kosdaq_pct": 2.27,
       "kospi_drop30": 0.0,
       "kosdaq_drop30": 0.0,
-      "checked_at": "15:11:12"
+      "checked_at": "15:16:46"
     },
     "overnight_holding": {
       "active": false
@@ -268,7 +268,7 @@
       }
     ],
     "pullback_board": {
-      "updated_at": "2027-01-01 15:11:12",
+      "updated_at": "2027-01-01 15:16:46",
       "scan_date": "2026-12-15",
       "scan_updated_at": "2026-12-15 19:20:35",
       "holding": {
@@ -1226,29 +1226,25 @@
     },
     "index_radar": {
       "today_date": "2027-01-01",
-      "updated_at": "15:10:56",
-      "signal_status": "ACTIVE",
-      "active_signal": {
+      "updated_at": "15:16:25",
+      "signal_status": "CLOSED",
+      "active_signal": null,
+      "today_closed": {
+        "date": "2027-01-01",
+        "weekday": "금",
         "code": "229200",
         "name": "KODEX 코스닥150",
-        "market": "KOSDAQ",
-        "dir": "UP",
         "dir_label": "코스닥 상승",
         "morn_above_pct": 92.3,
-        "day_above_pct": 96.0,
-        "flow_surge_mult": 1.14,
         "entry_time": "09:30",
+        "exit_time": "15:16",
         "entry_price": 12595,
-        "vwap_at_entry": 12416,
-        "vwap": 12416,
-        "vwap_gap_pct": 1.44,
-        "stop_loss_px": 12280,
-        "cur_price": 12595,
-        "cur_net_pct": -0.04,
+        "exit_price": 12595,
         "max_raw_pct": 0.0,
-        "updated_at": "15:10:56"
+        "net_pnl_pct": -0.04,
+        "exit_reason": "⏰ 15:15 종가정산",
+        "status": "LOSS"
       },
-      "today_closed": null,
       "kospi_pair": {
         "winner": {
           "code": "114800",
@@ -1424,13 +1420,29 @@
       },
       "backtest_badge": "VWAP·자금 + 외인·환율 + 시황뉴스 3박자 판독",
       "stats": {
-        "total_closed": 11,
+        "total_closed": 12,
         "win_count": 2,
-        "loss_count": 9,
-        "win_rate_pct": 18.2,
-        "sum_return_pct": -7.34
+        "loss_count": 10,
+        "win_rate_pct": 16.7,
+        "sum_return_pct": -7.38
       },
       "history": [
+        {
+          "date": "2027-01-01",
+          "weekday": "금",
+          "code": "229200",
+          "name": "KODEX 코스닥150",
+          "dir_label": "코스닥 상승",
+          "morn_above_pct": 92.3,
+          "entry_time": "09:30",
+          "exit_time": "15:16",
+          "entry_price": 12595,
+          "exit_price": 12595,
+          "max_raw_pct": 0.0,
+          "net_pnl_pct": -0.04,
+          "exit_reason": "⏰ 15:15 종가정산",
+          "status": "LOSS"
+        },
         {
           "date": "2026-12-31",
           "weekday": "목",
@@ -1893,7 +1905,7 @@
   },
   "history": [],
   "intraday_ledger": {
-    "updated_at": "2027-01-01 15:11:12",
+    "updated_at": "2027-01-01 15:16:46",
     "stats": {
       "total_closed": 36,
       "win_count": 12,
@@ -2857,7 +2869,7 @@
     ]
   },
   "bap_data": {
-    "updated_at": "2027-01-01 15:11:12",
+    "updated_at": "2027-01-01 15:16:46",
     "stats": {
       "cooked_count": 0,
       "finalized_count": 0,
@@ -2875,7 +2887,7 @@
     "evolution_days": []
   },
   "aftermarket_data": {
-    "updated_at": "2027-01-01 15:11:12",
+    "updated_at": "2027-01-01 15:16:46",
     "deprecated": true,
     "stats": {},
     "days": []
